@@ -1,0 +1,37 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Status,das BWS-Syndrom,متلازمة الفقرات الصدرية (وسط الضهر),Ich hab gerade auf Ihrem Rezept BWS-Syndrom gelesen
+2,Status,die Verordnung,الروشتة / التحويل,auf Ihrem Rezept
+3,Status,die Autosattlerin,منجّدة تنجيد سيارات (جلد),Ich arbeite als Autosattlerin
+4,Status,die Industrienähmaschine,ماكينة خياطة صناعية,an der schweren Industrienähmaschine
+5,Status,der Schultergürtel,حزام الكتف (الكتف ولوح الكتف),kostet ordentlich Kraft im Schultergürtel
+6,Status,festgenagelt,متعلّق بالمسامير / متجمد,der obere Rücken ist komplett festgenagelt
+7,Anatomie,die Brustwirbelsäule,الفقرات الصدرية (وسط الضهر),ich lege meine Hände an Ihre Brustwirbelsäule
+8,Anatomie,das Schulterblatt,لوح الكتف,zwischen den Schulterblättern
+9,Anatomie,die Rippen,الضلوع,zieht es vorne in die Rippen?
+10,Anatomie,der Wirbel,الفقرة,wie gut sich die einzelnen Wirbel mitbewegen
+11,Anatomie,das kleine Gelenk,المفصل الصغير (بين الفقرات),die kleinen Gelenke hinten sind etwas eingerastet
+12,Befund,es brennt,بيحرق (إحساس حرقان),da brennt es ab Mittag wie Feuer
+13,Befund,es zieht,بيشد,zieht es bei Ihnen eher zwischen den Schulterblättern?
+14,Befund,kribbeln,يتنمّل,kribbelt es manchmal in den Fingern?
+15,Befund,schlecht Luft bekommen,يتنفس بصعوبة,bekommen Sie schlecht Luft?
+16,Befund,der Hauptpunkt,نقطة الوجع الأساسية,da sitzt der Hauptpunkt
+17,Befund,einrasten,يقفش / يعشق في مكانه,die kleinen Gelenke sind etwas eingerastet
+18,Befund,der Druck,الضغط,auf Druck reagieren
+19,Untersuchung,der Hocker,الكرسي المرتفع بدون ظهر,Setzen Sie sich auf den Hocker
+20,Untersuchung,die Hände anlegen,يحط إيديه على,ich lege meine Hände an Ihre Brustwirbelsäule
+21,Untersuchung,sich aufrichten,يفرد الضهر / يقعد مستقيم,wie gut sich die Wirbel beim Aufrichten mitbewegen
+22,Untersuchung,mitbewegen,يتحرك مع الحركة,wie gut sich die einzelnen Wirbel mitbewegen
+23,Untersuchung,spüren,يحس / يستشعر,Spüre ich sofort
+24,Untersuchung,vorbeugen,ينحني لقدّام,Durch das ständige Vorbeugen
+25,Therapie,einrasten (lösen),يفك العشق,Die Gelenke sind eingerastet
+26,Therapie,die Mobilisation,التحريك / تفكيك المفصل,mit sanfter Mobilisation
+27,Therapie,sanft,بلطف,mit sanfter Mobilisation
+28,Therapie,lösen,يفك / يرخي,Ich löse das jetzt gleich
+29,Therapie,die Kette,السلسلة (تشبيه الفقرات),"wie eine Kette, bei der ein Glied klemmt"
+30,Therapie,das Glied,الحلقة (في السلسلة),"wie eine Kette, bei der ein Glied klemmt"
+31,Therapie,klemmen,يعلق / يقفش,bei der ein Glied klemmt
+32,Arbeit,die Werkstatt,الورشة,in der Werkstatt
+33,Arbeit,näher ranrücken,يقرّب (الكرسي),Näher ranrücken klingt total simpel
+34,Arbeit,nach vorne greifen,يمد إيده لقدّام,damit Sie nicht so weit nach vorne greifen müssen
+35,Arbeit,die Konzentration,التركيز,hab ich vor lauter Konzentration nie gemacht
+36,Arbeit,der Lederbezug,غطاء الجلد (للمقعد),Schwere Lederbezüge unter der Maschine durchzuschieben

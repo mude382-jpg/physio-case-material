@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Status,der Kanalbau,شغل الحفر وتمديد المواسير,den ganzen Tag im Kanalbau
+2,Status,der Sicherheitsstiefel,جزمة الأمان,Tragen Sie bei der Arbeit hohe Sicherheitsstiefel?
+3,Status,der Schuhkragen,حرف الجزمة (الفتحة من فوق),hinten am Schuhkragen
+4,Status,der Orthopäde,دكتور العظام,Mein Orthopäde meinte
+5,Status,die Ferse,الكعب,meine linke Ferse
+6,Status,die Liege,سرير الكشف / ترابيزة العلاج,Setzen Sie sich auf die Liege
+7,Anatomie,die Achillessehne,وتر أكيلس (الوتر الخلفي للساق),direkt unten am Ansatz der Achillessehne
+8,Anatomie,der Ansatz,نهاية الوتر عند العظمة,am Ansatz der Achillessehne
+9,Anatomie,das Fersenbein,عظمة الكعب,hinten am Fersenbein
+10,Anatomie,die Wade,السمانة,wie stramm die Wade zieht
+11,Anatomie,der Knubbel,عقدة صغيرة صلبة,so ein kleiner harter Knubbel
+12,Anatomie,die Sehne,الوتر,ich taste den Sehnenansatz ab
+13,Befund,der Anlaufschmerz,وجع البداية (أول الحركة),Dieser Anlaufschmerz am Morgen
+14,Befund,hinken,يعرج,Morgens hinke ich die ersten fünf Minuten
+15,Befund,es scheuert,بيتحكّ / بيحتك بالجلد,meine Ferse scheuert am Schuhkragen
+16,Befund,feuerrot,أحمر ناري,Ist die Stelle feuerrot?
+17,Befund,der Knall,الطقّة (صوت التمزق),gab es einen plötzlichen Knall in der Wade?
+18,Befund,wehtun,يوجع,am Schuhkragen wehtut
+19,Untersuchung,abtasten,يجس,Ich taste den Sehnenansatz vorsichtig ab
+20,Untersuchung,vorsichtig,بحرص / بشويش,Ich taste den Sehnenansatz vorsichtig ab
+21,Untersuchung,locker hängen lassen,يسيبها تتدلدل مرتاحة,lassen Sie den Fuß locker hängen
+22,Untersuchung,stramm,مشدود,wie stramm die Wade zieht
+23,Untersuchung,bei Druck,بالضغط,bei Druck tut es ordentlich weh
+24,Therapie,der Spanngurt,حزام التثبيت (الشد),wie ein zu kurz gespannter Spanngurt
+25,Therapie,spannen,يشد,wie ein zu kurz gespannter Spanngurt
+26,Therapie,auflockern,يفك / يرخي,Wir lockern heute die Wade auf
+27,Therapie,der Stiefelrand,حرف الجزمة القاسي,der harte Stiefelrand drückt genau auf dieselbe Stelle
+28,Therapie,drücken,يضغط,drückt genau auf dieselbe Stelle
+29,Therapie,das Fersenpolster,وسادة الكعب,ein weiches Fersenpolster aus Silikon
+30,Therapie,aus Silikon,من السيليكون,ein weiches Fersenpolster aus Silikon
+31,Therapie,besorgen,يجيب / يدبّر,sorgen Sie sich ein weiches Fersenpolster
+32,Therapie,die Ansatzreizung,التهاب نهاية الوتر,klassisch für eine Ansatzreizung
+33,Arbeit,der Graben,الحفرة / الخندق,oft in tiefen Gräben
+34,Arbeit,der matschige Boden,الأرض الطينية,auf matschigem Boden
+35,Arbeit,aussteigen,ينزل من العربية,Morgens beim Aussteigen aus dem Transporter

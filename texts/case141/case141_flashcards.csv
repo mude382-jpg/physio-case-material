@@ -1,0 +1,37 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Status,die Meniskuswurzel-Naht,خياطة جذر الغضروف الهلالي,acht Wochen nach der Meniskuswurzel-Naht
+2,Status,die Meniskuswurzel-Refixation,إعادة تثبيت جذر الغضروف الهلالي,Postoperative Reha nach Meniskuswurzel-Refixation
+3,Status,die Krücken,العكازين,Endlich darf ich die Krücken in der Wohnung weglassen
+4,Status,weglassen,يسيب / يبطل يستخدم,die Krücken in der Wohnung weglassen
+5,Status,die Teilbelastung,التحميل الجزئي (مش كل الوزن على الرجل),acht Wochen Teilbelastung erfordern echt Geduld
+6,Status,die Geduld,الصبر,acht Wochen Teilbelastung erfordern echt Geduld
+7,Status,der Feiertag,العيد / يوم فرحة,Das fühlt sich wie ein kleiner Feiertag an
+8,Status,die Stütze,السند (العكاز أو المشاية),Wie reagiert das Knie auf die ersten Schritte ohne Stützen?
+9,Anatomie,das Knie,الركبة,Das Knie reagiert gut auf die ersten Schritte
+10,Anatomie,die Wade,السمانة (عضلة الساق الخلفية),nur die Wade und der Oberschenkel werden nach zehn Minuten müde
+11,Anatomie,der Oberschenkel,الفخذ (مقدمة الفخذ),nur die Wade und der Oberschenkel werden nach zehn Minuten müde
+12,Anatomie,das Gelenk,المفصل,Ist das Gelenk abends richtig heiß?
+13,Anatomie,die Kniescheibe,صابونة الركبة,ich schaue mir die Beweglichkeit der Kniescheibe an
+14,Anatomie,der Meniskus,الغضروف الهلالي,Postoperative Reha nach Meniskuswurzel-Refixation
+15,Anatomie,die Wurzel,الجذر (مكان تثبيت الغضروف في العظمة),Bei einem Wurzelschaden geht die Spannung im Meniskus verloren
+16,Befund,müde werden,يتعب,nach zehn Minuten werden Wade und Oberschenkel müde
+17,Befund,stoppen,يقف / يتوقف,beim Beugen stoppt es bei ungefähr hundert Grad
+18,Befund,das Beugen,الثني (تقويس الركبة),beim Beugen stoppt es bei ungefähr hundert Grad
+19,Befund,heute heiß,ساخن (التهاب),Ist das Gelenk abends richtig heiß?
+20,Befund,dick geschwollen,متورم بشكل واضح,Ist das Gelenk dick geschwollen?
+21,Befund,anschwellen,يتورم,nur ein bisschen geschwollen nach längerem Stehen
+22,Befund,klemmen,يعلّق / يحتك / يقفش,oder klemmt es plötzlich?
+23,Befund,im Rahmen,في الطبيعي / مقبول,Das ist völlig im Rahmen
+24,Untersuchung,sich auf den Rücken legen,يستلقي على ضهره,Legen Sie sich mal ganz locker auf den Rücken
+25,Untersuchung,die Beweglichkeit,مدى الحركة / المرونة,ich schaue mir die Beweglichkeit der Kniescheibe an
+26,Untersuchung,nachgeben,يرخي / يستسلم للحركة,wie weit das Gelenk ohne Druck nachgibt
+27,Untersuchung,ohne Druck,من غير ضغط,wie weit das Gelenk ohne Druck nachgibt
+28,Untersuchung,fest sitzen,قاعد ثابت / متزنق,Die Kniescheibe sitzt noch ein bisschen fest
+29,Untersuchung,eingerostet,مصدّي / متجمد من قلة الحركة,wie ein eingerosteter Riegel
+30,Untersuchung,der Riegel,المزلاج / الترباس,wie ein eingerosteter Riegel
+31,Therapie,mobilisieren,يحرك / يفكك المفصل,Wir mobilisieren die Kniescheibe jetzt ganz sanft
+32,Therapie,sanft,بلطف / بهدوء,Wir mobilisieren die jetzt ganz sanft
+33,Therapie,schonen,يريّح / يخفف الحمل على المفصل,weil das Knie so lange geschont wurde
+34,Therapie,das Bäckerhandwerk,مهنة الخبازة,und fürs Bäckerhandwerk gilt noch vier Wochen
+35,Arbeit,das tiefe Hocken,القرفصاء العميق,kein tiefes Hocken unter vollem Gewicht
+36,Arbeit,das volle Gewicht,الوزن الكامل,kein tiefes Hocken unter vollem Gewicht
