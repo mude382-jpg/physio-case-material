@@ -32,6 +32,7 @@ audio/             audio recordings, one zip per case batch
 | cases-288-307.zip | 288-307 | 20 |
 | cases-308-327.zip | 308-327 | 20 |
 | cases-328-347.zip | 328-347 | 20 |
+| cases-348-367.zip | 348-367 | 20 |
 
 ## What a case contains
 
