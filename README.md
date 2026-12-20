@@ -39,11 +39,14 @@ audio/             audio recordings, one zip per case batch
 
 ## What a case contains
 
-Each `texts/caseNNN/` folder holds:
+Each `texts/caseNNN/` folder holds up to four files:
 
+- `caseNNN_skript_de.md` - the German case transcript.
 - `caseNNN_translation_eg.md` - the case in Egyptian Arabic, translated sentence by sentence against the German original (each German line is quoted above its Arabic translation).
 - `caseNNN_flashcards.csv` - about 34 vocabulary cards: `nr,kategorie,deutsch,arabisch,beispiel_de`.
 - `caseNNN_questions.md` - 30 multiple-choice questions with answers and sources (case text or PubMed PMID).
+
+The folders for cases 141-145, 223, 300, 334, 335, 408 and 410 hold only the German transcript so far.
 
 ## Note
 
