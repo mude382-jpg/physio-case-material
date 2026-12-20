@@ -6,25 +6,25 @@ Private study material for a physiotherapy course: written cases plus the matchi
 
 ```
 texts/caseNNN/     one folder per written case
-audio/             audio recordings, one zip per 20-case batch
+audio/             audio recordings, one zip per case batch
 ```
 
 `audio/` batches:
 
-| File | Cases |
-| --- | --- |
-| cases-001-020.zip | 001-020 |
-| cases-021-040.zip | 021-040 |
-| cases-041-060.zip | 041-060 |
-| cases-061-080.zip | 061-080 |
-| cases-081-097.zip | 081-097 |
-| cases-188-207.zip | 188-207 |
-| cases-208-227.zip | 208-227 |
-| cases-228-247.zip | 228-247 |
-| cases-248-267.zip | 248-267 |
-| cases-268-287.zip | 268-287 |
-| cases-288-307.zip | 288-307 |
-| cases-308-327.zip | 308-327 |
+| File | Cases | Recordings |
+| --- | --- | --- |
+| cases-001-020.zip | 001-020 | 20 |
+| cases-021-040.zip | 021-040 | 19 |
+| cases-041-060.zip | 041-060 | 20 |
+| cases-061-080.zip | 061-080 | 15 |
+| cases-081-097.zip | 081-097 | 17 |
+| cases-188-207.zip | 188-207 | 20 |
+| cases-208-227.zip | 208-227 | 20 |
+| cases-228-247.zip | 228-247 | 16 |
+| cases-248-267.zip | 248-267 | 20 |
+| cases-268-287.zip | 268-287 | 20 |
+| cases-288-307.zip | 288-307 | 20 |
+| cases-308-327.zip | 308-327 | 20 |
 
 ## What a case contains
 
