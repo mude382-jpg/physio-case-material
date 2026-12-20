@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnostik,die Herzmuskelentzündung,التهاب عضلة القلب (الاسم الألماني الشائع),Drei Monate nach meiner Herzmuskelentzündung waren Kardio-MRT und Belastungs-EKG
+2,Diagnostik,die Myokarditis,التهاب عضلة القلب (المصطلح الطبي),starten wir nach einer Myokarditis ganz behutsam
+3,Diagnostik,abgeheilt,خفّ تمامًا / اتشفي,Nachsorge nach abgeheilter Myokarditis
+4,Diagnostik,das Kardio-MRT,رنين مغناطيسي على القلب,Kardio-MRT und Belastungs-EKG gestern komplett unauffällig
+5,Diagnostik,das Belastungs-EKG,رسم قلب بالمجهود,Kardio-MRT und Belastungs-EKG gestern komplett unauffällig
+6,Diagnostik,unauffällig,سليم / مفيش فيه حاجة,waren Kardio-MRT und Belastungs-EKG gestern komplett unauffällig
+7,Diagnostik,der Kardiologe,دكتور القلب,mein Kardiologe hat mir jetzt grünes Licht
+8,Klinik,der Brustdruck,ضغط في الصدر,"Haben Sie aktuell Herzstolpern, Brustdruck oder Schwindel?"
+9,Klinik,das Herzstolpern,خفقان / ضربات قلب متقطعة,"Haben Sie aktuell Herzstolpern, Brustdruck oder Schwindel?"
+10,Klinik,der Schwindel,دوخة,"Haben Sie aktuell Herzstolpern, Brustdruck oder Schwindel?"
+11,Klinik,die Kondition,اللياقة البدنية,meine Kondition nach drei Monaten Ruhe komplett im Keller ist
+12,Klinik,im Keller sein,تحت الصفر / خربانة خالص,meine Kondition nach drei Monaten Ruhe komplett im Keller ist
+13,Klinik,die Unsicherheit,عدم التأكد / القلق,nimmt mir echt die letzte Unsicherheit
+14,Therapie,grünes Licht geben,يدّي الضوء الأخضر,mein Kardiologe hat mir jetzt grünes Licht für langsamen Sporteinstieg
+15,Therapie,der Sporteinstieg,بداية ممارسة الرياضة,grünes Licht für langsamen Sporteinstieg unter physiotherapeutischer Kontrolle
+16,Therapie,die physiotherapeutische Kontrolle,إشراف العلاج الطبيعي,langsamen Sporteinstieg unter physiotherapeutischer Kontrolle
+17,Therapie,behutsam,بحذر / بالراحة,starten wir nach einer Myokarditis ganz behutsam
+18,Therapie,die Pressatmung,حبس النفس والزق (بريسينج),vermeiden Pressatmung oder schnelle Sprints
+19,Therapie,der Sprint,الجري السريع,vermeiden Pressatmung oder schnelle Sprints
+20,Therapie,das Fahrradergometer,الدراجة الثابتة (إرجوميتر),aufs Fahrradergometer mit lockerem Widerstand
+21,Therapie,der Widerstand,المقاومة,aufs Fahrradergometer mit lockerem Widerstand
+22,Therapie,der Belastungsaufbau,بناء الحمل التدريجي,Pulsgesteuerter Belastungsaufbau (Softwareentwickler)
+23,Therapie,pulsgesteuert,متحكم فيه بالنبض,Pulsgesteuerter Belastungsaufbau (Softwareentwickler)
+24,Therapie,die Nachsorge,المتابعة بعد العلاج,Nachsorge nach abgeheilter Myokarditis
+25,Überwachung,der Trainingspuls,نبض التمرين المستهدف,bleiben strikt unter Ihrem vorgegebenen Trainingspuls
+26,Überwachung,vorgegeben,محدد مسبقًا,unter Ihrem vorgegebenen Trainingspuls
+27,Überwachung,strikt,بشكل صارم,bleiben strikt unter Ihrem vorgegebenen Trainingspuls
+28,Überwachung,der Puls,النبض,während wir Puls und Sauerstoffwert ständig im Blick behalten
+29,Überwachung,der Sauerstoffwert,نسبة الأكسجين,während wir Puls und Sauerstoffwert ständig im Blick behalten
+30,Überwachung,im Blick behalten,يفضل عينه على,während wir Puls und Sauerstoffwert ständig im Blick behalten
+31,Überwachung,mitkontrollieren,يتابع معاك,Dass hier jemand Puls und Sauerstoff mitkontrolliert
+32,Alltag,der Softwareentwickler,مطور برمجيات,Pulsgesteuerter Belastungsaufbau (Softwareentwickler)
+33,Alltag,die Drehzahl,عدد لفات الموتور,im unteren Drehzahlbereich
+34,Alltag,hochfahren,يزوّد بالتدريج,wie beim langsamen Hochfahren eines Motors

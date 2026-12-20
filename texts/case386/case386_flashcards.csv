@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,die Posttour,جولة البريد (خط السير اليومي),Seit ich auf meiner neuen Posttour viel auf schrägen Gehwegen laufe
+2,Anamnese,der Gehweg,الرصيف,auf schrägen Gehwegen
+3,Anamnese,schräg,مايل / مائل,auf schrägen Gehwegen
+4,Anamnese,der Knöchel,الكاحل,außen hinter dem rechten Knöchel
+5,Anamnese,der Fußaußenrand,الحرف الخارجي للرجل,bis zum Fußaußenrand
+6,Anamnese,der Orthopäde,دكتور العظام,laut Orthopäde sind die Peronealsehnen gereizt
+7,Anamnese,die Peronealsehnen,أوتار الشظية الجانبية,laut Orthopäde sind die Peronealsehnen gereizt
+8,Klinik,gereizt,متهيّج (متضايق من التحميل),sind die Peronealsehnen gereizt
+9,Klinik,es zieht mir,بيشدّني / شدّ,zieht es mir außen hinter dem rechten Knöchel
+10,Klinik,zur Seite abfallen,مايل على جنب,Wenn der Gehweg ständig zur Seite abfällt
+11,Klinik,die Wadenbeinmuskeln,عضلات الشظية (السمانة الجانبية),müssen deine äußeren Wadenbeinmuskeln ununterbrochen gegenhalten
+12,Klinik,gegenhalten,يقاوم / يشد ضد,müssen deine äußeren Wadenbeinmuskeln ununterbrochen gegenhalten
+13,Klinik,ununterbrochen,بشكل مستمر من غير توقف,ununterbrochen gegenhalten
+14,Klinik,wegkippen,يتقلب / يميل,damit der Fuß nicht nach innen wegkippt
+15,Klinik,schnappen,يطقطق,Schnappt die Sehne denn beim Bewegen über den Knochen
+16,Klinik,unter Zug,تحت شد / لما يتحمّل,oder tut sie nur unter Zug weh?
+17,Klinik,brennen,يحرق,sie brennt einfach nur nach der halben Tour
+18,Klinik,die Außenkante,الحرف الخارجي,entlang der Außenkante
+19,Untersuchung,das Halteband,الحزام الماسك للوتر (الرباط الحابس),dann ist das Halteband stabil
+20,Untersuchung,stabil,سليم / ثابت,dann ist das Halteband stabil
+21,Untersuchung,über den Knochen,على العضم,beim Bewegen über den Knochen
+22,Therapie,entlasten,يخفف الحمل عن,Wir entlasten die Sehne heute mit sanfter Querfriktion
+23,Therapie,die Querfriktion,فرك عرضي (على اتجاه الألياف),mit sanfter Querfriktion
+24,Therapie,sanft,هادي / خفيف,mit sanfter Querfriktion
+25,Therapie,kräftigen,يقوّي,kräftigen sie langsam im Sitzen mit dem Theraband
+26,Therapie,im Sitzen,وإنت قاعد,im Sitzen mit dem Theraband
+27,Therapie,das Theraband,شريط مقاومة (ثيراباند),im Sitzen mit dem Theraband
+28,Therapie,langsam,بالراحة / واحدة واحدة,kräftigen sie langsam im Sitzen
+29,Therapie,das Abspannseil,حبل تثبيت (شداد),wie das Nachspannen eines seitlichen Abspannseils an einem Zelt
+30,Alltag,das Nachspannen,إعادة شد الحبل,wie das Nachspannen eines seitlichen Abspannseils an einem Zelt
+31,Alltag,das Zelt,خيمة,an einem Zelt
+32,Alltag,der Seitenwind,هوا جانبي,damit es bei Seitenwind nicht überlastet wird
+33,Alltag,überlasten,يحمّل أكتر من طاقته,bei Seitenwind nicht überlastet wird
+34,Alltag,der Bezirkswechsel,تغيير المنطقة / القطاع,warum das genau seit dem Bezirkswechsel angefangen hat

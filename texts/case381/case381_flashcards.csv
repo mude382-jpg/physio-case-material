@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Stressfraktur,الكسر الإجهادي (شرخ بييجي من الإجهاد المتكرر),Stressfraktur / Ermüdungsbruch der distalen Fibula
+2,Klinik,der Ermüdungsbruch,كسر الإجهاد (الشرخ اللي بيجي من التعب),Nach acht Wochen Laufpause wegen meines Ermüdungsbruchs
+3,Klinik,die distale Fibula,الجزء السفلي من عظمة الشظية,Ermüdungsbruch der distalen Fibula
+4,Klinik,das Wadenbein,عظمة الشظية,im rechten Wadenbein
+5,Klinik,der Außenknöchel,الكعب من برا (البروز الخارجي للكاحل),Tut der Außenknöchel bei leichtem Hüpfen auf der Stelle weh?
+6,Klinik,die Laufpause,فترة الراحة من الجري,Nach acht Wochen Laufpause
+7,Klinik,das Kontroll-MRT,رنين مغناطيسي للمتابعة,war das Kontroll-MRT gestern super
+8,Klinik,durchgebaut (der Knochen ist wieder durchgebaut),العظم اتبنى تاني والتئم,dass der Knochen wieder durchgebaut ist
+9,Klinik,die Stoßbelastung,حمل الصدمات على العظم,"müssen Sehnen, Muskeln und Knochen erst wieder an Stoßbelastungen gewöhnt werden"
+10,Klinik,die Sehnen,الأوتار,"Sehnen, Muskeln und Knochen"
+11,Klinik,der Knochen,العظم,Knochen erst wieder an Stoßbelastungen
+12,Untersuchung,leichtes Hüpfen auf der Stelle,تنطيط خفيف في نفس المكان,bei leichtem Hüpfen auf der Stelle
+13,Untersuchung,das Wippen,التمايل الخفيف على القدمين,beim normalen Gehen und leichten Wippen
+14,Untersuchung,merken (ich merke gar nichts mehr),يحسّ بحاجة / مش حاسة بأي حاجة,merke ich gar nichts mehr
+15,Untersuchung,das normale Gehen,المشي العادي,beim normalen Gehen
+16,Therapie,die Sprung-Vorübung,تمرين نط تحضيري قبل الجري,beidbeinigen Sprung-Vorübungen
+17,Therapie,beidbeinig,على الرجلين الاتنين,mit beidbeinigen Sprung-Vorübungen
+18,Therapie,die Wadenkräftigung,تقوية عضلة السمانة,Wadenkräftigung
+19,Therapie,der Geh-Lauf-Wechsel,التبديل بين المشي والجري,Geh-Lauf-Wechsel statt direkt fünf Kilometer
+20,Therapie,traben,يجري جري خفيف (يهرول),einer Minute Traben
+21,Therapie,der Belastungsaufbau,بناء الحمل بالتدريج,Belastungsaufbau (Triathletin)
+22,Therapie,das Einfahren (eines neuen Motors),تليين الموتور,wie beim langsamen Einfahren eines neuen Motors
+23,Dosierung,zwei Minuten Gehen,دقيقتين مشي,aus zwei Minuten Gehen und einer Minute Traben
+24,Dosierung,fünf Kilometer,خمسة كيلومتر,direkt wieder fünf Kilometer locker joggen
+25,Dosierung,locker joggen,يجري جري خفيف على راحته,fünf Kilometer locker joggen
+26,Dosierung,acht Wochen,تمانية أسابيع,nach acht Wochen Pause
+27,Dosierung,diese Woche,الأسبوع ده,steigen diese Woche mit einem Wechsel
+28,Alltag,der sichere Plan,الخطة الآمنة,das klingt nach einem sicheren Plan
+29,Alltag,die Triathletin,لاعبة الترايثلون,Belastungsaufbau (Triathletin)
+30,Alltag,die Autobahn,الطريق السريع,bevor man auf die Autobahn geht
+31,Alltag,Prima!,تمام!,Prima!
+32,Alltag,super,جامد / زي الفل,war das Kontroll-MRT gestern super
+33,Alltag,der Unterschenkel,الساق (تحت الركبة),Unterschenkel
+34,Alltag,die Sporttraumatologie,طب إصابات الملاعب,Sporttraumatologie

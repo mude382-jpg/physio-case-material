@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Narbenhernie,فتق في مكان جرح عملية قديمة,Acht Wochen nach meiner Narbenhernien-OP mit großem Netz in der Bauchdecke
+2,Klinik,die Bauchdecke,جدار البطن,Spannt die Bauchdecke denn beim Husten noch?
+3,Klinik,das Netz,الشبكة (اللي بتتحط في جدار البطن),ist das Netz schon gut eingeheilt
+4,Klinik,einheilen,يلتحم ويستقر في النسيج,Nach acht Wochen ist das Netz schon gut eingeheilt
+5,Klinik,die Narbe,الجرح (أثر العملية),ist die Narbe super verheilt
+6,Klinik,die OP,العملية,Acht Wochen nach meiner Narbenhernien-OP
+7,Klinik,das Ziehen,شد خفيف,ich merke nur abends ein leichtes Ziehen an den Netzrändern
+8,Klinik,die Netzränder,حواف الشبكة,ein leichtes Ziehen an den Netzrändern
+9,Klinik,der Bauchinnendruck,ضغط البطن الداخلي,treibt den Bauchinnendruck schlagartig nach vorne
+10,Untersuchung,der Husten,الكحة,Spannt die Bauchdecke denn beim Husten noch?
+11,Untersuchung,beim Husten,وقت الكحة,beim Husten hält alles ruhig
+12,Untersuchung,ruhig halten,يفضل ثابت ومستقر,beim Husten hält alles ruhig
+13,Untersuchung,spannen,يتشد,Spannt die Bauchdecke denn beim Husten noch?
+14,Untersuchung,abends,بالليل,ich merke nur abends ein leichtes Ziehen
+15,Untersuchung,achten auf,يخد باله من,worauf muss ich beim Mobilisieren von Patienten achten?
+16,Therapie,ruckartig,مفاجئ وبحركة خاطفة,ruckartiges Vorbeugen und Pressen mit angehaltener Luft
+17,Therapie,das Vorbeugen,الانحناء لقدام,ruckartiges Vorbeugen
+18,Therapie,pressen,يزق ويعصر,Pressen mit angehaltener Luft
+19,Therapie,die angehaltene Luft,حبس النفس,Pressen mit angehaltener Luft
+20,Therapie,schlagartig,بضربة واحدة,treibt den Bauchinnendruck schlagartig nach vorne
+21,Therapie,die Rumpfspannung,شد الجذع,trainieren wir heute genau deine tiefe Rumpfspannung
+22,Therapie,die Ausatmung,الزفير,in Verbindung mit ruhiger Ausatmung
+23,Therapie,der Beckenboden,قاع الحوض,Zuerst Beckenboden und queren Bauchmuskel aktivieren
+24,Therapie,der quere Bauchmuskel,العضلة المستعرضة في البطن,Zuerst Beckenboden und queren Bauchmuskel aktivieren
+25,Therapie,aktivieren,ينشّط العضلة,Beckenboden und queren Bauchmuskel aktivieren
+26,Therapie,ausatmen,يزفر,dann beim Heben ausatmen
+27,Therapie,der Gürtel,الحزام,wie ein fest geschnürter Gürtel rund um das Netz
+28,Alltag,die Station,القسم في المستشفى,nächste Woche starte ich wieder auf Station
+29,Alltag,mobilisieren,يحرّك وينقّل المريض,worauf muss ich beim Mobilisieren von Patienten achten?
+30,Alltag,das Heben,الرفع والشيل,dann beim Heben ausatmen
+31,Alltag,anspannen,يشد العضلة,Beckenboden vorab anspannen
+32,Alltag,die Routine,الروتين,das nehme ich direkt als feste Routine mit auf Station
+33,Alltag,der Druck nach außen,الضغط للخارج,statt dass Druck nach außen drückt
+34,Klinik,verheilen,يلتئم,ist die Narbe super verheilt

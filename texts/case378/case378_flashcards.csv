@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Bruch,الكسر,Sechs Wochen nach meinem Bruch am äußeren Mittelfußknochen links
+2,Klinik,der Mittelfußknochen,عظمة مشط القدم,am äußeren Mittelfußknochen links
+3,Klinik,die Metatarsale-V-Basisfraktur,كسر قاعدة مشط القدم الخامس,Konservative Nachbehandlung nach Metatarsale-V-Basisfraktur
+4,Klinik,die Jones-Schutzphase,مرحلة حماية جونز (مرحلة حماية الكسر من التحميل الزايد),Jones-Schutzphase (Bäcker)
+5,Klinik,die Nachbehandlung,المتابعة العلاجية بعد الإصابة,Konservative Nachbehandlung nach Metatarsale-V-Basisfraktur
+6,Klinik,konservativ,تحفظي (علاج من غير جراحة),Konservative Nachbehandlung
+7,Klinik,der Knochenspalt,الفرجة بين طرفي العظم,Der Knochenspalt ist zwar auf gutem Weg
+8,Untersuchung,das Abrollen,دحرجة القدم وقت المشي,Tut es beim leichten Abrollen über die Mitte weh?
+9,Untersuchung,kippen,يميل / يقلب (القدم على الحرف),auf die Fußkante kippe
+10,Untersuchung,wehtun,يوجع,Tut es beim leichten Abrollen über die Mitte weh?
+11,Untersuchung,versehentlich,بالغلط / من غير قصد,Nur wenn ich versehentlich nach außen
+12,Untersuchung,nach außen,للبرّا / للخارج,versehentlich nach außen auf die Fußkante
+13,Untersuchung,der Außenrand,الحافة الخارجية (برّا القدم),belastet den Außenrand stark
+14,Untersuchung,die Fußkante,حرف القدم من برّا,auf die Fußkante kippe
+15,Therapie,das Fußgewölbe,قوس القدم,die Fußgewölbe- und Zehenmuskulatur auf
+16,Therapie,die Zehenmuskulatur,عضلات الصوابع,Fußgewölbe- und Zehenmuskulatur auf
+17,Therapie,aufbauen,يبني (العضلة بالتمرين),bauen wir heute zuerst die Fußgewölbe- und Zehenmuskulatur auf
+18,Therapie,üben,يتمرن على حاجة,und üben ein sauberes Abrollen
+19,Therapie,sauber,مظبوط / نضيف (حركة متقنة),ein sauberes Abrollen über die Fußmitte
+20,Therapie,die Fußmitte,وسط القدم,Abrollen über die Fußmitte
+21,Therapie,das Führen,توجيه / سواقة,wie das Führen eines Bootes
+22,Therapie,das Boot,المركب,eines Bootes im ruhigen Fahrwasser
+23,Belastung,dauerhaft,مستمر / على طول,aber dauerhaftes Stehen
+24,Belastung,das Stehen,الوقوف,dauerhaftes Stehen auf hartem Fliesenboden
+25,Belastung,der Fliesenboden,أرضية السيراميك / البلاط,auf hartem Fliesenboden
+26,Belastung,hart,ناشف / صلب,auf hartem Fliesenboden
+27,Belastung,belasten,يحمّل (وزن على حاجة),belastet den Außenrand stark
+28,Belastung,der Sohlen-Schuh,الجزمة بنعل صلب,mit festem Sohlen-Schuh gehen
+29,Belastung,fest,صلب / ثابت,mit festem Sohlen-Schuh
+30,Alltag,die Backstube,مكان العجين والخبز في المخبز,lange in der Backstube stehen
+31,Alltag,die Stehphase,فترة الوقوف,kürzere Stehphasen mit Pausen ein
+32,Alltag,die Pause,راحة / وقفة,Stehphasen mit Pausen ein
+33,Alltag,einplanen,يحسبها في الخطة / يخطط لها,dann plane ich in der Backstube
+34,Alltag,stundenlang,لساعات طويلة,Noch nicht stundenlang am Stück

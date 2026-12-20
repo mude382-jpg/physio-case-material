@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,Post-COVID,إجهاد وأعراض مستمرة بعد كورونا,Bei Post-COVID mit verzögerter Belastungsintoleranz
+2,Klinik,die Belastungsintoleranz,عدم تحمّل المجهود,Bei Post-COVID mit verzögerter Belastungsintoleranz
+3,Klinik,die verzögerte Belastungsintoleranz,عدم تحمّل المجهود اللي بييجي متأخر (PEM),Bei Post-COVID mit verzögerter Belastungsintoleranz
+4,Klinik,der Absturz,الانهيار المفاجئ بعد المجهود,macht zu intensives Training den Absturz am Folgetag oft noch schlimmer
+5,Klinik,am Folgetag,في اليوم اللي بعده,den Absturz am Folgetag
+6,Klinik,der nächste Tag,اليوم اللي بعده (نفس المعنى بصيغة تانية),liege ich am nächsten Tag wie erschlagen im Bett
+7,Klinik,die Erschöpfung,التعب الشديد / الإنهاك,Wie war Ihr Puls und Ihre Erschöpfung heute Morgen?
+8,Klinik,der Puls,النبض,Wie war Ihr Puls und Ihre Erschöpfung heute Morgen?
+9,Klinik,wie erschlagen,زي المدهوس / مهدود خالص,liege ich am nächsten Tag wie erschlagen im Bett
+10,Klinik,sich schwer anfühlen,يحس إن حاجة تقيلة,fühlten sich die Arme schwer an
+11,Therapie,das Training,التمرين,soll ich mich einfach durch das Training durchbeißen?
+12,Therapie,zu intensives Training,تمرين شدته زيادة,macht zu intensives Training den Absturz am Folgetag oft noch schlimmer
+13,Therapie,durchbeißen,يعض على سنه ويكمّل رغم التعب,Auf keinen Fall durchbeißen!
+14,Therapie,auf keinen Fall,عمره ما يكون / مرفوض تماماً,Auf keinen Fall durchbeißen!
+15,Therapie,der sehr leichte Bereich,النطاق الخفيف جداً,Wir bleiben heute im sehr leichten Bereich mit kurzen Pausen
+16,Therapie,die kurze Pause,فاصل راحة قصير,"mit kurzen Pausen, bevor der Akku leer ist"
+17,Therapie,der Akku,البطارية (طاقة الجسم),bevor der Akku leer ist
+18,Therapie,das Nachladen,الشحن / إعادة الشحن,wie das Nachladen eines Handys in kleinen Etappen
+19,Therapie,bis auf null fahren,يفضّيها لآخرها,statt es bis auf null zu fahren
+20,Pacing,das Pacing,استراتيجية توزيع المجهود,Genau das ist richtiges Pacing
+21,Pacing,richtiges Pacing,الـ Pacing الصح,Genau das ist richtiges Pacing
+22,Pacing,in kleinen Etappen,على مراحل صغيرة,wie das Nachladen eines Handys in kleinen Etappen
+23,Pacing,die Etappe,مرحلة / خطوة,in kleinen Etappen
+24,Pacing,das Handy,الموبايل,wie das Nachladen eines Handys
+25,Alltag,einkaufen,تسويق,zwei Stunden einkaufen und aufräumen schaffe
+26,Alltag,aufräumen,تنضيف وترتيب البيت,zwei Stunden einkaufen und aufräumen schaffe
+27,Alltag,schaffen,يخلّص / يقدر يعمل,Wenn ich an einem guten Tag zwei Stunden einkaufen und aufräumen schaffe
+28,Alltag,zwei Stunden,ساعتين,an einem guten Tag zwei Stunden einkaufen
+29,Alltag,an einem guten Tag,في يوم حلو / يوم الطاقة فيه كويسة,Wenn ich an einem guten Tag zwei Stunden einkaufen
+30,Alltag,das Zähneputzen,غسل السنان,Schon beim Zähneputzen fühlten sich die Arme schwer an
+31,Alltag,bewusst langsam,بهدوء وتعمد,deshalb habe ich heute bewusst langsam gemacht
+32,Alltag,früher aufhören,يوقف بدري,Also lieber früher aufhören
+33,Alltag,auf die Erschöpfung warten,يستنى لحد ما التعب يجي,statt auf die Erschöpfung zu warten
+34,Alltag,sich okay fühlen,يحس إنه لسه كويس,solange ich mich noch okay fühle
