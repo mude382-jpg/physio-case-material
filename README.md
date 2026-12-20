@@ -25,7 +25,7 @@ audio/             audio recordings, one zip per case batch
 | cases-182-187.zip | 182-187 | 6 |
 | cases-188-207.zip | 188-207 | 20 |
 | cases-208-227.zip | 208-227 | 20 |
-| cases-228-247.zip | 228-247 | 16 |
+| cases-228-247.zip | 228-247 | 20 |
 | cases-248-267.zip | 248-267 | 20 |
 | cases-268-287.zip | 268-287 | 20 |
 | cases-288-307.zip | 288-307 | 20 |
