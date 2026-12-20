@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Kaumuskulatur,عضلات المضغ,zwischen verspannter Kaumuskulatur und einem funktionellen Ohrgeräusch
+2,Klinik,das myofasziale Schmerzsyndrom,ألم عضلي ليفي مزمن (ألم في العضلة واللفافة العضلية),Chronisches myofasziales Schmerzsyndrom der Kaumuskulatur
+3,Klinik,der Bruxismus,صرير الأسنان (الجزّ على السنان),Bruxismus & Tinnitus-Co-Faktor
+4,Klinik,der Tinnitus,طنين الأذن,Tinnitus-Co-Faktor
+5,Klinik,das funktionelle Ohrgeräusch,طنين في الودن سببه وظيفي مش عضوي,einem funktionellen Ohrgeräusch
+6,Klinik,der Kiefer,الفك,morgens mein Kiefer wehtut
+7,Klinik,die Schiene,واقي الأسنان (السبلينت) اللي بيتلبس بالليل,trotz Schiene
+8,Klinik,das Rauschen,الوشيش / الطنين الخفيف في الودن,das linke Ohr leicht rauscht
+9,Klinik,der Stress,الضغط النفسي / التوتر,wenn ich beruflich viel Stress habe
+10,Klinik,verspannt,مشدود / متشنج,verspannter Kaumuskulatur
+11,Anamnese,der HNO-Arzt,دكتور الأنف والأذن والحنجرة,Mein HNO-Arzt und mein Zahnarzt haben mich beide zu Ihnen geschickt
+12,Anamnese,der Zahnarzt,دكتور الأسنان,mein Zahnarzt haben mich beide zu Ihnen geschickt
+13,Anamnese,organisch gesund,سليم عضويًا (مفيش سبب عضوي),mein Ohr ist organisch völlig gesund
+14,Anamnese,der plötzliche Hörverlust,فقدان سمع مفاجئ,Haben Sie denn plötzlichen Hörverlust oder Drehschwindel?
+15,Anamnese,der Drehschwindel,دوخة دوّارية (لفة),plötzlichen Hörverlust oder Drehschwindel
+16,Anamnese,massieren,يعمل مساج,sobald ich meinen Kiefer massiere
+17,Anamnese,warm duschen,يستحمى بميه سخنة,oder warm dusche
+18,Aufklärung,das Mittelohr,الأذن الوسطى,Kaumuskel und Mittelohr über feine Bänder und Nerven eng benachbart
+19,Aufklärung,benachbart,قريب / مجاور,eng benachbart
+20,Aufklärung,die Bänder,الأربطة,über feine Bänder und Nerven
+21,Aufklärung,der muskuläre Auslöser,المحفّز العضلي (السبب الجاي من العضلة),Das bestätigt den muskulären Auslöser zu hundert Prozent
+22,Aufklärung,bestätigen,يأكّد,Das bestätigt den muskulären Auslöser
+23,Aufklärung,lockern,يفك الشد / يرخي,Wir lockern heute Ihre tiefen Kaumuskeln von außen und innen
+24,Aufklärung,von außen und innen,من برا ومن جوه,von außen und innen
+25,Therapie,die tiefen Kaumuskeln,عضلات المضغ العميقة,Ihre tiefen Kaumuskeln
+26,Therapie,die Ruheschwebe,وضعية الفك المرتاح (الفك سايب من غير شد),achten Sie auf die Ruheschwebe
+27,Therapie,Lippen locker geschlossen,الشفايف مقفولة بلا شد,Lippen locker geschlossen
+28,Therapie,zwei Millimeter Luft,٢ مليمتر هوا بين السنان,Zähne haben zwei Millimeter Luft dazwischen
+29,Therapie,das geparkte Auto im Leerlauf,عربية واقفة على الحياد (مور),wie ein leicht geparktes Auto im Leerlauf
+30,Therapie,die angezogene Handbremse,فرامل اليد المشدودة,statt mit angezogener Handbremse
+31,Alltag,der Bildschirm,شاشة الكمبيوتر,tagsüber am Bildschirm
+32,Alltag,aufeinanderbeißen,يعضّ سنانه على بعض,dass ich selbst gerade beim Zuhören aufeinandergebissen habe
+33,Alltag,auffallen,ياخد باله / يلاحظ,mir fällt erst jetzt auf
+34,Alltag,die Softwareentwicklerin,مطورة برمجيات,Softwareentwicklerin

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Beckenbodentraining,تدريب قاع الحوض,Ihr Urologe hat Ihnen Beckenbodentraining wegen nächtlichem Harndrang aufgeschrieben
+2,Rezept,der Urologe,طبيب المسالك البولية,Ihr Urologe hat Ihnen Beckenbodentraining
+3,Rezept,der Harndrang,الحاجة للتبوّل / الإلحاح,wegen nächtlichem Harndrang aufgeschrieben
+4,Rezept,nächtlich,ليلي,wegen nächtlichem Harndrang
+5,Rezept,aufschreiben,يكتب روشتة / يوصف,hat Ihnen Beckenbodentraining wegen nächtlichem Harndrang aufgeschrieben
+6,Rezept,pro Nacht,في الليلة الواحدة,wie oft müssen Sie aktuell pro Nacht raus
+7,Rezept,aktuell,دلوقتي / حالياً,wie oft müssen Sie aktuell pro Nacht raus
+8,Anamnese,meistens,غالباً,Meistens viermal
+9,Anamnese,blitzschnell,بسرعة البرق,weil es dann immer blitzschnell gehen muss
+10,Anamnese,der Flur,الطرقة / الكوريدور,im dunklen Flur fast über meine Hausschuhe gestolpert
+11,Anamnese,dunkel,مظلم,im dunklen Flur
+12,Anamnese,stolpern,يتعثر,fast über meine Hausschuhe gestolpert
+13,Anamnese,die Hausschuhe,الشبشب / الخف,über meine Hausschuhe gestolpert
+14,Anamnese,neulich,الأيام اللي فاتت,bin ich neulich im dunklen Flur
+15,Klinik,die Eile,العجلة / الاستعجال,eine gefährliche Mischung aus Eile und Halbschlaf
+16,Klinik,der Halbschlaf,النص نوم,aus Eile und Halbschlaf
+17,Klinik,gefährlich,خطير,Das ist eine gefährliche Mischung
+18,Klinik,die Mischung,خليط / مزيج,eine gefährliche Mischung aus Eile und Halbschlaf
+19,Klinik,geschwollen,متورّم,Haben Sie denn tagsüber geschwollene Knöchel
+20,Klinik,der Knöchel,الكاحل,tagsüber geschwollene Knöchel
+21,Klinik,tagsüber,في النهار,Haben Sie denn tagsüber geschwollene Knöchel
+22,Klinik,ausschwemmen,يتصرّف / ينزل مع البول,die abends im Liegen erst wieder ausschwemmen
+23,Klinik,im Liegen,في وضع الاستلقاء / وإنت نايم,abends im Liegen erst wieder ausschwemmen
+24,Klinik,der Unterschenkel,الساق (تحت الركبة),sind meine Unterschenkel abends immer etwas dick
+25,Klinik,tatsächlich,فعلاً,Tatsächlich sind meine Unterschenkel abends immer etwas dick
+26,Therapie,der Hebel,نقطة التحكم / المفتاح,Genau da liegt der Hebel
+27,Therapie,die Beine hochlegen,يرفع رجليه,Wenn Sie nachmittags für eine Stunde die Beine hochlegen
+28,Therapie,nachmittags,بعد الضهر,Wenn Sie nachmittags für eine Stunde
+29,Therapie,vorarbeiten,يشتغل قبلها,arbeitet die Blase schon vor dem Schlafengehen vor
+30,Therapie,die Bettkante,حرف السرير,setzen Sie sich erst an die Bettkante
+31,Therapie,anspannen,يشد / يقبض,spannen den Beckenboden dreimal kräftig an
+32,Therapie,die Drangwelle,موجة الحاجة للتبوّل,um die Drangwelle zu bremsen
+33,Alltag,das Bewegungsmelder-Licht,ضوء حساس للحركة,mit Bewegungsmelder-Licht ins Bad
+34,Alltag,die Erleichterung,راحة / تخفيف,das klingt ja nach einer echten Erleichterung

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Indikation,das Bewegungsbad,حمام حركة (علاج في مية),Mein Neurologe hat mir Bewegungsbad für mein Gleichgewicht bei MS empfohlen
+2,Indikation,der Neurologe,دكتور الأمراض العصبية,Mein Neurologe hat mir Bewegungsbad für mein Gleichgewicht
+3,Indikation,das Gleichgewicht,التوازن,für mein Gleichgewicht bei MS empfohlen
+4,Indikation,die Multiple Sklerose (MS),التصلب المتعدد,bei MS empfohlen
+5,Indikation,die Sorge,القلق / الخوف,ich hatte erst Sorge
+6,Klinik,zu heiß,سخنة أوي,ob das Wasser zu heiß ist
+7,Klinik,schlapp,ضعيف / مفكوك,meine Beine wieder schlapp machen
+8,Klinik,die Spastik,التشنج العضلي,um die Spastik in den Beinen zu lösen
+9,Klinik,das Bein / die Beine,الرجل,die Spastik in den Beinen zu lösen
+10,Klinik,der Uhthoff-Effekt,تأثير أوهوف,damit kein Uhthoff-Effekt entsteht
+11,Wasser,das Becken,حوض السباحة (البسين),Unser Becken hier hat angenehme achtundzwanzig Grad
+12,Wasser,achtundzwanzig Grad,تمانية وعشرين درجة,hat angenehme achtundzwanzig Grad
+13,Wasser,kühl,بارد / مبرّد,also kühl genug
+14,Wasser,warm,دافي,aber warm genug
+15,Wasser,temperiert,مضبوط على درجة حرارة,Dass das Wasser extra etwas kühler temperiert ist
+16,Wasser,das Luftkissen,وسادة هوا,wie ein unsichtbares Luftkissen
+17,Wasser,unsichtbar,مش باين,wie ein unsichtbares Luftkissen
+18,Therapie,das Halliwick-Prinzip,مبدأ هالويك,nach dem Halliwick-Prinzip
+19,Therapie,die Rumpfkontrolle,التحكم في الجذع,Ihre Rumpfkontrolle und Drehbewegungen
+20,Therapie,die Drehbewegung,حركة اللف / الدوران,Ihre Rumpfkontrolle und Drehbewegungen trainieren können
+21,Therapie,trainieren,يتمرن,trainieren können
+22,Therapie,mutig,بشجاعة,mutig Ihre Rumpfkontrolle
+23,Therapie,auffangen,يستقبل / يمسك,das Wasser fängt Sie weich auf
+24,Therapie,weich,بنعومة / طري,das Wasser fängt Sie weich auf
+25,Therapie,die Reaktionszeit,وقت رد الفعل,beim Wackeln viel mehr Reaktionszeit
+26,Therapie,an Land,على الأرض / على البر,viel mehr Reaktionszeit als an Land
+27,Sicherheit,kippen,يتقلب / يفقد توازنه,man kippt im Wasser gar nicht plötzlich um
+28,Sicherheit,plötzlich,فجأة,gar nicht plötzlich um
+29,Sicherheit,einfangen,يلمّ / يستعيد,das Gleichgewicht ganz in Ruhe wieder einfangen
+30,Sicherheit,in Ruhe,بهدوء,ganz in Ruhe wieder einfangen
+31,Gespräch,beruhigen,يطمّن,beruhigt mich total
+32,Gespräch,angenehm,لطيف / مريح,hat angenehme achtundzwanzig Grad
+33,Gespräch,wackeln,يترعشم / يتزحزح,beim Wackeln viel mehr Reaktionszeit als an Land
+34,Gespräch,neben,جنب,direkt neben Ihnen im Wasser

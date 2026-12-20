@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Achillessehne,وتر أخيل (الوتر اللي ورا الكعب),"Mir wurde ein Knochenvorsprung abgetragen, weil er ständig die Achillessehne gereizt hat."
+2,Klinik,die Teilruptur,تمزق جزئي في الوتر,Nach einer Teilruptur der Achillessehne ist die Ferse noch empfindlich.
+3,Klinik,der Knochenvorsprung,نتوء عظمي,Mir wurde ein schmerzhafter Knochenvorsprung am Fersenbein abgetragen.
+4,Klinik,das Fersenbein,عظم الكعب,Der Knochenvorsprung sitzt am Fersenbein.
+5,Klinik,die Haglund-Ferse,كعب هاجلوند (نتوء عظمي مؤلم في الكعب),Es war eine sogenannte Haglund-Ferse.
+6,Klinik,abtragen,يشيل بالجراحة / يحك الجزء الزايد,Mir wurde der Knochenvorsprung abgetragen.
+7,Klinik,reizen,يهيّج,Der Vorsprung hat ständig die Achillessehne gereizt.
+8,Klinik,die Narbe,الجرح (الأثر بعد الخياطة),Die Narbe ist hinten an der Ferse noch ziemlich empfindlich.
+9,Klinik,die Naht,الخياطة,Die Naht ist komplett trocken und verheilt.
+10,Klinik,verheilt,التئم / خف,Die Naht ist komplett trocken und verheilt.
+11,Klinik,gerötet,محمر,Ist die Narbe aktuell stark gerötet?
+12,Klinik,heiß (überwärmt),سخن (سخونة في الجرح),Ist die Narbe heiß oder gerötet?
+13,Klinik,die Wundflüssigkeit,إفرازات الجرح,Tritt noch Wundflüssigkeit aus?
+14,Klinik,die Reibung,الاحتكاك,Die Haut an der Ferse reagiert lange auf Reibung.
+15,Klinik,empfindlich,حساس,Die Narbe ist noch empfindlich gegen den Schuhkragen.
+16,Klinik,steif,متخشب / متصلب,Morgens fühlt sich die Achillessehne noch steif an.
+17,Klinik,der Schuhkragen,طوق الجزمة (اللي حوالين الكعب),Die Narbe ist noch empfindlich gegen den Schuhkragen.
+18,Klinik,die Wade,السمانة,Ich teste vorsichtig die Kraft Ihrer Wade.
+19,Klinik,das Sprunggelenk,مفصل الكاحل,Ich prüfe jetzt die Beweglichkeit Ihres Sprunggelenks.
+20,Untersuchung,die Beweglichkeit,مدى الحركة / المرونة,Die Beweglichkeit ist schon prima.
+21,Untersuchung,die Narbenverschieblichkeit,حركة الجرح مع الجلد,Ich schaue mir die Narbenverschieblichkeit an.
+22,Untersuchung,die Narbe klebt,الجرح لازق / ملتصق,Die Narbe klebt noch leicht auf der Sehne.
+23,Untersuchung,geschmeidig,طري ومرن,"Unser Ziel ist es, die Narbe geschmeidig zu machen."
+24,Untersuchung,der Heilungsverlauf,مسار الشفاء,Das ist ein sehr guter Heilungsverlauf.
+25,Therapie,mobilisieren,يحرّك (الجزر / المفصل),Wir mobilisieren heute sanft die Narbe.
+26,Therapie,sanft,بلطف / بهدوء,Wir mobilisieren heute sanft die Narbe.
+27,Therapie,die Kräftigungsübung,تمرين تقوية,Wir starten mit leichten Kräftigungsübungen für die Wade.
+28,Therapie,das Silikon-Fersenpolster,حشوة كعب سيليكون,Kleben Sie sich ein weiches Silikon-Fersenpolster in den Turnschuh.
+29,Therapie,scheuern,يحتك في الجلد,Damit nichts an der Narbe scheuert.
+30,Schuh,der Spezialschuh,الجزمة الطبية الخاصة,"Schön, dass Sie den Spezialschuh schon los sind!"
+31,Schuh,der Turnschuh,الجزمة الرياضية,Seit einer Woche laufe ich wieder in normalen Turnschuhen.
+32,Alltag,der Konditor,صانع الحلويات,Ich arbeite als Konditor.
+33,Alltag,die Arbeitsplatte,طاولة الشغل,Ich stehe den ganzen Tag an der Arbeitsplatte.
+34,Alltag,die Apotheke,الصيدلية,So ein Fersenpolster hole ich mir gleich aus der Apotheke.

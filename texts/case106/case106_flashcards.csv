@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / أمر العلاج,Sie bringen uns heute eine Verordnung über Krankengymnastik und Ultraschall wegen eines Fersensporns rechts mit?
+2,Rezept,die Krankengymnastik,علاج طبيعي بالحركة والتمارين,eine Verordnung über Krankengymnastik und Ultraschall
+3,Rezept,der Fersensporn,مسمار العرقوب (نتوء عضمي في الكعب),wegen eines Fersensporns rechts
+4,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat mir sechsmal Therapie verschrieben
+5,Rezept,sechsmal Therapie,ست جلسات علاج,mein Orthopäde hat mir sechsmal Therapie verschrieben
+6,Rezept,der Ultraschall,الموجات فوق الصوتية,Krankengymnastik und Ultraschall
+7,Klinik,die Ferse,الكعب,weil mir morgens beim Aufstehen die rechte Ferse schmerzt
+8,Klinik,der stechende Schmerz,الوجع الطاعن / النخز,Dieser stechende Schmerz auf den allerersten Schritten am Morgen ist ein ganz klassisches Zeichen
+9,Klinik,auf einen spitzen Stein treten,يدوس على حجر مدبب,als würde ich direkt auf einen spitzen Stein treten
+10,Klinik,beim Aufstehen,وقت القيام من النوم,morgens beim Aufstehen die rechte Ferse
+11,Klinik,das Brennen,الحرقة,wird das Brennen unter dem Fersenballen gegen Mittag kaum noch auszuhalten
+12,Klinik,der Fersenballen,بطن الكعب (وسادة الكعب),unter dem Fersenballen
+13,Klinik,der innere Fersenrand,الحد الداخلي من الكعب,der Schmerz sitzt wirklich punktgenau vorne am inneren Fersenrand
+14,Klinik,feuerrot,محمّر نار,Ist die Ferse aktuell feuerrot
+15,Klinik,das Kribbeln,إحساس بالنمنمة,oder kribbeln die Zehen
+16,Untersuchung,die Wadenmuskulatur,عضلة السمانة,Ihre Wadenmuskulatur ist stark verkürzt
+17,Untersuchung,verkürzt,متقصّرة / مشدودة وقصيرة,Ihre Wadenmuskulatur ist stark verkürzt
+18,Untersuchung,der Sehnenansatz,مكان اتصال الوتر بالعضم,und taste behutsam den Sehnenansatz an der Fußsohle ab
+19,Untersuchung,abtasten,يتحسس بالجس,taste behutsam den Sehnenansatz an der Fußsohle ab
+20,Untersuchung,die Fußsohle,باطن الرجل,den Sehnenansatz an der Fußsohle
+21,Untersuchung,die Achillessehne,وتر أخيل,zieht über die Achillessehne bis unter die Fußsohle
+22,Untersuchung,der Zug,الشد,diesen Zug zu lockern und den Ansatz zu entlasten
+23,Untersuchung,der Befestigungspunkt,مكان التثبيت,der dauerhaft an seinem Befestigungspunkt zerrt
+24,Therapie,dehnen,يفرد / يمدد,Wir dehnen heute behutsam die Wade
+25,Therapie,lockern,يفك الشد,lockern die Fußsohle
+26,Therapie,die Wade,السمانة,behutsam die Wade
+27,Therapie,der gedämpfte Turnschuh,كوتشي مبطّن يمتص الصدمات,Tragen Sie im Museum vorübergehend gut gedämpfte Turnschuhe mit kleinem Absatz
+28,Therapie,der kleine Absatz,كعب صغير,Turnschuhe mit kleinem Absatz
+29,Therapie,der weiche Ball,كورة طرية,rollen Sie die Fußsohle abends locker über einen weichen Ball
+30,Alltag,die Museumspädagogin,مُربية متحفية,Ich arbeite als Museumspädagogin
+31,Alltag,die Schulklasse,فصل مدرسة,führe Schulklassen stundenlang durch Ausstellungen
+32,Alltag,die Ausstellung,المعرض,stundenlang durch Ausstellungen
+33,Alltag,die Ballerinas,بليرينات (جزم مسطحة خفيفة),In flachen Ballerinas
+34,Alltag,die Führung,الجولة الإرشادية,Meine bequemen Laufschuhe ziehe ich morgen direkt zur Führung an

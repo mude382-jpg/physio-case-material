@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Krankengymnastik für das linke Knie mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sie bringen uns heute eine Verordnung über Krankengymnastik für das linke Knie mit?
+3,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat ein sogenanntes Läuferknie festgestellt
+4,Rezept,das Läuferknie,ركبة الجري (متلازمة الشريط الوتري),mein Orthopäde hat ein sogenanntes Läuferknie festgestellt
+5,Klinik,der Schmerz,الألم,"Dass der Schmerz immer exakt bei derselben Kilometerzahl einsetzt, ist ein ganz typisches Zeichen!"
+6,Klinik,stechen,ينغز / يطعن,weil es bei mir beim Joggen immer nach genau vier Kilometern außen am Knie sticht.
+7,Klinik,der Messerstich,طعنة مطواة,fühlt es sich außen am Kniegelenk an wie ein Messerstich.
+8,Klinik,die Außenseite,الناحية الخارجية,Beim Bergablaufen und Treppenabsteigen ist die Reibung an der Außenseite am höchsten.
+9,Klinik,das Kniegelenk,مفصل الركبة,"Ist das Kniegelenk selbst jemals dick angeschwollen, heiß geworden oder hat es blockiert?"
+10,Klinik,dick angeschwollen,متورم وبقى كبير,"Ist das Kniegelenk selbst jemals dick angeschwollen, heiß geworden oder hat es blockiert?"
+11,Klinik,blockieren,يقفل / يتشنج,"Ist das Kniegelenk selbst jemals dick angeschwollen, heiß geworden oder hat es blockiert?"
+12,Klinik,die Reibung,الاحتكاك,"Unser Ziel ist es, die Hüfte zu kräftigen, damit diese Reibung aufhört."
+13,Klinik,die Sehnenplatte,الشريط الوتري (اللفافة),die lange Sehnenplatte an der Oberschenkelaußenseite straff über den Knieknochen scheuert
+14,Klinik,die Oberschenkelaußenseite,الفخذ من برا,und taste die Sehnenplatte an der Oberschenkelaußenseite ab.
+15,Klinik,die seitliche Gesäßmuskulatur,عضلات المؤخرة من الجناب,Ihre seitliche Gesäßmuskulatur ermüdet nach einigen Kilometern
+16,Klinik,ermüden,يتعب / يجهد,Ihre seitliche Gesäßmuskulatur ermüdet nach einigen Kilometern
+17,Klinik,das Becken,الحوض,sodass das Becken leicht absinkt
+18,Klinik,absinken,ينزل لتحت,sodass das Becken leicht absinkt
+19,Klinik,gereizt,متهيج,dass mein Knie beim Laufen immer genau an derselben Stelle gereizt wird
+20,Klinik,scheuern,يحتك / يحتك على,straff über den Knieknochen scheuert
+21,Untersuchung,die Beinachse,محور الرجل,Ich schaue mir jetzt Ihre Beinachse im Einbeinstand an
+22,Untersuchung,der Einbeinstand,الوقوف على رجل واحدة,Ich schaue mir jetzt Ihre Beinachse im Einbeinstand an
+23,Untersuchung,die Kraft prüfen,يقيس القوة,prüfe die Kraft Ihrer seitlichen Gesäßmuskulatur
+24,Untersuchung,abtasten,يتحسس بالفحص,und taste die Sehnenplatte an der Oberschenkelaußenseite ab.
+25,Therapie,die Hüftstabilisatoren,مثبتات الحوض,starten mit gezielten Kräftigungsübungen für die Hüftstabilisatoren.
+26,Therapie,die Kräftigungsübung,تمرين تقوية,starten mit gezielten Kräftigungsübungen für die Hüftstabilisatoren.
+27,Therapie,die Hüfte kräftigen,تقوية الحوض,"Unser Ziel ist es, die Hüfte zu kräftigen, damit diese Reibung aufhört."
+28,Therapie,die Faszienrolle,رول الفاشيا,Rollen Sie zu Hause lieber die Gesäßmuskulatur auf der Faszienrolle aus
+29,Therapie,ausrollen,يفرد بالرول,Rollen Sie zu Hause lieber die Gesäßmuskulatur auf der Faszienrolle aus
+30,Therapie,die Laufpause,راحة من الجري,und machen Sie zehn Tage Laufpause.
+31,Alltag,bergab laufen,يجري نازل,sobald ich bergab laufe oder nach dem Joggen Treppen hinuntergehe
+32,Alltag,Treppen hinuntergehen,ينزل السلم,sobald ich bergab laufe oder nach dem Joggen Treppen hinuntergehe
+33,Alltag,auf den Beinen sein,يقف على رجليه,bin am Wochenende oft stundenlang auf den Beinen.
+34,Alltag,die Eventfotografin,مصورة فاعليات,Ich arbeite als Eventfotografin

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / الأمر الطبي,Du hast eine Verordnung über Krankengymnastik mit Stoßwellen-Empfehlung mitgebracht?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Mein Sportmediziner hat mir sechsmal Krankengymnastik verordnet.
+3,Rezept,die Stoßwellen-Empfehlung,توصية بجلسات الموجات التصادمية,eine Verordnung über Krankengymnastik mit Stoßwellen-Empfehlung
+4,Rezept,gültig,ساري / لسه شغال,Das Rezept ist frisch und gültig.
+5,Klinik,die Kniescheibe,صابونة الركبة,Es brennt direkt unter meiner linken Kniescheibe.
+6,Klinik,brennen,حرقان / يحرق,Es brennt direkt unter meiner linken Kniescheibe.
+7,Klinik,der Nadelstich,غرزة إبرة,Beim Treppensteigen sticht es wie ein Nadelstich.
+8,Klinik,stechen,يخز زي الإبرة,Beim Treppensteigen sticht es direkt unter der Kniescheibe.
+9,Klinik,das Patellaspitzensyndrom,التهاب وتر الصابونة (رُكبة القافز),Das passt klassisch zu einem Patellaspitzensyndrom.
+10,Klinik,die Sehne,الوتر,Der Schmerz sitzt punktgenau an der Sehne unterhalb der Kniescheibe.
+11,Klinik,druckempfindlich,حساس للضغط,Der untere Pol der Kniescheibe ist deutlich druckempfindlich.
+12,Klinik,die Überlastung,الحمل الزايد / الإجهاد المتكرر,durch das ständige Treppenlaufen sind dort kleine Überlastungsstellen entstanden
+13,Klinik,die Sehnenreizung,تهيّج الوتر,Bei einer Sehnenreizung darf man gar kein Krafttraining machen.
+14,Klinik,die Dauerspannung,شد مستمر,Dein vorderer Oberschenkelmuskel steht unter Dauerspannung.
+15,Untersuchung,abtasten,يتحسس بالفحص,Ich taste jetzt den Sehnenansatz ab.
+16,Untersuchung,der Sehnenansatz,مكان اتصال الوتر,Ich taste jetzt den Sehnenansatz ab.
+17,Untersuchung,die einbeinige Kniebeuge,سكوات على رجل واحدة,Ich schaue mir deine Beinachse bei einer einbeinigen Kniebeuge an.
+18,Untersuchung,anschwellen,يتورم,"Ist das Kniegelenk selbst jemals stark angeschwollen, heiß geworden oder hat es sich plötzlich verhakt?"
+19,Therapie,die isometrische Halteübung,تمرين ثبات إيزومترك (شد العضلة من غير حركة),Wir starten heute mit isometrischen Halteübungen am Beinstrecker.
+20,Therapie,der Beinstrecker,جهاز فرد الرجل,Wir starten heute mit isometrischen Halteübungen am Beinstrecker.
+21,Therapie,schmerzlindernd,مهدي للألم,Die isometrischen Halteübungen wirken sofort schmerzlindernd.
+22,Therapie,das Krafttraining,تمرين القوة,Bei einer Sehnenreizung darf man gar kein Krafttraining machen.
+23,Therapie,belastbar,قادر يتحمل الحمل,"Unser Ziel ist es, die Sehne durch gezieltes langsames Krafttraining wieder belastbar zu machen."
+24,Therapie,die Ruhe,الراحة,Reine Ruhe hilft der Sehne leider kaum.
+25,Therapie,der Zugreiz,شد محسوب على الوتر,Die Sehne braucht genau dosierte Zugreize.
+26,Therapie,dehnen,يفرد / يمدد,Wir dehnen den Hüftbeuger auf.
+27,Therapie,der Hüftbeuger,عضلة مقدمة الحوض,Wir dehnen den Hüftbeuger auf.
+28,Therapie,das Abschleppseil,حبل السحب,Die Patellasehne arbeitet wie ein starkes Abschleppseil.
+29,Alltag,der Paketzusteller,ساعي الطرود,Ich arbeite als Paketzusteller.
+30,Alltag,die Treppenstufe,درجة السلم,Ich renne jeden Tag hunderte Treppenstufen hoch und runter.
+31,Alltag,die Mittagspause,استراحة الضهر,Nach der Mittagspause sticht es beim Treppensteigen.
+32,Alltag,das Treppensteigen,طلوع ونزول السلالم,Beim Treppensteigen sticht es direkt unter der Kniescheibe.
+33,Alltag,abrollen,ينزل بحركة ملفوفة / يلف الرجل,"Versuche auf deiner Tour, beim Treppenabsteigen nicht zu springen, sondern kontrolliert abzurollen."
+34,Alltag,springen,ينط,Versuche beim Treppenabsteigen nicht zu springen.

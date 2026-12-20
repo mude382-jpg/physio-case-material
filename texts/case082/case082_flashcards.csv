@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Operation,die Gelenkspiegelung,منظار المفصل (عملية بالمنظار بيدخلوا منها جوه الكوع),Sie kommen vier Wochen nach einer Gelenkspiegelung am rechten Ellbogen zu uns?
+2,Operation,der Ellbogen,الكوع,Sie kommen vier Wochen nach einer Gelenkspiegelung am rechten Ellbogen zu uns?
+3,Operation,das Knorpelstückchen,قطعة غضروف صغيرة,mir wurden zwei kleine abgesprengte Knorpelstückchen aus dem Gelenk entfernt
+4,Operation,abgesprengt,متفتّت / منفصل من العضم,mir wurden zwei kleine abgesprengte Knorpelstückchen aus dem Gelenk entfernt
+5,Operation,der freie Gelenkkörper,جسم حر جوه المفصل (قطعة غضروف أو عضم سايبة بتعلّق المفصل),mir wurden zwei kleine abgesprengte Knorpelstückchen aus dem Gelenk entfernt
+6,Operation,entfernen,يشيل / يستأصل,mir wurden zwei kleine abgesprengte Knorpelstückchen aus dem Gelenk entfernt
+7,Klinik,blockieren,يقفل / يعلّق (المفصل مايتحركش),weil der Ellbogen vorher ständig blockiert hat
+8,Klinik,klemmen,ينشب / يعلّق,Jetzt klemmt nichts mehr
+9,Klinik,gerade bekommen,يفرده على الآخر,aber ich bekomme den Arm noch nicht ganz gerade
+10,Klinik,die Streckung,الفرد (بسط الكوع),Wie viel Streckung fehlt Ihnen denn aktuell noch im Alltag?
+11,Klinik,fehlen,ناقص,Es fehlen noch knapp fünfzehn Grad bis zur kompletten Streckung.
+12,Klinik,angewinkelt,متثني,Im Moment bleibt der Ellbogen im letzten Stück leicht angewinkelt
+13,Klinik,die Ellenbeuge,باطن الكوع (ثنية الكوع من قدام),zieht es vorne in der Ellenbeuge
+14,Klinik,die Gelenkkapsel,كبسولة المفصل (الغلاف اللي حوالين المفصل),Die vordere Gelenkkapsel ist wie ein Türscharnier
+15,Klinik,geschwollen,وارم,"Ist der Ellbogen aktuell stark geschwollen, feuerrot oder überwärmt?"
+16,Klinik,überwärmt,سخن / حرارته عالية,"Ist der Ellbogen aktuell stark geschwollen, feuerrot oder überwärmt?"
+17,Klinik,reizfrei,من غير أي التهاب أو تهيّج,die kleinen Einstichstellen sind komplett reizfrei und trocken verheilt
+18,Untersuchung,der Winkelmesser,المنقلة (أداة قياس زاوية المفصل),Ich messe jetzt mit dem Winkelmesser genau aus
+19,Untersuchung,ausmessen,يقيس بالظبط,Ich messe jetzt mit dem Winkelmesser genau aus
+20,Untersuchung,die Spannung,الشد / التوتر في العضلة,prüfe die Spannung Ihres vorderen Oberarmmuskels
+21,Therapie,das Türscharnier,مفصلة الباب,Die vordere Gelenkkapsel ist wie ein Türscharnier
+22,Therapie,zäh,تقيل / بيتحرك بصعوبة,das nach einer Reparatur noch ein bisschen zäh läuft
+23,Therapie,geschmeidig,ناعم وسلس,erst wieder geschmeidig bewegt werden muss
+24,Therapie,mobilisieren,يحرّك المفصل ويحرره,Wir mobilisieren heute behutsam die Gelenkkapsel
+25,Therapie,behutsam,بهدوء وبحرص,Wir mobilisieren heute behutsam die Gelenkkapsel
+26,Therapie,dehnen,يشد / يمدد,und dehnen den Bizeps sanft auf
+27,Therapie,der Bizeps,عضلة الباي (العضلة اللي قدام الذراع),und dehnen den Bizeps sanft auf
+28,Therapie,das Gewicht,الثقل / الوزن,Bloß kein schweres Gewicht dranhängen
+29,Alltag,der Maurer,البنّاء,Ich arbeite als Maurer
+30,Alltag,verputzen,يحارة / يطيّن الحيط,Ich arbeite als Maurer und brauche beim Verputzen oder Steineheben die volle Armlänge.
+31,Alltag,die Armlänge,طول الذراع,brauche beim Verputzen oder Steineheben die volle Armlänge
+32,Alltag,das Handtuch,الفوطة,Legen Sie zu Hause abends beim Fernsehen ein kleines Handtuch unter den Oberarm
+33,Alltag,der Unterarm,الساعد (الجزء اللي تحت الكوع),lassen Sie den Unterarm ganz locker nach unten hängen
+34,Alltag,hängen lassen,تسيبه يتدلى,lassen Sie den Unterarm ganz locker nach unten hängen

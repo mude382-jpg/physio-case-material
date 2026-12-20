@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Verordnung,die Verordnung,الإحالة / التحويل (ورقة الدكتور),Sie kommen auf Verordnung Ihrer Diabetologin wegen einer Polyneuropathie in den Füßen zu uns?
+2,Verordnung,die Diabetologin,دكتورة السكري (التخصص),Sie kommen auf Verordnung Ihrer Diabetologin wegen einer Polyneuropathie in den Füßen zu uns?
+3,Verordnung,die Polyneuropathie,اعتلال الأعصاب الطرفية,Sie kommen wegen einer Polyneuropathie in den Füßen zu uns?
+4,Verordnung,die Vorsorgemaßnahme,إجراء وقائي,Das ist eine ausgesprochen kluge Vorsorgemaßnahme.
+5,Verordnung,die Fußsohle,باطن القدم,"Jawohl, meine Ärztin meinte, da das Gefühl in meinen Fußsohlen nachgelassen hat, solle ich dringend gezieltes Gleichgewichts- und Wahrnehmungstraining machen."
+6,Klinik,das Gleichgewichtstraining,تدريب التوازن,Ich soll gezieltes Gleichgewichtstraining machen.
+7,Klinik,das Wahrnehmungstraining,تدريب الإحساس والإدراك,"Jawohl, meine Ärztin meinte, da das Gefühl in meinen Fußsohlen nachgelassen hat, solle ich dringend gezieltes Gleichgewichts- und Wahrnehmungstraining machen."
+8,Klinik,das Wattebäuschchen,كورة قطن (تشبيه للإحساس),"Jetzt fühlt es sich an, als würde ich ständig auf dicken Wattebäuschen laufen."
+9,Klinik,die Dämmerung,النور الخفيف وقت الغروب,"Besonders abends in der Dämmerung, wenn ich den Boden nicht genau sehe, werde ich schnell unsicher."
+10,Klinik,unsicher werden,يحس إنه فقد اتزانه,"Wenn ich den Boden nicht genau sehe, werde ich schnell unsicher."
+11,Klinik,der Lokführer,سائق القطار,Ich bin früher Jahrzehnte als Lokführer gefahren und stand immer fest auf beiden Beinen.
+12,Klinik,das Bodengefühl,الإحساس بالأرض,"Dass die Unsicherheit im Dunkeln zunimmt, ist ganz typisch, weil die Augen dann das fehlende Bodengefühl nicht mehr ausgleichen können."
+13,Klinik,ausgleichen,يعوّض,Die Augen können das fehlende Bodengefühl nicht mehr ausgleichen.
+14,Klinik,die Druckstelle,قرح / تسلخات الضغط,Haben Sie aktuell offene Druckstellen an den Füßen oder sind Sie in letzter Zeit gestürzt?
+15,Klinik,stürzen,يقع على الأرض,Sind Sie in letzter Zeit gestürzt?
+16,Klinik,der Handspiegel,المراية اليدوية,"Gestürzt bin ich zum Glück noch nicht, und meine Füße kontrolliere ich jeden Abend mit einem Handspiegel – da ist alles heil."
+17,Klinik,heil,سليم / ما فيه حاجة,Meine Füße kontrolliere ich jeden Abend mit einem Handspiegel – da ist alles heil.
+18,Untersuchung,die Beweglichkeit,مدى الحركة,"Ich prüfe jetzt die Beweglichkeit Ihrer Zehen und Sprunggelenke und teste sicher am Barren, wie gut Ihre Hüft- und Rumpfmuskulatur kleine Schwankungen abfängt."
+19,Untersuchung,das Sprunggelenk,مفصل الكاحل,"Wenn die kleinen Melder in der Fußsohle leiser werden, müssen die größeren Gelenke wie Sprunggelenk und Hüfte umso wacher reagieren – wie ein Kapitän, der bei Nebel stärker auf sein Steuerrad achtet."
+20,Untersuchung,der Barren,جهاز المتوازي,"Ja, natürlich, am Barren fühle ich mich sicher."
+21,Untersuchung,abfangen,يمسك / يلحق يمسك,Ihre Hüft- und Rumpfmuskulatur fängt kleine Schwankungen ab.
+22,Untersuchung,die Rumpfmuskulatur,عضلات الجذع,"Ich prüfe jetzt die Beweglichkeit Ihrer Zehen und Sprunggelenke und teste sicher am Barren, wie gut Ihre Hüft- und Rumpfmuskulatur kleine Schwankungen abfängt."
+23,Untersuchung,die Schwankung,التمايل,Kleine Schwankungen fängt die Hüftmuskulatur ab.
+24,Untersuchung,der Melder,المستقبل الحسي (حرفياً: المنبّه),"Wenn die kleinen Melder in der Fußsohle leiser werden, müssen die größeren Gelenke wie Sprunggelenk und Hüfte umso wacher reagieren – wie ein Kapitän, der bei Nebel stärker auf sein Steuerrad achtet."
+25,Therapie,die Reaktionsschnelligkeit,سرعة رد الفعل,"Unser Ziel ist es, genau diese Reaktionsschnelligkeit der Bein- und Hüftmuskulatur zu schärfen."
+26,Therapie,schärfen,يصقّل / يزيد حِدّة,"Unser Ziel ist es, die Reaktionsschnelligkeit der Beinmuskulatur zu schärfen."
+27,Therapie,der Igelball,كورة مسننة,Wir stimulieren die Fußsohlen mit unterschiedlichen Igelbällen.
+28,Therapie,die Rolle,أسطوانة تدليك,Wir stimulieren die Fußsohlen mit Igelbällen und Rollen.
+29,Therapie,die Gewichtsverlagerung,نقل الوزن,Wir stimulieren heute zuerst die Fußsohlen mit unterschiedlichen Igelbällen und Rollen und üben danach gezielte Gewichtsverlagerungen mit Festhalten.
+30,Therapie,das Festhalten,الإمساك بحاجة للاستناد,Danach üben wir gezielte Gewichtsverlagerungen mit Festhalten.
+31,Alltag,die Nachtbeleuchtung,إضاءة ليلية,"Sorgen Sie zu Hause im Flur und Bad für gute Nachtbeleuchtung und tragen Sie geschlossene Hausschuhe mit dünner, spürbarer Sohle."
+32,Alltag,der Hausschuh,الشبشب,"Tragen Sie geschlossene Hausschuhe mit dünner, spürbarer Sohle."
+33,Alltag,die Sohle,النعل,"Geschlossene Hausschuhe mit dünner, spürbarer Sohle."
+34,Alltag,das Nachtlicht,نور ليلي,Ein Nachtlicht für den Flur besorge ich sofort.

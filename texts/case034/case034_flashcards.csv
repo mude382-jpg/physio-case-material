@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة الدكتور اللي بيكتب فيها العلاج),Sie bringen uns heute eine Verordnung über Manuelle Therapie mit.
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,Mein Orthopäde hat mir sechsmal Manuelle Therapie aufgeschrieben.
+3,Rezept,der Orthopäde,دكتور العظام,Mein Orthopäde hat mir sechsmal Manuelle Therapie aufgeschrieben.
+4,Rezept,sechsmal,ست مرات,Mein Orthopäde hat mir sechsmal Manuelle Therapie aufgeschrieben.
+5,Rezept,die Hüft- und Gesäßregion,منطقة الورك والمقعدة,Die Verordnung gilt für die linke Hüft- und Gesäßregion.
+6,Klinik,das Piriformis-Syndrom,متلازمة العضلة الكمثرية (العضلة اللي جوا المقعدة),Beim Piriformis-Syndrom drückt die tiefe Gesäßmuskulatur auf den Nerv.
+7,Klinik,der tiefe Gesäßmuskel,عضلة المقعدة العميقة,Der tiefe Gesäßmuskel hat die Schutzarbeit übernommen.
+8,Klinik,die Muskelfaserzerrung,تمزق بسيط في ألياف العضلة,Man spürt eine Verhärtung nach einer kleinen Muskelfaserzerrung.
+9,Klinik,der hintere Oberschenkel,الفخذ من ورا,Es zieht tief im linken Gesäß bis in den hinteren Oberschenkel.
+10,Klinik,die Oberschenkelsehne,وتر الفخذ,Am Übergang der Oberschenkelsehne zum Sitzbeinhöcker ist eine Verhärtung.
+11,Klinik,der Sitzbeinhöcker,عظمة القعدة (الحدبة الإسكية),Am Übergang der hinteren Oberschenkelsehne zum Sitzbeinhöcker spürt man eine Verhärtung.
+12,Klinik,die Verhärtung,تحجر / تصلب في العضلة,Am Übergang zum Sitzbeinhöcker spürt man eine deutliche Verhärtung.
+13,Klinik,der Muskelzug,شد عضلي,"Es ist wirklich ein lokaler, tief sitzender Muskelzug."
+14,Klinik,sich verkrampfen,يتشنج,"Wenn ich lange stehe, verkrampft die ganze linke Seite."
+15,Klinik,die Schmerzen im linken Gesäß,وجع في المقعدة الشمال,Ich habe ständige Schmerzen im linken Gesäß.
+16,Klinik,das Kribbeln,تنميل,Haben Sie ein Kribbeln bis in die Zehen bemerkt?
+17,Klinik,der Kraftverlust,ضعف / فقدان قوة في العضلة,"Nein, weder Kribbeln noch Kraftverlust."
+18,Klinik,die Nervenwurzelreizung,تهيج جذر العصب,Das schließt eine Nervenwurzelreizung an der Wirbelsäule weitgehend aus.
+19,Untersuchung,im Liegen,وإنت نايم / في وضع الاستلقاء,Ich teste jetzt im Liegen die Dehnfähigkeit.
+20,Untersuchung,die Dehnfähigkeit,مطاطية العضلة وقدرتها على الشد,Ich teste jetzt im Liegen die Dehnfähigkeit Ihrer Oberschenkelmuskulatur.
+21,Untersuchung,die tiefen Hüftrotatoren,العضلات الدوارة العميقة في الورك,Ich prüfe die Spannung der tiefen Hüftrotatoren.
+22,Untersuchung,abtasten,يتحسس باليد,Darf ich die Muskulatur vorsichtig abtasten?
+23,Untersuchung,die Spannung prüfen,يقيس درجة شد العضلة,Ich prüfe die Spannung der tiefen Hüftrotatoren.
+24,Therapie,der Druckpunkt,نقطة الضغط,Wir lockern den tiefen Gesäßmuskel mit sanften Druckpunkten.
+25,Therapie,die exzentrische Dehnung,الشد اللامركزي (الإيكسنتريك),Wir beginnen mit exzentrischer Dehnung für den hinteren Oberschenkel.
+26,Therapie,elastisch belasten,يحمّل الوتر بشكل مرن,"Unser Ziel ist es, die Sehne wieder elastisch zu belasten."
+27,Therapie,entspannen,يرخي / يفك,"Unser Ziel ist es, den Gesäßmuskel zu entspannen."
+28,Therapie,der Ausfallschritt,خطوة الطعن (لانجز),Vermeiden Sie bei den Proben tiefe Ausfallschritte nach links.
+29,Bühne,die Bühne,المسرح,Seit einer unglücklichen Bewegung auf der Bühne habe ich Schmerzen.
+30,Bühne,der Auftritt,العرض على المسرح,Wie wirken sich die Beschwerden bei Ihren Auftritten aus?
+31,Bühne,die Probe,البروفة,Vermeiden Sie bei den Proben tiefe Ausfallschritte nach links.
+32,Bühne,die Atemstütze,سند النفس (الدعم التنفسي للصوت),Für die Atemstütze auf der Bühne braucht das Becken Stabilität.
+33,Bühne,das schwere Kostüm,الزي التقيل,Ich musste in einem schweren Kostüm schnell aufstehen.
+34,Bühne,schief werden,يميل على جنب,"Das erklärt, warum ich beim Stehen sofort schief werde."

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Verordnung,die Entlastungsschiene,دعامة تخفيف الحمل على الركبة,Mein Orthopäde hat mir wegen der Arthrose an der Innenseite vom rechten Knie eine Entlastungsschiene verschrieben
+2,Verordnung,der Orthopäde,دكتور العظام,Mein Orthopäde hat mir wegen der Arthrose
+3,Klinik,die Arthrose,الخشونة (الفصال العظمي),wegen der Arthrose an der Innenseite vom rechten Knie
+4,Klinik,die Innenseite,الناحية الداخلية,an der Innenseite vom rechten Knie
+5,Klinik,das rechte Knie,الركبة اليمين,an der Innenseite vom rechten Knie
+6,Alltag,beim Spazierengehen,وأنا بمشي (وقت التنزه),bringt so eine Schiene beim Spazierengehen wirklich was?
+7,Klinik,die Gonarthrose,خشونة الركبة,Gonarthrose medial mit Varus-Fehlstellung
+8,Klinik,die Varus-Fehlstellung,تقوس الساق للداخل (O-Bein),Gonarthrose medial mit Varus-Fehlstellung
+9,Klinik,die O-Bein-Stellung,تقوس الرجل على شكل O,Bei einer leichten O-Bein-Stellung
+10,Klinik,der Gelenkspalt,فتحة المفصل (المسافة بين العظمتين),lastet der meiste Druck auf dem inneren Gelenkspalt
+11,Klinik,der Druck,الضغط,der meiste Druck auf dem inneren Gelenkspalt
+12,Therapie,die Entlastungsorthese,دعامة تخفيف الحمل (جهاز طبي),eine gezielte Entlastungsorthese kann den Druck dort spürbar reduzieren
+13,Therapie,spürbar reduzieren,يقلل بشكل محسوس,kann den Druck dort spürbar reduzieren
+14,Therapie,das Muskeltraining,تمرين العضلات,ersetzt aber nicht das Muskeltraining
+15,Anamnese,das Aufstehen,القيام من النوم,morgens direkt nach dem Aufstehen
+16,Anamnese,wehtun,يوجع,Tut Ihnen das Knie morgens direkt nach dem Aufstehen weh?
+17,Anamnese,morgens,الصبح,Tut Ihnen das Knie morgens
+18,Klinik,steif,متيبس,die ersten zehn Schritte sind steif
+19,Klinik,sich einlaufen,يسخّن ويظبط بالمشي,danach läuft es sich ein
+20,Klinik,ziehen,شد / يشد,bis es nach einer halben Stunde wieder zieht
+21,Klinik,die halbe Stunde,نص ساعة,nach einer halben Stunde wieder zieht
+22,Therapie,die Stützstrebe,دعامة ساندة,Die Schiene wirkt wie eine Stützstrebe auf der Außenseite
+23,Therapie,die Außenseite,الناحية الخارجية,Stützstrebe auf der Außenseite
+24,Therapie,kräftigen,يقوّي,"hier kräftigen wir Gesäß, Hüfte und Oberschenkel"
+25,Therapie,das Gesäß,عضلة المؤخرة,hier kräftigen wir Gesäß
+26,Therapie,die Hüfte,الوسط (الحوض),"Gesäß, Hüfte und Oberschenkel"
+27,Therapie,der Oberschenkel,الفخذ,Hüfte und Oberschenkel
+28,Therapie,das Abrollen,لف القدم مع المشي,damit Ihr Knie beim Abrollen nicht nach außen wegkippt
+29,Therapie,wegkippen,يميل ويهبد للخارج,nicht nach außen wegkippt
+30,Therapie,nach außen,للخارج (بره),beim Abrollen nicht nach außen wegkippt
+31,Alltag,die Runde,اللفة / المشوار,trau ich mich auch wieder an längere Runden im Park
+32,Alltag,der Park,الجنينة,an längere Runden im Park
+33,Alltag,sich trauen,يثق إنه يقدر / يجرؤ,trau ich mich auch wieder an längere Runden
+34,Therapie,zusammenarbeiten,يشتغلوا مع بعض,Wenn Schiene und Muskeltraining zusammenarbeiten

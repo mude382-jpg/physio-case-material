@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,sechsmal Krankengymnastik verordnet
+2,Rezept,der Orthopäde,دكتور العظام,Mein Orthopäde hat mir sechsmal Krankengymnastik verordnet
+3,Rezept,verordnen,يكتب / يوصف العلاج,sechsmal Krankengymnastik verordnet
+4,Rezept,sechsmal,ست مرات,sechsmal Krankengymnastik verordnet
+5,Klinik,die Unterarme,السواعد (الاتنين),weil meine Unterarme nach dem Fondant-Ausrollen abends komplett dichtmachen
+6,Klinik,dichtmachen,يقفل خالص / يشد جامد,abends komplett dichtmachen.
+7,Klinik,die Innenseite,الناحية الداخلية,Zieht es eher an der Innenseite vom Unterarm
+8,Klinik,der Handrücken,ضهر الإيد,oder oben auf dem Handrücken?
+9,Klinik,die Ellenbeuge,ثنية الكوع,bis hoch zur Ellenbeuge
+10,Klinik,das Handgelenk,الرسغ,ist das Handgelenk dick geschwollen und heiß?
+11,Klinik,das Kribbeln,تنميل,Kribbeln denn nachts die Finger
+12,Klinik,geschwollen,وارم / منفخ,ist das Handgelenk dick geschwollen und heiß?
+13,Klinik,steinhart,حجر / متصلب جدًا,die Muskeln fühlen sich einfach nur steinhart
+14,Klinik,ausgepowert,مهدود خالص,steinhart und ausgepowert an
+15,Klinik,die Kraft,القوة,hab ich abends kaum noch Kraft
+16,Klinik,brennen,يحرق,genau da in der Mitte brennt es sofort
+17,Untersuchung,abdrücken,يضغط بالجس,ich drücke die Beugemuskeln vorsichtig ab
+18,Untersuchung,die Beugemuskeln,العضلات القابضة,ich drücke die Beugemuskeln vorsichtig ab
+19,Untersuchung,das Kissen,المخدة,hier aufs Kissen
+20,Untersuchung,der Schwamm,السفنجة,arbeiten Ihre Unterarmmuskeln wie ein Schwamm
+21,Therapie,auslockern,يفك / يرخي,Wir lockern die jetzt gleich aus
+22,Therapie,auswringen,يعصر,der dauerhaft ausgewrungen wird
+23,Therapie,gestreckte Handgelenke,رسغ مفرود,Drücken mit gestreckten Handgelenken
+24,Therapie,das Körpergewicht,وزن الجسم,den Körpergewicht-Druck aus den Schultern
+25,Therapie,die Schultern,الكتاف,aus den Schultern statt aus den Handgelenken
+26,Alltag,das Fondant-Ausrollen,فرد الفوندان,meine Unterarme nach dem Fondant-Ausrollen
+27,Alltag,das Rollholz,النشابة,mit dem schweren Rollholz
+28,Alltag,die Arbeitsplatte,طاولة الشغل,Druck auf die Arbeitsplatte gebe
+29,Alltag,stundenlang,لساعات,stundenlang Druck auf die Arbeitsplatte
+30,Alltag,die Hochzeitstorten-Saison,موسم تورت الأفراح,Klingt nach Hochzeitstorten-Saison!
+31,Alltag,die Backstube,المخبز,in der Backstube legen Sie beim Ausrollen
+32,Alltag,das Ausrollen,الفرد,beim Ausrollen den Körpergewicht-Druck
+33,Alltag,die Kaffeetasse,فنجان القهوة,eine Kaffeetasse festzuhalten
+34,Alltag,festhalten,يمسك / يثبّت,eine Kaffeetasse festzuhalten

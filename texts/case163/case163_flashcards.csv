@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Manuelle Therapie,العلاج اليدوي (شغل الإيد على المفاصل والعضلات),Manuelle Therapie für die Schultern und Brustwirbelsäule aufgeschrieben
+2,Rezept,der Orthopäde,دكتور العظام,Mein Orthopäde hat mir noch mal Manuelle Therapie
+3,Rezept,aufschreiben,يكتب (روشتة / علاج),hat mir noch mal Manuelle Therapie für die Schultern und Brustwirbelsäule aufgeschrieben
+4,Rezept,die Brustwirbelsäule,الفقرات الصدرية (وسط الضهر),für die Schultern und Brustwirbelsäule aufgeschrieben
+5,Rezept,die Schultern,الكتفين,für die Schultern und Brustwirbelsäule
+6,Klinik,das Rollstuhlfahren,السواقة بالكرسي المتحرك,vom vielen Rollstuhlfahren und Handbike-Training
+7,Klinik,das Handbike-Training,تمرين الدراجة اليدوية,Handbike-Training zieht es vorne am Brustmuskel
+8,Klinik,der Brustmuskel,عضلة الصدر,zieht es vorne am Brustmuskel und hinten
+9,Klinik,die Schulterblätter,لوحي الكتف,hinten zwischen den Schulterblättern
+10,Klinik,kribbeln,تنميل / نمنمة,Kribbelt es denn manchmal in den Händen
+11,Klinik,nachts,بالليل,tut es nachts beim Liegen auf der Seite weh
+12,Klinik,das Liegen auf der Seite,النوم على الجنب,beim Liegen auf der Seite weh
+13,Klinik,das zähe Brennen,حرقان مستمر مش بيروح,so ein zähes Brennen zwischen den Schulterblättern
+14,Klinik,der Arbeitstag,يوم الشغل,nach einem langen Arbeitstag am Schreibtisch
+15,Klinik,der Schreibtisch,مكتب الشغل,am Schreibtisch plus Training
+16,Klinik,steif,متيبس,wie steif ich im oberen Rücken geworden bin
+17,Klinik,der obere Rücken,أعلى الضهر,im oberen Rücken geworden bin
+18,Untersuchung,beweglich,قابل للحركة,wie beweglich Ihre Brustwirbelsäule im Sitzen
+19,Untersuchung,sich drehen,يلف / يتلفت,im Sitzen noch dreht
+20,Untersuchung,im Sitzen,وإنت قاعد,Ihre Brustwirbelsäule im Sitzen noch dreht
+21,Untersuchung,anschauen,يبص / يفحص,Darf ich mir mal anschauen
+22,Therapie,die Brustmuskulatur,عضلات الصدر,Ihre Brustmuskulatur zieht vorne wie ein zu kurz gespannter Spanngurt
+23,Therapie,der Spanngurt,حزام ربط مشدود,wie ein zu kurz gespannter Spanngurt
+24,Therapie,die Muskeln zwischen den Schulterblättern,العضلات اللي بين لوحي الكتف,die Muskeln zwischen den Schulterblättern dagegen ankämpfen müssen
+25,Therapie,ankämpfen,يقاوم / يعاند,dagegen ankämpfen müssen
+26,Therapie,dehnen,يمدّد,Wir dehnen jetzt die Vorderseite ausgiebig auf
+27,Therapie,die Vorderseite,الناحية الأمامية,die Vorderseite ausgiebig auf
+28,Therapie,ausgiebig,بشكل مطوّل وكافي,die Vorderseite ausgiebig auf und kräftigen
+29,Therapie,kräftigen,يقوّي,und kräftigen danach gezielt
+30,Therapie,gezielt,بشكل موجّه ومحدد,danach gezielt die hintere Schulterblattmuskulatur
+31,Therapie,die hintere Schulterblattmuskulatur,عضلات لوح الكتف الخلفية,die hintere Schulterblattmuskulatur am Seilzug
+32,Therapie,der Seilzug,جهاز الكابل,Schulterblattmuskulatur am Seilzug
+33,Alltag,der Alltag,الحياة اليومية,Ihre Schultern übernehmen ja sowohl den kompletten Alltag als auch den Sport
+34,Alltag,loslegen,يبدأ / يلا نبدأ,legen wir los

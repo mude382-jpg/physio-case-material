@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Freigabe,das Röntgen,الأشعة (إكس راي),Mein Chirurg hat nach dem Röntgen gestern endlich grünes Licht gegeben
+2,Freigabe,grünes Licht geben,يدّي الضوء الأخضر (الموافقة),Mein Chirurg hat nach dem Röntgen gestern endlich grünes Licht gegeben
+3,Freigabe,der Chirurg,الجراح,Mein Chirurg hat nach dem Röntgen gestern endlich grünes Licht gegeben
+4,Klinik,der Kniescheibenbruch,كسر صابونة الركبة,Acht Wochen nach dem Kniescheibenbruch ist das ein riesiger Schritt.
+5,Klinik,die Kniescheibe,صابونة الركبة,spannt es vorne über der Kniescheibe wie ein Stahlseil
+6,Klinik,das Knie beugen,يثني الركبة,dass ich das Knie über neunzig Grad beugen darf
+7,Klinik,über neunzig Grad,أكتر من تسعين درجة,dass ich das Knie über neunzig Grad beugen darf
+8,Klinik,die Beugung,الثني,Das ist nach acht Wochen begrenzter Beugung völlig normal.
+9,Klinik,begrenzt,محدود,nach acht Wochen begrenzter Beugung
+10,Klinik,das Gelenk,المفصل,"Ist das Gelenk aktuell überwärmt, feuerrot oder sticht das Drahtmaterial unter der Haut?"
+11,Klinik,überwärmt,سخن زيادة (حرارة عالية),Ist das Gelenk aktuell überwärmt
+12,Klinik,feuerrot,أحمر نار,"Ist das Gelenk aktuell überwärmt, feuerrot"
+13,Klinik,das Drahtmaterial,السلك المعدني (أسلاك التثبيت),oder sticht das Drahtmaterial unter der Haut?
+14,Klinik,die Narbe,الجرح (الأثر),die Narbe vorne sieht super aus
+15,Klinik,der vordere Oberschenkel,الفخذ من قدام,es bremst einfach nur im vorderen Oberschenkel
+16,Klinik,der Oberschenkelmuskel,عضلة الفخذ,Ihr vorderer Oberschenkelmuskel ist wie ein Gummiband
+17,Untersuchung,die Beweglichkeit,الحركة (مدى الحركة),ich schaue mir die Beweglichkeit der Kniescheibe an
+18,Untersuchung,sich flach auf den Rücken legen,يرقد على ضهره مستقيم,Legen Sie sich mal bitte flach auf den Rücken
+19,Untersuchung,dehnen,يشد / يمدد,dehne Ihren vorderen Oberschenkel ganz behutsam
+20,Untersuchung,behutsam,بحنية / برفق,dehne Ihren vorderen Oberschenkel ganz behutsam
+21,Therapie,die Dehngrenze,حد الشد,Wir gehen heute nur bis an die leichte Dehngrenze
+22,Therapie,das Gummiband,الاستيكة (الشريط المطاطي),"wie ein Gummiband, das zwei Monate lang nie ganz ausgezogen wurde"
+23,Therapie,in den Schmerz reindrücken,يدوس على الألم,ohne in den Schmerz reinzudrücken
+24,Therapie,langsam rangehen,يبدأ بالراحة (يتعامل بحذر),Gehen Sie bitte erst mal langsam ran
+25,Therapie,ausziehen,يفرد لآخره,das zwei Monate lang nie ganz ausgezogen wurde
+26,Therapie,gedehnt werden,يتمدد,jetzt erst wieder langsam gedehnt werden muss
+27,Alltag,die Krücken,العكازين,Auf gerader Straße laufe ich schon ganz flüssig ohne Krücken.
+28,Alltag,die gerade Straße,الأرض المستوية,Auf gerader Straße laufe ich schon ganz flüssig
+29,Alltag,flüssig laufen,يمشي بسلاسة,laufe ich schon ganz flüssig ohne Krücken
+30,Alltag,das Schuhebinden,ربط الجزمة,etwa beim Schuhebinden
+31,Alltag,anwinkeln,يثني,"sobald ich versuche, das Knie stärker anzuwinkeln"
+32,Alltag,das normale Gehen,المشي العادي,Wie fühlt sich das Knie denn aktuell beim normalen Gehen an?
+33,Alltag,spannen wie ein Stahlseil,يشد زي سلك حديد,spannt es vorne über der Kniescheibe wie ein Stahlseil
+34,Alltag,der riesige Schritt,خطوة كبيرة,ist das ein riesiger Schritt

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Arbeitsschuhe,der Sicherheitsschuh (Pl. die Sicherheitsschuhe),جزمة الأمان (جزمة الشغل التقيلة),Ich arbeite als Lagermeisterin und muss den ganzen Tag schwere Sicherheitsschuhe mit Stahlkappe tragen.
+2,Arbeitsschuhe,die Stahlkappe,النهاية الحديد اللي في مقدم الجزمة,schwere Sicherheitsschuhe mit Stahlkappe tragen
+3,Arbeitsschuhe,die starre Sohle,النعل الناشف اللي مش بيتحرك,Durch die starre Sohle der Sicherheitsschuhe arbeiten Ihre kleinen Fußmuskeln kaum noch mit
+4,Arbeitsschuhe,der berufliche Dauereinsatz,الشغل المستمر طول اليوم,Gerade bei beruflichem Dauereinsatz auf harten Böden sehen wir das oft!
+5,Diagnose,die Metatarsalgie,متاتارسالجي — وجع في مقدمة القدم,mein Orthopäde hat eine sogenannte Metatarsalgie
+6,Diagnose,die Überlastung,إجهاد زيادة / تحميل زيادة على حاجة,also eine Überlastung des Vorfußballens
+7,Diagnose,der Vorfußballen,بطن القدم الأمامي تحت المشط,also eine Überlastung des Vorfußballens
+8,Diagnose,der Vorfuß,مقدمة القدم,eine Verordnung über Krankengymnastik für den rechten Vorfuß
+9,Symptome,das Brennen,إحساس الحرقان,Wann meldet sich das Brennen im Alltag am stärksten?
+10,Symptome,geschwollen,وارم,"Ist der Fuß aktuell stark geschwollen, feuerrot oder haben Sie ein Taubheitsgefühl in den Zehen?"
+11,Symptome,das Taubheitsgefühl,إحساس بالتنميل,"Ist der Fuß aktuell stark geschwollen, feuerrot oder haben Sie ein Taubheitsgefühl in den Zehen?"
+12,Symptome,der blanke Knochen,العضم عريان من غير لحم,als würde ich direkt auf den blanken Knochen laufen
+13,Symptome,der Hausschuh,شبشب البيت,sobald ich zu Hause in weiche Hausschuhe schlüpfe
+14,Symptome,nachlassen,يهدى / يخف,lässt der Druck schnell nach
+15,Untersuchung,das Fußgewölbe,قوس القدم,Ich schaue mir jetzt Ihr Fußgewölbe im Stand an
+16,Untersuchung,die Mittelfußknochen,عضم المشط,prüfe die Beweglichkeit der Mittelfußknochen
+17,Untersuchung,die Fußsohlenmuskulatur,عضلات باطن القدم,taste die Fußsohlenmuskulatur vorsichtig ab
+18,Untersuchung,abtasten,يتحسس بالفحص,taste die Fußsohlenmuskulatur vorsichtig ab
+19,Untersuchung,das Quergewölbe,القوس العرضي,sodass das Quergewölbe leicht einsinkt
+20,Untersuchung,einsinken,ينزل لتحت / يهدّ,sodass das Quergewölbe leicht einsinkt
+21,Erklärung,der Brückenbogen,الكوبري (القوس),"wie ein Brückenbogen, der etwas flacher geworden ist"
+22,Erklärung,die Dämpfung,امتصاص الصدمات,Harte Sicherheitsschuhe lassen dem Vorfuß beim Abrollen oft wenig Platz und Dämpfung.
+23,Therapie,mobilisieren,يحرك المفصل بالراحة,Wir mobilisieren heute sanft die Mittelfußgelenke
+24,Therapie,die Mittelfußgelenke,مفاصل المشط,Wir mobilisieren heute sanft die Mittelfußgelenke
+25,Therapie,die Greifübung,تمرين القبض بالصوابع,trainieren die tiefen Fußmuskeln mit Greif- und Spannungsübungen
+26,Therapie,die Spannungsübung,تمرين شد العضلة,trainieren die tiefen Fußmuskeln mit Greif- und Spannungsübungen
+27,Therapie,die tiefen Fußmuskeln,عضلات القدم العميقة,trainieren die tiefen Fußmuskeln mit Greif- und Spannungsübungen
+28,Therapie,die dämpfende Einlage,نعال طبية مبطنة بتمتص الصدمات,Besorgen Sie sich für Ihre Arbeitsschuhe spezielle dämpfende Einlagen mit einer kleinen Pelotte hinter dem Ballen.
+29,Therapie,die Pelotte,وسادة صغيرة ورا بطن القدم,Besorgen Sie sich für Ihre Arbeitsschuhe spezielle dämpfende Einlagen mit einer kleinen Pelotte hinter dem Ballen.
+30,Therapie,das Sanitätshaus,محل المستلزمات الطبية,Nach solchen Einlagen frage ich direkt im Sanitätshaus nach.
+31,Therapie,aufrichten,يرفع / يعدل تاني,"Unser Ziel ist es, dieses Gewölbe wieder aktiv aufzurichten."
+32,Rezept,die Verordnung,الروشتة,Sie bringen uns heute eine Verordnung über Krankengymnastik für den rechten Vorfuß mit?
+33,Rezept,die Krankengymnastik,علاج طبيعي بالحركة والتمارين,Sie bringen uns heute eine Verordnung über Krankengymnastik für den rechten Vorfuß mit?
+34,Beruf,die Lagermeisterin,مشرفة مخزن,Ich arbeite als Lagermeisterin

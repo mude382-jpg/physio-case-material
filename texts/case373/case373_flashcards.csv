@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Fußwurzelknochen,عظام رسغ القدم (العظام الصغيرة اللي بتعمل رسغ القدم),Zehn Wochen nach der Verschraubung meiner Fußwurzelknochen
+2,Diagnose,die Verschraubung,التثبيت بالمسامير (براغي),Zehn Wochen nach der Verschraubung meiner Fußwurzelknochen und des Lisfranc-Gelenks rechts
+3,Diagnose,das Lisfranc-Gelenk,مفصل ليزفرانك (اللي بين رسغ القدم ومشطها),des Lisfranc-Gelenks rechts
+4,Diagnose,die Luxationsfraktur,كسر مع خلع,Lisfranc-Luxationsfraktur
+5,Diagnose,das Os naviculare,عظمة رسغ القدم الزورقية,Os-naviculare-Verschraubung
+6,Diagnose,der Mittelfuß,وسط القدم (المشط),aber der Mittelfuß fühlt sich noch steif an wie ein Holzbrett
+7,Klinik,steif,متيبس,der Mittelfuß fühlt sich noch steif an
+8,Klinik,das Holzbrett,لوح خشب,steif an wie ein Holzbrett
+9,Klinik,die Ruhigstellung,التثبيت وعدم تحريك المفصل,Nach zehn Wochen Ruhigstellung
+10,Klinik,eingerostet,مصدّي من قلة الحركة,sind die vielen kleinen Gelenke zwischen den Fußwurzelknochen erst mal eingerostet
+11,Klinik,die Narbe,أثر الجرح,die Narbe oben auf dem Spann ist reizfrei und kühl
+12,Klinik,reizfrei,نضيف من غير التهاب,ist reizfrei und kühl
+13,Klinik,überwärmt,سخن زيادة (حرارة),Ist der Fußrücken denn noch stark überwärmt oder feuerrot?
+14,Klinik,feuerrot,أحمر زي النار,noch stark überwärmt oder feuerrot
+15,Klinik,der Fußrücken,ظهر القدم,Ist der Fußrücken denn noch stark überwärmt
+16,Untersuchung,der Spann,ظهر القدم من فوق,die Narbe oben auf dem Spann
+17,Untersuchung,der Vorfuß,مقدمة القدم,nur beim Abrollen über den Vorfuß
+18,Untersuchung,das Abrollen,دحرجة القدم عند المشي,nur beim Abrollen über den Vorfuß spannt der ganze Mittelfuß
+19,Untersuchung,spannen,يشد,spannt der ganze Mittelfuß
+20,Untersuchung,abfedern,يمتص الصدمات,zum Abfedern auf schrägen Dächern
+21,Therapie,mobilisieren,يحرّك المفصل ويفككه,Dann mobilisieren wir heute zuerst behutsam jedes einzelne Fußwurzelgelenk
+22,Therapie,behutsam,بحرص وببطء,zuerst behutsam jedes einzelne Fußwurzelgelenk
+23,Therapie,das Fußwurzelgelenk,مفصل رسغ القدم,jedes einzelne Fußwurzelgelenk
+24,Therapie,die Mosaiksteine,قطع الموزاييك,"wie kleine Mosaiksteine, die wieder geschmeidig gegeneinander gleiten müssen"
+25,Therapie,geschmeidig,ناعم ومرن,die wieder geschmeidig gegeneinander gleiten müssen
+26,Therapie,gleiten,ينزلق,gegeneinander gleiten müssen
+27,Therapie,das Längs- und Quergewölbe,القوس الطولي والعرضي للقدم,und aktivieren danach Ihr Längs- und Quergewölbe
+28,Therapie,die Einlagen,الفرايز / النعال الطبية,mit Ihren neuen stützenden Einlagen
+29,Alltag,voll auftreten,يحط الحمل الكامل على القدم,darf ich jetzt endlich ohne Entlastungsschuh voll auftreten
+30,Alltag,der Entlastungsschuh,حذاء إعفاء من التحميل,ohne Entlastungsschuh voll auftreten
+31,Alltag,der Dachdecker,عامل الأسقف,Dachdecker
+32,Alltag,die schrägen Dächer,السطوح المايلة,zum Abfedern auf schrägen Dächern
+33,Alltag,das Spannungsgefühl,إحساس بالشد,wie das Spannungsgefühl im Spann nachlässt
+34,Alltag,nachlassen,يخف,das Spannungsgefühl im Spann nachlässt

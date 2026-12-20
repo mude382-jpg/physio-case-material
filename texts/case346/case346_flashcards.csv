@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Hirnhaut- und Gehirnentzündung,التهاب السحايا والدماغ,Zwei Monate nach meiner Hirnhaut- und Gehirnentzündung bin ich aus der Reha zurück
+2,Klinik,die Meningoenzephalitis,التهاب السحايا والدماغ (الاسم الطبي),Nach einer Meningoenzephalitis braucht das Gehirn oft viele Monate
+3,Klinik,die Reha (die Rehabilitation),التأهيل / إعادة التأهيل,bin ich aus der Reha zurück
+4,Klinik,die Kopfschmerzen,الصداع,"Haben Sie denn noch starke Kopfschmerzen, Lichtempfindlichkeit oder Fieber?"
+5,Klinik,die Lichtempfindlichkeit,حساسية النور,"Haben Sie denn noch starke Kopfschmerzen, Lichtempfindlichkeit oder Fieber?"
+6,Klinik,das Fieber,الحرارة,"Nein, Fieber und Kopfschmerzen sind komplett weg"
+7,Klinik,die Reizüberflutung,إغراق الحواس / الحمل الحسي الزيادة,es ist wirklich nur diese schnelle Reizüberflutung beim Bewegen
+8,Symptome,wackelig,متزعزع / مش ثابت على رجليه,werde ich wackelig und im Kopf sofort erschöpft
+9,Symptome,erschöpft,مرهق / تعبان,werde ich wackelig und im Kopf sofort erschöpft
+10,Symptome,im Kopf erschöpft,ذهنيًا مرهق,werde ich wackelig und im Kopf sofort erschöpft
+11,Symptome,gleichzeitig,في نفس الوقت,sobald ich länger gehe und mich gleichzeitig unterhalte
+12,Symptome,sich unterhalten,يتكلم / يتجاذب أطراف الحديث,sobald ich länger gehe und mich gleichzeitig unterhalte
+13,Symptome,beim Bewegen,وقت الحركة,diese schnelle Reizüberflutung beim Bewegen
+14,Symptome,mühelos,من غير مجهود,bis es mehrere Aufgaben gleichzeitig wieder mühelos filtert
+15,Symptome,komplett weg,راح خالص,"Nein, Fieber und Kopfschmerzen sind komplett weg"
+16,Anamnese,mehrere Aufgaben,أكتر من مهمة,bis es mehrere Aufgaben gleichzeitig wieder mühelos filtert
+17,Anamnese,filtern,يفلتر / يفرز,bis es mehrere Aufgaben gleichzeitig wieder mühelos filtert
+18,Anamnese,starke Kopfschmerzen,صداع شديد,Haben Sie denn noch starke Kopfschmerzen
+19,Anamnese,Zwei Monate nach,بعد شهرين من,Zwei Monate nach meiner Hirnhaut- und Gehirnentzündung
+20,Anamnese,körperlich,جسمانيًا,körperlich fühle ich mich schon ganz ordentlich
+21,Therapie,die ruhige Umgebung,المكان الهادي,in einer ganz ruhigen Umgebung ohne Nebengeräusche
+22,Therapie,die Nebengeräusche,أصوات خلفية / ضوضاء,in einer ganz ruhigen Umgebung ohne Nebengeräusche
+23,Therapie,die Gleichgewichtsübung,تمرين توازن,Wir verbinden langsame Gleichgewichtsübungen mit kleinen Konzentrationsaufgaben
+24,Therapie,die Konzentrationsaufgabe,مهمة تركيز,Wir verbinden langsame Gleichgewichtsübungen mit kleinen Konzentrationsaufgaben
+25,Therapie,der Arbeitsspeicher,الذاكرة العاملة,wie einem Arbeitsspeicher im Computer
+26,Therapie,schrittweise,بالتدريج,den wir schrittweise wieder hochfahren
+27,Therapie,hochfahren,يشغّل / يرفع بالتدريج,den wir schrittweise wieder hochfahren
+28,Therapie,überladen,يحمل أكتر من طاقته,ohne ihn zu überladen
+29,Therapie,verbinden mit,يربط … بـ,Wir verbinden langsame Gleichgewichtsübungen mit kleinen Konzentrationsaufgaben
+30,Therapie,langsam,بطيء / بالراحة,Wir verbinden langsame Gleichgewichtsübungen
+31,Alltag,der Hintergrundlärm,الضوضاء الخلفية,In einem ruhigen Raum ohne Hintergrundlärm
+32,Alltag,balancieren,يتوازن,fällt mir das Balancieren tatsächlich sofort viel leichter
+33,Alltag,tatsächlich,فعلاً,fällt mir das Balancieren tatsächlich sofort viel leichter
+34,Alltag,sofort viel leichter fallen,يبقى أسهل بكتير على طول,fällt mir das Balancieren tatsächlich sofort viel leichter

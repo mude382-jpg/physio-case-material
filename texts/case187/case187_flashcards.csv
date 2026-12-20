@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Gleichgewicht,التوازن,wie ging es Ihnen denn diese Woche mit dem Gleichgewicht zu Hause?
+2,Klinik,die Bewegungsunruhe,الحركة اللاإرادية (التململ الحركي),nimmt diese Bewegungsunruhe immer zu
+3,Klinik,schlenkern,يترجرج / يتمايل من غير تحكم,schlenkern meine Arme und Beine stärker
+4,Klinik,stolpern,يتعثر,gestern bin ich fast über den Teppichrand gestolpert
+5,Klinik,stürzen,يقع (السقوط),"gut, dass Sie nicht gestürzt sind"
+6,Klinik,müde werden,يتعب,sobald ich müde werde
+7,Klinik,hektisch,مستعجل / الجو فيه زحمة,oder es hektisch wird
+8,Klinik,der Teppichrand,حرف السجادة,fast über den Teppichrand gestolpert
+9,Klinik,die Unruhe in den Beinen,عدم الراحة في الرجلين,hauptsächlich die Unruhe in den Beinen beim Stehen
+10,Klinik,der Stress,التوتر,Bei Stress und Müdigkeit nimmt diese Bewegungsunruhe immer zu
+11,Anamnese,husten,يكح,zuletzt öfter gehustet
+12,Anamnese,sich verschlucken,يشرق,oder sich verschluckt
+13,Anamnese,schlucken,البلع,schlucken klappt noch prima
+14,Therapie,die Gewichtsmanschette,وزن (حزام أوزان) بيتعلق على الرجل,kleine Gewichtsmanschetten um Ihre Fußgelenke
+15,Therapie,das Fußgelenk,مفصل الكعب,um Ihre Fußgelenke
+16,Therapie,der Knöchel,الكعب,Mit den Manschetten an den Knöcheln
+17,Therapie,der Barren,جهاز المتوازي,hier am Barren
+18,Therapie,die breite Spur,خطوة عريضة (قاعدة اتساع واسعة),Gehen mit breiter Spur
+19,Therapie,sicheres Stehen und Gehen,وقوف ومشي بأمان,üben sicheres Stehen und Gehen
+20,Therapie,geerdet,متثبت في الأرض,fühlen sich die Beine viel geerdeter an
+21,Therapie,der Trick,الحيلة,Genau das ist der Trick
+22,Therapie,die leichten Gewichte,الأوزان الخفيفة,Die leichten Gewichte wirken wie ein Anker
+23,Therapie,der Anker,الطراحة (الأنكر),wirken wie ein Anker
+24,Therapie,der Wellengang,الموج,bei leichtem Wellengang
+25,Therapie,die Rückmeldung,الإشارة الراجعة,geben Ihrem Gehirn klare Rückmeldung
+26,Therapie,das Gehirn,المخ,geben Ihrem Gehirn klare Rückmeldung
+27,Therapie,das Gewicht,الوزن,wie das Gewicht sofort mehr Ruhe reinbringt
+28,Therapie,die Ruhe,الهدوء,sofort mehr Ruhe reinbringt
+29,Alltag,das Wohnzimmer,الصالة (الأوضة الكبيرة),Im Wohnzimmer geht es ganz gut
+30,Alltag,der Läufer,السجادة الصغيرة اللي في الممر,den kleinen Läufer im Flur
+31,Alltag,der Flur,الطرقة (الممر),Zu Hause nehmen Sie den kleinen Läufer im Flur
+32,Alltag,die Stolperfalle,حاجة تتعثري فيها,damit keine Stolperfalle bleibt
+33,Alltag,die Füße,الرجلين (القدمين),wo die Füße stehen
+34,Alltag,der Ehemann,الجوز,dass Ihr Mann Sie wieder sicher hergebracht hat

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة إحالة العلاج الطبيعي),Sie bringen uns heute eine Verordnung über Krankengymnastik am Gerät zehn Wochen nach Ihrer Kreuzband-OP mit?
+2,Rezept,die Krankengymnastik am Gerät,علاج طبيعي بالتمارين على الأجهزة,Sie bringen uns heute eine Verordnung über Krankengymnastik am Gerät zehn Wochen nach Ihrer Kreuzband-OP mit?
+3,Rezept,die Kreuzband-OP,عملية الرباط الصليبي,Sie bringen uns heute eine Verordnung über Krankengymnastik am Gerät zehn Wochen nach Ihrer Kreuzband-OP mit?
+4,Rezept,die ambulante Reha-Phase,مرحلة التأهيل الخارجي (من غير مبيت في المستشفى),"Die erste ambulante Reha-Phase ist durch, und jetzt soll ich gezielt Kraft und Koordination aufbauen."
+5,Rezept,die Sehnenplastik,ترقيع الرباط بوتر (طُعم من وتر),vor zehn Wochen wurde mein rechtes vorderes Kreuzband mit einer Sehnenplastik ersetzt.
+6,Klinik,das vordere Kreuzband,الرباط الصليبي الأمامي,vor zehn Wochen wurde mein rechtes vorderes Kreuzband mit einer Sehnenplastik ersetzt.
+7,Klinik,gezielt Kraft aufbauen,يبني القوة بشكل مركّز,"Die erste ambulante Reha-Phase ist durch, und jetzt soll ich gezielt Kraft und Koordination aufbauen."
+8,Klinik,die Alltagswege,المشي والحركة في يومه العادي,Wie fühlt sich das Knie aktuell bei Ihren Alltagswegen und leichten Trainingseinheiten an?
+9,Klinik,die Trainingseinheit,حصة تدريب,Wie fühlt sich das Knie aktuell bei Ihren Alltagswegen und leichten Trainingseinheiten an?
+10,Klinik,der Skilehrer,مدرّب تزلج,Ich arbeite im Winter als Skilehrer und möchte nächste Saison wieder sicher auf der Piste stehen.
+11,Klinik,die Piste,المنحدر (مضمار التزلج),Ich arbeite im Winter als Skilehrer und möchte nächste Saison wieder sicher auf der Piste stehen.
+12,Klinik,das Ergometerfahren,ركوب العجلة الثابتة (الأرجومتر),"Geradeaus gehen und Ergometerfahren klappen völlig schmerzfrei, aber beim schnellen Umdrehen im Flur oder beim Bergabgehen auf Schotterwegen fühlt sich das Knie noch unsicher an."
+13,Klinik,das Umdrehen,اللف والدوران بسرعة,"Geradeaus gehen und Ergometerfahren klappen völlig schmerzfrei, aber beim schnellen Umdrehen im Flur oder beim Bergabgehen auf Schotterwegen fühlt sich das Knie noch unsicher an."
+14,Klinik,der Schotterweg,طريق حصى,"Geradeaus gehen und Ergometerfahren klappen völlig schmerzfrei, aber beim schnellen Umdrehen im Flur oder beim Bergabgehen auf Schotterwegen fühlt sich das Knie noch unsicher an."
+15,Klinik,unsicher,مش ثابت / حاسس بعدم أمان,"Geradeaus gehen und Ergometerfahren klappen völlig schmerzfrei, aber beim schnellen Umdrehen im Flur oder beim Bergabgehen auf Schotterwegen fühlt sich das Knie noch unsicher an."
+16,Klinik,die Drehbewegung,حركة لف ودوران,"Dass Drehbewegungen und Bergabgehen noch wackelig wirken, entspricht exakt dem aktuellen Heilungsstand."
+17,Klinik,wackelig,مهزوز / مش ثابت,"Dass Drehbewegungen und Bergabgehen noch wackelig wirken, entspricht exakt dem aktuellen Heilungsstand."
+18,Klinik,der Heilungsstand,مرحلة الالتئام اللي هو فيها,"Dass Drehbewegungen und Bergabgehen noch wackelig wirken, entspricht exakt dem aktuellen Heilungsstand."
+19,Klinik,überwärmt,سخن زيادة (حرارة موضعية),"Ist das Gelenk nach Belastung noch stark überwärmt, deutlich geschwollen oder haben Sie ein Gefühl, als würde der Unterschenkel wegrutschen?"
+20,Klinik,geschwollen,متورم,"Ist das Gelenk nach Belastung noch stark überwärmt, deutlich geschwollen oder haben Sie ein Gefühl, als würde der Unterschenkel wegrutschen?"
+21,Klinik,wegrutschen,يتزحلق من تحتك (Giving-way),"Ist das Gelenk nach Belastung noch stark überwärmt, deutlich geschwollen oder haben Sie ein Gefühl, als würde der Unterschenkel wegrutschen?"
+22,Klinik,der Unterschenkel,الساق من تحت (تحت الركبة),"Ist das Gelenk nach Belastung noch stark überwärmt, deutlich geschwollen oder haben Sie ein Gefühl, als würde der Unterschenkel wegrutschen?"
+23,Klinik,die feine Kontrolle,التحكم الدقيق,"Nein, weder dick noch überwärmt, und weggerutscht ist es auch nicht – es fehlt einfach noch die feine Kontrolle."
+24,Untersuchung,der Umfang,المحيط (قياس بالسنتيمتر),"Ich messe jetzt den Umfang Ihrer Oberschenkelmuskulatur im Seitenvergleich, prüfe die volle Streckung und schaue mir Ihre Beinachse bei einer kontrollierten Kniebeuge an."
+25,Untersuchung,der Seitenvergleich,المقارنة بين الرجلين,"Ich messe jetzt den Umfang Ihrer Oberschenkelmuskulatur im Seitenvergleich, prüfe die volle Streckung und schaue mir Ihre Beinachse bei einer kontrollierten Kniebeuge an."
+26,Untersuchung,die Streckung,الفرد الكامل للركبة,"Ihre Streckung ist komplett frei, aber der vordere und hintere Oberschenkel haben rechts noch etwa drei Zentimeter weniger Umfang, sodass das Knie bei Belastung leicht nach innen ausweicht."
+27,Untersuchung,die Beinachse,محور الرجل (استقامة الرجل),"Ich messe jetzt den Umfang Ihrer Oberschenkelmuskulatur im Seitenvergleich, prüfe die volle Streckung und schaue mir Ihre Beinachse bei einer kontrollierten Kniebeuge an."
+28,Untersuchung,nach innen ausweichen,يتجه للداخل (Knee-in),"Ihre Streckung ist komplett frei, aber der vordere und hintere Oberschenkel haben rechts noch etwa drei Zentimeter weniger Umfang, sodass das Knie bei Belastung leicht nach innen ausweicht."
+29,Therapie,der biologische Umbau,إعادة البناء البيولوجي للطُعم,"Das neue Kreuzband durchläuft gerade seinen biologischen Umbau – wie frisch gegossener Beton, der äußerlich schon fest aussieht, aber im Kern noch aushärten muss."
+30,Therapie,das Transplantat,الطُعم (الرباط الجديد),"Wir trainieren heute kontrollierte Ausfallschritte, Kräftigung der hinteren Oberschenkelseite zum Schutz des Transplantats und Balanceübungen auf dem Kreisel."
+31,Therapie,der Ausfallschritt,خطوة الطعن,"Wir trainieren heute kontrollierte Ausfallschritte, Kräftigung der hinteren Oberschenkelseite zum Schutz des Transplantats und Balanceübungen auf dem Kreisel."
+32,Therapie,der Kreisel,القرص الدوّار للتوازن,"Wir trainieren heute kontrollierte Ausfallschritte, Kräftigung der hinteren Oberschenkelseite zum Schutz des Transplantats und Balanceübungen auf dem Kreisel."
+33,Therapie,der Richtungswechsel,تغيير الاتجاه,"Das Bild mit dem Beton erklärt perfekt, warum ich jetzt noch keine schnellen Richtungswechsel machen darf."
+34,Therapie,tabu,ممنوع تماماً,Genau deshalb bleiben Sprünge und Drehbewegungen noch tabu!

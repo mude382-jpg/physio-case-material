@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Krankengymnastik von Ihrem Orthopäden mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sie bringen uns heute eine Verordnung über Krankengymnastik von Ihrem Orthopäden mit?
+3,Rezept,der Orthopäde,دكتور العظام,Ich habe eine Verordnung von meinem Orthopäden mitgebracht.
+4,Rezept,die Physiotherapie,العلاج الطبيعي,"Der Arzt meinte, wir sollten es unbedingt erst einmal mit Physiotherapie versuchen."
+5,Rezept,das MRT,الرنين المغناطيسي,Im MRT wurde eine Verengung des Wirbelkanals im unteren Rücken festgestellt.
+6,Klinik,die Verengung,الضيق / التضيّق,Im MRT wurde eine Verengung des Wirbelkanals im unteren Rücken festgestellt.
+7,Klinik,der Wirbelkanal,القناة الفقرية,Im MRT wurde eine Verengung des Wirbelkanals im unteren Rücken festgestellt.
+8,Klinik,die Spinalkanalstenose,ضيق القناة الفقرية,Bei Ihnen liegt eine lumbale Spinalkanalstenose vor.
+9,Klinik,die Wade,السمانة (بطة الرجل من ورا),"Nach etwa zweihundert Metern werden beide Waden plötzlich ganz schwer und kribbelig, als müsste ich sofort stehen bleiben."
+10,Klinik,kribbelig,منمّل / فيه تنميل,"Nach etwa zweihundert Metern werden beide Waden plötzlich ganz schwer und kribbelig, als müsste ich sofort stehen bleiben."
+11,Klinik,stehen bleiben,يقف مكانه,"Nach etwa zweihundert Metern werden beide Waden plötzlich ganz schwer und kribbelig, als müsste ich sofort stehen bleiben."
+12,Klinik,verschnaufen,ياخد نفسه شوية,Ich muss einfach nur kurz verschnaufen und mich setzen.
+13,Klinik,die Parkbank,دكة الجنينة,"Wenn ich mich kurz auf eine Parkbank setze oder mich im Supermarkt über den Einkaufswagen lehne, lässt es nach zwei Minuten sofort wieder nach."
+14,Klinik,der Einkaufswagen,عربية السوبر ماركت,"Wenn ich mich kurz auf eine Parkbank setze oder mich im Supermarkt über den Einkaufswagen lehne, lässt es nach zwei Minuten sofort wieder nach."
+15,Klinik,sich vorbeugen,يميل لقدام,"Dass das Vorbeugen über den Einkaufswagen sofort Erleichterung bringt, ist ein klassisches Zeichen."
+16,Klinik,die Blase,المثانة,Haben Sie jemals plötzlich die Kontrolle über Blase oder Darm verloren oder sind Ihnen die Beine komplett weggeknickt?
+17,Klinik,der Darm,الأمعاء,Haben Sie jemals plötzlich die Kontrolle über Blase oder Darm verloren oder sind Ihnen die Beine komplett weggeknickt?
+18,Klinik,wegknicken,الرجل تخذله وتنثني,Haben Sie jemals plötzlich die Kontrolle über Blase oder Darm verloren oder sind Ihnen die Beine komplett weggeknickt?
+19,Klinik,am Stück gehen,يمشي على بعضه من غير وقفة,"Wie weit können Sie denn aktuell am Stück gehen, bevor sich Ihre Beine melden?"
+20,Klinik,der Spaziergang,المشوار / الفسحة,Damit Sie wieder deutlich längere Spaziergänge schaffen.
+21,Klinik,das Hohlkreuz,التقوّس الزيادة في أسفل الظهر,Ihre Hüftbeuger sind stark verkürzt und ziehen das Becken nach vorne ins Hohlkreuz.
+22,Untersuchung,die Beckenstellung,وضع الحوض,"Ich schaue mir jetzt Ihre Beckenstellung im Stand an, prüfe Ihre Hüftstreckung und teste die Kraft und Reflexe in Ihren Beinen auf der Liege."
+23,Untersuchung,die Hüftstreckung,فرد الفخذ,"Ich schaue mir jetzt Ihre Beckenstellung im Stand an, prüfe Ihre Hüftstreckung und teste die Kraft und Reflexe in Ihren Beinen auf der Liege."
+24,Untersuchung,die Reflexe,ردود الفعل العصبية,"Ich schaue mir jetzt Ihre Beckenstellung im Stand an, prüfe Ihre Hüftstreckung und teste die Kraft und Reflexe in Ihren Beinen auf der Liege."
+25,Therapie,der Hüftbeuger,عضلة ثني الفخذ,Ihre Hüftbeuger sind stark verkürzt und ziehen das Becken nach vorne ins Hohlkreuz.
+26,Therapie,verkürzt,متقصّرة,Ihre Hüftbeuger sind stark verkürzt und ziehen das Becken nach vorne ins Hohlkreuz.
+27,Therapie,das Becken,الحوض,Ihre Hüftbeuger sind stark verkürzt und ziehen das Becken nach vorne ins Hohlkreuz.
+28,Therapie,die Bauchmuskulatur,عضلات البطن,"Unser Ziel ist es, Ihr Becken aufzurichten und die Bauchmuskulatur zu stärken."
+29,Therapie,aufrichten,يعدّل / يقوّم,"Unser Ziel ist es, Ihr Becken aufzurichten und die Bauchmuskulatur zu stärken."
+30,Therapie,dehnen,يمد (العضلة),Heute dehnen wir zuerst behutsam Ihre Hüftbeuger und üben das aktive Aufrichten des Beckens im Liegen und Stehen.
+31,Therapie,der Gartenschlauch,خرطوم الجنينة,"Wie ein Gartenschlauch, der leicht abgeknickt wird."
+32,Alltag,der Hometrainer,العجلة الثابتة,"Deshalb tut mir das Fahrradfahren auf dem Hometrainer also gar nicht weh, weil ich dabei leicht nach vorne geneigt sitze!"
+33,Alltag,täglich zehn Minuten,عشر دقايق كل يوم,Fahren Sie zu Hause ruhig täglich zehn Minuten locker auf Ihrem Hometrainer.
+34,Alltag,nach vorne geneigt,مايل لقدام,"Deshalb tut mir das Fahrradfahren auf dem Hometrainer also gar nicht weh, weil ich dabei leicht nach vorne geneigt sitze!"

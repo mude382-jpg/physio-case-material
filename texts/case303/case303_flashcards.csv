@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,OP,die arthroskopische Erweiterung,التوسيع بالمنظار,Drei Wochen nach der arthroskopischen Erweiterung unter Ihrem rechten Schulterdach
+2,OP,das Schulterdach,سقف الكتف (عظمة الأخرم),unter Ihrem rechten Schulterdach
+3,OP,die Sehne,الوتر,da keine Sehne genäht werden musste
+4,OP,die Einstichstelle,فتحة المنظار الصغيرة,die drei kleinen Einstichstellen sind komplett trocken verheilt
+5,OP,der Chirurg,الجراح,Der Chirurg hat unterm Schulterdach wieder ordentlich Platz geschaffen
+6,Klinik,der Nachtschmerz,ألم الليل,Der alte Nachtschmerz ist zum Glück schon deutlich besser
+7,Klinik,schwammig,مرتخي / مش ثابت,fühlt sich das Gelenk noch etwas schwammig und kraftlos an
+8,Klinik,kraftlos,من غير قوة,noch etwas schwammig und kraftlos an
+9,Klinik,die Entzündungsphase,مرحلة الالتهاب,Dass die Kraft nach der Entzündungsphase erst wieder aufgebaut werden muss
+10,Klinik,überwärmt,سخن زيادة,"Ist die Schulter denn aktuell überwärmt, feuerrot oder stark geschwollen?"
+11,Klinik,feuerrot,أحمر نار,"aktuell überwärmt, feuerrot oder stark geschwollen?"
+12,Klinik,geschwollen,وارم,feuerrot oder stark geschwollen?
+13,Klinik,trocken verheilt,التئم ونشف,sind komplett trocken verheilt und kühl
+14,Anatomie,das Gelenk,المفصل,fühlt sich das Gelenk noch etwas schwammig
+15,Anatomie,die Schulterhöhe,مستوى الكتف,wenn ich den Arm über Schulterhöhe hebe
+16,Anatomie,der Arm,الدراع,wenn ich den Arm über Schulterhöhe hebe
+17,Anatomie,die Schulter,الكتف,Ist die Schulter denn aktuell überwärmt
+18,Anatomie,die Schulterblattmuskulatur,عضلات لوح الكتف,jetzt trainieren wir Ihre Schulterblattmuskulatur am Seilzug
+19,Anatomie,der Tunnel,النفق,wie beim Ausfräsen eines zu engen Tunnels
+20,Anatomie,die freie Bahn,الممر الحر,stabil durch diese freie Bahn gleitet
+21,Therapie,die Beweglichkeit,مدى الحركة,dürfen wir die Beweglichkeit jetzt schon aktiv steigern
+22,Therapie,aktiv steigern,نزوّده بالنشاط,die Beweglichkeit jetzt schon aktiv steigern
+23,Therapie,die Kraft aufbauen,يبني القوة,die Kraft nach der Entzündungsphase erst wieder aufgebaut werden muss
+24,Therapie,Platz schaffen,يعمل مساحة,wieder ordentlich Platz geschaffen
+25,Therapie,das Ausfräsen,التفريز / برد العظم,wie beim Ausfräsen eines zu engen Tunnels
+26,Therapie,der Seilzug,جهاز الحبل,Ihre Schulterblattmuskulatur am Seilzug
+27,Therapie,trainieren,يمرّن,jetzt trainieren wir Ihre Schulterblattmuskulatur
+28,Therapie,stabil,ثابت,damit der Arm wieder sauber und stabil
+29,Therapie,gleiten,يعدي بسلاسة,durch diese freie Bahn gleitet
+30,Alltag,der Alltag,يومه العادي / حياته اليومية,wie klappt es im Alltag?
+31,Alltag,wie klappt es,إيه أخباره / ماشي إزاي,wie klappt es im Alltag?
+32,Alltag,ordentlich,كويس / محترم,wieder ordentlich Platz geschaffen
+33,Alltag,sauber,مظبوط / نضيف,damit der Arm wieder sauber und stabil
+34,Alltag,kühl,بارد / مفيش سخونة,komplett trocken verheilt und kühl

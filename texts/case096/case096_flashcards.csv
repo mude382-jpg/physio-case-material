@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Krankengymnastik für das linke Knie mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,mein Orthopäde hat mir sechsmal Krankengymnastik verschrieben
+3,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat mir sechsmal Krankengymnastik verschrieben
+4,Rezept,die Nachsorge,المتابعة بعد العلاج,Baker-Zysten-Nachsorge nach Punktion
+5,Rezept,die Punktion,البزل / السحب بالإبرة,Baker-Zysten-Nachsorge nach Punktion
+6,Klinik,die Baker-Zyste,كيس بيكر (كيس وراء الركبة),Baker-Zysten-Nachsorge nach Punktion
+7,Klinik,die Reizphase,فترة التهيّج,nachdem sich mein Knie nach einer längeren Reizphase wieder beruhigt hat
+8,Klinik,die Wade,السمانة,Fasziale Waden- & Oberschenkelbeschwerden
+9,Klinik,faszial,لفافي (متعلق باللفافة),Fasziale Waden- & Oberschenkelbeschwerden
+10,Klinik,eingerostet,مصدّي / متخشّب,Nach drei Stunden fühlt sich das linke Knie eingerostet an
+11,Klinik,das Losgehen,بداية الحركة / أول خطوة,das Losgehen nach einer kurzen Pause auf dem Stuhl fällt mir schwer
+12,Klinik,zäh,تقيل ولزج,es ist wirklich nur dieses zähe Gefühl beim Anlaufen
+13,Klinik,das Anlaufen,أول ما تبدأ الحركة,es ist wirklich nur dieses zähe Gefühl beim Anlaufen
+14,Klinik,geschwollen,وارم,"Ist das Knie aktuell stark geschwollen, feuerrot oder überwärmt?"
+15,Klinik,feuerrot,حمرا زي النار,"Ist das Knie aktuell stark geschwollen, feuerrot oder überwärmt?"
+16,Klinik,überwärmt,سخنة زيادة / سخونة موضعية,"Ist das Knie aktuell stark geschwollen, feuerrot oder überwärmt?"
+17,Untersuchung,die Kniescheibe,صابونة الركبة,Ich schaue mir jetzt die Beweglichkeit Ihrer Kniescheibe an
+18,Untersuchung,die Beweglichkeit,مدى الحركة / المرونة,Ich schaue mir jetzt die Beweglichkeit Ihrer Kniescheibe an
+19,Untersuchung,die Oberschenkelmuskulatur,عضلات الفخذ,prüfe die Kraft Ihrer vorderen und hinteren Oberschenkelmuskulatur
+20,Therapie,der Gelenkknorpel,غضروف المفصل,Durch das viele Stehen wird der Gelenkknorpel kaum durchgewalkt
+21,Therapie,durchwalken,يتعصر / يتدعك بالحركة,Durch das viele Stehen wird der Gelenkknorpel kaum durchgewalkt
+22,Therapie,die Gelenkschmiere,سائل تزييت المفصل (السائل الزلالي),sodass zu wenig Gelenkschmiere verteilt wird
+23,Therapie,der Leerlauf,السلانسيه (الموتور شغال من غير حمل),"wie ein Motor, der lange im Leerlauf steht"
+24,Therapie,durchspülen,يلف ويتوزع جوه,ohne dass das Öl richtig durchgespült wird
+25,Therapie,die Muskulatur stärken,يقوّي العضلات,"Unser Ziel ist es, die Muskulatur rund ums Knie zu stärken"
+26,Therapie,der Bewegungsimpuls,جرعة حركة / نبضة حركة,regelmäßige Bewegungsimpulse einzubauen
+27,Therapie,mobilisieren,يحرّك / يفكّك المفصل بلطف,Wir mobilisieren heute sanft die Kniescheibe
+28,Therapie,gelenkschonend,لطيف على المفصل,trainieren gelenkschonende Kräftigungsübungen im Sitzen und Stehen
+29,Therapie,die Kräftigungsübung,تمرين تقوية,trainieren gelenkschonende Kräftigungsübungen im Sitzen und Stehen
+30,Alltag,die Aufsicht,المُراقب (شغل المراقبة),Ich arbeite als Aufsicht in einem Kunstmuseum
+31,Alltag,der Parkettboden,أرضية الباركيه,stehe oder gehe dort viele Stunden langsam auf hartem Parkettboden
+32,Alltag,auf den Zehenspitzen wippen,يرفع على أطراف صوابع رجله وينزل,Wippen Sie im Museum regelmäßig auf den Zehenspitzen
+33,Alltag,das Bein schwingen,يأرجح الرجل,schwingen Sie das Bein im Stehen locker vor und zurück
+34,Alltag,sich einbauen lassen,ينفع يندمج في اليوم بسهولة,Das unauffällige Beinschwingen im Saal lässt sich prima einbauen.

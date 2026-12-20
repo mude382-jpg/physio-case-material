@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Vestibularisparoxysmie,نوبات دوار دوراني قصيرة جداً من عصب الاتزان (Vestibularisparoxysmie),Tabletten gegen die Vestibularisparoxysmie nehme
+2,Klinik,der Drehschwindel,دوار دوراني (إحساس إن كل حاجة حواليك بتلف),oder echten Drehschwindel?
+3,Klinik,der Drehschwindel-Blitz / die Drehschwindel-Blitze,وميض دوار لحظي بييجي ويختفي في ثانية,sind diese sekundenlangen Drehschwindel-Blitze zwar fast weg
+4,Klinik,sekundenlang,بيستمر ثواني بس,sind diese sekundenlangen Drehschwindel-Blitze zwar fast weg
+5,Klinik,die Attacke / die Attacken,نوبة / نوبات,Kurze Drehschwindel-Attacken bei Kopfbewegung
+6,Klinik,die Kopfbewegung,حركة الرأس,Kurze Drehschwindel-Attacken bei Kopfbewegung
+7,Klinik,die Ohrgeräusche,أصوات أو طنين في الودن,noch Ohrgeräusche oder echten Drehschwindel?
+8,Klinik,die Halsmuskulatur,عضلات الرقبة,die steife Halsmuskulatur beim schnellen Umschauen
+9,Klinik,steif,متيبس / ناشف,die steife Halsmuskulatur
+10,Klinik,das Umschauen,اللف بالبصر حوالين,beim schnellen Umschauen
+11,Klinik,unwohl,منغّص / مش مرتاح,nur dieses unwohle Gefühl
+12,Klinik,das Gefühl,إحساس,nur dieses unwohle Gefühl
+13,Klinik,das Gleichgewicht,التوازن,bevor das Gleichgewicht wieder rund läuft
+14,Klinik,rund laufen,ماشي مظبوط / شغال تمام,bevor das Gleichgewicht wieder rund läuft
+15,Medikament,die Tabletten,الحبوب / الأقراص,Seit ich meine Tabletten gegen die Vestibularisparoxysmie nehme
+16,Medikament,gegen etwas nehmen,بياخد دوا ضد حاجة,Tabletten gegen die Vestibularisparoxysmie nehme
+17,Klinik,der Nerv,العصب,wenn der Nerv wochenlang bei jeder kleinen Bewegung gefeuert hat
+18,Klinik,feuern,بيضرب / بيبعت إشارات (عن العصب),bei jeder kleinen Bewegung gefeuert hat
+19,Klinik,die Bewegung,حركة,bei jeder kleinen Bewegung gefeuert hat
+20,Klinik,wochenlang,لأسابيع,wenn der Nerv wochenlang bei jeder kleinen Bewegung gefeuert hat
+21,Klinik,der Nacken,الرقبة (من ورا),merkt sich der Nacken diese Schutzspannung natürlich
+22,Klinik,die Schutzspannung,شد وقائي (الرقبة بتشده على نفسها),merkt sich der Nacken diese Schutzspannung natürlich
+23,Alltag,der Straßenverkehr,المرور / حركة الطريق,ich drehe meinen Kopf im Straßenverkehr
+24,Alltag,die Zeitlupe,الحركة البطيئة (سلو موشن),immer noch wie in Zeitlupe
+25,Therapie,die manuellen Griffe,لمسات وحركات يدوية (علاج يدوي),mit sanften manuellen Griffen
+26,Therapie,sanft,هادي / لطيف,mit sanften manuellen Griffen
+27,Therapie,das Zusammenspiel,التناغم والتوافق بين حاجتين,trainieren danach das Zusammenspiel von Augen und Kopf
+28,Therapie,fixieren,يثبّت عينه على حاجة,Sie fixieren meinen Daumen
+29,Therapie,der Daumen,الإبهام,Sie fixieren meinen Daumen
+30,Therapie,hin und her,يمين وشمال / جاي ورايح,bewegen den Kopf langsam hin und her
+31,Therapie,das Tempo steigern,يزوّد السرعة بالتدريج,und steigern das Tempo erst dann
+32,Therapie,gestochen scharf,واضح جداً وحاد (عن الصورة),wenn das Bild gestochen scharf bleibt
+33,Therapie,das Scharfstellen,ضبط الفوكس,wie beim Scharfstellen einer Kamera
+34,Therapie,lockern,يفك / يرخي العضلة,Dass ich den Nacken erst lockern muss

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anatomie,das Kreuz-Darmbein-Gelenk,المفصل العجزي الحرقفي (اللي بين العجز وعظمة الحوض),Genau dort sitzt das Kreuz-Darmbein-Gelenk
+2,Anatomie,der Beckenring,حلقة الحوض,Manuelle Therapie (Beckenring & ISG)
+3,Anatomie,die Beckenschaufel,شقفة عظمة الحوض,hat sich die Beckenschaufel leicht verhakt
+4,Anatomie,das Becken,الحوض,das Becken wieder geraderücken
+5,Anatomie,der Po,الأرداف,genau auf diesem kleinen Grübchen über dem Po
+6,Anatomie,das Grübchen über dem Po,النقرة الصغيرة اللي فوق الأرداف,seitdem klemmt es links genau auf diesem kleinen Grübchen über dem Po
+7,Anatomie,das Knie,الركبة,Sie drücken Ihr linkes Knie für sechs Sekunden leicht gegen meine Hand
+8,Anatomie,das Bein,الرجل,"Nein, ins Bein geht gar nichts"
+9,Anatomie,der Fuß,القدم,oder kribbelt der Fuß?
+10,Klinik,die Drehbewegung,حركة اللف,eine blöde Drehbewegung gemacht
+11,Klinik,das Anheben,الرفع (لما تشيل حاجة من الأرض),Gestern habe ich beim Anheben eines großen Pflanzkübels
+12,Klinik,der Pflanzkübel,وعاء الزرع الكبير,beim Anheben eines großen Pflanzkübels
+13,Klinik,sich verhaken,يتعلّق / يقفش في مكانه,durch das Heben aus der Drehung hat sich die Beckenschaufel leicht verhakt
+14,Klinik,klemmen,يقفش / يزنق,seitdem klemmt es links
+15,Klinik,die Schublade,الدرج (تشبيه للمفصل اللي قافش من ناحية),"wie eine Schublade, die auf einer Seite klemmt"
+16,Klinik,ausstrahlen,ينزل / يمتد الألم لمكان تاني,Strahlt es denn bis unter das Knie aus
+17,Klinik,kribbeln,تنميل / حسّاسة نمل,Strahlt es denn bis unter das Knie aus oder kribbelt der Fuß?
+18,Klinik,stechen,ينخز / وخزة,es sticht nur beim Auftreten
+19,Untersuchung,das Auftreten,الدوس / الوقوف على الرجل,es sticht nur beim Auftreten links hinten im Becken
+20,Untersuchung,das ISG,المفصل العجزي الحرقفي (اختصار ألماني),Mobilisation & Muskelenergie-Technik / MET bei ISG-Nutationsblockierung
+21,Untersuchung,die Nutationsblockierung,انسداد النوتيشن (المفصل واقع في اتجاه واحد ومش بيرجع),MET bei ISG-Nutationsblockierung
+22,Untersuchung,die Mobilisation,موبيليزيشن / تحريك المفصل بإيد المعالج,Manuelle Therapie (Beckenring & ISG): Mobilisation & Muskelenergie-Technik
+23,Untersuchung,die manuelle Therapie,العلاج اليدوي,Manuelle Therapie (Beckenring & ISG)
+24,Therapie,die Muskelenergie-Technik (MET),تقنية طاقة العضلات (المريض يضغط والعضلة هي اللي بترجّع المفصل),Dann nutzen wir heute eine sanfte Muskelenergie-Technik
+25,Therapie,sich auf den Rücken legen,ينام على ضهره,Legen Sie sich mal auf den Rücken
+26,Therapie,gegen die Hand drücken,يضغط على إيد المعالج,Sie drücken Ihr linkes Knie für sechs Sekunden leicht gegen meine Hand
+27,Therapie,die sechs Sekunden,الست ثواني (مدة الضغط في كل مرة),für sechs Sekunden
+28,Therapie,das Ausatmen,الزفير,"Sie drücken Ihr linkes Knie für sechs Sekunden leicht gegen meine Hand, lassen beim Ausatmen locker"
+29,Therapie,locker lassen,يفك / يسيّب العضلة,lassen beim Ausatmen locker
+30,Therapie,behutsam,بهدوء / برفق,ich führe das Becken behutsam ein kleines Stück weiter
+31,Therapie,der Gegendruck,الضغط العكسي,Nach dreimal Gegendrücken und Lockerlassen
+32,Alltag,ausgeglichen,متوازن,fühlt sich das Becken ja schon viel ausgeglichener an
+33,Alltag,die Gärtnerin,البستانية (شغل زراعة وشيل أحمال),ISG-Nutationsblockierung (Gärtnerin)
+34,Alltag,in die Freiheit führen,يدخّله ناحية الحرية (يفك المفصل شوية),ein kleines Stück weiter in die Freiheit

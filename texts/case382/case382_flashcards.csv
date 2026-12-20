@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anatomie,der Engpass,الممر الضيق اللي العصب بيعدي منه,ein Engpass des Nervus suprascapularis rechts
+2,Anatomie,der Nervus suprascapularis,العصب فوق الكتف,Beim Neurologen kam ein Engpass des Nervus suprascapularis rechts raus
+3,Anatomie,das Schulterblatt,لوح الكتف,hinten auf dem Schulterblatt zieht es dumpf
+4,Anatomie,die Knochenrinne,الأخدود العظمي,in seiner engen Knochenrinne am Schulterblatt oft gereizt
+5,Anatomie,der Arm,الذراع,beim Auswärtsdrehen des Arms
+6,Anatomie,die Schulterblattmuskulatur,عضلات لوح الكتف,die verspannte hintere Schulterblattmuskulatur
+7,Klinik,dumpf ziehen,شد غامض مش حاد,hinten auf dem Schulterblatt zieht es dumpf
+8,Klinik,die Kraft nach außen fehlt,القوة للخارج ناقصة,beim Schmetterschlag fehlt mir plötzlich die Kraft nach außen
+9,Klinik,der Schmetterschlag,الضربة الساحقة (سماش),und beim Schmetterschlag fehlt mir plötzlich die Kraft nach außen
+10,Klinik,kribbeln,وخز / تنميل,Kribbelt es denn in den Fingern
+11,Klinik,in die Finger ziehen,ينزل ويمتد للصوابع,"Nee, in die Finger zieht nichts"
+12,Klinik,das Auswärtsdrehen,التدوير للخارج,die Kraft fehlt nur gezielt beim Auswärtsdrehen des Arms
+13,Klinik,gereizt,متهيج,wird genau dieser Nerv in seiner engen Knochenrinne am Schulterblatt oft gereizt
+14,Klinik,plötzlich,فجأة,fehlt mir plötzlich die Kraft nach außen
+15,Diagnostik,der Neurologe,دكتور الأعصاب,Beim Neurologen kam ein Engpass des Nervus suprascapularis rechts raus
+16,Diagnostik,der Engpass kam raus,التشخيص طلع / اتوضح,Beim Neurologen kam ein Engpass des Nervus suprascapularis rechts raus
+17,Diagnostik,rechts,الناحية اليمين,Nervus suprascapularis rechts raus
+18,Diagnostik,die Frage nach Kribbeln,سؤال المعالج عن التنميل,Kribbelt es denn in den Fingern oder schmerzt der Nacken?
+19,Diagnostik,der Nacken schmerzt,الرقبة بتوجع,oder schmerzt der Nacken?
+20,Therapie,lösen,يفك / يفكك,Dann lösen wir heute zuerst die verspannte hintere Schulterblattmuskulatur
+21,Therapie,verspannt,مشدود / متشنج,die verspannte hintere Schulterblattmuskulatur
+22,Therapie,die Weichteilgriffe,لمسات على الأنسجة الرخوة,mit sanften Weichteilgriffen
+23,Therapie,sanft,لطيف / هادي,mit sanften Weichteilgriffen
+24,Therapie,die Außenrotationsübungen,تمارين التدوير للخارج,"mit leichten, schmerzfreien Außenrotationsübungen am Seilzug"
+25,Therapie,der Seilzug,جهاز الحبل (الكابل),Außenrotationsübungen am Seilzug
+26,Therapie,schmerzfrei,من غير ألم,"leichten, schmerzfreien Außenrotationsübungen"
+27,Therapie,das Freilegen,كشف / تحرير,wie beim Freilegen eines eingeklemmten Kabels
+28,Training,das eingeklemmte Kabel,السلك المحشور,wie beim Freilegen eines eingeklemmten Kabels
+29,Training,die Signale kommen voll durch,الإشارات بتعدي كاملة,damit die Signale wieder voll durchkommen
+30,Training,mit leichten Übungen starten,يبدأ بتمارين خفيفة,"starten danach mit leichten, schmerzfreien Außenrotationsübungen"
+31,Training,die Überkopfschläge,الضربات فوق الراس,Durch tausende Überkopfschläge wird genau dieser Nerv
+32,Training,der Außenrotatoren-Aufbau,بناء عضلات التدوير للخارج,Außenrotatoren-Aufbau (Volleyball-Trainer)
+33,Alltag,die Lockerung,التفكيك / الإرخاء,Allein die Lockerung hinten auf dem Schulterblatt
+34,Alltag,befreiend,مريح / بيحرر,fühlt sich sofort befreiend an

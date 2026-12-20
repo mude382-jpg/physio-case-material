@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Manuelle Therapie,العلاج اليدوي,mein Orthopäde hat mir jetzt Manuelle Therapie nach Cyriax aufgeschrieben
+2,Rezept,nach Cyriax,بطريقة سيرياكس (مدرسة علاج يدوي قديمة),Manuelle Therapie nach Cyriax aufgeschrieben
+3,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat mir jetzt Manuelle Therapie nach Cyriax aufgeschrieben
+4,Rezept,aufschreiben,يكتب (روشتة) / يوصف علاج,hat mir jetzt Manuelle Therapie nach Cyriax aufgeschrieben
+5,Klinik,die Achillessehne,وتر أخيل,ist die Achillessehne richtig verdickt
+6,Klinik,die Ferse,الكعب,Drei Zentimeter oberhalb meiner linken Ferse
+7,Klinik,verdickt,متخن / متورّم,ist die Achillessehne richtig verdickt
+8,Klinik,die verdickte Stelle,المكان المتخن,quer zum Sehnenverlauf über die verdickte Stelle
+9,Klinik,höllisch weh tun,يوجع وجع رهيب,tut morgens bei den ersten Schritten höllisch weh
+10,Klinik,die chronische Sehnenreizung,التهيّج المزمن للوتر,Bei einer chronischen Sehnenreizung sind die feinen Kollagenfasern
+11,Klinik,die Kollagenfaser,ليف الكولاجين,sind die feinen Kollagenfasern oft wirr verklebt
+12,Klinik,wirr verklebt,متلخبطة ومتكتّلة,die feinen Kollagenfasern oft wirr verklebt
+13,Klinik,längs ausgerichtet,مرتّبة في اتجاه واحد (بطول الوتر),statt sauber längs ausgerichtet
+14,Klinik,gerissen,مقطوع / متمزق,Ist die Sehne denn komplett intakt und nicht gerissen?
+15,Untersuchung,die Sehne,الوتر,Ist die Sehne denn komplett intakt
+16,Untersuchung,intakt,سليم / مش متأذي,Ist die Sehne denn komplett intakt
+17,Untersuchung,der Ultraschall,السونار,"Ja, im Ultraschall war nichts gerissen"
+18,Untersuchung,schlecht durchblutet,الدورة الدموية فيه ضعيفة,nur verdickt und schlecht durchblutet
+19,Untersuchung,der Druckschmerz,الألم عند الضغط,lässt der Druckschmerz unter deinem Daumen deutlich nach
+20,Untersuchung,nachlassen,يخف / يقل,lässt der Druckschmerz unter deinem Daumen deutlich nach
+21,Therapie,die tiefe Querfriktion,الاحتكاك العرضي العميق,mit der tiefen Querfriktion nach Cyriax an
+22,Therapie,quer zum Sehnenverlauf,بالعرض على اتجاه الوتر,gezielt quer zum Sehnenverlauf
+23,Therapie,mit dem Daumen streichen,يمرّر الإبهام على المكان,Dann streiche ich jetzt mit dem Daumen
+24,Therapie,zwicken,يقرص,Am Anfang zwickt das kurz
+25,Therapie,die Betäubung,التنميل,tritt eine angenehme Betäubung und Mehrdurchblutung ein
+26,Therapie,die Mehrdurchblutung,زيادة سريان الدم,eine angenehme Betäubung und Mehrdurchblutung
+27,Therapie,die Wadenmuskulatur kräftigen,تقوية عضلة السمانة,bevor wir danach Ihre Wadenmuskulatur kräftigen
+28,Alltag,der Langstreckenläufer,عدّاء مسافات طويلة,Tiefe Querfriktion bei chronischer Achillessehnen-Tendinopathie (Langstreckenläufer)
+29,Alltag,die Achillessehnen-Tendinopathie,التهاب / تدهور وتر أخيل,chronischer Achillessehnen-Tendinopathie
+30,Alltag,drei Zentimeter oberhalb,تلات سنتيمتر فوق,Drei Zentimeter oberhalb meiner linken Ferse
+31,Alltag,morgens bei den ersten Schritten,الصبح في أول الخطوات,tut morgens bei den ersten Schritten höllisch weh
+32,Alltag,das Entwirren eines verfilzten Wollknäuels,فك تشابك خصلة صوف متلبّكة,wie das Entwirren eines verfilzten Wollknäuels
+33,Alltag,nach zwei Minuten,بعد دقيقتين,aber nach zwei Minuten tritt eine angenehme Betäubung
+34,Alltag,nach der ersten Minute,بعد أول دقيقة,nach der ersten Minute lässt der Druckschmerz

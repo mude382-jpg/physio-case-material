@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die lumbale Spinalkanalstenose,تضيُّق القناة الشوكية القطنية,eine 'lumbale Spinalkanalstenose' festgestellt
+2,Klinik,das Einkaufswagen-Phänomen,ظاهرة عربة التسوق (الأعراض بترتاح لما ينحني على العربية),"Dieses klassische Einkaufswagen-Phänomen erklärt genau, was im Rücken passiert"
+3,Klinik,der Wirbelkanal,القناة الفقرية (قناة النخاع),wird der Wirbelkanal hinten etwas enger
+4,Klinik,bleischwer,تقيل زي الرصاص,werden meine Beine nach zweihundert Metern bleischwer
+5,Klinik,das Ziehen,الشد,es ist wirklich nur dieses schwere Ziehen beim aufrechten Stehen und Gehen
+6,Klinik,aufrecht gehen,يمشي منتصب,Wenn Sie aufrecht gehen
+7,Klinik,sich nach vorne beugen,ينحني لقدام,sobald Sie sich leicht nach vorne beugen
+8,Klinik,die Nerven,الأعصاب,die Nerven bekommen sofort mehr Luft
+9,Klinik,der Kraftverlust,فقدان القوة,Haben Sie denn Kraftverlust in den Füßen?
+10,Klinik,die Beinschmerzen,وجع في الرجلين,komplett ohne Beinschmerzen
+11,Untersuchung,die Kraft,القوة العضلية,"Nee, Kraft ist voll da"
+12,Untersuchung,die Füße,القدمين,Kraftverlust in den Füßen
+13,Untersuchung,die Beine,الرجلين,werden meine Beine nach zweihundert Metern bleischwer
+14,Untersuchung,der Rücken,الضهر,was im Rücken passiert
+15,Therapie,trainieren,يدرّب,Dann trainieren wir heute gezielt
+16,Therapie,gezielt,بشكل موجّه ومحدد,trainieren wir heute gezielt Ihre tiefen Bauchmuskeln
+17,Therapie,die tiefen Bauchmuskeln,عضلات البطن العميقة,Ihre tiefen Bauchmuskeln
+18,Therapie,das Becken,الحوض,um das Becken sanft nach hinten zu kippen
+19,Therapie,das Becken nach hinten kippen,يميل الحوض لورا,Becken sanft nach hinten zu kippen
+20,Therapie,das Fahrradergometer,دراجة الجهد الثابتة (فاررايرجومتر),auf dem Fahrradergometer können Sie super Ihre Ausdauer trainieren
+21,Therapie,der Heimtrainer,الدراجة الثابتة في البيت,Auf dem Heimtrainer radeln klappt tatsächlich schon jetzt
+22,Therapie,radeln,يسوق دراجة / يتمرّن على الدراجة,Auf dem Heimtrainer radeln klappt
+23,Therapie,leicht gebeugt bleibt,بيفضل منحني شوية,weil der Rücken dabei leicht gebeugt bleibt
+24,Therapie,der Fensterspalt,شق الشباك,wie das leichte Öffnen eines klemmenden Fensterspaltes
+25,Therapie,mehr Luft bekommen,ياخد هوا أكتر,bekommen sofort mehr Luft
+26,Therapie,sich öffnen,يتفتح,öffnet er sich wieder
+27,Alltag,spazieren gehen,يتمشى,beim Spazierengehen werden meine Beine
+28,Alltag,der Supermarkt,السوبر ماركت,aber im Supermarkt am Einkaufswagen
+29,Alltag,der Einkaufswagen,عربة التسوق,im Supermarkt am Einkaufswagen kann ich stundenlang laufen
+30,Alltag,stundenlang,ساعات طويلة,kann ich stundenlang laufen
+31,Alltag,zweihundert Meter,متين متر,nach zweihundert Metern bleischwer
+32,Alltag,das Stehen,الوقوف,beim aufrechten Stehen und Gehen
+33,Alltag,das Gehen,المشي,beim aufrechten Stehen und Gehen
+34,Alltag,der Orthopäde,دكتور العظام,Mein Orthopäde hat im MRT eine

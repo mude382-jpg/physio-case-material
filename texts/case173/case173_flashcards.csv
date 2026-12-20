@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Freezing,التجمد (الوقفة المفاجئة في المشي),Dieses sogenannte Freezing ist bei Morbus Parkinson ganz typisch.
+2,Klinik,das Einfrieren,التجمد المفاجئ,genau dieses plötzliche Einfrieren macht mir am meisten zu schaffen
+3,Klinik,auf der Stelle treten,يدب في مكانه ومش بيتقدم,treten meine Füße nur noch auf der Stelle.
+4,Klinik,die Trippelschritte,خطوات صغيرة قصيرة ورا بعضها,aber ich mache nur noch ganz winzige Trippelschritte.
+5,Klinik,winzig,صغير أوي,ganz winzige Trippelschritte.
+6,Klinik,der Sturz / stürzen,الوقوع / يقع,Gestürzt bin ich zum Glück noch nicht
+7,Klinik,der Schwindel,الدوخة,oder haben Sie Schwindel beim Aufstehen bemerkt?
+8,Klinik,beim Aufstehen,وقت القيام من القعدة,haben Sie Schwindel beim Aufstehen bemerkt
+9,Klinik,die Türschwelle,عتبة الباب,Das mit dem lauten Zählen vor der Türschwelle
+10,Klinik,die schmale Tür,الباب الضيق,aber vor schmalen Türen oder beim Umdrehen im Flur treten meine Füße nur noch auf der Stelle.
+11,Klinik,das Umdrehen,اللف وتغيير الاتجاه,beim Umdrehen im Flur treten meine Füße nur noch auf der Stelle.
+12,Klinik,der Flur,الطرقة (الممر),oder beim Umdrehen im Flur treten meine Füße nur noch auf der Stelle.
+13,Klinik,die Füße kleben,الرجلين بتلزق في الأرض,kleben die Füße an Türschwellen immer noch so fest?
+14,Neurologie,der Morbus Parkinson,شلل الرعاش (باركنسون),ist bei Morbus Parkinson ganz typisch.
+15,Neurologie,das Gehirn,المخ,Weil Ihr Gehirn für automatische Bewegungen gerade eine kleine Start-Blockade hat
+16,Neurologie,die automatische Bewegung,الحركة التلقائية,für automatische Bewegungen gerade eine kleine Start-Blockade
+17,Neurologie,die Start-Blockade,تعطيل في بداية الحركة,eine kleine Start-Blockade hat
+18,Neurologie,der Motor,الموتور,wie ein Motor mit schwachem Anlasser
+19,Neurologie,der Anlasser,المارش (بادئ تشغيل الموتور),"wie ein Motor mit schwachem Anlasser, der aber sofort anspringt"
+20,Neurologie,anspringen,يدور على طول,"der aber sofort anspringt, sobald man ihn über ein äußeres Signal anschiebt."
+21,Neurologie,das äußere Signal,إشارة من بره,sobald man ihn über ein äußeres Signal anschiebt.
+22,Neurologie,anschieben,يزق عشان يحرك,über ein äußeres Signal anschiebt.
+23,Therapie,der Klebestreifen,الشريط اللاصق اللي على الأرض,Schauen Sie mal auf die bunten Klebestreifen hier auf dem Boden
+24,Therapie,der Streifen,الشريط / الخط,"versuchen Sie gleich mal, mit großen, kräftigen Schritten bewusst über jeden Streifen drüberzusteigen."
+25,Therapie,drübersteigen,يعدي من فوق الحاجة,bewusst über jeden Streifen drüberzusteigen.
+26,Therapie,die visuellen Linien,الخطوط البصرية,Mit solchen visuellen Linien oder lautem Zählen überlisten wir diese Blockade im Alltag.
+27,Therapie,das laute Zählen,العد بصوت عالي,oder lautem Zählen überlisten wir diese Blockade im Alltag.
+28,Therapie,überlisten,يلعب على الحاجة ويخدعها,überlisten wir diese Blockade im Alltag.
+29,Therapie,die Blockade,التعطيل / الانسداد,diese Blockade im Alltag.
+30,Therapie,trainieren,يتدرب,Dann trainieren wir heute genau gegen diese kleinen Schritte an!
+31,Therapie,das Loslaufen,البدء في المشي,mit den Streifen auf dem Boden geht das Loslaufen ja sofort flüssig!
+32,Therapie,flüssig,سلس ومستمر,geht das Loslaufen ja sofort flüssig!
+33,Alltag,im Alltag,في الحياة اليومية,diese Blockade im Alltag.
+34,Alltag,zu Hause ausprobieren,يجربه في البيت,Das mit dem lauten Zählen vor der Türschwelle probiere ich zu Hause direkt aus!

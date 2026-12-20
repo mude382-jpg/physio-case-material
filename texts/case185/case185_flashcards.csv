@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die spastische Diparese,الشلل التشنجي المزدوج (الرجلين الاتنين),wegen meiner spastischen Diparese
+2,Klinik,die Zerebralparese,الشلل الدماغي,viele mit Zerebralparese
+3,Klinik,der Hüftbeuger,عضلة الورك القابضة (اللي بتقرّب الرجل من البطن),ziehen die Hüftbeuger und Adduktoren
+4,Klinik,der Adduktor (die Adduktoren),العضلة الضامة (اللي بتضم الرجل لجوه),die Hüftbeuger und Adduktoren durch das viele Sitzen
+5,Klinik,die Grundspannung,الشد الأساسي اللي في العضلة على طول,dass langes Sitzen die Grundspannung in den Beinen ordentlich hochtreibt
+6,Klinik,der Tonus,الشد العضلي (التونس),um den Tonus in den Beinen erst mal spürbar herunterzufahren
+7,Klinik,die Muskelspannung,شد العضلات,diese altbekannte Muskelspannung
+8,Klinik,nach innen fallen,بتقع لجوه,Die Knie fallen beim Gehen wieder etwas stärker nach innen
+9,Klinik,dumpfe Schmerzen,ألم باهت مكتوم,abends habe ich öfter dumpfe Schmerzen
+10,Klinik,das Becken,الحوض,weil das Becken so nach vorne kippt
+11,Anamnese,die Gehstrecke,مسافة المشي,Hat sich denn an Ihren Gehstrecken
+12,Anamnese,die Unterarmgehstütze,عكاز بيتسند تحت الإبط,an den Unterarmgehstützen
+13,Anamnese,das Taubheitsgefühl,إحساس بالتنميل,neue Taubheitsgefühle in den Beinen
+14,Anamnese,das Wasserlassen,التبول,plötzliche Schmerzen beim Wasserlassen
+15,Anamnese,der Jahresabschluss,قفل الحسابات آخر السنة,durch den Stress im Jahresabschluss
+16,Untersuchung,die Bobath-Liege,سرير بوبات العريض (سرير العلاج),auf die breite Bobath-Liege
+17,Untersuchung,die Drehbewegung,حركة لف دائرية,"langsamen, rhythmischen Drehbewegungen im Becken"
+18,Untersuchung,rhythmisch,منتظم على إيقاع واحد,"langsamen, rhythmischen Drehbewegungen"
+19,Untersuchung,herunterfahren,ينزّل الشد ويهدّيه,um den Tonus in den Beinen erst mal spürbar herunterzufahren
+20,Untersuchung,aktivieren,يفعّل / ينشّط العضلة,bevor wir die Hüftstrecker aktivieren
+21,Therapie,der Hüftstrecker,عضلة فرد الورك,bevor wir die Hüftstrecker aktivieren
+22,Therapie,die ruckartige Dehnung,الشد المفاجئ السريع,auf ruckartige Dehnung
+23,Therapie,zurückschnellen,يرجع ينط لفوق بسرعة,sofort wie eine gespannte Feder zurückschnellt
+24,Therapie,die gespannte Feder,زنبرك مشدود,wie eine gespannte Feder
+25,Therapie,nachgeben,يرخي ويستسلم,"durch langsame, gleichmäßige Bewegung gibt sie nach"
+26,Therapie,gleichmäßig,منتظم,"durch langsame, gleichmäßige Bewegung"
+27,Therapie,das Schaukeln,الهزّة والترجيح,Allein dieses ruhige Schaukeln im Becken
+28,Therapie,auseinanderfallen,يفرق عن بعضه ويرتخي,lässt die Knie schon lockerer auseinanderfallen
+29,Therapie,locker,مرتخي,lässt die Knie schon lockerer auseinanderfallen
+30,Alltag,die Bauchlage,النوم على البطن,wie Sie zwischendurch mal in die Bauchlage
+31,Alltag,der Stand,الوقوف,oder in den Stand zum Entlasten der Hüftbeuger kommen
+32,Alltag,entlasten,يريّح ويشيل الحمل عن,zum Entlasten der Hüftbeuger
+33,Alltag,das Büro,المكتب,durch das viele Sitzen im Büro
+34,Alltag,der untere Rücken,أسفل الضهر,dumpfe Schmerzen im unteren Rücken

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Pilon-tibiale-Fraktur,كسر البيلون: كسر معقد جوه مفصل الكاحل في نهاية عظمة الساق,Zwölf Wochen nach Ihrer Pilon-tibiale-Fraktur am linken Sprunggelenk
+2,Klinik,das Sprunggelenk,مفصل الكاحل,Pilon-tibiale-Fraktur am linken Sprunggelenk
+3,Klinik,der Schienbeinbruch,كسر عظمة الساق (الشين),Schienbeinbruch am Knöchel
+4,Klinik,das Schienbeinende,نهاية عظمة الساق عند المفصل,gelenknahen Bruch am Schienbeinende
+5,Klinik,gelenknah,قريب من المفصل,Nach so einem gelenknahen Bruch am Schienbeinende
+6,Klinik,die vordere Gelenkkapsel,الكبسولة الأمامية للمفصل,braucht die vordere Gelenkkapsel viel Geduld
+7,Klinik,geschwollen,متورم,Nur ein bisschen geschwollen rund um die Knöchel
+8,Klinik,überwärmt,سخن / حرارته مرتفعة,Wird der Knöchel abends noch stark dick oder überwärmt?
+9,Klinik,die Schmerzen in Ruhe,ألم وقت الراحة,Schmerzen in Ruhe hab ich keine.
+10,Klinik,die Vollbelastung,التحميل الكامل على الرجل,wie klappt der Übergang auf Vollbelastung?
+11,Diagnostik,das Röntgenbild,صورة الأشعة,laut Röntgenbild sind die Platten und Schrauben stabil verheilt
+12,Diagnostik,die Platten und Schrauben,الألواح والمسامير (تثبيت داخلي),sind die Platten und Schrauben stabil verheilt
+13,Diagnostik,stabil verheilt,التحم والتحام ثابت,sind die Platten und Schrauben stabil verheilt
+14,Diagnostik,der Übergang,مرحلة الانتقال,der Übergang auf Vollbelastung
+15,Untersuchung,das Knie,الركبة,dass sich das Knie noch nicht weit genug über die Fußspitze schieben lässt
+16,Untersuchung,die Fußspitze,مقدمة القدم / مشط القدم,über die Fußspitze schieben lässt
+17,Untersuchung,weit genug,للمدى المطلوب / كفاية,noch nicht weit genug
+18,Untersuchung,das Treppenruntergehen,نزول السلالم,beim Treppenruntergehen merk ich
+19,Untersuchung,der Knöchel,الكاحل (العظمة البارزة),Wird der Knöchel abends noch stark dick
+20,Therapie,das Sprungbein,عظمة الكاحل (التالوس),Dann mobilisieren wir heute das Sprungbein sanft nach hinten
+21,Therapie,mobilisieren,يحرّك / يفكك المفصل بحركة,mobilisieren wir heute das Sprungbein
+22,Therapie,sanft,بلطف / بالراحة,das Sprungbein sanft nach hinten
+23,Therapie,die Knöchelgabel,شوكة الكاحل (المجرى اللي بيقعد فيه التالوس),um Platz in der Knöchelgabel zu schaffen
+24,Therapie,Platz schaffen,يفتح مجال / يوسّع,um Platz in der Knöchelgabel zu schaffen
+25,Therapie,das Abrollen,تمرير القدم (الرول أوف),danach üben wir kontrolliertes Abrollen
+26,Therapie,kontrolliert,متحكم فيه,kontrolliertes Abrollen auf weicher Unterlage
+27,Therapie,die weiche Unterlage,سطح طري / لين,auf weicher Unterlage
+28,Therapie,die Schublade,الدرج,wie beim Öffnen einer klemmenden Schublade
+29,Therapie,die Schiene,المجرى اللي الدرج بيمشي فيه,die erst wieder sauber in ihre Schiene gleiten muss
+30,Therapie,gleiten,ينزلق بسلاسة,in ihre Schiene gleiten muss
+31,Alltag,die Krücken,العكازات,komme ich schon ohne Krücken klar
+32,Alltag,die ebene Straße,أرض مستوية,Im normalen Gehen auf ebener Straße
+33,Alltag,nachgeben,ترخي / تستجيب,bis sie wieder nachgibt
+34,Alltag,der Bäckermeister,معلم خباز,Bäckermeister

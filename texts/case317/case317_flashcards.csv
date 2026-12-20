@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة التحويل للعلاج),Auf Ihrer Verordnung steht
+2,Rezept,die Tendinopathie,التهاب الوتر (تندينوباثي),Pes-anserinus-Tendinopathie rechts
+3,Rezept,rechts,يمين,Pes-anserinus-Tendinopathie rechts
+4,Klinik,der Schmerz,الألم,wache ich vor Schmerzen auf
+5,Klinik,die Schmerzen,الآلام,wache ich vor Schmerzen auf
+6,Klinik,nachts,بالليل,Wenn ich nachts auf der Seite schlafe
+7,Klinik,auf der Seite schlafen,ينام على الجنب,Wenn ich nachts auf der Seite schlafe
+8,Klinik,das Joggen,الجري,beim Joggen zieht es dort auch ständig
+9,Klinik,ziehen,يشد,beim Joggen zieht es dort auch ständig
+10,Klinik,ständig,باستمرار / على طول,beim Joggen zieht es dort auch ständig
+11,Klinik,der Knochenpunkt,نقطة العظم اللي عليها الألم,nur extrem druckempfindlich auf diesem einen Knochenpunkt
+12,Klinik,druckempfindlich,حسّاس للضغط,nur extrem druckempfindlich auf diesem einen Knochenpunkt
+13,Klinik,die Stelle,المكان,Ist die Stelle denn überwärmt
+14,Untersuchung,draufdrücken,يضغط عليه,wenn Sie draufdrücken?
+15,Untersuchung,der Kniegelenkspalt,خط مفصل الركبة,unterhalb des inneren Kniegelenkspalts
+16,Untersuchung,eine Handbreit,عرض كف اليد,genau eine Handbreit unterhalb
+17,Untersuchung,unterhalb,تحت,genau eine Handbreit unterhalb
+18,Untersuchung,überwärmt,سخن زيادة (حرارة),Ist die Stelle denn überwärmt
+19,Untersuchung,feuerrot,أحمر زي النار,feuerrot oder stark geschwollen
+20,Untersuchung,geschwollen,متورم,feuerrot oder stark geschwollen
+21,Untersuchung,weder ... noch,لا ... ولا,"Nein, weder rot noch heiß"
+22,Untersuchung,Exakt da,بالظبط هنا,Exakt da!
+23,Anatomie,die Sehne,الوتر,An diesem Punkt laufen drei Sehnen
+24,Anatomie,der Oberschenkel,الفخذ,von Oberschenkel-Innenseite und -Rückseite
+25,Anatomie,die Rückseite,الناحية الخلفية (من ورا),von Oberschenkel-Innenseite und -Rückseite
+26,Anatomie,das Schienbein,عظمة الساق (القصبة),am Schienbein verankert
+27,Anatomie,verankert sein,مثبّت / مرسّى,am Schienbein verankert
+28,Anatomie,der Haken,الخطاف اللي بيتمسك بيه,an einem einzigen Haken am Schienbein verankert
+29,Therapie,die Querfriktion,التدليك العرضي,mit sanfter Querfriktion und Dehnungen
+30,Therapie,die Dehnung,التمدد / الاستطالة,mit sanfter Querfriktion und Dehnungen
+31,Therapie,die Spannung,الشد / التوتر,die Spannung aus den drei zubringenden Muskeln
+32,Therapie,die zubringenden Muskeln,العضلات اللي بتوصل للوتر,die Spannung aus den drei zubringenden Muskeln
+33,Therapie,das Kissen,المخدة / الوسادة,ein kleines Kissen zwischen die Knie
+34,Therapie,der Druck,الضغط,damit die Innenseite keinen Druck mehr abbekommt

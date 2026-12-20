@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (الورقة اللي الدكتور بيكتب فيها العلاج),Sie bringen uns heute eine Verordnung über Krankengymnastik für die linke Hüftregion mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,eine Verordnung über Krankengymnastik für die linke Hüftregion
+3,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat eine Sehnenansatzreizung außen am großen Rollhügel
+4,Rezept,die Hüftregion,منطقة الحوض / الورك,für die linke Hüftregion mit
+5,Klinik,die Sehnenansatzreizung,التهاب مكان اتصال الوتر بالعضم,mein Orthopäde hat eine Sehnenansatzreizung außen am großen Rollhügel der linken Hüfte festgestellt
+6,Klinik,der große Rollhügel,المدور الكبير (النتوء العظمي في أول عضم الفخذ),außen am großen Rollhügel der linken Hüfte
+7,Klinik,der Druckschmerz,ألم بالضغط,Dieser Druckschmerz außen an der Hüfte raubt einem oft den Schlaf!
+8,Klinik,die Beschwerden,الأعراض / الشكوى,Wann spüren Sie die Beschwerden tagsüber noch?
+9,Klinik,die Sehnenplatte,صفيحة الوتر (الوتر العريض الممتد على العضم),setzt genau diese äußere Sehnenplatte stark auf Zug
+10,Klinik,der Zug,الشد,zu viel Zug auf die äußere Sehne kommt
+11,Klinik,feuerrot,أحمر زي النار,"Ist die Stelle aktuell feuerrot, stark überwärmt oder haben Sie Fieber bemerkt?"
+12,Klinik,überwärmt,سخن زيادة عن الطبيعي,stark überwärmt
+13,Klinik,das Fieber,الحمى,oder haben Sie Fieber bemerkt?
+14,Klinik,das Übereinanderschlagen der Beine,تشبيك الرجلين فوق بعض,Das Übereinanderschlagen der Beine setzt genau diese äußere Sehnenplatte stark auf Zug.
+15,Klinik,die Rücksichtnahme,المراعاة / الرفق,vielen Dank für die Rücksichtnahme
+16,Klinik,der Knochenpunkt,نقطة العضم,ohne direkt auf den empfindlichen Knochenpunkt zu drücken
+17,Untersuchung,die Beckenstabilität,ثبات الحوض,Ich schaue mir jetzt Ihre Beckenstabilität im Stand an
+18,Untersuchung,die tiefe Gesäßmuskulatur,عضلات الجلسة العميقة,prüfe die Kraft Ihrer tiefen Gesäßmuskulatur
+19,Untersuchung,die Gesäßmuskeln,عضلات الجلسة,"Unser Ziel ist es, die Gesäßmuskeln zu kräftigen und den Druck zu nehmen."
+20,Untersuchung,die Kraft,القوة,und prüfe die Kraft Ihrer tiefen Gesäßmuskulatur
+21,Untersuchung,die seitliche Hüftmuskulatur,عضلات الحوض الجانبية,sanften Halteübungen für die seitliche Hüftmuskulatur im Liegen
+22,Therapie,die Halteübung,تمرين ثبات (تمسك الوضعية وتستنى),Wir starten heute mit sanften Halteübungen für die seitliche Hüftmuskulatur im Liegen.
+23,Therapie,das Kissen,المخدة,Legen Sie sich nachts ein dickes Kissen zwischen die Knie
+24,Therapie,das Knie (die Knie),الركبة (الركبتين),zwischen die Knie
+25,Therapie,das Zeltdach,سقف الخيمة,"wie ein Zeltdach, das an einer Ecke zu straff über eine Stange gespannt ist"
+26,Therapie,die Stange,العمود,zu straff über eine Stange gespannt ist
+27,Therapie,scheuern,يحتك,und dort scheuert
+28,Therapie,kräftigen,يقوّي,die Gesäßmuskeln zu kräftigen
+29,Alltag,das Stadtarchiv,أرشيف المدينة,Ich arbeite in einem Stadtarchiv
+30,Alltag,das Magazin (die Magazine),مخزن الأرشيف,steige oft Treppen zwischen den Magazinen hinauf und hinunter
+31,Alltag,Treppen steigen,يطلع وينزل السلالم,Beim Treppensteigen und wenn ich abends auf dem Sofa die Beine übereinanderschlage
+32,Alltag,das Sofa,الكنبة,wenn ich abends auf dem Sofa die Beine übereinanderschlage
+33,Alltag,das Ziel,الهدف,Unser Ziel ist es
+34,Alltag,auf der Seite schlafen,ينام على جنبه,weil ich nachts kaum noch auf der Seite schlafen kann

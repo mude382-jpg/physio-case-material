@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Symptom,das Augenlid,جفن العين,Gestern Abend hingegen hing mein rechtes Augenlid wieder etwas runter
+2,Symptom,herunterhängen (hing … runter),ينزل / يهبط (الجفن),Gestern Abend hingegen hing mein rechtes Augenlid wieder etwas runter
+3,Symptom,bleischwer,تقيل زي الرصاص,beim Bücher-Einsortieren über Kopfhöhe wurden die Arme nach zwei Minuten bleischwer
+4,Symptom,die Ermüdung,الإجهاد السريع / التعب,Bei Myasthenia gravis ist diese schnelle Ermüdung über den Tag ja das Hauptmerkmal
+5,Symptom,das Hauptmerkmal,السمة الأساسية,Bei Myasthenia gravis ist diese schnelle Ermüdung über den Tag ja das Hauptmerkmal
+6,Symptom,die Kraft,القوة,wie ist die Kraft heute nach Ihren Tabletten?
+7,Symptom,träge,تقيل / بيبطأ,nur längeres Reden am Stück macht die Zunge irgendwann etwas träge
+8,Symptom,die Zunge,اللسان,nur längeres Reden am Stück macht die Zunge irgendwann etwas träge
+9,Symptom,das Kauen,المضغ,"Haben Sie denn beim Kauen, Schlucken oder beim tiefen Luftholen in Ruhe zuletzt Probleme bemerkt?"
+10,Symptom,das Schlucken,البلع,"Haben Sie denn beim Kauen, Schlucken oder beim tiefen Luftholen in Ruhe zuletzt Probleme bemerkt?"
+11,Symptom,das Luftholen,خد النفس,"Haben Sie denn beim Kauen, Schlucken oder beim tiefen Luftholen in Ruhe zuletzt Probleme bemerkt?"
+12,Klinik,die Myasthenia gravis,الوهن العضلي الوبيل,Bei Myasthenia gravis ist diese schnelle Ermüdung über den Tag ja das Hauptmerkmal
+13,Klinik,die Signalübertragung,نقل الإشارة,Weil die Signalübertragung zwischen Nerv und Muskel bei Ihnen wie eine Taschenlampe mit schwacher Batterie funktioniert
+14,Klinik,der Nerv,العصب,Weil die Signalübertragung zwischen Nerv und Muskel bei Ihnen wie eine Taschenlampe mit schwacher Batterie funktioniert
+15,Klinik,der Muskel,العضلة,Weil die Signalübertragung zwischen Nerv und Muskel bei Ihnen wie eine Taschenlampe mit schwacher Batterie funktioniert
+16,Klinik,die Taschenlampe mit schwacher Batterie,كشاف بطاريته ضعيفة,Weil die Signalübertragung zwischen Nerv und Muskel bei Ihnen wie eine Taschenlampe mit schwacher Batterie funktioniert
+17,Klinik,der Dauerbetrieb,التشغيل المستمر / طول ما هو شغال,Dauerbetrieb zieht sie sofort leer
+18,Therapie,die Übung,التمرين,Dann halten wir die Übungen heute bewusst kurz
+19,Therapie,bewusst kurz halten,يخليه قصير عن قصد,Dann halten wir die Übungen heute bewusst kurz
+20,Therapie,die Wiederholung,التكرار,bauen nach jeweils drei Wiederholungen sofort eine kleine Verschnaufpause ein
+21,Therapie,die Verschnaufpause,وقفة راحة صغيرة,bauen nach jeweils drei Wiederholungen sofort eine kleine Verschnaufpause ein
+22,Therapie,die Brustkorböffnung,فتح الصدر,wir trainieren zuerst eine ruhige Brustkorböffnung und leichte Halteübungen für die Schultern auf Brusthöhe
+23,Therapie,die Halteübung,تمرين تثبيت / تمارين مسك,wir trainieren zuerst eine ruhige Brustkorböffnung und leichte Halteübungen für die Schultern auf Brusthöhe
+24,Therapie,die Schulter,الكتف,leichte Halteübungen für die Schultern auf Brusthöhe
+25,Therapie,die Brusthöhe,مستوى الصدر,leichte Halteübungen für die Schultern auf Brusthöhe
+26,Therapie,das Training,التمرين / الترينينج,das fühlt sich tatsächlich viel entspannter an als normales Training
+27,Alltag,der Vormittag,الصبح / قبل الظهر,"Schön, dass wir wieder einen Termin direkt am Vormittag gefunden haben"
+28,Alltag,das Bücher-Einsortieren,ترتيب الكتب / رصّها,beim Bücher-Einsortieren über Kopfhöhe wurden die Arme nach zwei Minuten bleischwer
+29,Alltag,die Kopfhöhe,مستوى فوق الراس,beim Bücher-Einsortieren über Kopfhöhe wurden die Arme nach zwei Minuten bleischwer
+30,Alltag,die Bibliothek,المكتبة,In der Bibliothek stellen Sie Bücher ab sofort lieber auf Hüft- bis Brusthöhe ein und nutzen für höhere Regale einen Tritt
+31,Alltag,das Regal,الرف,nutzen für höhere Regale einen Tritt
+32,Alltag,der Tritt,سلم صغير / درجة,nutzen für höhere Regale einen Tritt
+33,Alltag,die Hüft- bis Brusthöhe,من ارتفاع الوسط لغاية الصدر,auf Hüft- bis Brusthöhe ein
+34,Alltag,die Tabletten,الحبوب / الأدوية,wie ist die Kraft heute nach Ihren Tabletten?

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Kiefergelenk,مفصل الفك,mein rechtes Kiefergelenk beim Gähnen geknackt
+2,Klinik,das Knacken,الطقطقة,Wenn das Knacken plötzlich aufhört
+3,Klinik,knacken,يطقطق,knackt es plötzlich gar nicht mehr
+4,Klinik,das Gähnen,التثاؤب,beim Gähnen geknackt
+5,Klinik,die Mundsperre,قفل فتح الفم / محدودية الفتح,Mundsperre
+6,Klinik,die Knorpelscheibe,القرص الغضروفي,liegt die kleine Knorpelscheibe im Kiefergelenk
+7,Klinik,das Gelenkköpfchen,رأس المفصل,vor dem Gelenkköpfchen
+8,Klinik,die Gelenkpfanne,تجويف المفصل,zurück in ihre Gelenkpfanne rutschen
+9,Klinik,die Diskusverlagerung,انزلاق القرص,bei Diskusverlagerung ohne Reposition
+10,Klinik,ohne Reposition,بدون رد (القرص مش راجع لمكانه),Diskusverlagerung ohne Reposition
+11,Klinik,die CMD,خلل المفصل الصدغي الفكي,Kiefergelenk / CMD
+12,Klinik,blockieren,يتقفل,und der Mund blockiert
+13,Untersuchung,die Traktion,الشد / التراكشن,Traktion & Translation des Kiefergelenks
+14,Untersuchung,die Translation,الإزاحة,Traktion & Translation
+15,Untersuchung,der Zug nach unten,الشد لتحت,gebe behutsam Zug nach unten vorne
+16,Untersuchung,zwei Finger breit,قد صباعين,geht der Mund nur noch zwei Finger breit auf
+17,Untersuchung,sich öffnen,يفتح,der Mund öffnet sich schon weiter
+18,Untersuchung,die Spannung vor dem Ohr,الشد اللي قدام الودن,nimmt sofort die Spannung vor dem Ohr weg
+19,Untersuchung,die hinteren unteren Backenzähne,الضروس السفلية الخلفية,auf Ihre hinteren unteren Backenzähne
+20,Untersuchung,die Liege,كرسي/سرير العلاج,bequem auf die Liege zurück
+21,Untersuchung,der sterile Handschuh,الجوانتي المعقم,ich ziehe meinen sterilen Handschuh an
+22,Therapie,die Manuelle Therapie,العلاج اليدوي,kriegen wir das mit Manueller Therapie wieder frei
+23,Therapie,sanft fassen,يمسك بلطف,fasse sanft auf Ihre hinteren unteren Backenzähne
+24,Therapie,behutsam,بحذر,gebe behutsam Zug nach unten vorne
+25,Therapie,zurückrutschen,يرجع يزحلق لمكانه,wieder zurück in ihre Gelenkpfanne rutschen kann
+26,Therapie,bremsen,يعطّل / يفرمل,und bremst beim Öffnen wie ein kleiner Türkeil
+27,Therapie,der Türkeil,السدادة / الإسفين,wie ein kleiner Türkeil
+28,Therapie,die guten Chancen,الفرص الكويسة,da haben wir sehr gute Chancen
+29,Therapie,die Katastrophe,كارثة,ist das natürlich eine Katastrophe
+30,Alltag,seit vorgestern,من أول أمس,und seit vorgestern
+31,Alltag,jahrelang,سنين طويلة,Jahrelang hat mein rechtes Kiefergelenk
+32,Alltag,bequem,براحتك / مرتاح,Ziehen Sie sich mal bequem
+33,Alltag,die Sängerin,المغنية,Als Sängerin ist das natürlich
+34,Alltag,wieder frei kriegen,يتحل ويرجع طبيعي,wieder frei?

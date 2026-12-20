@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (الورقة اللي الدكتور بيكتب فيها العلاج),Du kommst mit einer Verordnung über Krankengymnastik zu uns?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Du kommst mit einer Verordnung über Krankengymnastik zu uns.
+3,Rezept,die vordere Schulterluxation,خلع الكتف الأمامي,Du kommst vier Wochen nach einer vorderen Schulterluxation zu uns.
+4,Rezept,auskugeln (ist ausgekugelt),يطلع من مكانه (الخلع),Die Schulter ist nach vorne ausgekugelt.
+5,Rezept,einrenken (wurde eingerenkt),يرجّع المفصل لمكانه,Im Krankenhaus wurde sie sofort eingerenkt.
+6,Rezept,die Schlinge,الشلنقة (حاملة الدراع),Jetzt darf ich die Schlinge tagsüber weglassen.
+7,Klinik,der Knochenbruch,كسر في العضم,Im MRT war kein Knochenbruch zu sehen.
+8,Klinik,die knöcherne Verletzung,إصابة عظمية,"Gut, dass keine knöcherne Verletzung vorliegt."
+9,Klinik,das MRT,الرنين المغناطيسي,Im MRT war kein Knochenbruch zu sehen.
+10,Klinik,das Apprehension-Gefühl,إحساس التوجس والخوف من الخلع,Dieses Apprehension-Gefühl in der Außenrotation ist völlig normal.
+11,Klinik,die Außenrotation,الدوران الخارجي للكتف,Dieses Apprehension-Gefühl in der Außenrotation ist nach einer Ausrenkung völlig normal.
+12,Klinik,die Ausrenkung,الخلع (خروج المفصل من مكانه),Dieses Gefühl ist nach einer Ausrenkung völlig normal.
+13,Klinik,das Taubheitsgefühl,إحساس التنميل,Hast du ein Taubheitsgefühl an der Schulteraußenseite?
+14,Klinik,der Kraftverlust,ضعف أو فقدان القوة,Hast du Kraftverlust beim Heben des Arms?
+15,Klinik,die Nervenreizung,تهيّج العصب,Das schließt eine Nervenreizung aus.
+16,Klinik,das Instabilitätsgefühl,إحساس بعدم الثبات,Es ist wirklich dieses reine Instabilitätsgefühl nach hinten oben.
+17,Klinik,die Panik,الرعب والهلع,"Ich bekomme sofort Panik, dass das Gelenk wieder herausspringt."
+18,Untersuchung,das Schulterblatt,لوح الكتف,Ich schaue mir jetzt die Führung deines Schulterblatts an.
+19,Untersuchung,die Rotatorenmanschette,الكفة المدورة (مجموعة عضلات الكتف),Ich teste die Kraft deiner vorderen und hinteren Rotatorenmanschette.
+20,Untersuchung,der körpernahe Bereich,المدى القريب من الجسم,"Wir testen im sicheren, körpernahen Bereich."
+21,Untersuchung,die Außenposition,الوضع الخارجي للدراع,"Solange wir nicht in diese extreme Außenposition gehen, bin ich dabei."
+22,Untersuchung,der grüne Bereich,المنطقة الخضراء الآمنة,Wir bleiben heute im sicheren grünen Bereich!
+23,Therapie,die Bänder,الأربطة,Durch die Ausrenkung wurden die vorderen Bänder überdehnt.
+24,Therapie,überdehnt,مشدود أكتر من طاقته,Die vorderen Bänder wurden durch die Ausrenkung überdehnt.
+25,Therapie,die tiefen Schultermuskeln,عضلات الكتف العميقة,Deine tiefen Schultermuskeln müssen die aktive Haltearbeit übernehmen.
+26,Therapie,der aktive Anker,المرساة الشغالة,"Wie ein aktiver Anker, der ein Boot in der Strömung stabil hält."
+27,Therapie,die muskuläre Zentrierung,التمركز العضلي لمفصل الكتف,"Unser Ziel ist es, diese muskuläre Zentrierung bombenfest zu machen."
+28,Therapie,die Schulterblatt-Stabilisatoren,مثبتات لوح الكتف,Wir trainieren die feine Ansteuerung der Schulterblatt-Stabilisatoren.
+29,Therapie,die isometrische Innenrotation,الدوران الداخلي الثابت (شد من غير حركة),Wir trainieren heute die isometrische Innenrotation.
+30,Alltag,das Bouldern,البولدردرينج (تسلق من غير حبل),Beim Bouldern ist mir vor vier Wochen der rechte Griff weggerutscht.
+31,Alltag,der Routenschrauber,مسؤول تركيب المسارات في صالة التسلق,Ich arbeite als Routenschrauber in einer Kletterhalle.
+32,Alltag,die Kletterhalle,صالة التسلق,Ich arbeite als Trainer in einer Kletterhalle.
+33,Alltag,das Überkopf-Klettern,التسلق فوق الراس,Überkopf-Klettern lassen wir noch mindestens sechs Wochen weg.
+34,Alltag,der Trainingsplan,خطة التمرين,Ich halte mich strikt an den Trainingsplan.

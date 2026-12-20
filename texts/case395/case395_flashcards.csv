@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Tennisellenbogen,التهاب وتر مرفق التنس (tennis elbow),monatelang auf Tennisellenbogen rechts behandelt
+2,Klinik,der Schmerz,الألم,der Schmerz sitzt gar nicht direkt am Knochenhöcker
+3,Klinik,der Knochenhöcker,النتوء العظمي (بُنية العظم البارزة),sitzt gar nicht direkt am Knochenhöcker
+4,Klinik,der Unterarmmuskel,عضلة الساعد,vier Zentimeter tiefer im Unterarmmuskel
+5,Klinik,dumpf ziehen,شد تقيل / إحساس مكتوم بيسحب,zieht dumpf bis zum Handrücken
+6,Klinik,der Handrücken,ظهر اليد,bis zum Handrücken
+7,Klinik,tief im Unterarm ziehen,شد جوه الساعد من تحت,zieht es tief im Unterarm
+8,Diagnostik,der Druckschmerz,ألم عند الضغط,der Druckschmerz vier Fingerbreit tiefer
+9,Diagnostik,vier Fingerbreit,عرض أربع صوابع (مقياس مسافة بالفحص),vier Fingerbreit tiefer im Supinatormuskel
+10,Klinik,der Supinatormuskel,عضلة السوبيناتور (العضلة اللي بتلف الساعد),tiefer im Supinatormuskel sitzt
+11,Klinik,der Speichennerv,العصب الكعبري (radial nerve),ein tiefer Ast des Speichennervs
+12,Klinik,der tiefe Ast,الفرع الغويط,ein tiefer Ast des Speichennervs
+13,Klinik,einengen,يتضيّق / يتزنق,unter der Unterarmmuskulatur eingeengt
+14,Klinik,die Unterarmmuskulatur,عضلات الساعد,unter der Unterarmmuskulatur
+15,Klinik,das Drehen des Unterarms,لف الساعد (الدوران),beim Drehen des Unterarms
+16,Klinik,der Mittelfinger,الصباع الوسطاني,Strecken des Mittelfingers
+17,Untersuchung,der Widerstand,مقاومة (تحميل ضد حركة المريض),gegen Widerstand
+18,Diagnostik,das Radialistunnelsyndrom,متلازمة النفق الكعبري,prüfen wir das Radialistunnelsyndrom
+19,Diagnostik,die Differenzialdiagnose,التشخيص التفريقي,Differentialdiagnose Ellenbogen
+20,Diagnostik,die Epicondylopathie,اعتلال وتر المرفق (إبيكوندايلوباثي),Epicondylopathie
+21,Diagnostik,die PIN-Reizung,تهيّج العصب بين العظمي الخلفي (posterior interosseous nerve),PIN-Reizung (Grafiker)
+22,Diagnostik,nicht anschlagen,ما يجيبش نتيجة / ما ينفعش,Übungen nicht anschlagen
+23,Therapie,der Sehnenansatz,مكان اتصال الوتر بالعظم,Statt den Sehnenansatz am Knochen weiter zu reizen
+24,Therapie,reizen,يهيّج,weiter zu reizen
+25,Therapie,lösen,يفك / يفصل العضلة,lösen wir heute gezielt den Supinatormuskel
+26,Therapie,gezielt,بشكل موجّه / مستهدف,gezielt den Supinatormuskel im Unterarm
+27,Therapie,die Neurodynamik,التحريك العصبي (neurodynamics),machen sanfte Neurodynamik für den Speichennerv
+28,Therapie,sanft,لطيف / هادي,sanfte Neurodynamik
+29,Therapie,die Manschette,الكوليه / الرباط الضاغط,einer engen Manschette um ein Kabel
+30,Therapie,das Kabel,السلك (في التشبيه),um ein Kabel
+31,Therapie,wieder Platz bekommen,ياخد مساحته تاني,damit der Nerv wieder Platz bekommt
+32,Alltag,die Dehnung,الإطالة,die bisherigen Dehnungen direkt am Ellbogenknochen
+33,Alltag,der Ellbogenknochen,عظم الكوع,direkt am Ellbogenknochen
+34,Alltag,monatelang,لشهور طويلة,Ich wurde monatelang

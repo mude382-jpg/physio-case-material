@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Schwindelambulanz,عيادة الدوخة والتزان,In der Schwindelambulanz wurde jetzt ein beidseitiger Ausfall
+2,Diagnose,der beidseitige Ausfall,الفقد/الفشل في الناحيتين,ein beidseitiger Ausfall meiner Gleichgewichtsorgane im Innenohr
+3,Diagnose,das Gleichgewichtsorgan,جهاز التوازن في الأذن الداخلية,ein beidseitiger Ausfall meiner Gleichgewichtsorgane im Innenohr
+4,Diagnose,das Innenohr,الأذن الداخلية,Wenn beide Innenohren ausfallen
+5,Diagnose,die Antibiotika-Therapie,العلاج بالمضاد الحيوي,nach der schweren Antibiotika-Therapie damals
+6,Diagnose,die Erklärung,التفسير,Endlich haben Sie eine klare Erklärung dafür
+7,Symptom,taumeln,يتخبط ويتلخبط في مشيته,auf weichem Waldboden oder nachts im Dunkeln sofort taumele
+8,Symptom,das Lagerungsmanöver,مناورة تغيير وضع الرأس (زي إيبلي),warum kein klassisches Lagerungsmanöver geholfen hat
+9,Symptom,der Waldboden,أرض الغابة الطرية,auf weichem Waldboden
+10,Symptom,im Dunkeln,في الضلمة,nachts im Dunkeln sofort taumele
+11,Symptom,das Licht ausmachen,يطفي النور,Sobald ich abends das Licht ausmache
+12,Symptom,oben und unten,فوق وتحت,"weiß mein Körper überhaupt nicht mehr, wo oben und unten ist"
+13,Symptom,ausfallen,يفشل / يقع (الجهاز),Wenn beide Innenohren ausfallen
+14,Symptom,abends,بالليل وقت المسا,Sobald ich abends das Licht ausmache
+15,Symptom,der Körper,الجسم,"weiß mein Körper überhaupt nicht mehr, wo oben und unten ist"
+16,Untersuchung,die Fußsohlenwahrnehmung,الإحساس في باطن القدم,bauen wir heute gezielt Ihre Fußsohlenwahrnehmung
+17,Untersuchung,die Rumpfstabilität,ثبات الجذع,Ihre Fußsohlenwahrnehmung und Rumpfstabilität auf
+18,Untersuchung,die Schaumstoffmatte,المطّة الإسفنجية,zwischen die Barren auf unsere Schaumstoffmatte
+19,Untersuchung,der Barren,جهاز المتوازي (البارات),Stellen Sie sich mal sicher hier zwischen die Barren
+20,Untersuchung,der Punkt an der Wand,نقطة على الحيطة,den Blick fest auf einen Punkt an der Wand gerichtet
+21,Untersuchung,zehn Sekunden,عشر ثواني,schließen Sie für zehn Sekunden die Augen
+22,Untersuchung,die Augen schließen,يقفل عينيه,schließen Sie für zehn Sekunden die Augen
+23,Untersuchung,das Fußgelenk,مفصل الكاحل,wie stark die Fußgelenke arbeiten müssen
+24,Therapie,die Tiefensensoren,حساسات العمق (الإحساس العميق في العضلات والمفاصل),die Tiefensensoren in den Fußsohlen
+25,Therapie,die Ersatzsensoren,الحساسات البديلة,verlassen wir uns auf die Ersatzsensoren in den Füßen
+26,Therapie,das Gleichgewichtssystem,جهاز التوازن,Weil Ihr Gleichgewichtssystem jetzt wie ein Flugzeug im Blindflug arbeitet
+27,Therapie,der Blindflug,الطيران الأعمى (من غير رؤية),wie ein Flugzeug im Blindflug arbeitet
+28,Therapie,das Hauptinstrument,الجهاز الأساسي,Wenn das Hauptinstrument ausfällt
+29,Therapie,kompensieren,يعوّض,das lässt sich durch regelmäßiges Training erstaunlich gut kompensieren
+30,Therapie,das regelmäßige Training,التمرين المنتظم,durch regelmäßiges Training erstaunlich gut kompensieren
+31,Therapie,mitübernehmen,ياخد المهمة على عاتقه / يشارك فيها,müssen ab sofort Ihre Augen und die Tiefensensoren in den Fußsohlen diese Aufgabe mitübernehmen
+32,Alltag,die Beleuchtung,الإضاءة,eine gute Beleuchtung zu Hause
+33,Alltag,zu Hause,في البيت,eine gute Beleuchtung zu Hause
+34,Alltag,ruhig stehen,يقف ثابت من غير اهتزاز,erst wenn Sie ganz ruhig stehen

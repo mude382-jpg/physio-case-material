@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Verbrühung,السلق بسائل ساخن (مية مغلية أو شوربة),Sechs Wochen nach meiner Verbrühung mit heißer Brühe
+2,Klinik,die heiße Brühe,الشوربة السخنة اللي اتسلقت بيها,mit heißer Brühe in der Küche
+3,Klinik,zuheilen (zugeheilt),يلتحم ويقفل خالص,die Haut am rechten Unterarm komplett zugeheilt
+4,Klinik,der Unterarm,الساعد,ist die Haut am rechten Unterarm komplett zugeheilt
+5,Klinik,das Handgelenk,المعصم (الرسغ),das Handgelenk kaum noch nach hinten strecken kann
+6,Klinik,kaum noch,بالعافية / مش قادرة إلا بصعوبة,sodass ich das Handgelenk kaum noch nach hinten strecken kann
+7,Klinik,nach hinten strecken,يمدّ لورا (بسط),das Handgelenk kaum noch nach hinten strecken
+8,Narbe,die Narbe,الندبة,aber die Narbe zieht sich immer fester zusammen
+9,Narbe,sich zusammenziehen,ينقبض ويتشد على بعضه,die Narbe zieht sich immer fester zusammen
+10,Narbe,die Verbrennungsnarbe,ندبة الحرق,Verbrennungsnarben haben leider die Eigenschaft
+11,Narbe,die Eigenschaft,الطبيعة / الخاصية,"haben leider die Eigenschaft, in den ersten Monaten stark zu schrumpfen"
+12,Narbe,schrumpfen,ينكمش,in den ersten Monaten stark zu schrumpfen
+13,Narbe,geschlossen,مقفول / ملتحم,Ist die Narbe denn überall komplett geschlossen und trocken?
+14,Narbe,trocken,ناشف,nur noch rötlich und sehr trocken
+15,Narbe,rötlich,مايل للحمرة,nur noch rötlich und sehr trocken
+16,Narbe,die Spannung,الشد / التوتر,wie die Spannung über dem Handgelenk nachgibt
+17,Narbe,feine Risse,شقوق رفيعة,damit keine feinen Risse entstehen
+18,Therapie,regelmäßig,بانتظام,darum ist regelmäßiges Dehnen
+19,Therapie,das Dehnen,التمديد / الشد,regelmäßiges Dehnen und Ihre Kompressionsbandage
+20,Therapie,die Kompressionsbandage,باندج / رباط الضغط,Ihre Kompressionsbandage jetzt entscheidend
+21,Therapie,entscheidend,حاسم / مهم جداً,und Ihre Kompressionsbandage jetzt entscheidend
+22,Therapie,eincremen,يدهن كريم,Dann cremen wir die Narbe jetzt zuerst reichlich
+23,Therapie,reichlich,بكمية كتير,zuerst reichlich mit fettender Narbensalbe
+24,Therapie,fettend,دسم / مرطّب,mit fettender Narbensalbe
+25,Therapie,die Narbensalbe,مرهم الندبة,mit fettender Narbensalbe ein
+26,Therapie,geschmeidig,طري ومرن,damit sie geschmeidig wird wie weiches Leder
+27,Therapie,weiches Leder,جلد طري,geschmeidig wird wie weiches Leder
+28,Therapie,dehnen,يمدد,und dehnen sie danach mit lang anhaltendem
+29,Therapie,lang anhaltend,مطوّل / مستمر,"mit lang anhaltendem, sanftem Zug"
+30,Therapie,sanft,لطيف / هادي,sanftem Zug in die Handgelenksstreckung
+31,Therapie,die Handgelenksstreckung,بسط المعصم,in die Handgelenksstreckung
+32,Therapie,ruckartig,بحركة مفاجئة / نتشة,niemals ruckartig
+33,Alltag,nachgeben,يخف / يرتخي,wie die Spannung über dem Handgelenk nachgibt
+34,Alltag,sofort,على طول,merke ich sofort

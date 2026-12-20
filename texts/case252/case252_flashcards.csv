@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Befund,der Befund,التقرير الطبي / نتيجة الفحص,Ihre Humangenetikerin hat uns den Befund
+2,Befund,die Humangenetikerin,دكتورة الوراثة البشرية,Ihre Humangenetikerin hat uns den Befund
+3,Befund,hypermobil,فرط الحركة / ليونة زيادة في المفاصل,hypermobiles Ehlers-Danlos-Syndrom
+4,Befund,das Ehlers-Danlos-Syndrom (EDS),متلازمة إهلرز-دانلوس (مرض في الأنسجة الضامة),'hypermobiles Ehlers-Danlos-Syndrom' mitgeschickt
+5,Befund,mitgeschickt (mitschicken),تبعته معاك / باعتّه لنا مع الحالة,mitgeschickt – springt die rechte Schulter
+6,Klinik,die Schulter,الكتف,springt die rechte Schulter beim Cellospielen
+7,Klinik,aus der Pfanne springen,يطلع من مكانه (الكتف يخرج جزئيًا),springt die rechte Schulter beim Cellospielen immer noch leicht aus der Pfanne
+8,Klinik,der Fingerknöchel,مفصل الصباع / البرجمة,meine Fingerknöchel knicken auf den Saiten oft nach hinten durch
+9,Klinik,nach hinten durchknicken,يرجع لورا ويتني (المفصل يتعدى وضعه),knicken auf den Saiten oft nach hinten durch
+10,Klinik,die Saite,الوتر (بتاع الآلة),auf den Saiten oft nach hinten durch
+11,Klinik,der Nackenschmerz,وجع الرقبة,mein Nacken- und Rückenschmerz
+12,Klinik,der Rückenschmerz,وجع الضهر,mein Nacken- und Rückenschmerz
+13,Klinik,steif,متيبس,dass ich zu steif bin
+14,Klinik,die Instabilität,عدم الثبات في المفصل,weil Ihre Muskeln vor lauter Instabilität verkrampfen
+15,Klinik,verkrampfen,يتشنج,vor lauter Instabilität verkrampfen
+16,Klinik,locker,سايب / مرتخي,um die lockeren Gelenke zusammenzuhalten
+17,Klinik,die Notwehr,دفاع عن النفس,nur aus Notwehr verkrampfen
+18,Anatomie,die Bänder,الأربطة,weil Ihre Bänder ohnehin schon überdehnt sind
+19,Anatomie,überdehnt,متمدد أكتر من اللازم,ohnehin schon überdehnt sind
+20,Anatomie,das Gelenk,المفصل,brauchen Ihre Gelenke kräftige
+21,Anatomie,die Gelenkmitte,نص مدى المفصل,isometrische Stabilisation in der Gelenkmitte
+22,Anatomie,überstreckbar,بيتعدى وضعه الطبيعي (فرط تمدد),für Ihre überstreckbaren Fingergelenke
+23,Anatomie,der Zeltmast,عمود الخيمة (تشبيه),die einen zu weichen Zeltmast festzurren müssen
+24,Anatomie,das Zeltseil,حبل الخيمة (تشبيه),wie Zeltseile bei Sturm
+25,Therapie,sich dehnen,يعمل تمدد,obwohl ich mich vor dem Üben immer ausgiebig dehne
+26,Therapie,ausgiebig,بشكل جامد / لمدة طويلة,immer ausgiebig dehne
+27,Therapie,weglassen,يبطّل / يستغنى عن,lassen wir bei hEDS ab sofort komplett weg
+28,Therapie,ab sofort,من دلوقتي,ab sofort komplett weg
+29,Therapie,die Haltemuskeln,العضلات المثبتة للمفصل,"kräftige, ausdauernde Haltemuskeln"
+30,Therapie,ausdauernd,عنده تحمّل / بيستمر,"kräftige, ausdauernde Haltemuskeln"
+31,Therapie,das Tiefengefühl,الحس العميق بالوضع (بروبروسيبشن),feines Tiefengefühl
+32,Therapie,isometrisch,ثابت في وضع واحد (من غير حركة),trainieren wir isometrische Stabilisation
+33,Therapie,die Stabilisation,التثبيت,isometrische Stabilisation in der Gelenkmitte
+34,Therapie,die Silberring-Schiene,جبيرة حلقة فضة للصباع,kleine Silberring-Schienen für Ihre überstreckbaren Fingergelenke

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Heilmittelverordnung,روشتة العلاج الطبيعي (الورقة اللي الدكتور بيكتب فيها العلاج),Sie haben eine Verordnung über Krankengymnastik wegen einer Kalkschulter links mitgebracht?
+2,Rezept,die Krankengymnastik,علاج طبيعي بالحركة والتمارين,Sie haben eine Verordnung über Krankengymnastik wegen einer Kalkschulter links mitgebracht?
+3,Diagnostik,der Ultraschall,الأشعة التليفزيونية (السونار),"Ja richtig, im Ultraschall und Röntgen hat mein Orthopäde ein Kalkdepot in der Sehne festgestellt."
+4,Diagnostik,das Röntgen,الأشعة العادية,"Ja richtig, im Ultraschall und Röntgen hat mein Orthopäde ein Kalkdepot in der Sehne festgestellt."
+5,Diagnostik,der Orthopäde,دكتور العظام,"Ja richtig, im Ultraschall und Röntgen hat mein Orthopäde ein Kalkdepot in der Sehne festgestellt."
+6,Klinik,das Kalkdepot,ترسيب الكالسيوم,"Ja richtig, im Ultraschall und Röntgen hat mein Orthopäde ein Kalkdepot in der Sehne festgestellt."
+7,Klinik,die Sehne,الوتر,"Ja richtig, im Ultraschall und Röntgen hat mein Orthopäde ein Kalkdepot in der Sehne festgestellt."
+8,Klinik,die Kalkschulter,الكتف اللي فيها ترسيب كالسيوم,Sie haben eine Verordnung über Krankengymnastik wegen einer Kalkschulter links mitgebracht?
+9,Klinik,der Akutschmerz,الألم الحاد,"Vor zwei Wochen hatte ich einen höllischen Akutschmerz, der jetzt durch Medikamente zum Glück abgeklungen ist."
+10,Klinik,abklingen,يخف ويهدى,"Vor zwei Wochen hatte ich einen höllischen Akutschmerz, der jetzt durch Medikamente zum Glück abgeklungen ist."
+11,Klinik,sich auflösen,يتحل,"Wenn sich so ein Kalkdepot auflöst, kann das extrem schmerzhaft sein."
+12,Klinik,die Entzündungsphase,مرحلة الالتهاب,"Das zeigt, dass die akute Entzündungsphase überstanden ist."
+13,Klinik,der Ruheschmerz,ألم وقت الراحة,"Haben Sie aktuell noch nächtliche Ruheschmerzen, Fieber oder eine deutliche Schwellung an der Schulter?"
+14,Klinik,die Schwellung,الورم,"Nein, weder Fieber noch Schwellung, nachts kann ich inzwischen auch wieder durchschlafen."
+15,Klinik,durchschlafen,ينام الليل متواصل,"Nein, weder Fieber noch Schwellung, nachts kann ich inzwischen auch wieder durchschlafen."
+16,Beruf,der Berufsfeuerwehrmann,رجل إطفاء محترف,Ich bin Berufsfeuerwehrmann und mache gerade Innendienst.
+17,Beruf,der Innendienst,الشغل الداخلي,Ich bin Berufsfeuerwehrmann und mache gerade Innendienst.
+18,Beruf,der Einsatzdienst,شغل الطلعات والميدان,Für den Einsatzdienst muss die Schulter natürlich wieder voll belastbar sein.
+19,Beruf,die Ausrüstung,العتاد والمعدات,"Im Alltag geht es wieder ganz gut, aber sobald ich schwere Ausrüstung über Brusthöhe wuchten oder an einer Leiter hochziehen muss, fehlt mir links noch die Kraft und es zieht unangenehm."
+20,Beruf,die Brusthöhe,مستوى الصدر,"Im Alltag geht es wieder ganz gut, aber sobald ich schwere Ausrüstung über Brusthöhe wuchten oder an einer Leiter hochziehen muss, fehlt mir links noch die Kraft und es zieht unangenehm."
+21,Beruf,die Leiter,السلم,"Im Alltag geht es wieder ganz gut, aber sobald ich schwere Ausrüstung über Brusthöhe wuchten oder an einer Leiter hochziehen muss, fehlt mir links noch die Kraft und es zieht unangenehm."
+22,Beruf,die Belastungsübung,اختبار اللياقة السنوي,"Das klingt nach einem klaren Plan, ich will meine jährliche Belastungsübung bald wieder bestehen."
+23,Untersuchung,die Beweglichkeit,مدى الحركة,Ich prüfe jetzt Ihre Beweglichkeit in alle Richtungen und teste die Kraft der einzelnen Sehnen der Rotatorenmanschette.
+24,Untersuchung,die Rotatorenmanschette,الكفة المدورة,Ich prüfe jetzt Ihre Beweglichkeit in alle Richtungen und teste die Kraft der einzelnen Sehnen der Rotatorenmanschette.
+25,Untersuchung,das Kraftdefizit,نقص القوة,"Die freie Beweglichkeit ist fast komplett zurück, aber die Sehne hat durch die Entzündung und Schonung noch ein Kraftdefizit bei Zug- und Hebebewegungen."
+26,Untersuchung,die Schonung,الراحة وتجنب الحركة,"Die freie Beweglichkeit ist fast komplett zurück, aber die Sehne hat durch die Entzündung und Schonung noch ein Kraftdefizit bei Zug- und Hebebewegungen."
+27,Therapie,die Zugübung,تمرين الشد,"Wir starten heute mit gezielten Zugübungen am Seilzug auf Brusthöhe, um die Durchblutung der Sehne anzuregen, und steigern den Winkel erst in den nächsten Sitzungen nach oben."
+28,Therapie,der Seilzug,جهاز الكابل,"Wir starten heute mit gezielten Zugübungen am Seilzug auf Brusthöhe, um die Durchblutung der Sehne anzuregen, und steigern den Winkel erst in den nächsten Sitzungen nach oben."
+29,Therapie,die Durchblutung anregen,ينشط الدورة الدموية,"Wir starten heute mit gezielten Zugübungen am Seilzug auf Brusthöhe, um die Durchblutung der Sehne anzuregen, und steigern den Winkel erst in den nächsten Sitzungen nach oben."
+30,Therapie,der Winkel,زاوية الحركة,"Wir starten heute mit gezielten Zugübungen am Seilzug auf Brusthöhe, um die Durchblutung der Sehne anzuregen, und steigern den Winkel erst in den nächsten Sitzungen nach oben."
+31,Therapie,das Bankdrücken,تمرين البنش برس,Verzichten Sie im Kraftraum vorerst auf schweres Bankdrücken.
+32,Therapie,die Tragfähigkeit,قدرة التحمل,"Stellen Sie sich die Sehne wie eine Brücke nach einer Baustelle vor: Die Fahrbahn ist wieder frei, aber die Tragfähigkeit muss erst schrittweise getestet und gesteigert werden."
+33,Therapie,der Wiederaufbau,إعادة البناء,Unser Ziel ist der volle Wiederaufbau für Ihren Einsatzdienst.
+34,Therapie,der Kraftraum,الجيم / قاعة الأثقال,Verzichten Sie im Kraftraum vorerst auf schweres Bankdrücken.

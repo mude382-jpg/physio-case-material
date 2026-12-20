@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Manuelle Therapie,العلاج اليدوي (مانوال تيرابي),Manuelle Therapie für den Kiefer verordnet
+2,Rezept,verordnen,يكتب / يوصف علاج,Mein Zahnarzt hat mir noch mal Manuelle Therapie für den Kiefer verordnet
+3,Rezept,der Zahnarzt,دكتور الأسنان,Mein Zahnarzt hat mir noch mal Manuelle Therapie
+4,Klinik,der Kieferwinkel,زاوية الفك,danach ist mein ganzer Kieferwinkel steinhart
+5,Klinik,steinhart,متخشب / حجر من الشد,danach ist mein ganzer Kieferwinkel steinhart
+6,Klinik,der Luftdruck,ضغط الهوا,beim Oboespielen baut sich ja ein enormer Luftdruck im Mund auf
+7,Klinik,enorm,رهيب / ضخم,ein enormer Luftdruck im Mund
+8,Klinik,das Knacken,الطقطقة في الفك,Knacken tut nichts
+9,Klinik,es zieht,شد / بيمتد,aber es zieht von den Wangen bis in beide Schläfen
+10,Klinik,die Schläfe,الصدغ,bis in beide Schläfen
+11,Klinik,der Nacken,الرقبة من ورا,und hinten in den Nacken
+12,Klinik,die Orchesterprobe,بروفة الأوركسترا,besonders nach langen Orchesterproben
+13,Klinik,druckempfindlich,حساس للضغط,ist es total druckempfindlich
+14,Klinik,die Wangenmuskulatur,عضلات الخدود,Ihre Wangen- und Schläfenmuskulatur
+15,Klinik,der Kaumuskel,عضلة المضغ,Ihre Wangen- und Kaumuskeln halten beim Spielen
+16,Klinik,der Unterkiefer,الفك السفلي,lassen Sie den Unterkiefer bewusst locker nach unten hängen
+17,Alltag,das Doppelrohrblatt,القصبة المزدوجة (الريب),die Oboe hat durch das enge Doppelrohrblatt den höchsten Blaswiderstand
+18,Untersuchung,abtasten,يجسّ / يتحسس بالفحص,ich taste gleich ganz behutsam Ihre Wangen- und Schläfenmuskulatur ab
+19,Untersuchung,behutsam,بهُدوء وبحرص,ganz behutsam
+20,Untersuchung,die Spannung,الشد / التوتر,"um zu spüren, wo die größte Spannung sitzt"
+21,Untersuchung,auf dem Rücken liegen,يستلقي على ضهره,Legen Sie sich mal ganz bequem auf den Rücken
+22,Therapie,der Blaswiderstand,مقاومة النفخ,den höchsten Blaswiderstand überhaupt
+23,Therapie,massieren,يعمل مساج,Wir massieren diese Muskelstränge jetzt locker
+24,Therapie,der Muskelstrang,حبل العضل,diese Muskelstränge
+25,Therapie,das Ventil,الصمام,wie ein fest verschlossenes Ventil
+26,Therapie,fest verschlossen,مقفول بإحكام,wie ein fest verschlossenes Ventil gegen den hohen Luftdruck
+27,Therapie,gegen den Luftdruck anhalten,يقاوم / يشد ضد ضغط الهوا,gegen den hohen Luftdruck an
+28,Therapie,durch die Nase atmen,يتنفس من المناخير,atmen ruhig durch die Nase
+29,Therapie,die Probenpause,فترة الراحة بين البروفات,in den Probenpausen
+30,Alltag,die Oboe,الأوبوا,"Ja, die Oboe hat durch das enge Doppelrohrblatt"
+31,Alltag,der Oboist / die Oboistin,عازف / عازفة أوبوا,hoher Luftdruck (Oboistin)
+32,Alltag,verkrampft,متشنج,wie verkrampft ich war
+33,Alltag,spürbar gut tun,بيحس بتحسن ملموس,Das tut schon beim ersten Griff spürbar gut
+34,Alltag,der erste Griff,أول لمسة,schon beim ersten Griff

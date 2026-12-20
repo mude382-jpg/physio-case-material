@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Mittelfuß,مشط القدم,ist der rechte Mittelfuß endlich nicht mehr heiß
+2,Klinik,die Überwärmung,سخونة زايدة في المكان,Dass die Überwärmung im Mittelfuß abgeklungen ist
+3,Klinik,abklingen,يخف ويروح بالتدريج,Dass die Überwärmung im Mittelfuß abgeklungen ist
+4,Klinik,der Charcot-Fuß,قدم شاركو (اعتلال المفاصل العصبي),wie gut die Druckentlastung beim Charcot-Fuß wirkt
+5,Klinik,verheilt,التحم وخِف خلاص,aus den verheilten Fußwurzelknochen komplett heraus
+6,Klinik,die Fußwurzelknochen,عظام رسغ القدم,aus den verheilten Fußwurzelknochen komplett heraus
+7,Klinik,die Biegebelastung,حمل الانحناء على العظام,sie nimmt die gefährliche Biegebelastung aus den verheilten Fußwurzelknochen
+8,Schuhversorgung,die Schutzschuhe,الجزم الوقائية,meine hohen diabetischen Schutzschuhe mit der steifen Abrollsohle
+9,Schuhversorgung,die Abrollsohle,السول اللي بيسهّل لف القدم,mit der steifen Abrollsohle bekommen habe
+10,Schuhversorgung,versteift,متصلب ومتدعم عشان ما يتنيش,weil die versteifte Sohle den Mittelfuß
+11,Schuhversorgung,die Sohle,السول / النعل,weil die Sohle sich gar nicht durchbiegt
+12,Schuhversorgung,abgerundet,مدور من قدام,über die abgerundete Sohle nach vorne kippen
+13,Schuhversorgung,die Rundung,الاستدارة,bewusst über die Rundung rollen lasse
+14,Schuhversorgung,der Schaukelstuhl,الكرسي الهزّاز,wie ein Schaukelstuhl unter Ihrem Fuß arbeitet
+15,Gangschulung,das Abrollen,دحرجة القدم وقت المشي,ich bleibe nur beim Abrollen manchmal leicht hängen
+16,Gangschulung,hängen bleiben,يعلّق / يتلخبط,beim Abrollen manchmal leicht hängen
+17,Gangschulung,über die Zehen abdrücken,يدوس ويبعت من فوق الصوابع,Statt den Fuß wie früher über die Zehen abzudrücken
+18,Gangschulung,nach vorne kippen,يتمايل لقدام,über die abgerundete Sohle nach vorne kippen
+19,Gangschulung,kleinere Schritte machen,يعمل خطوات أصغر,machen etwas kleinere Schritte
+20,Gangschulung,das Gewicht rollen lassen,يخلّي الوزن يتدحرج,Wenn ich das Gewicht bewusst über die Rundung rollen lasse
+21,Gangschulung,flüssig,سلس / سايح في المشي,fühlt es sich sofort viel flüssiger an
+22,Gangschulung,wie auf Stelzen laufen,يمشي كأنه على ركائز,aber ich laufe noch wie auf Stelzen
+23,Gangschulung,der Spiegel,المراية,Stellen Sie sich mal hier vor den Spiegel
+24,Therapie,die Druckentlastung,تخفيف الضغط,wie gut die Druckentlastung beim Charcot-Fuß wirkt
+25,Therapie,schützen,يحمي,weil die versteifte Sohle den Mittelfuß vor jedem Durchbiegen schützt
+26,Therapie,das Durchbiegen,التني / الانحناء,vor jedem Durchbiegen schützt
+27,Therapie,drinnen sitzt alles weich,من جوه كله طري,"Nein, drinnen sitzt alles weich"
+28,Therapie,drücken,يضغط,Drückt der Schuh denn irgendwo am Knöchel oder an den Zehen
+29,Alltag,der Knöchel,الكاحل,irgendwo am Knöchel oder an den Zehen
+30,Alltag,die Zehen,الصوابع,oder an den Zehen
+31,Alltag,zu Hause,في البيت,Und zu Hause ziehen Sie den Schutzschuh
+32,Alltag,bei jedem einzelnen Schritt,عند كل خطوة واحدة,wirklich bei jedem einzelnen Schritt zur Toilette an
+33,Alltag,zur Toilette,رايح الحمام,bei jedem einzelnen Schritt zur Toilette an
+34,Alltag,anziehen,يلبس,ziehen Sie den Schutzschuh wirklich bei jedem einzelnen Schritt zur Toilette an

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anatomie,der Speichennerv,العصب الكعبري,weil der Speichennerv direkt um den Oberarmknochen herumläuft
+2,Anatomie,der Oberarmknochen,عظمة العضد,um den Oberarmknochen herumläuft
+3,Anatomie,der Handrücken,ضهر الإيد,mein rechter Handrücken lässt sich immer noch nicht hochziehen
+4,Anatomie,der Daumen,الإبهام,zwischen Daumen und Zeigefinger
+5,Anatomie,der Zeigefinger,السبابة,zwischen Daumen und Zeigefinger
+6,Anatomie,das Handgelenk,مفصل المعصم,bewegt sich das Handgelenk tatsächlich einen Zentimeter nach hinten
+7,Anatomie,der Unterarm,الساعد,Legen Sie den Unterarm mal bitte seitlich auf den Tisch
+8,Anatomie,die Sehnen,الأوتار,damit die Sehnen nicht überdehnen
+9,Klinik,der Oberarmbruch,كسر عظمة العضد,Sechs Wochen nach meinem Oberarmbruch ist der Knochen laut Röntgen super verheilt
+10,Klinik,die Humerusschaftfraktur,كسر جسم عظمة العضد,Humerusschaftfraktur
+11,Klinik,die Radialisparese,شلل العصب الكعبري,Radialisparese
+12,Klinik,die Fallhand,تدلي الإيد (سقوط المعصم),Diese sogenannte Fallhand entsteht
+13,Klinik,quetschen (gequetscht),يتعصر / ينضغط,beim Bruch ordentlich gequetscht wurde
+14,Klinik,durchtrennt,مقطوع,der Nerv ist also nicht durchtrennt
+15,Klinik,das Kribbeln,زغزة / تنميل,Kribbelt es denn auf dem Handrücken
+16,Klinik,pelzig,حاسس بنملة / مخدّر,fühlt es sich pelzig an
+17,Klinik,die Beuger,عضلات القبض (القابضات),Dass die Beuger voll da sind
+18,Klinik,der Nerv,العصب,Der Nerv wächst jetzt wie ein neuer Trieb an einer Pflanze
+19,Untersuchung,die Handgelenksstrecker,عضلات بسط المعصم,ob die Handgelenksstrecker schon leicht zucken
+20,Untersuchung,zucken,يتحرك حركة خفيفة / يرتعش,ob die Handgelenksstrecker schon leicht zucken
+21,Untersuchung,seitlich auf den Tisch legen,يحط الساعد على الطرابيزة من الجنب,Legen Sie den Unterarm mal bitte seitlich auf den Tisch
+22,Untersuchung,die Schwerkraft,الجاذبية,damit wir ohne Schwerkraft testen
+23,Untersuchung,die Finger beugen,يثني الصوابع,die Finger beugen und zukneifen klappt ganz normal
+24,Untersuchung,zukneifen,يقبض / يكور إيده,die Finger beugen und zukneifen klappt ganz normal
+25,Untersuchung,hochziehen,يرفع لفوق,lässt sich immer noch nicht hochziehen
+26,Untersuchung,das Signal,الإشارة العصبية,die ersten Signale kommen schon wieder an
+27,Therapie,die dynamische Handgelenksschiene,شريحة (جبيرة) ديناميكية للمعصم,tragen Sie im Alltag Ihre dynamische Handgelenksschiene
+28,Therapie,überdehnen,يتمدد أكتر من اللازم,damit die Sehnen nicht überdehnen
+29,Therapie,der Millimeter pro Tag,ملليمتر في اليوم,etwa einen Millimeter pro Tag nach unten
+30,Therapie,der Trieb (nachwachsen),الفرع الجديد اللي بينمو (النمو من تاني),Der Nerv wächst jetzt wie ein neuer Trieb an einer Pflanze
+31,Alltag,verheilt,التئم / اتشفي,ist der Knochen laut Röntgen super verheilt
+32,Alltag,das Röntgen,الأشعة,laut Röntgen super verheilt
+33,Alltag,schlaff runterhängen,يتدلى مرتخي,die Hand hängt einfach schlaff runter
+34,Alltag,die Geduld,الصبر,warum ich etwas Geduld mitbringen muss

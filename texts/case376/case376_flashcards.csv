@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,brennen (es brennt),حريق / إحساس بالحرقان,brennt es vorne außen an meinem rechten Schienbein
+2,Klinik,das Schienbein,قصبة الساق,an meinem rechten Schienbein
+3,Klinik,vorne außen,قدام من برا,brennt es vorne außen an meinem rechten Schienbein
+4,Klinik,der Trainingslauf,جري التمرين,Immer wenn ich bei meinen Trainingsläufen lange Strecken bergab laufe
+5,Klinik,die Strecke,مسافة / مسار,lange Strecken bergab laufe
+6,Klinik,der Schmerz,الألم,Ist der Schmerz denn punktuell über dem Knochen
+7,Klinik,punktuell,في نقطة واحدة بالظبط,punktuell über dem Knochen
+8,Klinik,flächig,منتشر على مساحة,Eher flächig entlang der Sehne vorne
+9,Klinik,der Knochen,العظم,über dem Knochen oder eher flächig
+10,Klinik,der Schritt,الخطوة,jeden Schritt abfangen
+11,Klinik,abfangen,يستقبل / يمتص,als würde der Muskel dort jeden Schritt abfangen
+12,Anatomie,der Tibialis anterior,العضلة الظنبوبية الأمامية,Genau das tut der Tibialis anterior beim Bergablaufen
+13,Anatomie,der Muskel,العضلة,als würde der Muskel dort jeden Schritt abfangen
+14,Anatomie,die Sehne,الوتر,flächig entlang der Sehne vorne
+15,Anatomie,entlang,على طول,entlang der Sehne vorne
+16,Anatomie,der Fuß,القدم,Er bremst den Fuß kontrolliert ab
+17,Anatomie,die Zehen,صوابع الرجل,wenn ich die Zehen hochziehe
+18,Laufmechanik,der Bergablauf,الجري نازل,beim Bergablaufen: Er bremst den Fuß kontrolliert ab
+19,Laufmechanik,kontrolliert abbremsen,يفرمل بتحكم,Er bremst den Fuß kontrolliert ab
+20,Laufmechanik,kürzere Schritte,خطوات أقصر,"durch etwas kürzere, schnellere Schritte bergab"
+21,Laufmechanik,schnellere Schritte,خطوات أسرع,"kürzere, schnellere Schritte bergab"
+22,Laufmechanik,der kleinere Gang,الغيار الأصغر,"wie ein Auto, das im kleineren Gang rollt"
+23,Laufmechanik,hart bremsen,يفرمل بقوة,statt ständig hart zu bremsen
+24,Laufmechanik,rollen,يمشي / يتدحرج بهدوء,das im kleineren Gang rollt
+25,Therapie,entlasten,يخفف الحمل عن العضلة,Dann entlasten wir ihn heute
+26,Therapie,das Abbremsen,الفرملة,gezieltes Abbremsen im Sitzen
+27,Therapie,das Anheben,الرفع,das kontrollierte Anheben und Absenken des Fußes
+28,Therapie,das Absenken,الخفض,Anheben und Absenken des Fußes im Sitzen
+29,Therapie,im Sitzen,وإنت قاعد,des Fußes im Sitzen
+30,Therapie,gezielt trainieren,يتدرب بشكل مستهدف,trainieren gezielt das kontrollierte Anheben
+31,Therapie,kontrolliert,بتحكم,das kontrollierte Anheben und Absenken
+32,Alltag,total Sinn machen,منطقي جداً,das macht total Sinn
+33,Alltag,auf den Boden klatschen,يخبط في الأرض,damit er nicht einfach auf den Boden klatscht
+34,Alltag,der Boden,الأرض,auf den Boden klatscht

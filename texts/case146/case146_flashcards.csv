@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,der Unterarm,الساعد (الدراع),Ihr rechter Unterarm beim Spielen dichtmacht
+2,Anamnese,dichtmachen,بيتقفل / بيمسك من الإجهاد,Ihr rechter Unterarm beim Spielen dichtmacht
+3,Anamnese,am Telefon erzählen,يحكي على التليفون,Sie haben mir gestern schon kurz am Telefon erzählt
+4,Anamnese,der Flügel,البيانو الكبير (الجراند),noch nicht am Flügel saß
+5,Anamnese,die Oktave,الأوكتاف (تمن نغمات),sobald ich zwanzig Minuten schnelle Oktaven übe
+6,Klinik,die Außenseite,البرّة / الجنب الخارجي,wird die Außenseite vom Unterarm steinhart
+7,Klinik,steinhart,بيبقى حجر / متخشّب,wird die Außenseite vom Unterarm steinhart
+8,Klinik,der Ringfinger,الصابع البنصر,der Ringfinger fühlt sich träge an
+9,Klinik,träge,تقيل / بطيء الاستجابة,der Ringfinger fühlt sich träge an
+10,Klinik,die Überlastung,الإجهاد / الحمل الزايد,Klassische Überlastung der Fingerstrecker vor einem großen Konzert!
+11,Klinik,der Fingerstrecker,باسطة الصوابع,Klassische Überlastung der Fingerstrecker vor einem großen Konzert!
+12,Warnzeichen,heiß,سخن,"Ist der Arm denn irgendwo heiß, feuerrot"
+13,Warnzeichen,feuerrot,حمرا زي النار,"Ist der Arm denn irgendwo heiß, feuerrot"
+14,Warnzeichen,einschlafen,الإيد بتنام / تنمّل,schläft Ihnen nachts die Hand ein?
+15,Klinik,das dumpfe Ziehen,شدّ بليد / وجع ضاغط,ein dumpfes Ziehen vom Ellbogen bis zum Handrücken
+16,Klinik,der Ellbogen,الكوع,ein dumpfes Ziehen vom Ellbogen bis zum Handrücken
+17,Klinik,der Handrücken,ضهر الإيد,ein dumpfes Ziehen vom Ellbogen bis zum Handrücken
+18,Befund,entspannt,مرتاح / مسترخي,Legen Sie den Arm mal ganz entspannt hier aufs Kissen
+19,Befund,abdrücken,يضغط بإيده على العضلة,ich drücke vorsichtig die Muskelbäuche am Unterarm ab
+20,Befund,der Muskelbauch,بطن العضلة,ich drücke vorsichtig die Muskelbäuche am Unterarm ab
+21,Befund,verspannt,مشدود,um die verspannten Punkte zu finden
+22,Befund,der Knoten,العقدة / نقطة الشد,sitzt ein richtiger Knoten!
+23,Befund,zwei Fingerbreit,بعرض صبعين,genau da zwei Fingerbreit unter dem Ellbogen
+24,Befund,unter dem Daumen,تحت الإبهام,Genau den hab ich unter dem Daumen
+25,Therapie,der Anschlag,الضربة على الكيبورد,Durch die vielen schnellen Anschläge
+26,Therapie,ohne Pause,من غير راحة,arbeiten Ihre Fingerstrecker ohne Pause
+27,Therapie,der Scheibenwischer,المسّاحة,wie ein Scheibenwischer bei Starkregen auf höchster Stufe
+28,Therapie,der Starkregen,مطر غزير,wie ein Scheibenwischer bei Starkregen auf höchster Stufe
+29,Therapie,auslockern,يفك / يرخي العضلة,Wir lockern den Muskel jetzt erst mal sanft aus
+30,Therapie,sanft,بشويش / بلطف,Wir lockern den Muskel jetzt erst mal sanft aus
+31,Alltag,die Viertelstunde,ربع ساعة,nach jeder Viertelstunde zwei Minuten
+32,Alltag,der Schoß,الحجر,die Hände komplett locker in den Schoß
+33,Alltag,das Konzert,الحفلة,genau so fühlen sich meine Finger vor dem Konzert an
+34,Alltag,die schnellen Anschläge,الضربات السريعة على المفاتيح,Durch die vielen schnellen Anschläge

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Verordnung,die Atemtherapie,العلاج التنفسي,Atemtherapie wegen meiner Bronchiektasen verordnet
+2,Verordnung,der Lungenarzt,دكتور الرئة (الصدر),Mein Lungenarzt hat mir wieder Atemtherapie
+3,Verordnung,verordnen,يكتب علاج / يوصفه,Atemtherapie wegen meiner Bronchiektasen verordnet
+4,Klinik,die Bronchiektasen,توسّع القصبات الهوائية,wegen meiner Bronchiektasen verordnet
+5,Klinik,die erweiterten Bronchien,الشعب المتوسّعة,Bei erweiterten Bronchien sammelt sich über Nacht
+6,Klinik,rasseln,يخرّ / يطلع صوت خرخرة,besonders morgens rasselt es rechts unten in der Lunge
+7,Klinik,rechts unten in der Lunge,تحت في الرئة اليمين,rasselt es rechts unten in der Lunge
+8,Klinik,der Schleim,البلغم,bis ich den Schleim endlich draußen habe
+9,Klinik,abhusten,يطلّع البلغم بالكحة,schneller und kraftsparender abhusten können
+10,Klinik,der Auswurf,البلغم اللي بيطلع بالكحة,Ist der Auswurf denn aktuell gelb-grünlich verändert
+11,Klinik,gelb-grünlich,أصفر مخلّط أخضر,gelb-grünlich verändert oder haben Sie Fieber?
+12,Klinik,das Fieber,السخونية,oder haben Sie Fieber?
+13,Klinik,das Sekret,الإفرازات,unten immer leicht Sekret an
+14,Klinik,die Atemwege,مجرى التنفس,Weil die erweiterten Atemwege wie kleine Seitenarme
+15,Therapie,die Schwerkraft,الجاذبية,gezielt die Schwerkraft mit einer bequemen Lagerungsdrainage
+16,Therapie,die Lagerungsdrainage,تصريف البلغم بالوضعيات,mit einer bequemen Lagerungsdrainage
+17,Therapie,die Seitenlage,النوم على الجنب,schon nach einer Minute in dieser Seitenlage
+18,Therapie,sich auf die linke Seite legen,يرقد على جنبه الشمال,Legen Sie sich mal bitte auf Ihre linke Seite
+19,Therapie,das Kissen,المخدة,mit einem Kissen unter dem Becken
+20,Therapie,das Becken,الحوض,mit einem Kissen unter dem Becken
+21,Therapie,die Flanke,الجنب,an Ihrer rechten Flanke
+22,Therapie,die rechte Lunge oben,الرئة اليمين فوق,sodass die rechte Lunge oben liegt
+23,Therapie,ruhig atmen,يتنفس بهدوء,atmen Sie jetzt dreimal ruhig in meine Hand
+24,Therapie,sich lösen,يفك / يتحلل,"merke ich, wie es sich löst"
+25,Therapie,das Gefälle,الميل / الانحدار,wenn man das Gefälle richtig nutzt
+26,Therapie,ablaufen,ينزل / يسيل,das Wasser erst dann sauber abläuft
+27,Therapie,der Seitenarm,الفرع الجانبي,wie kleine Seitenarme eines Flusses
+28,Alltag,über Nacht,طول الليل,sammelt sich über Nacht unten
+29,Alltag,sich ansammeln,يتجمّع,sammelt sich über Nacht unten immer leicht Sekret an
+30,Alltag,kraftsparend,بمجهود أقل,schneller und kraftsparender abhusten
+31,Alltag,bequem,مريح,mit einer bequemen Lagerungsdrainage
+32,Alltag,vor dem Aufstehen,قبل ما يقوم من السرير,morgens vor dem Aufstehen fünf Minuten
+33,Alltag,fünf Minuten,خمس دقايق,vor dem Aufstehen fünf Minuten so auf der linken Seite liegen
+34,Alltag,freier in den Tag starten,يبدأ يومه بنفس أريح,starten Sie viel freier in den Tag

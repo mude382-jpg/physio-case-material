@@ -1,0 +1,37 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Zwerchfellbruch-Operation,عملية فتق الحجاب الحاجز,Sie kommen acht Wochen nach einer laparoskopischen Zwerchfellbruch-Operation zu uns?
+2,Rezept,die Verordnung,الروشتة (ورقة العلاج),Sie kommen mit einer Verordnung über Atem- und Krankengymnastik zu uns?
+3,Rezept,die Atem- und Krankengymnastik,علاج تنفسي وعلاج طبيعي حركي,Sie kommen mit einer Verordnung über Atem- und Krankengymnastik zu uns?
+4,Rezept,laparoskopisch,بالمنظار,Sie kommen acht Wochen nach einer laparoskopischen Zwerchfellbruch-Operation zu uns?
+5,Klinik,der Eingriff,العملية / التدخل الجراحي,Der Eingriff wegen meines starken Refluxes ist super verlaufen.
+6,Klinik,der Reflux,الارتجاع,Der Eingriff wegen meines starken Refluxes ist super verlaufen.
+7,Klinik,grünes Licht geben,يدّي الضوء الأخضر,Mein Chirurg hat mir grünes Licht gegeben.
+8,Klinik,der Chirurg,الجراح,Mein Chirurg hat mir jetzt grünes Licht gegeben.
+9,Klinik,der Rippenbogen,قوس الضلع,Es spannt unter dem linken Rippenbogen.
+10,Klinik,die Narbe,الندبة,Es spannt rund um die kleinen Narben.
+11,Klinik,das Zwerchfell,الحجاب الحاجز,Mein Zwerchfell lässt sich nicht ganz nach unten entfalten.
+12,Klinik,einatmen,ياخد نفس / يشهق,"Sobald ich tief in den Bauch einatme, spannt es."
+13,Klinik,der lange Ton,النغمة الطويلة,"Ich atme tief ein, um einen langen Ton aufzubauen."
+14,Klinik,sich entfalten,يتفرش / ينبسط,Mein Zwerchfell lässt sich nicht ganz nach unten entfalten.
+15,Beruf,die Trompete,الترومبيت,Ich spiele Trompete in einer Blasphilharmonie.
+16,Beruf,die Blasphilharmonie,أوركسترا آلات نفخ,Ich spiele Trompete in einer Blasphilharmonie.
+17,Beruf,das Trompetenspiel,العزف على الترومبيت,Das Trompetenspiel erfordert eine enorme Zwerchfellspannung.
+18,Beruf,das Berufstraining,تدريب الشغل (تدريب العزف),Ich darf wieder langsam mit meinem Berufstraining anfangen.
+19,Sicherheit,die Schluckbeschwerden,صعوبة البلع,Haben Sie aktuell noch Schluckbeschwerden?
+20,Sicherheit,die Übelkeit,الغثيان,Haben Sie aktuell starke Übelkeit?
+21,Sicherheit,das Fieber,السخونية,Haben Sie aktuell Fieber?
+22,Sicherheit,stechende Schmerzen,وجع ناخز,Haben Sie stechende Schmerzen im Brustbeinbereich?
+23,Untersuchung,das Brustbein,عظمة الصدر,Haben Sie stechende Schmerzen im Brustbeinbereich?
+24,Untersuchung,die Atembewegung,حركة التنفس,Ich beobachte jetzt Ihre Atembewegung am unteren Rippenbogen.
+25,Untersuchung,die Bauchdecke,جدار البطن,Ich taste behutsam die Spannung der Bauchdecke ab.
+26,Untersuchung,abtasten,يتحسس بالفحص,Ich taste behutsam die Spannung der Bauchdecke und der Narbenregion ab.
+27,Untersuchung,behutsam,بلطف / بالراحة,Ich taste behutsam die Spannung der Bauchdecke ab.
+28,Therapie,die Schutzspannung,شد الحماية,Die Bauchmuskulatur hält noch eine leichte Schutzspannung.
+29,Therapie,die Bauchmuskulatur,عضلات البطن,Die oberflächliche Bauchmuskulatur hält eine leichte Schutzspannung.
+30,Therapie,frei schwingen,يتحرك بحرية,Ihr Zwerchfell kann nicht frei schwingen.
+31,Therapie,die Faszien,اللفافة,Wir lösen heute sanft die Faszien entlang des Rippenbogens.
+32,Therapie,die Flankenatmung,التنفس الجانبي,Wir üben eine weiche Flankenatmung ohne hohen Pressdruck.
+33,Therapie,das Gewebe mobilisieren,نحرّك الأنسجة,"Unser Ziel ist es, das Gewebe geschmeidig zu mobilisieren."
+34,Alltag,der Pressdruck,ضغط الدفع العالي,Wir üben eine weiche Flankenatmung ohne hohen Pressdruck.
+35,Alltag,die Tonübung,تمرين النغمة,"Beginnen Sie zu Hause mit kurzen, leisen Tonübungen."
+36,Alltag,die hohen Passagen,المقاطع العالية,Bevor Sie wieder hohe Passagen blasen.

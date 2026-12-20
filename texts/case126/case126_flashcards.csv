@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / التحويل الطبي اللي الدكتور بيكتبه,Sie bringen uns heute eine Verordnung über Manuelle Therapie für das Kiefergelenk und die Halswirbelsäule mit?
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,Sie bringen uns heute eine Verordnung über Manuelle Therapie für das Kiefergelenk und die Halswirbelsäule mit?
+3,Rezept,das Kiefergelenk,مفصل الفك,Sie bringen uns heute eine Verordnung über Manuelle Therapie für das Kiefergelenk und die Halswirbelsäule mit?
+4,Rezept,die Halswirbelsäule,الفقرات العنقية,Sie bringen uns heute eine Verordnung über Manuelle Therapie für das Kiefergelenk und die Halswirbelsäule mit?
+5,Rezept,der Zahnarzt,دكتور الأسنان,"mein Zahnarzt hat mir sechsmal Manuelle Therapie verschrieben,"
+6,Klinik,die Kiefermuskulatur,عضلات الفك,weil meine Kiefermuskulatur nach langen Auftritten steinhart ist und bis in die Schläfen zieht.
+7,Klinik,steinhart,ناشف زي الحجر,weil meine Kiefermuskulatur nach langen Auftritten steinhart ist und bis in die Schläfen zieht.
+8,Klinik,die Schläfe,الصدغ,weil meine Kiefermuskulatur nach langen Auftritten steinhart ist und bis in die Schläfen zieht.
+9,Klinik,die Wange,الخد,es ist wirklich nur diese muskuläre Verkrampfung an Wange und Schläfe.
+10,Klinik,das Mundstück,المبسم (القطعة اللي بتتحط في البق),drücke ich das Mundstück unbewusst immer fester mit dem Unterkiefer an.
+11,Klinik,der Unterkiefer,الفك السفلي,drücke ich das Mundstück unbewusst immer fester mit dem Unterkiefer an.
+12,Klinik,der Nacken,الرقبة من ورا,und der Nacken ist ganz steif.
+13,Klinik,steif,متشنج / ناشف,und der Nacken ist ganz steif.
+14,Klinik,die Mundsperre,قفل الفك (مش يقدر يفتح بقّه),"Haben Sie zusätzlich eine plötzliche Mundsperre,"
+15,Klinik,der Hörverlust,فقدان السمع,Ohrenschmerzen mit Hörverlust oder ein Taubheitsgefühl im Gesicht bemerkt?
+16,Klinik,das Taubheitsgefühl,إحساس بالتنميل,Ohrenschmerzen mit Hörverlust oder ein Taubheitsgefühl im Gesicht bemerkt?
+17,Klinik,die Verkrampfung,تشنج / تكربس في العضلة,es ist wirklich nur diese muskuläre Verkrampfung an Wange und Schläfe.
+18,Klinik,der Kaumuskel,عضلة المضغ,Dieses unbewusste Zubeißen auf das Mundstück überlastet den Kaumuskel enorm.
+19,Klinik,das Zubeißen,العض / الضغط بالسنين,Dieses unbewusste Zubeißen auf das Mundstück überlastet den Kaumuskel enorm.
+20,Klinik,knacken,يطقطق,"Am nächsten Morgen knackt das linke Kiefergelenk beim Frühstück,"
+21,Beruf,das Tenorsaxophon,تينور ساكسفون,"Ich spiele Tenorsaxophon in einer Jazzband. Wenn wir zwei Stunden am Stück proben,"
+22,Beruf,die Jazzband,فرقة جاز,"Ich spiele Tenorsaxophon in einer Jazzband. Wenn wir zwei Stunden am Stück proben,"
+23,Beruf,proben,يبروف / يتدرب مع الفرقة,"Wenn wir zwei Stunden am Stück proben, drücke ich das Mundstück unbewusst immer fester mit dem Unterkiefer an."
+24,Beruf,der Auftritt,الحفلة / العرض,weil meine Kiefermuskulatur nach langen Auftritten steinhart ist und bis in die Schläfen zieht.
+25,Untersuchung,die Mundöffnung,مدى فتح الفم,"Ich schaue mir jetzt die Mundöffnung im Spiegel an,"
+26,Untersuchung,die oberen Kopfgelenke,مفاصل الرقبة العلوية,prüfe Ihre oberen Kopfgelenke und taste die Kaumuskulatur außen an der Wange behutsam ab.
+27,Untersuchung,abtasten,يتحسس بالفحص,prüfe Ihre oberen Kopfgelenke und taste die Kaumuskulatur außen an der Wange behutsam ab.
+28,Untersuchung,behutsam,برفق / على خفيف,prüfe Ihre oberen Kopfgelenke und taste die Kaumuskulatur außen an der Wange behutsam ab.
+29,Therapie,der manuelle Griff,المسكة اليدوية,Wir lockern heute behutsam die Kaumuskulatur und den oberen Nacken mit sanften manuellen Griffen.
+30,Therapie,die Spannung lösen,يفك الشد,diese Spannung zu lösen und Ihren Nacken zu entlasten.
+31,Therapie,entlasten,يخفف الحمل عن,diese Spannung zu lösen und Ihren Nacken zu entlasten.
+32,Therapie,die Gähnbewegung,حركة التثاؤب,"Machen Sie in den Probenpausen kurz lockere Gähnbewegungen und prüfen Sie,"
+33,Therapie,der Saxophongurt,حزام تعليق الساكسفون,"ob Ihr Saxophongurt das Gewicht des Instruments optimal trägt,"
+34,Therapie,der Ansatz,الإمبوشور / طريقة وضع الشفايف,das beschreibt meinen Ansatz am Mundstück ganz genau!

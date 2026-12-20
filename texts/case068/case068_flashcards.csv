@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,die Beschwerden,الأعراض / الشكوى,Sie kommen wegen Rückenschmerzen zwischen den Schulterblättern zu uns?
+2,Anamnese,das Schulterblatt / die Schulterblätter,لوح الكتف / لوحي الكتف,Der Schmerz zieht zwischen den Schulterblättern.
+3,Anamnese,sich freischaufeln,يخصّل وقت لنفسه,"Schön, dass Sie sich diese Stunde für sich freischaufeln konnten."
+4,Anamnese,die Stillzeit,فترة الرضاعة,Beschwerden bei Stillzeit und Tragen eines Kleinkindes.
+5,Anamnese,stillen,يرضع,Durch das ständige Tragen und das Stillen tut mir der Rücken weh.
+6,Anamnese,das Kleinkind,الطفل الصغير,Beim Tragen eines Kleinkindes.
+7,Anamnese,die Elternzeit,إجازة الأمومة,Grafikerin in Elternzeit.
+8,Klinik,der mittlere Rücken,الضهر من النص,Es tut mir der gesamte mittlere Rücken weh.
+9,Klinik,die Brustwirbelsäule,الفقرات الصدرية,Ich prüfe die Beweglichkeit Ihrer Brustwirbelsäule.
+10,Klinik,das Brennen,حرقة,Dann zieht es zwischen den Schulterblättern wie ein Brennen.
+11,Klinik,die Schultern hochgezogen halten,يفضل شايل كتافه مرفوعة,"Ich merke, wie ich die Schultern ständig hochgezogen halte."
+12,Klinik,das Taubheitsgefühl,تنميل,Haben Sie ein Taubheitsgefühl in den Armen bemerkt?
+13,Klinik,die Atemnot,ضيق النفس,Haben Sie Atemnot in Ruhe bemerkt?
+14,Klinik,die Muskelübermüdung,إجهاد عضلي,Es ist einfach eine totale Muskelübermüdung im oberen Rücken.
+15,Klinik,der obere Rücken,الضهر العلوي,Es ist eine totale Muskelübermüdung im oberen Rücken.
+16,Klinik,einseitig,من ناحية واحدة,Durch das einseitige Tragen auf der Hüfte weicht das Becken zur Seite aus.
+17,Klinik,das Becken,الحوض,Durch das einseitige Tragen weicht das Becken zur Seite aus.
+18,Klinik,zur Seite ausweichen,يميل للجنب,Das Becken weicht zur Seite aus.
+19,Klinik,gegenhalten,يقاوم / يتماسك,Der mittlere Rücken muss ständig gegenhalten.
+20,Untersuchung,die Aufrichtung,الوقفة / الانتصاب,Ich schaue mir jetzt Ihre Aufrichtung im Stehen an.
+21,Untersuchung,abtasten,يتحسس بالفحص,Ich taste die Muskulatur rund um die Schulterblätter ab.
+22,Untersuchung,die Muskulatur,العضلات,Ich taste die Muskulatur rund um die Schulterblätter ab.
+23,Untersuchung,einverstanden,موافق,Einverstanden?
+24,Therapie,lockern,يرخي,Wir lockern heute zuerst die verkrampfte Brustwirbelsäule.
+25,Therapie,verkrampft,متشنج,Wir lockern die verkrampfte Brustwirbelsäule.
+26,Therapie,die vordere Brustmuskulatur,عضلات الصدر الأمامية,Wir dehnen die vordere Brustmuskulatur auf.
+27,Therapie,dehnen,يشد / يمطط,Wir dehnen die vordere Brustmuskulatur auf.
+28,Alltag,die Tragehilfe,حمالة / أداة حمل الطفل,Nutzen Sie eine gut eingestellte Tragehilfe.
+29,Alltag,die Seite wechseln,يبدل الناحية,Wechseln Sie beim Tragen bewusst öfter die Seite.
+30,Alltag,das dicke Kissen,المخدة التخينة,Legen Sie beim Stillen ein dickes Kissen unter den Arm.
+31,Alltag,sich nach vorne beugen,يميل لقدام,"Legen Sie ein Kissen unter den Arm, statt sich nach vorne zu beugen."
+32,Alltag,der Schulterriemen,حزام الكتف,"Fast so, als würden Sie einen schweren Rucksack nur über einem einzigen Schulterriemen tragen."
+33,Alltag,der Alltagsgriff,حركة / حيلة يومية,Ich zeige Ihnen ein paar clevere Alltagsgriffe.
+34,Alltag,sich zurechtlegen,يجهز حاجة لنفسه,Das Kissen lege ich mir heute Abend sofort zurecht.

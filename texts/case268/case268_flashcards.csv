@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Zwerchfellparese,ضعف/شلل نصفي في الحجاب الحاجز,Zwerchfellparese links nach Herz-OP
+2,Klinik,das Zwerchfell,الحجاب الحاجز (العضلة اللي تحت الرئة),steht mein linkes Zwerchfell laut Röntgenbild etwas höher
+3,Klinik,die Bypass-Operation,عملية القلب المفتوح (البايباس),Seit meiner Bypass-Operation vor zwei Monaten
+4,Klinik,die Herz-OP,عملية القلب,Zwerchfellparese links nach Herz-OP
+5,Klinik,das Röntgenbild,صورة الأشعة السينية,laut Röntgenbild
+6,Klinik,der Zwerchfellnerv,عصب الحجاب الحاجز,durch die Reizung des Zwerchfellnervs
+7,Klinik,die Reizung,التهيّج,durch die Reizung des Zwerchfellnervs
+8,Klinik,träge reagieren,بيستجيب ببطء / متكاسل,noch träge reagiert
+9,Klinik,der Bauchraum,تجويف البطن,Beim Bücken drückt der Bauchraum nach oben
+10,Klinik,die Lunge,الرئة,die linke Lunge sich wieder wie ein Blasebalg nach unten öffnet
+11,Klinik,die Rippen,الضلوع,wie es unten in den linken Rippen arbeitet
+12,Klinik,die Luft bleibt weg,النفس بيتقطع,bleibt mir kurz die Luft weg
+13,Anamnese,beim normalen Gehen,في المشي العادي,beim normalen Gehen merke ich kaum etwas
+14,Anamnese,sich bücken,ينحني,sobald ich mich zum Schuhebinden bücke
+15,Anamnese,Schuhe binden,يربط الجزمة,sobald ich mich zum Schuhebinden bücke
+16,Anamnese,der Oberkörper,الجزء العلوي من الجسم,mit leicht erhöhtem Oberkörper
+17,Anamnese,das Kissen,المخدة,mit zwei Kissen unter dem Rücken
+18,Anamnese,der Rücken,الضهر,mit zwei Kissen unter dem Rücken
+19,Anamnese,nachts schlafen,بينام بالليل,Schlafen Sie denn nachts mit leicht erhöhtem Oberkörper gut?
+20,Anamnese,der Husten,الكحة,habe auch kein Fieber oder Husten
+21,Anamnese,das Fieber,السخونية / الحمى,habe auch kein Fieber oder Husten
+22,Anamnese,der Bauleiter,مدير موقع بناء,Ehemaliger Bauleiter
+23,Therapie,die Atemtherapie,العلاج التنفسي,Atemtherapie & Onkologie
+24,Therapie,das Atemmuskeltraining,تدريب عضلات التنفس,Inspiratorisches Atemmuskeltraining
+25,Therapie,das Atemtrainer-Gerät,جهاز تدريب التنفس,mit unserem kleinen Atemtrainer-Gerät
+26,Therapie,der Einatemwiderstand,مقاومة الشهيق,gegen sanften Einatemwiderstand
+27,Therapie,sanft,خفيف / لطيف,gegen sanften Einatemwiderstand
+28,Therapie,das Hanteltraining,تمرين بالأثقال,wie ein gezieltes Hanteltraining für den Hauptatemmuskel
+29,Therapie,der Hauptatemmuskel,عضلة التنفس الأساسية,für den Hauptatemmuskel
+30,Therapie,der Blasebalg,المنفاخ,wie ein Blasebalg nach unten öffnet
+31,Therapie,gezielt trainieren,يتدرب بشكل مستهدف,Dann trainieren wir heute gezielt das Zwerchfell
+32,Therapie,sofort merken,يحس على طول,merke ich tatsächlich sofort
+33,Therapie,unten arbeiten,بيشتغل من تحت,wie es unten in den linken Rippen arbeitet
+34,Therapie,das Gerät,الجهاز,Mit dem kleinen Gerät merke ich tatsächlich sofort

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / أمر العلاج,eine Verordnung über Krankengymnastik
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,eine Verordnung über Krankengymnastik wegen einer Bandscheibenvorwölbung
+3,Rezept,die Bandscheibenvorwölbung,بروز غضروفي (الغضروف بارز لبره شوية),als ich das Wort Bandscheibenvorwölbung im MRT-Bericht gelesen habe
+4,Rezept,der MRT-Bericht,تقرير الرنين المغناطيسي,im MRT-Bericht gelesen habe
+5,Rezept,der Vorfall,الانزلاق (فتق الغضروف),es sei kein echter Vorfall
+6,Rezept,die Physiotherapie,العلاج الطبيعي,Physiotherapie helfe da prima
+7,Rezept,der Schrecken,الخضة / الفزعة,habe ich erst einmal einen gehörigen Schrecken bekommen
+8,Klinik,die Vorwölbung,البروز,Eine leichte Vorwölbung haben viele Menschen
+9,Klinik,die Beschwerden,الأعراض / الشكوى,Wie äußern sich Ihre Beschwerden konkret im Alltag?
+10,Klinik,das Kreuzbein,عظمة العجز,Abends zieht es quer über das Kreuzbein
+11,Klinik,der Kreuzschmerz,ألم أسفل الظهر,Dieser quere Kreuzschmerz ohne Ausstrahlung ins Bein
+12,Klinik,die Ausstrahlung ins Bein,امتداد الألم للرجل,ohne Ausstrahlung ins Bein
+13,Klinik,steif,متخشب,fühlt sich der untere Rücken morgens erst einmal steif an
+14,Klinik,das Taubheitsgefühl,إحساس بالتنميل,Haben Sie jemals ein Taubheitsgefühl in den Beinen
+15,Klinik,der Kraftverlust,ضعف القوة,Kraftverlust im Fuß
+16,Klinik,das Wasserlassen,التبول,Probleme beim Wasserlassen bemerkt
+17,Klinik,die Bandscheibe,الديسك / الغضروف,sodass die Bandscheibe bei langem Stehen mehr Druck abbekommt
+18,Untersuchung,die Beckenstellung,وضعية الحوض,Ich schaue mir jetzt Ihre Beckenstellung im Stand an
+19,Untersuchung,die Beweglichkeit,مدى الحركة / المرونة,prüfe die Beweglichkeit Ihrer Lendenwirbelsäule
+20,Untersuchung,die Spannung,الشد / التوتر,sowie die Spannung Ihrer tiefen Rumpfmuskulatur
+21,Untersuchung,die tiefe Rumpfmuskulatur,عضلات الجذع العميقة,starten mit gezielten Stabilisationsübungen für die tiefe Rumpfmuskulatur
+22,Untersuchung,ermüdet,مرهق / تعبان,sind etwas ermüdet
+23,Therapie,die Stabilisationsübung,تمرين التثبيت,starten mit gezielten Stabilisationsübungen
+24,Therapie,mobilisieren,يفكك / يحرك,Wir mobilisieren heute sanft die Lendenwirbelsäule
+25,Therapie,das Sitzkissen,كرسي إسفنجي / وسادة,wie ein weiches Sitzkissen
+26,Therapie,die Isoliermatte,سجادة عازلة,eine warme Isoliermatte unter Ihre Füße
+27,Therapie,der Druck,الضغط,mehr Druck abbekommt
+28,Therapie,die Wirbelsäule,العمود الفقري,damit sie die Wirbelsäule aktiv trägt
+29,Therapie,die Lendenwirbelsäule (LWS),الفقرات القطنية,prüfe die Beweglichkeit Ihrer Lendenwirbelsäule
+30,Alltag,die Bühnenbildnerin,مصممة ديكور مسرحي,Ich arbeite als Bühnenbildnerin
+31,Alltag,die Theaterbühne,خشبة المسرح,stehe oft stundenlang auf kalten Theaterbühnen
+32,Alltag,sich bücken,ينحني,oder bücke mich über große Modelle
+33,Alltag,das Standbein wechseln,يبدّل رجل الوقوف,wechseln Sie beim Stehen regelmäßig das Standbein
+34,Alltag,das Ziel,الهدف,"Unser Ziel ist es, Ihre Rumpfmuskulatur zu stärken"

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة الدكتور اللي فيها العلاج),Sie bringen uns heute eine Verordnung über Krankengymnastik für den rechten Fuß mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,mein Orthopäde hat mir sechsmal Krankengymnastik verordnet
+3,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat mir sechsmal Krankengymnastik verordnet
+4,Anamnese,die Baustellenbegehung,المرور على الموقع / لفة التفتيش في الموقع,weil mir nach langen Baustellenbegehungen das rechte Fußgewölbe stark brennt
+5,Anamnese,das Fußgewölbe,قوس القدم,weil mir nach langen Baustellenbegehungen das rechte Fußgewölbe stark brennt
+6,Anamnese,das Brennen,الحرقان,Wann meldet sich dieses Brennen im Alltag am deutlichsten?
+7,Anamnese,der Schotter,الحصى الخشن,und laufe oft den ganzen Vormittag über groben Schotter und frischen Asphalt
+8,Anamnese,der Asphalt,الأسفلت,und laufe oft den ganzen Vormittag über groben Schotter und frischen Asphalt
+9,Anamnese,die Bauleiterin,مهندسة تنفيذ في الموقع,Ich arbeite als Bauleiterin im Straßenbau
+10,Anamnese,der Straßenbau,إنشاء الطرق,Ich arbeite als Bauleiterin im Straßenbau
+11,Anamnese,die Fußsohle,باطن القدم,"wenn ich nach kurzem Sitzen wieder aufstehe, zieht es unangenehm mitten unter der Fußsohle"
+12,Anamnese,das Auskühlen,البرودة اللي بعد المجهود,Dieser Wechsel aus harter Belastung und kurzem Auskühlen ist ganz typisch für die Fußsohlenfaszie.
+13,Klinik,die Fußsohlenfaszie,لفافة باطن القدم,Dieser Wechsel aus harter Belastung und kurzem Auskühlen ist ganz typisch für die Fußsohlenfaszie.
+14,Klinik,geschwollen,وارم,"Ist der Fuß aktuell stark geschwollen, feuerrot oder kribbeln die Zehen?"
+15,Klinik,feuerrot,حمرا زي النار,"Ist der Fuß aktuell stark geschwollen, feuerrot oder kribbeln die Zehen?"
+16,Klinik,kribbeln,يتنمّل / يحصل نمنمة,"Ist der Fuß aktuell stark geschwollen, feuerrot oder kribbeln die Zehen?"
+17,Klinik,die Zehen,الصوابع,"Ist der Fuß aktuell stark geschwollen, feuerrot oder kribbeln die Zehen?"
+18,Klinik,das Ziehen,الشد,es ist wirklich nur dieses müde Ziehen unter der Fußwölbung
+19,Klinik,verhärtet,متصلب / بقى ناشف,Ihre Fußsohlenfaszie ist durch die vielen Schritte auf hartem Untergrund etwas verhärtet
+20,Untersuchung,die Spannung,الشد / درجة الشد,Ich schaue mir jetzt die Spannung Ihrer Fußsohlenfaszie an
+21,Untersuchung,das Sprunggelenk,مفصل الكاحل,prüfe die Beweglichkeit Ihres Sprunggelenks
+22,Untersuchung,die kleinen Fußmuskeln,عضلات القدم الصغيرة,und prüfe die Beweglichkeit Ihres Sprunggelenks sowie die Kraft der kleinen Fußmuskeln
+23,Therapie,lockern,يفك / يرخي,"Unser Ziel ist es, die Fußsohle zu lockern und die tiefe Fußmuskulatur zu kräftigen."
+24,Therapie,kräftigen,يقوّي,"Unser Ziel ist es, die Fußsohle zu lockern und die tiefe Fußmuskulatur zu kräftigen."
+25,Therapie,die tiefe Fußmuskulatur,عضلات القدم العميقة,"Unser Ziel ist es, die Fußsohle zu lockern und die tiefe Fußmuskulatur zu kräftigen."
+26,Therapie,die Greifübung,تمرين المسك / القبض بالصوابع,zeigen Ihnen kräftigende Greifübungen für das Fußgewölbe
+27,Therapie,die Wade,السمانة,Wir lockern heute tiefgehend die Fußsohle und die Wade
+28,Therapie,tiefgehend,من العمق / بشكل عميق,Wir lockern heute tiefgehend die Fußsohle und die Wade
+29,Therapie,der Lederriemen,حزام الجلد,"wie ein Lederriemen, der den ganzen Tag stramm gezogen wurde"
+30,Therapie,stramm,مشدود بقوة,"wie ein Lederriemen, der den ganzen Tag stramm gezogen wurde"
+31,Edukation,die Einlegesohle,النعل الداخلي (الفِرَشة),Legen Sie sich für die Baustelle gut gedämpfte Einlegesohlen in Ihre Arbeitsschuhe
+32,Edukation,gedämpft,مبطّن / ممتص للصدمات,Legen Sie sich für die Baustelle gut gedämpfte Einlegesohlen in Ihre Arbeitsschuhe
+33,Edukation,der Arbeitsschuh,جزمة الشغل,Legen Sie sich für die Baustelle gut gedämpfte Einlegesohlen in Ihre Arbeitsschuhe
+34,Edukation,dehnen,يمدّ / يشد العضلة,dehnen Sie abends kurz die Fußsohle

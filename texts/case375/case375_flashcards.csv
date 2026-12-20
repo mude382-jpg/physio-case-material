@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anatomie,der mittlere Gesäßmuskel,العضلة الألوية الوسطى (Gluteus medius),am mittleren Gesäßmuskel links festgestellt
+2,Anatomie,das Becken,الحوض,dass das Becken nach einer halben Stunde leicht zur Seite wegkippt
+3,Anatomie,die Hüfte,الورك,außen an der linken Hüfte
+4,Anatomie,der Sehnenansatz,مكان تثبيت الوتر في العظم,ziehen den geschwächten Sehnenansatz dauerhaft in die Länge
+5,Anatomie,das Zeltseil,حبل الخيمة (تشبيه للشد),eines lockeren Zeltseils
+6,Anatomie,die neutrale Mittelstellung,الوضع الوسط المحايد,in der neutralen Mittelstellung
+7,Klinik,die Sehnenreizung,تهيّج/التهاب في الوتر,Im MRT wurde eine Sehnenreizung mit kleinem Einriss
+8,Klinik,der Einriss,شرخ صغير في الوتر,mit kleinem Einriss am mittleren Gesäßmuskel
+9,Klinik,die Teilruptur,تمزق جزئي,Gluteus-medius-Tendinopathie & Teilruptur
+10,Klinik,wegkippen,يميل على الجنب,leicht zur Seite wegkippt
+11,Klinik,unrund,مشية غير منتظمة / ملخبطة,mein Gang wird richtig unrund
+12,Klinik,der Gang,المشية,mein Gang wird richtig unrund
+13,Klinik,das Ziehen,شد,zieht es außen an der linken Hüfte
+14,Klinik,geschwächt,ضعيف,den geschwächten Sehnenansatz
+15,Klinik,dauerhaft,باستمرار / على المدى الطويل,dauerhaft in die Länge
+16,Diagnostik,das MRT,الرنين المغناطيسي,Im MRT wurde eine Sehnenreizung
+17,Diagnostik,festgestellt,اتشخّص / اتلقى في الفحص,links festgestellt
+18,Diagnostik,merken,يحس / يلاحظ,merken Sie beim Wandern
+19,Diagnostik,die Trendelenburg-Schwäche,ضعف الحوض (علامة تريندلنبورغ),Trendelenburg-Schwäche (Wanderführerin)
+20,Diagnostik,die seitlichen Hüftschmerzen,ألم جانبي في الورك,Seitliche Hüftschmerzen & Trendelenburg-Schwäche
+21,Therapie,die isometrische Anspannung,شد ثابت بدون حركة (أيزومتريك),isometrischer Anspannung in der neutralen Mittelstellung
+22,Therapie,sanft,خفيف / لطيف,"mit sanfter, isometrischer Anspannung"
+23,Therapie,nachspannen,يعيد شد الحبل,wie das Nachspannen eines lockeren Zeltseils
+24,Therapie,in die Länge ziehen,يشدّه ويطوّله,in die Länge
+25,Therapie,starten,يبدأ,Heute starten wir mit sanfter
+26,Therapie,waagerecht,مستوي / أفقي,wieder waagerecht bleibt
+27,Alltag,das Übereinanderschlagen der Beine,حط رجل على رجل,Das Übereinanderschlagen der Beine
+28,Alltag,beim Sitzen,وإنت قاعد,beim Sitzen immer die Beine übereinander
+29,Alltag,das Stehen auf einem Bein,الوقوف على رجل واحدة,das Stehen auf einem Bein mit abgesunkener Hüfte
+30,Alltag,abgesunkene Hüfte,حوض مايل / هابط,mit abgesunkener Hüfte
+31,Alltag,nebeneinander stehen lassen,يسيب الرجلين جنب بعض,lasse ich die Beine im Sitzen nebeneinander stehen
+32,Alltag,entspannter,مرتاح أكتر,dass das außen an der Hüfte viel entspannter ist
+33,Alltag,bergauf,طلوع,Sobald es bergauf geht
+34,Alltag,beim Wandern,في المشي الجبلي,merken Sie beim Wandern

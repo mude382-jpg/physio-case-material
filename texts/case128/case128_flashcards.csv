@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Krankengymnastik
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,eine Verordnung über Krankengymnastik für die rechte Schulter- und Halsregion
+3,Rezept,die Schulter- und Halsregion,منطقة الكتف والرقبة,für die rechte Schulter- und Halsregion mit?
+4,Rezept,der Neurologe,دكتور الأعصاب,mein Neurologe hat eine Durchblutungsstörung im Gehirn ausgeschlossen
+5,Rezept,die Durchblutungsstörung,اضطراب في سريان الدم,eine Durchblutungsstörung im Gehirn ausgeschlossen
+6,Rezept,das Gehirn,المخ,eine Durchblutungsstörung im Gehirn
+7,Klinik,das Schlüsselbein,عظمة الترقوة,ein enger Durchgang unter meinem rechten Schlüsselbein
+8,Klinik,der enge Durchgang,الممر الضيق,ein enger Durchgang unter meinem rechten Schlüsselbein
+9,Klinik,der Armnerv,عصب الدراع,drücke leicht auf den Armnerv
+10,Klinik,das Ziehen,الشدّ,Wann spüren Sie dieses Ziehen oder Kribbeln im rechten Arm am deutlichsten?
+11,Klinik,das Kribbeln,التنميل / الزغزة,Wann spüren Sie dieses Ziehen oder Kribbeln im rechten Arm am deutlichsten?
+12,Klinik,der Unterarm,الساعد,Nach einer Stunde wird der rechte Unterarm schwer
+13,Klinik,pelzig,حاسس زي الفرو / مُخدَّر,die Finger fühlen sich leicht pelzig an
+14,Klinik,bläulich anlaufen,يزرقّ,Ist der Arm jemals bläulich angelaufen
+15,Klinik,anschwellen,يتورّم,stark angeschwollen oder kalt geworden?
+16,Klinik,die Haltungs-Engstelle,ضيق بسبب الوضعية,Das bestätigt perfekt die reine Haltungs-Engstelle.
+17,Untersuchung,die Schulterblattstellung,وضع لوح الكتف,Ich schaue mir jetzt Ihre Schulterblattstellung an
+18,Untersuchung,die Spannung,الشدّ / التوتر,prüfe die Spannung Ihrer vorderen Brust- und seitlichen Halsmuskulatur
+19,Untersuchung,die seitliche Halsmuskulatur,عضلات الرقبة من الجنب,seitlichen Halsmuskulatur
+20,Untersuchung,der kleine Brustmuskel,العضلة الصدرية الصغيرة,verkürzt sich der kleine Brustmuskel
+21,Untersuchung,sich verkürzen,يقصر,verkürzt sich der kleine Brustmuskel und zieht das Schlüsselbein nach unten
+22,Therapie,der Schlagbaum,شريط الحاجز (بيتفتح وينزل),"wie ein Schlagbaum, der sich etwas zu tief senkt"
+23,Therapie,der Raum unter dem Schlüsselbein,المساحة اللي تحت الترقوة,verengt den Raum unter dem Schlüsselbein
+24,Therapie,die Gefäße,الأوعية,weniger Platz für Nerven und Gefäße bleibt
+25,Therapie,dehnen,يمدّ,Wir dehnen heute behutsam die vordere Brustmuskulatur
+26,Therapie,kräftigen,يقوّي,"kräftigen die Muskeln, die Ihr Schulterblatt nach hinten unten ziehen"
+27,Therapie,die vordere Brustmuskulatur,عضلات الصدر الأمامية,die vordere Brustmuskulatur
+28,Therapie,das Schulterblatt,لوح الكتف,die Ihr Schulterblatt nach hinten unten ziehen
+29,Alltag,der Kunstmaler,رسّام فنان,Ich arbeite als freischaffender Kunstmaler
+30,Alltag,freischaffend,شغال لحسابه (فريلانس),Ich arbeite als freischaffender Kunstmaler
+31,Alltag,die Staffelei,الاستاند (حامل اللوحة),Stellen Sie Ihre Staffelei etwas tiefer ein
+32,Alltag,tiefer einstellen,تظبّطها على مستوى أوطى,Stellen Sie Ihre Staffelei etwas tiefer ein
+33,Alltag,alle dreißig Minuten,كل تلاتين دقيقة,legen Sie alle dreißig Minuten den Pinsel kurz weg
+34,Alltag,das Atelier,الأتيليه / الورشة,passe ich heute Nachmittag direkt im Atelier an

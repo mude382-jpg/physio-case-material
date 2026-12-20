@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Notfall-OP,العملية الطارئة (عملية إنقاذ مستعجلة),nach meiner Notfall-OP an der Lendenwirbelsäule
+2,Rezept,der Neurochirurg,جراح الأعصاب,Mein Neurochirurg hat mir nach meiner Notfall-OP
+3,Rezept,die Lendenwirbelsäule,الفقرات القطنية (أسفل الضهر),an der Lendenwirbelsäule dringend KG-ZNS aufgeschrieben
+4,Rezept,die KG-ZNS,علاج طبيعي عصبي (نوع الروشتة),dringend KG-ZNS aufgeschrieben
+5,Rezept,aufschreiben (aufgeschrieben),يكتب روشتة / يوصف علاج,hat mir nach meiner Notfall-OP an der Lendenwirbelsäule dringend KG-ZNS aufgeschrieben
+6,Klinik,das Cauda-equina-Syndrom,متلازمة ذيل الفرس (ضغط جذور الأعصاب تحت النخاع),Bei einem akuten Cauda-equina-Syndrom zählt wirklich jede Stunde
+7,Klinik,akut,حاد / مستعجل,Bei einem akuten Cauda-equina-Syndrom
+8,Klinik,die Blase,المثانة,Blase und Darm funktionieren zum Glück wieder ganz normal
+9,Klinik,der Darm,الأمعاء,Blase und Darm funktionieren zum Glück wieder ganz normal
+10,Klinik,die Sorge,القلق / الهم,das war meine größte Sorge
+11,Klinik,taub,مخدّر / حاسس بتنميل,ist die Haut noch etwas taub
+12,Klinik,das Taubheitsgefühl,إحساس التنميل,Hat sich das Taubheitsgefühl denn in den letzten Tagen wieder ausgebreitet
+13,Klinik,pelzig,فيه تنميل خفيف (حس مخملي),immer ein bisschen weniger pelzig
+14,Klinik,die Rückseite der Oberschenkel,ورا الفخد,Nur an der Rückseite der Oberschenkel
+15,Klinik,unterm Gesäß,تحت المؤخرة,und unterm Gesäß ist die Haut noch etwas taub
+16,Klinik,die Wade / die Waden,السمانة,die Waden haben beim Treppensteigen noch wenig Kraft
+17,Klinik,die Kraft,القوة,die Waden haben beim Treppensteigen noch wenig Kraft
+18,Klinik,sich ausbreiten,ينتشر / يتوسّع,Hat sich das Taubheitsgefühl denn in den letzten Tagen wieder ausgebreitet
+19,Klinik,der Rückenschmerz (Rückenschmerzen),ألم الضهر,oder neue Rückenschmerzen ausgelöst
+20,Untersuchung,die Sprossenwand,السلم السويدي (حلقات على الحيطة),Stellen Sie sich mal bitte sicher an die Sprossenwand
+21,Untersuchung,die Standsicherheit,ثبات الوقوف,damit Sie beim Gehen wieder volle Standsicherheit bekommen
+22,Untersuchung,das Tiefengefühl,الحس العميق (إحساس العضلات والمفاصل),und das Tiefengefühl in den Füßen
+23,Untersuchung,verschiedene Unterlagen,أسطح مختلفة,auf verschiedenen Unterlagen
+24,Therapie,die Wadenmuskulatur,عضلة السمانة,wir trainieren heute gezielt die Wadenmuskulatur
+25,Therapie,gezielt,موجّه / مقصود,wir trainieren heute gezielt die Wadenmuskulatur
+26,Therapie,die Noppenmatte (Noppenmatten),السجادة المنقّطة (نوبن),Auf den Noppenmatten merke ich sofort
+27,Therapie,die Nervenwurzel (Nervenwurzeln),جذر العصب,Weil die tiefen Nervenwurzeln im unteren Rücken
+28,Therapie,die Quetschung,الرضّة / الضغط الشديد,nach der starken Quetschung
+29,Therapie,der Durchfluss,السريان / التدفق,erst wieder vollen Durchfluss aufbauen
+30,Therapie,die gezielte Bewegung,حركة موجّهة,und jede gezielte Bewegung an den Füßen schickt neue Signale nach oben
+31,Therapie,die Signale,الإشارات العصبية,schickt neue Signale nach oben
+32,Alltag,die Reha,التأهيل,seit der Reha entwickelt
+33,Alltag,am selben Abend,في نفس الليلة,noch am selben Abend operiert
+34,Alltag,der Erfolg,النجاح,ist ein riesiger Erfolg

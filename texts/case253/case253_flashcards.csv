@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,das Thoracic-Outlet-Syndrom (TOS),متلازمة مخرج الصدر (ضغط على الأعصاب والأوعية بين الرقبة والكتف),neurogenes Thoracic-Outlet-Syndrom links
+2,Diagnose,neurogen,عصبي المنشأ (السبب من العصب مش من الوعاء),neurogenes Thoracic-Outlet-Syndrom
+3,Diagnose,die Skalenuslücke,الفراغ بين العضلات السلانية اللي بيعدي منه العصب,nTOS mit Skalenuslücke
+4,Diagnose,der Neurologe,دكتور الأعصاب,Beim Neurologen kam nach der Nervenmessung
+5,Diagnose,die Nervenmessung,قياس الأعصاب (تخطيط بيقيس توصيل العصب),kam nach der Nervenmessung
+6,Diagnose,der Engpass,المخرج الضيق اللي بيضغط على العصب,Dann öffnen wir heute genau diesen Engpass
+7,Klinik,einschlafen,يتنمّل (يحس إنه نام),schlafen mir der kleine Finger und der Ringfinger ein
+8,Klinik,der kleine Finger,الخنصر,schlafen mir der kleine Finger
+9,Klinik,der Ringfinger,البنصر,der kleine Finger und der Ringfinger
+10,Klinik,das Kribbeln,الوخز / التنميل,es ist wirklich nur dieses elektrische Kribbeln
+11,Klinik,die Kleinfingerseite,ناحية الخنصر,Kribbeln an der Kleinfingerseite
+12,Klinik,blass,شاحب (لونه بيطير),Wird der Arm denn auch blass
+13,Klinik,eiskalt,ساقع جداً,"blass, eiskalt oder bläulich verfärbt"
+14,Klinik,bläulich verfärbt,لونه بقى مايل للأزرق,eiskalt oder bläulich verfärbt
+15,Anatomie,die seitlichen Halsmuskeln,عضلات الرقبة الجانبية,zwischen den seitlichen Halsmuskeln und der ersten Rippe
+16,Anatomie,die erste Rippe,أول ضلع,Wir mobilisieren zuerst die erste Rippe nach unten
+17,Anatomie,der Armnerv,عصب الدراع,ohne den gereizten Armnerv stark zu ziehen
+18,Anatomie,das Kinn,الدقن,zwischen Kinn und linker Schulter
+19,Anatomie,die Schulter,الكتف,zwischen Kinn und linker Schulter
+20,Untersuchung,das Gefäßultraschall,موجات فوق صوتية على الأوعية الدموية,die Durchblutung ist laut Gefäßultraschall top
+21,Untersuchung,die Durchblutung,الدورة الدموية,die Durchblutung ist laut Gefäßultraschall top
+22,Therapie,das Nervengleiten,انزلاق العصب (تحريكه بلطف رايح جاي),machen danach sanftes Nervengleiten
+23,Therapie,mobilisieren,يحرك / يفك (الضلع أو المفصل),Wir mobilisieren zuerst die erste Rippe
+24,Therapie,sanft,بلطف / بالراحة,machen danach sanftes Nervengleiten
+25,Therapie,aufrecht,مستقيم (قعدة مستقيمة),Setzen Sie sich mal aufrecht hin
+26,Therapie,den Kopf nach links neigen,يميل راسه للشمال,dabei neigen Sie den Kopf nach links
+27,Therapie,die Hand locker strecken,يفرد إيده على راحتها,während Sie die linke Hand locker strecken
+28,Therapie,wie beim Einfädeln eines Fadens,زي ما بتدخل خيط في إبرة,wie beim Einfädeln eines Fadens
+29,Therapie,das Seil,الحبل,den Nerv dabei wie ein langes Seil sanft hin- und herschieben
+30,Therapie,stramm ziehen,يشد جامد من الطرفين,statt ihn an beiden Enden gleichzeitig stramm zu ziehen
+31,Alltag,die Geige,الكمان,immer wenn ich die Geige länger halte
+32,Alltag,das Klemmen,التزويق / الضغط بين الدقن والكتف,Durch das Klemmen der Geige
+33,Alltag,die Schulterstütze,مسند الكتف في الكمان,die Höhe Ihrer Schulterstütze
+34,Alltag,die Höhe,الارتفاع,die Höhe Ihrer Schulterstütze

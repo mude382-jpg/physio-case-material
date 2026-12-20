@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة,Auf Ihrem Rezept steht
+2,Rezept,die HWS-Blockierung,انسداد في الفقرات العنقية,Auf Ihrem Rezept steht 'HWS-Blockierung und Kaumuskelverspannung'
+3,Rezept,die Kaumuskelverspannung,تشنّج في عضلة الفك,Auf Ihrem Rezept steht 'HWS-Blockierung und Kaumuskelverspannung'
+4,Rezept,der Unfall,حادثة,hatten Sie einen Unfall oder kam das bei der Arbeit?
+5,Rezept,die Arbeit,الشغل,hatten Sie einen Unfall oder kam das bei der Arbeit?
+6,Klinik,die Schlosserei,ورشة الحدادة,das kommt direkt aus der Schlosserei
+7,Klinik,der Schweißhelm,خوذة اللحام,Ich klappe meinen Schweißhelm hundertmal am Tag
+8,Klinik,das Visier,الفيزور (الشبكة اللي قدام الوش),durch das schwere Visier ist mein Nacken abends komplett dicht
+9,Klinik,der Nacken,الرقبة من ورا,durch das schwere Visier ist mein Nacken abends komplett dicht
+10,Klinik,komplett dicht,مقفول خالص (ناشف ومشدود),durch das schwere Visier ist mein Nacken abends komplett dicht
+11,Klinik,das Kopfnicken,هزة الراس لتحت,mit so einem kurzen Kopfnicken nach unten
+12,Klinik,ruckartig,بهزة مفاجئة,statt mit dem ruckartigen Kopfnicken
+13,Klinik,die Halswirbel,فقرات الرقبة,staucht die oberen Halswirbel jedes Mal ordentlich
+14,Klinik,stauchen,يحمّل ضغط على / يجزّع,staucht die oberen Halswirbel jedes Mal ordentlich
+15,Klinik,schwindelig,دايخ,Wird Ihnen denn manchmal schwindelig
+16,Klinik,kribbeln,نمنمة,kribbelt es in den Fingern
+17,Klinik,der Halsansatz,أول الرقبة من تحت,Es zieht nur fies hinten am Halsansatz
+18,Klinik,vor den Ohren,قدام الودان,am Halsansatz und vor den Ohren
+19,Klinik,die Zähne zusammenbeißen,يضغط على سنانه,weil ich beim Schweißen immer die Zähne zusammenbeiße
+20,Untersuchung,die Liege,سرير الكشف / الترابيزة,Setzen Sie sich mal bitte hier auf die Liege
+21,Untersuchung,vorsichtig anfassen,يتحسس بالراحة,ich fasse vorsichtig an Ihre oberen Halswirbel
+22,Untersuchung,drehen,يلف,wie frei sich der Kopf noch drehen und neigen lässt
+23,Untersuchung,neigen,يميل,wie frei sich der Kopf noch drehen und neigen lässt
+24,Untersuchung,blockieren,يتقفل,da blockiert es sofort
+25,Untersuchung,nach links drehen,اللف ناحية الشمال,Nach links drehen geht fast gar nicht mehr
+26,Therapie,das Wirbelgelenk,مفصل الفقرة,da hat sich ein kleines Wirbelgelenk verhakt
+27,Therapie,sich verhaken,يتعلّق / يتشبك,da hat sich ein kleines Wirbelgelenk verhakt
+28,Therapie,die Schublade,الدرج,"wie eine Schublade, die schief zugeschoben wurde"
+29,Therapie,die Blockade lösen,يفك الانسداد,Ich löse die Blockade jetzt gleich ganz sanft
+30,Therapie,sanft,بالراحة / بلطف,Ich löse die Blockade jetzt gleich ganz sanft
+31,Alltag,der Helm,الخوذة,klappen Sie den Helm ab sofort mit der Hand runter
+32,Alltag,runterklappen,ينزّلها,Mit der Hand runterklappen statt Nicken
+33,Alltag,sparen,يوفّر,spart meinem Nacken echt einiges
+34,Alltag,die Werkstatt,الورشة,und in der Werkstatt klappen Sie den Helm

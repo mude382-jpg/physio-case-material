@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Empfang,das Skoliose-Korsett,كورسيه الجنف (الدعامة اللي بتتلبس على الضهر),"Du bist jetzt in der Phase, in der du dein Skoliose-Korsett tagsüber schrittweise abtrainieren darfst, richtig?"
+2,Empfang,abtrainieren,يفكّه بالتدريج / يبطّله تدريجي,"Du bist jetzt in der Phase, in der du dein Skoliose-Korsett tagsüber schrittweise abtrainieren darfst, richtig?"
+3,Empfang,schrittweise,بالتدريج / خطوة خطوة,"Du bist jetzt in der Phase, in der du dein Skoliose-Korsett tagsüber schrittweise abtrainieren darfst, richtig?"
+4,Empfang,tagsüber,في النهار / خلال اليوم,"Du bist jetzt in der Phase, in der du dein Skoliose-Korsett tagsüber schrittweise abtrainieren darfst, richtig?"
+5,Klinik,ausgewachsen sein,يكون خلص مرحلة النمو,"weil ich ausgewachsen bin, darf ich es in der Schule weglassen"
+6,Klinik,weglassen,يشيله / ما يلبسوش,"weil ich ausgewachsen bin, darf ich es in der Schule weglassen"
+7,Klinik,nachts anziehen,يلبسه بالليل,darf ich es in der Schule weglassen und nur noch nachts anziehen
+8,Alltag,der Meilenstein,محطة كبيرة / إنجاز مهم,Das ist ein riesiger Meilenstein nach drei Jahren Durchhalten!
+9,Alltag,das Durchhalten,الصبر والاستمرار,Das ist ein riesiger Meilenstein nach drei Jahren Durchhalten!
+10,Klinik,befreiend,إحساس بالحرية / مريح جداً,Es ist total befreiend
+11,Klinik,die Schulstunde,الحصة الدراسية,ab der vierten Schulstunde wird mein Rücken richtig müde
+12,Klinik,müde werden,يتعب,ab der vierten Schulstunde wird mein Rücken richtig müde
+13,Klinik,die Stütze,الدعامة / السند,ich sacke ohne die Stütze wieder in meine alte Krümmung zusammen
+14,Klinik,zusammensacken,يتهدّل / ينزل على نفسه,ich sacke ohne die Stütze wieder in meine alte Krümmung zusammen
+15,Klinik,die Krümmung,الانحناء,ich sacke ohne die Stütze wieder in meine alte Krümmung zusammen
+16,Klinik,die Muskulatur,العضلات (مجموعة العضلات),"Dass die Muskulatur nach so langer Unterstützung erst einmal schnell ermüdet, ist ganz normal."
+17,Klinik,ermüden,يتعب / يجهد,"Dass die Muskulatur nach so langer Unterstützung erst einmal schnell ermüdet, ist ganz normal."
+18,Klinik,die Unterstützung,الدعم,"Dass die Muskulatur nach so langer Unterstützung erst einmal schnell ermüdet, ist ganz normal."
+19,Klinik,der stechende Schmerz,ألم ناخب / وخز حاد,"Hast du aktuell starke stechende Schmerzen, Atemnot oder ein Taubheitsgefühl in den Beinen?"
+20,Klinik,die Atemnot,ضيق النفس,"Hast du aktuell starke stechende Schmerzen, Atemnot oder ein Taubheitsgefühl in den Beinen?"
+21,Klinik,das Taubheitsgefühl,إحساس بالتنميل,"Hast du aktuell starke stechende Schmerzen, Atemnot oder ein Taubheitsgefühl in den Beinen?"
+22,Untersuchung,die aktive Aufrichtung,تصحيح القوام بنفسه / شدّ الضهر,Ich schaue mir jetzt deine aktive Aufrichtung im Stehen und Sitzen an
+23,Untersuchung,die tiefe Rumpfmuskulatur,عضلات الوسط العميقة,und prüfe die Kraft deiner tiefen Rumpf- und Rückenmuskulatur
+24,Untersuchung,die Rückenmuskulatur,عضلات الضهر,und prüfe die Kraft deiner tiefen Rumpf- und Rückenmuskulatur
+25,Therapie,das Baugerüst,السقالة (بتاعة البنا),Dein Korsett war wie ein treues Baugerüst rund um ein Haus
+26,Therapie,das Gerüst abbauen,يفك السقالة,"und jetzt, wo wir das Gerüst abbauen, müssen deine eigenen Rumpfmuskeln diese Haltearbeit übernehmen"
+27,Therapie,die Haltearbeit,شغل التثبيت / الحمل اللي بتشيله,"und jetzt, wo wir das Gerüst abbauen, müssen deine eigenen Rumpfmuskeln diese Haltearbeit übernehmen"
+28,Therapie,das Muskelkorsett,كورسيه العضلات,"Unser Ziel ist es, dein eigenes Muskelkorsett so stark zu machen, dass du das Plastikteil bald gar nicht mehr vermisst."
+29,Therapie,das Plastikteil,القطعة البلاستيك (الكورسيه),"Unser Ziel ist es, dein eigenes Muskelkorsett so stark zu machen, dass du das Plastikteil bald gar nicht mehr vermisst."
+30,Therapie,die Aufrichtungsübung,تمرين تصحيح القوام,Wir trainieren heute gezielte Aufrichtungs- und Atemübungen nach Schroth
+31,Therapie,die Atemübung,تمرين التنفس,Wir trainieren heute gezielte Aufrichtungs- und Atemübungen nach Schroth
+32,Therapie,Ausdauer bekommen,يكتسب تحمّل,damit deine tiefen Rückenmuskeln Ausdauer bekommen
+33,Alltag,die große Pause,الفسحة الكبيرة,Mach in der Schule in jeder großen Pause fünf Minuten Streck- und Atemübungen am offenen Fenster.
+34,Alltag,die Streckübung,تمرين الشد / الإطالة,Mach in der Schule in jeder großen Pause fünf Minuten Streck- und Atemübungen am offenen Fenster.
+35,Alltag,am offenen Fenster,عند الشباك المفتوح,Mach in der Schule in jeder großen Pause fünf Minuten Streck- und Atemübungen am offenen Fenster.

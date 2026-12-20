@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Friedreich-Ataxie,ترنح فريدرايخ (مرض وراثي بيأثر على الأعصاب والحبل الشوكي والقلب),Bei einer Friedreich-Ataxie fehlt dem Rückenmark ja vor allem die schnelle Rückmeldung aus den Beinen.
+2,Klinik,das Rückenmark,النخاع الشوكي,fehlt dem Rückenmark ja vor allem die schnelle Rückmeldung aus den Beinen
+3,Klinik,die Rückmeldung,الإحساس الراجع من الجسم (التغذية الراجعة),die schnelle Rückmeldung aus den Beinen
+4,Klinik,der Rumpf,الجذع (وسط الجسم),wie der Rumpf arbeiten muss
+5,Klinik,die Rumpfmitte,وسط الجذع,Wenn deine Rumpfmitte stabil steht wie ein fest verankerter Schiffsmast
+6,Klinik,der Oberkörper,الجزء العلوي من الجسم,schwankt mein Oberkörper noch ziemlich hin und her
+7,Klinik,das Becken,الحوض,ich halte dein Becken fest
+8,Klinik,die Bauch- und Rückenmuskeln,عضلات البطن والظهر,die tiefen Bauch- und Rückenmuskeln
+9,Klinik,das Herz,القلب,das Herz wurde vom Kardiologen erst letzte Woche kontrolliert
+10,Klinik,die Luftnot,ضيق النفس,Luftnot bei leichter Anstrengung
+11,Klinik,die Schmerzen,الألم,neue Schmerzen in den Füßen
+12,Klinik,der Fuß (Pl. die Füße),الرِجل / القدم,neue Schmerzen in den Füßen
+13,Untersuchung,der Vierfüßlerstand,وضعية الاتكاء على الأربع (الركبتين والإيدين),Im Vierfüßlerstand fühle ich mich schon stabiler
+14,Untersuchung,stabil,ثابت,fühle ich mich schon stabiler
+15,Untersuchung,schwanken,يتمايل,schwankt mein Oberkörper noch ziemlich hin und her
+16,Untersuchung,das Pflaster,الأرض المبلّطة,auf unebenem Pflaster
+17,Untersuchung,uneben,مش مستوي,auf unebenem Pflaster mit dem Rollator
+18,Untersuchung,der Rollator,المشاية الرباعية,mit dem Rollator gehe
+19,Therapie,das Rumpftraining,تمرين الجذع,das neue Rumpftraining zu Hause auf der Gymnastikmatte
+20,Therapie,die Gymnastikmatte,سجادة التمرين,auf der Gymnastikmatte diese Woche geklappt
+21,Therapie,der Pezziball,كرة البيزي (كرة التمرين الكبيرة),auf den großen Pezziball
+22,Therapie,der Widerstand,المقاومة,gegen leichten Widerstand
+23,Therapie,die Mitte halten,يحافظ على الوسط في مكانه,um die Mitte zu halten
+24,Therapie,der Schiffsmast,صارية المركب,wie ein fest verankerter Schiffsmast
+25,Therapie,verankert,مثبّت / مربوط,fest verankerter Schiffsmast
+26,Therapie,steuern,يتحكم في الحركة,sicherer gesteuert werden
+27,Therapie,das Ziel,الهدف,Genau das ist unser Ziel
+28,Therapie,gezielt trainieren,يتدرّب بشكل موجّه ومحدّد,trainieren gezielt die tiefen Bauch- und Rückenmuskeln
+29,Alltag,zu Hause,في البيت,zu Hause auf der Gymnastikmatte
+30,Alltag,diese Woche,الأسبوع ده,diese Woche geklappt
+31,Alltag,klappen,يمشي / ينجح,diese Woche geklappt
+32,Alltag,draußen,بره البيت,sobald ich draußen auf unebenem Pflaster
+33,Alltag,kontrollieren,يفحص,vom Kardiologen erst letzte Woche kontrolliert
+34,Alltag,alles top,كله تمام,"alles top, und Schmerzen hab ich auch keine"

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Differentialdiagnose,التشخيص التفريقي (بنفرّق بين أمراض شبه بعضها),In der Differentialdiagnose achten wir auf klare Muster
+2,Diagnose,das Muster / die Muster,النمط / الباترن,achten wir auf klare Muster
+3,Diagnose,der zervikogene Kopfschmerz,الصداع العنقي (الصداع اللي مصدره الفقرات العنقية),Ein zervikogener Kopfschmerz beginnt fast immer einseitig im Nacken
+4,Klinik,einseitig,في ناحية واحدة,beginnt fast immer einseitig im Nacken
+5,Klinik,der Nacken,الرقبة (من ورا),beginnt fast immer einseitig im Nacken
+6,Klinik,nach vorne ziehen,بيشد ناحية قدام,zieht nach vorne
+7,Klinik,die Kopfhaltung,وضعية الراس,durch bestimmte Kopfhaltungen
+8,Klinik,der Druck,الضغط,gezielten Druck an den oberen Halswirbeln
+9,Klinik,der obere Halswirbel,الفقرة العنقية العليا,an den oberen Halswirbeln
+10,Klinik,auslösen,يفتّر / يثير الألم,direkt auslösen
+11,Klinik,die Migräne,الشقيقة (الصداع النصفي),eine Migräne hingegen wechselt öfter die Seite
+12,Klinik,die Seite wechseln,يغيّر الناحية,wechselt öfter die Seite
+13,Klinik,pochen,ينبض (ضربات جامدة),pocht stark
+14,Klinik,die Übelkeit,الغثيان,mit Übelkeit sowie Licht- und Lärmempfindlichkeit einher
+15,Klinik,die Lichtempfindlichkeit,حساسية للضوء,mit Übelkeit sowie Licht- und Lärmempfindlichkeit einher
+16,Klinik,die Lärmempfindlichkeit,حساسية للصوت,mit Übelkeit sowie Licht- und Lärmempfindlichkeit einher
+17,Klinik,einhergehen mit,بيجي معاه / مصاحب لـ,geht typischerweise mit Übelkeit sowie Licht- und Lärmempfindlichkeit einher
+18,Klinik,der Nackenansatz,أصل الرقبة (تحت الدماغ),exakt rechts am Nackenansatz
+19,Klinik,schief,مايل,wenn ich lange schief auf den zweiten Bildschirm schaue
+20,Klinik,der Bildschirm,الشاشة,auf den zweiten Bildschirm schaue
+21,Diagnose,die Halswirbelsäule,الفقرات العنقية (عمود الرقبة),Physiotherapie für die Halswirbelsäule
+22,Diagnose,die Physiotherapie,العلاج الطبيعي,ob ich Physiotherapie für die Halswirbelsäule brauche
+23,Klinik,die Kopfschmerzen,الصداع,Ich habe oft einseitige Kopfschmerzen
+24,Diagnose,"sich fragen, ob",بيسأل نفسه لو,"frage mich, ob ich Physiotherapie für die Halswirbelsäule brauche"
+25,Therapie,physiotherapeutisch ansetzen,نشتغل عليه بالعلاج الطبيعي بشكل موجّه,Und genau da können wir physiotherapeutisch gezielt ansetzen
+26,Therapie,mobilisieren,نحرّك المفصل (موبيليزيشن),Wir mobilisieren heute die oberen Halswirbelgelenke
+27,Therapie,das Halswirbelgelenk,مفصل الفقرة العنقية,Wir mobilisieren heute die oberen Halswirbelgelenke
+28,Therapie,kräftigen,نقوّي العضلة,kräftigen die tiefen Nackenbeuger
+29,Therapie,der tiefe Nackenbeuger,عضلة ثني الرقبة العميقة,kräftigen die tiefen Nackenbeuger
+30,Alltag,der Arbeitsplatz,مكان الشغل / المكتب,richten Ihren Arbeitsplatz so aus
+31,Alltag,ausrichten,نعدّل / نظبط,richten Ihren Arbeitsplatz so aus
+32,Alltag,dauerhaft,على طول / باستمرار,dass der Kopf nicht dauerhaft gedreht bleibt
+33,Alltag,gedreht bleiben,يفضل ملفوف (مدوّر),dass der Kopf nicht dauerhaft gedreht bleibt
+34,Alltag,die Migränetablette,حبوب / أقراص الشقيقة,warum normale Migränetabletten bei mir kaum geholfen haben

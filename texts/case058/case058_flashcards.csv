@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Du bringst uns heute ein Rezept wegen Leistenschmerzen links mit?
+2,Rezept,die Leistenschmerzen,وجع في الأربية (الفتحة اللي بين الفخد والبطن),Du bringst uns heute ein Rezept wegen Leistenschmerzen links mit?
+3,Rezept,die Praxis,العيادة,"Hallo Patrick, willkommen in der Praxis!"
+4,Anamnese,das Hobby-Eishockey,هوكي الجليد على سبيل الهواية,Vor drei Wochen bin ich beim Hobby-Eishockey weggerutscht.
+5,Anamnese,wegrutschen,يزلق ويتزحلق,Vor drei Wochen bin ich beim Hobby-Eishockey weggerutscht.
+6,Anamnese,sich zerren,يشدّ عضلة (شدّة عضلية),Ich habe mir die Innenseite vom linken Oberschenkel gezerrt.
+7,Anamnese,der Leistenbruch,فتق في الأربية (فتق أربي),Ein Leistenbruch wurde vom Arzt zum Glück ausgeschlossen.
+8,Anamnese,ausschließen,يستبعد,Ein Leistenbruch wurde vom Arzt zum Glück ausgeschlossen.
+9,Anamnese,die Zerrung,الشدّة العضلية,Wie merkst du die Zerrung jetzt nach drei Wochen im Alltag und bei der Arbeit?
+10,Beruf,der Mechatroniker,فني ميكاترونيك,Ich arbeite als Mechatroniker in einer Autowerkstatt.
+11,Beruf,die Autowerkstatt,ورشة عربيات,Ich arbeite als Mechatroniker in einer Autowerkstatt.
+12,Beruf,aussteigen,ينزل من العربية,"Sobald ich aus dem Auto aussteige, ziept es sofort wieder."
+13,Beruf,der Ausfallschritt zur Seite,خطوة واسعة على الجنب,"Sobald ich einen weiten Ausfallschritt zur Seite mache, ziept es."
+14,Symptome,ziepen,شدّ خفيف متكرر (زيبن),Es ziept oben an der Oberschenkelinnenseite sofort wieder.
+15,Symptome,der blaue Fleck,كدمة زرقا,Hast du einen großen blauen Fleck an der Innenseite bemerkt?
+16,Symptome,geschwollen,وارم,"Nein, weder blau noch geschwollen."
+17,Symptome,die Oberschenkelinnenseite,الناحية الداخلية من الفخد,Es ziept oben an der Oberschenkelinnenseite sofort wieder.
+18,Untersuchung,der Husten,الكحة,Hast du starke Schmerzen beim Husten?
+19,Untersuchung,die Delle,فجوة (غاطسة) بتحسها في العضلة,Hast du eine fühlbare Delle im Muskel bemerkt?
+20,Untersuchung,abtasten,يتحسّس بإيده باللمس,Ich taste jetzt den Muskelansatz vorsichtig ab.
+21,Untersuchung,der Muskelansatz,مكان اتصال العضلة (الوتر),Ich taste jetzt den Muskelansatz vorsichtig ab.
+22,Diagnose,der Riss,القطع (التمزق),Das spricht für eine leichte Muskelzerrung ohne tiefen Riss.
+23,Diagnose,verhärtet,متصلب,Die Muskulatur ist oben am Ansatz noch etwas verhärtet.
+24,Diagnose,empfindlich auf Zug,حساس للشد,Die Muskulatur ist oben am Ansatz empfindlich auf Zug.
+25,Diagnose,die Adduktoren,عضلات الضامّة (اللي بتضم الفخد لجوه),Das Aussteigen aus dem Auto ist der klassische Test für die Adduktoren.
+26,Diagnose,die Muskulatur,العضلات (مجموعة العضل),Die Muskulatur ist oben am Ansatz noch etwas verhärtet.
+27,Therapie,die Halteübung,تمرين ثبات (إيزومترك),Wir starten heute mit sanften Halteübungen für die Oberschenkelinnenseite.
+28,Therapie,das Ergometer,الدراجة الثابتة,Wir starten mit lockerer Durchblutungsbewegung auf dem Ergometer.
+29,Therapie,belastbar,قادر يتحمل الحمل,"Unser Ziel ist es, den Muskel schrittweise wieder belastbar zu machen."
+30,Therapie,schrittweise,بالتدريج,Wir machen den Muskel schrittweise wieder belastbar.
+31,Therapie,aufs Eis,على التلج (نزل التلج يلعب),Damit du bald wieder aufs Eis kannst.
+32,Alltag,sprinten,يجري بسرعة (سبرنت),Ich habe nämlich letzte Woche schon wieder zu früh versucht zu sprinten.
+33,Alltag,der Auto-Trick,حكاية العربية (الحركة),Den Auto-Trick merke ich mir sofort.
+34,Alltag,einleuchten,يكون منطقي ومقنع,Das leuchtet mir ein.

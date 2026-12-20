@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Fazialisparese,شلل العصب الوجهي,bei einer idiopathischen Fazialisparese sind die Heilungschancen sehr gut
+2,Klinik,die Gesichtslähmung,شلل الوجه,mit einer kompletten linksseitigen Gesichtslähmung aufgewacht
+3,Klinik,idiopathisch,مجهول السبب,bei einer idiopathischen Fazialisparese
+4,Klinik,die Heilungschancen,فرص الشفا,sind die Heilungschancen sehr gut
+5,Klinik,der Mundwinkel,طرف البق,dass mein linker Mundwinkel beim Lächeln gar nicht mitzieht
+6,Klinik,das Auge,العين,Schließt das linke Auge nachts denn schon etwas besser?
+7,Klinik,die Mitbewegung,حركة مصاحبة (العضلة بتتحرك مع حركة تانية),damit keine falschen Mitbewegungen entstehen
+8,Klinik,die Grimasse,كشرة / تقطيبة بوش وحش,Wir machen niemals grobe Grimassen mit aller Gewalt
+9,Klinik,der Gesichtsnerv,عصب الوجه,Ihr Gesichtsnerv ist gerade wie ein empfindliches Mikrofon
+10,Medikation,das Kortison,الكورتيزون,Kortison habe ich sofort bekommen
+11,Medikation,mit Kortison starten,يبدأ العلاج بالكورتيزون,"Gut, dass direkt mit Kortison gestartet wurde"
+12,Therapie,die Gesichtstherapie,علاج الوجه (تمارين موجّهة لعضلات الوجه),jetzt soll ich dringend gezielte Gesichtstherapie machen
+13,Therapie,das Training,التمرين,Wichtig für unser Training heute
+14,Therapie,die symmetrische Bewegung,حركة متماثلة (الناحيتين مع بعض),"sondern ganz feine, symmetrische Bewegungen vor dem Spiegel"
+15,Therapie,der Spiegel,المراية,"ganz feine, symmetrische Bewegungen vor dem Spiegel"
+16,Therapie,ausstreichen,يمرّر إيده بحنية (مساج خفيف),ich streiche zuerst ganz sanft Ihre linke Wange aus
+17,Therapie,die Wange,الخد,Ihre linke Wange
+18,Therapie,mithelfen,يساعد بإيده شوية,während wir mit den Fingern leicht mithelfen
+19,Therapie,die Finger,الصوابع,mit den Fingern leicht mithelfen
+20,Therapie,das entspannte Lächeln,ابتسامة مرتاحة,"denken Sie nur an ein winziges, entspanntes Lächeln"
+21,Therapie,zucken,يترعش / يتحرك شوية,zuckt der Mundwinkel tatsächlich schon ein kleines bisschen
+22,Therapie,ansteuern,يوجّه الإشارة للعصب بهدوء,"leises, deutliches Ansteuern bringt ein klares Signal"
+23,Therapie,das Signal,الإشارة العصبية,bringt ein klares Signal
+24,Therapie,übersteuern,يشوّش الصوت / يعلّي أكتر من اللازم,während Schreien nur übersteuert
+25,Alltag,der Uhrglasverband,غطا قزازة الساعة اللي بيلزق على العين بالليل,abends klebe ich es zur Sicherheit mit einem Uhrglasverband ab
+26,Alltag,austrocknen,ينشف,damit es nicht austrocknet
+27,Alltag,abkleben,يلزّق / يغطي بلزق,klebe ich es zur Sicherheit mit einem Uhrglasverband ab
+28,Alltag,die Schauspielerin,الممثلة,Als Schauspielerin macht es mich natürlich wahnsinnig
+29,Alltag,das Lächeln,الابتسامة,beim Lächeln gar nicht mitzieht
+30,Alltag,mitziehen,يتحرك مع الحركة (يشارك فيها),gar nicht mitzieht
+31,Alltag,mit aller Kraft,بكل قوته,"ich habe zu Hause schon versucht, mit aller Kraft die Augenbraue hochzuziehen"
+32,Alltag,die Augenbraue hochziehen,يشِد الحاجب لفوق,mit aller Kraft die Augenbraue hochzuziehen
+33,Alltag,dreimal täglich fünf Minuten,تلات مرات في اليوم خمس دقايق,Lieber dreimal täglich fünf Minuten ruhig vorm Spiegel üben
+34,Alltag,einmal zu lange,مرة واحدة طويلة أوي,als einmal zu lange

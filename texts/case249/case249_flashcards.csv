@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Guillain-Barré-Syndrom (GBS),متلازمة غيلان-باريه (التهاب الأعصاب الحاد),Diese nächtlichen Nervenschmerzen sind bei GBS ganz typisch
+2,Klinik,die Plasmapherese,الفصل البلازما (غسيل البلازما),Die Kraft in Ihren Beinen kommt ja seit der Plasmapherese schon schön zurück
+3,Klinik,der Nervenschmerz,ألم في العصب,unter brennenden Nervenschmerzen im unteren Rücken
+4,Klinik,brennend,حارق (إحساس حرقان),brennenden Nervenschmerzen im unteren Rücken
+5,Klinik,der untere Rücken,أسفل الضهر,die komplette Spannung aus dem unteren Rücken
+6,Klinik,der Oberschenkel,الفخد,in den Oberschenkeln leiden
+7,Klinik,die Rückseite der Beine,ضهر الرجلين,zieht und brennt es an der Rückseite der Beine
+8,Klinik,der Muskelkater,شد عضلي بعد المجهود,wie ein heftiger Muskelkater
+9,Klinik,der Stromschlag,صدمة كهربا,plus Stromschläge
+10,Klinik,die Nervenwurzel,جذر العصب,weil die gereizten Nervenwurzeln beim flachen Liegen
+11,Klinik,gereizt,متهيج,weil die gereizten Nervenwurzeln
+12,Klinik,unter Zug stehen,يبقى مشدود,beim flachen Liegen leicht unter Zug stehen
+13,Klinik,entzündet,ملتهب,Weil die entzündeten Nervenbahnen jetzt entspannt
+14,Klinik,die Spannung,الشد / التوتر,das nimmt ja sofort die komplette Spannung aus dem unteren Rücken
+15,Lagerung,das Lagerungskissen,وسادة التوضيب,Haben Sie denn ein großes Lagerungskissen zu Hause?
+16,Lagerung,der Stufenlagerungswürfel,مكعب وضعية الدرج (بيميل الرجلين),Ich schiebe Ihnen diesen großen Stufenlagerungswürfel unter die Unterschenkel
+17,Lagerung,der Unterschenkel,السمانة (تحت الرُكبة),unter die Unterschenkel
+18,Lagerung,die Hüfte,الحوض,sodass Hüfte und Knie im rechten Winkel gebeugt sind
+19,Lagerung,das Knie,الرُكبة,sodass Hüfte und Knie im rechten Winkel gebeugt sind
+20,Lagerung,der rechte Winkel,الزاوية القايمة (٩٠ درجة),im rechten Winkel gebeugt sind
+21,Lagerung,beugen,يثني,im rechten Winkel gebeugt sind
+22,Lagerung,die Liege,الشيزلونج / سرير الفحص,Probieren wir mal sofort hier auf der Liege den Unterschied aus
+23,Lagerung,die Matratze,المرتبة,ich liege einfach flach auf einer normalen Matratze
+24,Lagerung,flach liegen,ينام مسطح,sobald ich abends flach im Bett liege
+25,Lagerung,das Ziehen,الشد,wie das Ziehen hinten sofort nachlässt
+26,Lagerung,nachlassen,يخف,wie das Ziehen hinten sofort nachlässt
+27,Therapie,das Kabel,السلك,wie ein lockeres Kabel im Bogen liegen
+28,Therapie,stramm,مشدود على الآخر,statt stramm gezogen zu werden
+29,Therapie,entspannt,مرتاح / مرتخي,jetzt entspannt wie ein lockeres Kabel
+30,Therapie,das Hilfsmittel,وسيلة مساعدة,als Hilfsmittel fürs Bett
+31,Alltag,verschreiben,يكتب (روشتة),so einen Würfel verschreibt Ihnen Ihr Hausarzt
+32,Alltag,der Hausarzt,دكتور الأسرة,verschreibt Ihnen Ihr Hausarzt direkt
+33,Alltag,die Kraft,القوة,Die Kraft in Ihren Beinen kommt ja seit der Plasmapherese
+34,Alltag,tagsüber,بالنهار,tagsüber beim Bewegen geht es

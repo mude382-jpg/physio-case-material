@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Bewegungsbad,مسبح العلاج الحركي (مسبح دافي جوه عيادة علاج طبيعي),Krankengymnastik im Bewegungsbad
+2,Rezept,die Krankengymnastik,العلاج الطبيعي بالحركة,Krankengymnastik im Bewegungsbad
+3,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat mir jetzt 'Krankengymnastik im Bewegungsbad' aufgeschrieben
+4,Klinik,die Arthrose,الخشونة (خشونة المفصل),An Land schmerzt meine rechte Hüfte wegen der Arthrose
+5,Klinik,die Hüfte,مفصل الورك,An Land schmerzt meine rechte Hüfte
+6,Klinik,das Hüftgelenk,مفصل الورك (المفصل نفسه),Das Wasser wirkt für Ihr Hüftgelenk wie eine sanfte Hebebühne
+7,Klinik,das Übergewicht,الوزن الزايد,wegen der Arthrose und meinem Übergewicht
+8,Klinik,schmerzen (es schmerzt),بيوجع,An Land schmerzt meine rechte Hüfte
+9,Klinik,der Schritt,الخطوة,bei jedem Schritt
+10,Klinik,der Gelenkdruck,الضغط جوه المفصل,ist dieser tiefe Gelenkdruck sofort wie weggeblasen
+11,Klinik,die Leiste,منطقة الأربية (بين البطن والفخذ),ohne dass es in der Leiste sticht
+12,Klinik,stechen,يلسع / وخزة حادة,ohne dass es in der Leiste sticht
+13,Sicherheit,der Sicherheitscheck,فحص الأمان قبل الجلسة,Wichtiger Sicherheitscheck vorab
+14,Sicherheit,die offenen Hautstellen,جروح مفتوحة في الجلد,Haben Sie offene Hautstellen
+15,Sicherheit,die Blasenentzündung,التهاب المثانة,eine akute Blasenentzündung
+16,Sicherheit,der Bluthochdruck,ضغط الدم العالي,unkontrollierten Bluthochdruck
+17,Sicherheit,unkontrolliert,مش متحكم فيه,unkontrollierten Bluthochdruck
+18,Sicherheit,eingestellt (Blutdruck),مظبوط بالدوا,mein Blutdruck ist super eingestellt
+19,Sicherheit,heil,سليم / مافيهوش جرح,"Nein, alles heil"
+20,Therapie,der Auftrieb,قوة الطفو,trägt der Auftrieb fast achtzig Prozent Ihres Körpergewichts
+21,Therapie,das Körpergewicht,وزن الجسم,fast achtzig Prozent Ihres Körpergewichts
+22,Therapie,brusttief,بعمق لحد الصدر,"Im brusttiefen, zweiunddreißig Grad warmen Wasser"
+23,Therapie,zweiunddreißig Grad,اتنين وتلاتين درجة,"Im brusttiefen, zweiunddreißig Grad warmen Wasser"
+24,Therapie,die Hebebühne,رافعة / منصة رفع,wie eine sanfte Hebebühne
+25,Therapie,sanft,ناعم / هادي,wie eine sanfte Hebebühne
+26,Therapie,durchbewegen,يحرّك المفصل في مداه الكامل,die Hüfte heute endlich wieder voll durchbewegen
+27,Therapie,die Gesäßmuskeln,عضلات المؤخرة,die Gesäßmuskeln gegen den weichen Wasserwiderstand kräftigen
+28,Therapie,der Wasserwiderstand,مقاومة الماية,gegen den weichen Wasserwiderstand
+29,Therapie,kräftigen,يقوّي,die Gesäßmuskeln gegen den weichen Wasserwiderstand kräftigen
+30,Alltag,Guten Morgen,صباح الخير,"Guten Morgen, Herr Wüst-Bärenfänger"
+31,Alltag,sich freuen auf,متحمس / مبسوط لـ,ich freue mich richtig auf das warme Wasser
+32,Alltag,das warme Wasser,الماية الدافية,ich freue mich richtig auf das warme Wasser
+33,Alltag,Wahnsinn,حاجة غريبة / مش معقول,"Wahnsinn, kaum stehe ich im Wasser"
+34,Alltag,weggeblasen,اتنفض / اختفى في ثانية,ist dieser tiefe Gelenkdruck sofort wie weggeblasen

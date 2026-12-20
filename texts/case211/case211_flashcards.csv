@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Brust-OP,عملية الثدي (جراحة الثدي),Drei Wochen nach meiner Brust-OP
+2,Klinik,der Wächterlymphknoten,العقدة اللمفاوية الحارسة (أول عقدة بيوصلها التصريف),der Entfernung der Wächterlymphknoten
+3,Klinik,die Achsel,الإبط,unter meiner rechten Achsel bis zum Ellbogen
+4,Klinik,der Ellbogen,الكوع,bis zum Ellbogen ein richtiger Strang
+5,Klinik,der Strang,شريط / حبل متصلّب تحت الجلد,"ein richtiger Strang, sobald ich den Arm hebe"
+6,Klinik,das axilläre Web-Syndrom,متلازمة الشبكة الإبطية (شبكة أوتار تحت الإبط),Das nennt man ein axilläres Web-Syndrom
+7,Klinik,das Lymphgefäß,الوعاء اللمفاوي,da hat sich ein kleines Lymphgefäß nach dem Eingriff entzündlich verhärtet
+8,Klinik,der Eingriff,الإجراء / العملية الجراحية,nach dem Eingriff entzündlich verhärtet
+9,Klinik,sich entzündlich verhärten,يتصلّب بسبب الالتهاب,hat sich ein kleines Lymphgefäß nach dem Eingriff entzündlich verhärtet
+10,Klinik,die Spannung,الشد / التوتر,lässt die Spannung sofort ein kleines Stück nach!
+11,Klinik,gespannt,مشدود,wie eine gespannte Gitarrensaite unter der Haut
+12,Klinik,die Gitarrensaite,وتر الجيتار,wie eine gespannte Gitarrensaite
+13,Klinik,verhärtet,متصلّب,Weil dieser verhärtete Strang
+14,Klinik,verklebt,ملزوق / ملتصق,wie ein verklebtes Gummiband
+15,Klinik,das Gummiband,الأستيك (المطاط),wie ein verklebtes Gummiband unter der Haut
+16,Anamnese,dick angeschwollen,منتفخ وتخين,Ist der Arm denn dick angeschwollen
+17,Anamnese,feuerrot,أحمر زي النار,"dick angeschwollen, feuerrot oder haben Sie Fieber?"
+18,Anamnese,das Fieber,السخونية / الحمى,oder haben Sie Fieber?
+19,Anamnese,weder ... noch,لا ... ولا,weder rot noch dick
+20,Anamnese,nachlassen,يخف / يهدّى,lässt die Spannung sofort ein kleines Stück nach!
+21,Anamnese,sich anfühlen wie,حاسّه زي / بيحسّ إنه زي,es fühlt sich wirklich an wie eine gespannte Gitarrensaite
+22,Therapie,der Lymphstrang,الشريط اللمفاوي,ich dehne diesen Lymphstrang jetzt
+23,Therapie,dehnen,يشد / يمدّ (بحرص),ich dehne diesen Lymphstrang jetzt
+24,Therapie,der Gleitgriff,لمسة انزلاقية (تمرير اليد على الجلد),"mit ganz sanften, langsamen Gleitgriffen"
+25,Therapie,sanft,لطيف / هادي,"mit ganz sanften, langsamen Gleitgriffen"
+26,Therapie,ruckartig,مفاجئ / بهزة عنيفة,ohne ruckartig daran zu ziehen
+27,Therapie,behutsam,برقة وبحذر,wenn Sie da so behutsam drüberstreichen
+28,Therapie,drüberstreichen,يمرّر إيده فوق الحتة,wenn Sie da so behutsam drüberstreichen
+29,Therapie,die Wärme,الدفا,mit sanfter Wärme und ruhigem Dehnen
+30,Therapie,sich auflösen,يدوب / يتحلّل ويروح,löst er sich in den nächsten zwei Wochen meist komplett wieder auf
+31,Alltag,den Arm heben,يرفع دراعه,sobald ich den Arm hebe
+32,Alltag,ins Regal greifen,يمد إيده لرفّ فوق,wenn ich oben ins Regal greifen will
+33,Alltag,sobald,أول ما / بمجرد ما,sobald ich den Arm hebe
+34,Alltag,sich bequem hinsetzen,يقعد مرتاح,Setzen Sie sich mal bitte ganz bequem hier hin

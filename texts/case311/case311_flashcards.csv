@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Hüftkopfnekrose,نخر رأس عظمة الفخذ (موت جزء من العظم بسبب نقص الدم),Nach der Diagnose 'Hüftkopfnekrose links im Frühstadium'
+2,Diagnose,das Frühstadium,المرحلة المبكرة,links im Frühstadium
+3,Diagnose,die Diagnose,التشخيص,Nach der Diagnose
+4,Diagnose,der Orthopäde,دكتور العظام,mein Orthopäde hat Teilbelastung verordnet
+5,Diagnose,verordnen,يوصف علاج أو دوا (بورقة),hat Teilbelastung verordnet
+6,Diagnose,die Teilbelastung,تحميل جزئي للرجل (مش كل الوزن عليها),hat Teilbelastung verordnet
+7,Klinik,der Respekt (vor etwas),خوف ممزوج باحترام من حاجة,hab ich echt Respekt vor jedem Schritt
+8,Klinik,der Schritt,خطوة,vor jedem Schritt
+9,Klinik,die Druckspitze,لحظة الضغط العالي على المفصل,nur eben ohne Druckspitzen
+10,Klinik,die Knorpelernährung,تغذية الغضروف,die Knorpelernährung braucht Bewegung
+11,Klinik,der Knochenkern,نواة العظم (قلب رأس العظمة اللي فيه النخر),der geschwächte Knochenkern
+12,Klinik,geschwächt,ضعيف / منهك,der geschwächte Knochenkern
+13,Klinik,die Entlastung,تخفيف الحمل عن المفصل,Entlastung braucht
+14,Klinik,der Entlastungsbereich,نطاق تخفيف الحمل,arbeiten wir heute komplett im Entlastungsbereich
+15,Anatomie,das Gelenk,المفصل,Bewegen dürfen und sollen Sie das Gelenk unbedingt
+16,Anatomie,die Hüfte,الورك / مفصل الفخذ,darf ich die Hüfte überhaupt noch bewegen?
+17,Anatomie,das Bein,الرجل,Ich führe Ihr Bein sanft im Liegen
+18,Anatomie,die Leiste,المنطقة الأربية (أعلى الفخذ من قدام),kurz tief in der Leiste
+19,Entlastung,die Gehstütze,عكاز / عصاية يتسند عليها في المشي,Wie klappt es aktuell mit den Gehstützen im Alltag?
+20,Entlastung,zurechtkommen (mit),يتدبر / يتعامل مع حاجة,komme ich gut zurecht
+21,Entlastung,umdrehen (sich),يلف / يتقلب في مكانه,beim Umdrehen im Bett
+22,Entlastung,stechen,يسيخ / ينخز (ألم حاد سريع),sticht es noch kurz tief
+23,Therapie,führen,يوجّه / يقود حركة العضو بإيده,Ich führe Ihr Bein sanft im Liegen
+24,Therapie,sanft,لطيف / هادي,Ich führe Ihr Bein sanft im Liegen
+25,Therapie,der Zug,شد / سحب خفيف,gebe ganz leichten Zug aus dem Gelenk
+26,Therapie,das Baugerüst,سقالة بتسند المبنى وقت الترميم,wie ein Baugerüst
+27,Therapie,das Gebäude,المبنى / العمارة,das ein Gebäude stützt
+28,Therapie,stützen,يسند / يدعم,das ein Gebäude stützt
+29,Therapie,sanieren,يرمّم / يعمل صيانة,während drunter saniert wird
+30,Therapie,vermeiden,يتجنب,und wir vermeiden harte Sprünge
+31,Therapie,der Sprung,نطة / قفزة,harte Sprünge
+32,Alltag,das Abstoppen,الوقوف المفاجئ / الكبح في نص الحركة,tiefes Abstoppen
+33,Alltag,die Angst,الخوف,Das nimmt mir total die Angst
+34,Alltag,kaputt machen,يبوّظ / يكسر,irgendwas kaputt mache

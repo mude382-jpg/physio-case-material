@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / ورقة التحويل للعلاج,Sie bringen uns heute eine Verordnung über Krankengymnastik für die linke Hüftaußenseite mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,mein Orthopäde hat mir sechsmal Krankengymnastik verordnet
+3,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat mir sechsmal Krankengymnastik verordnet
+4,Rezept,das Rezept ist gültig,الروشتة سارية / صالحة,"Alles klar, das Rezept ist gültig."
+5,Rezept,sechsmal,ست مرات,mein Orthopäde hat mir sechsmal Krankengymnastik verordnet
+6,Anamnese,die Post austragen,يوزّع البوسطه,Ich trage die Post in einem steilen Bergdorf aus
+7,Anamnese,das Bergdorf,قرية جبلية,Ich trage die Post in einem steilen Bergdorf aus
+8,Anamnese,abschüssig,منحدر / نازل,laufe jeden Tag viele abschüssige Straßen und Treppen hinunter
+9,Anamnese,die Posttour,لفّة توزيع البوسطه,weil mir nach meinen Posttouren außen am linken Oberschenkel bis zur Hüfte alles zieht
+10,Anamnese,das Ziehen,الشد,Wann meldet sich dieses Ziehen an der Außenseite im Laufe Ihrer Tour am stärksten?
+11,Anamnese,brennen,حرقان / يحرق,Nach drei Stunden fängt die linke Hüftaußenseite an zu brennen
+12,Klinik,die Hüftaußenseite,الناحية الخارجية من الورك,Sie bringen uns heute eine Verordnung über Krankengymnastik für die linke Hüftaußenseite mit?
+13,Klinik,außen am Oberschenkel,على جنب الفخذ من بره,außen am linken Oberschenkel bis zur Hüfte alles zieht
+14,Klinik,die Sehnenplatte,الشريط الليفي / الصفيحة الوتريّة,sodass die lange Sehnenplatte außen am Oberschenkel die ganze Haltearbeit übernimmt
+15,Klinik,das Taubheitsgefühl,إحساس بالتنميل,Haben Sie zusätzlich ein Taubheitsgefühl im Bein
+16,Klinik,der Kraftverlust,ضعف / فقدان القوة,Kraftverlust im Fuß oder nächtliche Ruheschmerzen?
+17,Klinik,die Ruheschmerzen,ألم وقت الراحة,Kraftverlust im Fuß oder nächtliche Ruheschmerzen?
+18,Klinik,übermüdet,مرهق أوي / جهد زيادة,ist die seitliche Gesäßmuskulatur übermüdet
+19,Klinik,die Haltearbeit übernehmen,يشيل شغل التثبيت,sodass die lange Sehnenplatte außen am Oberschenkel die ganze Haltearbeit übernimmt
+20,Untersuchung,der Einbeinstand,الوقوف على رجل واحدة,Ich schaue mir jetzt Ihre Beckenstabilität im Einbeinstand an
+21,Untersuchung,die Beckenstabilität,ثبات الحوض,Ich schaue mir jetzt Ihre Beckenstabilität im Einbeinstand an
+22,Untersuchung,die Spannung prüfen,يفحص الشد,und prüfe die Spannung der seitlichen Hüft- und Gesäßmuskulatur
+23,Untersuchung,die Gesäßmuskulatur,عضلة المقعدة,die seitliche Gesäßmuskulatur übermüdet
+24,Untersuchung,die Hüftstabilisatoren,عضلات تثبيت الورك,starten mit gezielten Kräftigungsübungen für die Hüftstabilisatoren
+25,Therapie,abbremsen,يفرمل / يبطّئ,muss die seitliche Hüftmuskulatur das Becken bei jedem Schritt abbremsen
+26,Therapie,entlasten,يخفف الحمل,"Unser Ziel ist es, die Gesäßmuskulatur zu stärken und die Außenseite zu entlasten."
+27,Therapie,lockern,يفك / يرخي,Wir lockern heute behutsam die seitliche Gesäßmuskulatur
+28,Therapie,die Kräftigungsübung,تمرين تقوية,starten mit gezielten Kräftigungsübungen für die Hüftstabilisatoren
+29,Therapie,der Spanngurt,حزام ربط مشدود,"wie ein Spanngurt, der zu straff über eine Kante gezogen wird"
+30,Alltag,die Trekkingstöcke,عصايات المشي,vorübergehend leicht federnde Trekkingstöcke zur Entlastung
+31,Alltag,die Bergabstrecke,المنحدر / الطريق النازل,Nutzen Sie bei steilen Bergabstrecken im Dorf
+32,Alltag,das Kissen zwischen die Knie,مخدة بين الرجلين,legen Sie nachts ein Kissen zwischen die Knie
+33,Alltag,auf der Seite liegen,ينام على الجنب,abends kann ich kaum auf der linken Seite liegen
+34,Alltag,behutsam,بشويش / بحذر,Wir lockern heute behutsam die seitliche Gesäßmuskulatur

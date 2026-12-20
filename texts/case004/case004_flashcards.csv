@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج الطبيعي),Haben Sie Ihre Verordnung dabei?
+2,Rezept,der Reha-Bericht,تقرير التأهيل,Haben Sie Ihren Reha-Bericht dabei?
+3,Rezept,das Rezept,الروشتة اللي بيكتبها الدكتور,Hier ist das Rezept von meinem Orthopäden.
+4,Rezept,der Orthopäde,دكتور العظام,Hier ist das Rezept von meinem Orthopäden.
+5,Rezept,der Abschlussbericht,التقرير النهائي,Hier ist der Abschlussbericht der Klinik.
+6,Rezept,die Krankengymnastik (KG),العلاج الطبيعي بالحركة والتمارين,Sechsmal Krankengymnastik nach Knie-TEP links.
+7,Rezept,korrekt ausgefüllt,متعبّية / مكتوبة صح,Sechsmal Krankengymnastik ist korrekt ausgefüllt.
+8,Klinik,die Knie-TEP,مفصل ركبة صناعي (TEP = Totalendoprothese),Sechsmal Krankengymnastik nach Knie-TEP links.
+9,Klinik,die Operation,العملية,Wie geht es Ihnen acht Wochen nach der Operation?
+10,Klinik,die Reha,التأهيل (مرحلة إعادة التأهيل),Das Rezept ist von meinem Orthopäden nach meiner Reha.
+11,Klinik,überwärmt,سخنة زيادة (حرارة موضعية),Ist das Knie nach dem Treppensteigen stark überwärmt?
+12,Klinik,pochen,ينبض (الألم بينبض),Pochen die Schmerzen in Ruhe?
+13,Klinik,spannen,يشد,Es spannt nur etwas über der Kniescheibe.
+14,Klinik,die Kniescheibe,صابونة الركبة,Es spannt nur etwas über der Kniescheibe.
+15,Untersuchung,die Liege,سرير الفحص (الكويسة),Setzen Sie sich bitte auf die Liege.
+16,Untersuchung,die Hauttemperatur,درجة حرارة الجلد,Ich prüfe zuerst die Hauttemperatur.
+17,Untersuchung,die Beweglichkeit,الحركة / المرونة,Ich schaue mir die Beweglichkeit der Narbe an.
+18,Untersuchung,die Narbe,الجرح / أثر العملية,Ich schaue mir die Beweglichkeit der Narbe an.
+19,Untersuchung,der Winkelmesser,المنقلة (أداة قياس الزوايا),Ich messe mit dem Winkelmesser exakt aus.
+20,Untersuchung,die Streckung,الفرد (فرد الركبة),Die Streckung ist komplett bei null Grad.
+21,Untersuchung,die Beugung,الثني (ثني الركبة),Bei der Beugung sind wir bei 95 Grad.
+22,Untersuchung,das Gangbild,شكل المشية,Das ist für ein sicheres Gangbild Gold wert.
+23,Therapie,mobilisieren,يحرّك بلطف (تحريك الأنسجة),Wir mobilisieren heute sanft die Narbe.
+24,Therapie,dehnen,يمدّ (شد العضلة),Wir dehnen den Oberschenkel vorsichtig auf.
+25,Therapie,übertreiben,يبالغ,Übertreiben Sie es nicht bis in den Schmerz hinein.
+26,Therapie,das Standfahrrad,الدراجة الثابتة,Zu Hause können Sie auf einem Standfahrrad pendeln.
+27,Therapie,der Sattel,السرج (كرسي الدراجة),Auf einem Standfahrrad mit hohem Sattel.
+28,Therapie,pendeln,حركة رايح جاي,Erst einmal nur vor- und zurückpendeln.
+29,Therapie,das Ziel,الهدف,Unser klares Ziel sind diese fehlenden 15 Grad Beugung.
+30,Alltag,der Alltag,الحياة اليومية,Wie geht es Ihnen jetzt im Alltag?
+31,Alltag,der zweite Stock,الدور التاني,Ich wohne im zweiten Stock ohne Aufzug.
+32,Alltag,die Treppe,السلم,Ich schaffe die Treppen schon ganz gut.
+33,Alltag,die Gehstütze,العكاز / وسيلة المساعدة على المشي,Auf gerader Strecke laufe ich ohne Gehstützen.
+34,Alltag,der Oberschenkel,الفخذ,Der vordere Oberschenkel bremst noch.
+35,Alltag,sich an etwas halten,يلتزم بحاجة,Ich halte mich daran.

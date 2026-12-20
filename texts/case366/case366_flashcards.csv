@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Manuelle Therapie,العلاج اليدوي,Manuelle Therapie bei zervikaler Nervenwurzelreizung C6 rechts
+2,Rezept,das Rezept,الروشتة,Auf meinem Rezept steht
+3,Rezept,die zervikale Nervenwurzelreizung,تهيج جذر العصب في الرقبة,zervikaler Nervenwurzelreizung C6 rechts
+4,Rezept,die Radikulopathie,اعتلال جذر العصب,zervikaler Radikulopathie C6
+5,Rezept,die Gleitmobilisation,التحريك الانزلاقي,Gleitmobilisation des Nervus medianus
+6,Rezept,der Nervus medianus,العصب المتوسط,Gleitmobilisation des Nervus medianus
+7,Klinik,der Nacken,الرقبة (من ورا),zieht es mir vom Nacken bis in den rechten Daumen
+8,Klinik,der Daumen,الإبهام,zieht es mir vom Nacken bis in den rechten Daumen
+9,Klinik,die Nervenwurzel,جذر العصب,Wenn die Nervenwurzel am Hals gereizt ist
+10,Klinik,gereizt,متهيّج,Wenn die Nervenwurzel am Hals gereizt ist
+11,Klinik,der Armnerv,عصب الدراع,verliert der Armnerv oft seine natürliche Gleitfähigkeit im Gewebe
+12,Klinik,die Gleitfähigkeit,القدرة على الانزلاق,verliert der Armnerv oft seine natürliche Gleitfähigkeit im Gewebe
+13,Klinik,der Kraftverlust,فقدان القوة / ضعف,Haben Sie denn Kraftverlust beim Greifen einer Kaffeetasse
+14,Klinik,die Kaffeetasse,فنجان القهوة,Haben Sie denn Kraftverlust beim Greifen einer Kaffeetasse
+15,Klinik,die Nachtschmerzen,ألم بالليل,oder starke Nachtschmerzen
+16,Klinik,das Ziehen,الشد,es ist wirklich nur dieses Ziehen beim Strecken des Arms
+17,Untersuchung,die Kraft,القوة,"Nein, die Kraft ist voll da"
+18,Untersuchung,nachts schlafen,ينام بالليل,nachts schlafe ich gut
+19,Untersuchung,das Strecken des Arms,فرد الدراع,beim Strecken des Arms
+20,Untersuchung,das Handgelenk,رسغ اليد,strecken Sie das Handgelenk nach hinten
+21,Untersuchung,die rechte Seite,الناحية اليمين,neigen den Kopf gleichzeitig zur rechten Seite
+22,Untersuchung,der Kopf,الرأس,Wenn ich den Kopf gleichzeitig mitbewege
+23,Therapie,die Neurodynamik nach Butler,النيوروديناميك بطريقة بتلر,gezielte Neurodynamik nach Butler
+24,Therapie,der Nerv,العصب,Statt den Nerv stramm zu ziehen
+25,Therapie,stramm ziehen,يشد بقوة / يشد جامد,Statt den Nerv stramm zu ziehen
+26,Therapie,hin- und hergleiten,ينزلق جيئة وذهاباً,lassen wir ihn sanft hin- und hergleiten
+27,Therapie,sanft,براحة / بلطف,lassen wir ihn sanft hin- und hergleiten
+28,Therapie,behutsam öffnen,يفتح بلطف,während ich Ihren Nacken behutsam öffne
+29,Therapie,behutsam,بحذر وبهدوء,während ich Ihren Nacken behutsam öffne
+30,Therapie,kribbeln,تنميل / وخز,ohne dass es kribbelt
+31,Alltag,der Laptop,اللابتوب,immer wenn ich länger am Laptop sitze
+32,Alltag,länger sitzen,يقعد فترة طويلة,immer wenn ich länger am Laptop sitze
+33,Alltag,der Faden durch ein Öhr,الخيط اللي بيتسحب من الودن (تشبيه),wie beim Durchziehen eines Fadens durch ein Öhr
+34,Alltag,sich freier anfühlen,يحس إنه أوسع وأخف,sondern fühlt sich direkt freier an

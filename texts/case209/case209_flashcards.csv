@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Gebärmuttersenkung,هبوط الرحم,eine leichte Gebärmutter- und Blasensenkung festgestellt
+2,Diagnose,die Blasensenkung,هبوط المثانة,eine leichte Gebärmutter- und Blasensenkung festgestellt
+3,Diagnose,die Rektozele,الركتوسيل (فتق في جدار المستقيم),Deszensus uteri & Rektozele
+4,Diagnose,die Senkungsbeschwerden,أعراض الهبوط,Senkungsbeschwerden
+5,Diagnose,die Beckenboden-Physiotherapie,علاج طبيعي لقاع الحوض,Beckenboden-Physiotherapie
+6,Klinik,der Druck nach unten,ضغط نازل لتحت,spüren Sie diesen Druck nach unten vor allem abends?
+7,Klinik,das schwere Gewicht,الوزن التقيل,als würde ein schweres Gewicht nach unten ziehen
+8,Klinik,das Ziehen im Kreuz,شد باهت في أسفل الضهر (منطقة العجز),ein dumpfes Ziehen im Kreuz
+9,Klinik,das Wasserlassen,التبول,Wasserlassen klappt normal
+10,Klinik,die Pflanztöpfe,أواني الزرع,den ganzen Tag schwere Pflanztöpfe gehoben habe
+11,Klinik,das Gartencenter,المشتل / مركز البستنة,nach der Arbeit im Gartencenter
+12,Klinik,der untere Rücken,أسفل الضهر,Schmerzen im unteren Rücken
+13,Anamnese,die Gynäkologin,دكتورة النساء,Ihre Gynäkologin hat eine leichte Gebärmutter- und Blasensenkung festgestellt
+14,Anamnese,der angehaltene Atem,النفس المحبوس,Beim Heben mit angehaltenem Atem
+15,Anamnese,die Beckenorgane,أعضاء الحوض,mit voller Wucht auf die Beckenorgane
+16,Anamnese,die Wucht,القوة / الشدة,mit voller Wucht
+17,Therapie,die Beckenbodentherapie,علاج قاع الحوض,gezielte Beckenbodentherapie aufgeschrieben
+18,Therapie,die Hebetechnik,تقنية الرفع,unsere wichtigste Hebetechnik für Ihren Arbeitsalltag
+19,Therapie,den Beckenboden nach innen oben ziehen,يشد قاع الحوض لجوه ولفوق,Sie ziehen erst den Beckenboden leicht nach innen oben
+20,Therapie,ausatmen,يطلّع النفس,atmen während des Hochhebens hörbar
+21,Therapie,das Hochheben,الرفع لفوق,während des Hochhebens
+22,Therapie,das Haltegewebe,الأنسجة الماسكة / الداعمة,stabilisieren wir das Haltegewebe
+23,Therapie,stabilisieren,يثبّت / يقوّي,stabilisieren wir das Haltegewebe so gut
+24,Therapie,um eine Operation herumkommen,يخلص من غير عملية,dass Sie um eine Operation herumkommen
+25,Therapie,das regelmäßige Training,التمرين المنتظم,Mit regelmäßigem Training
+26,Technik,das Zwerchfell,الحجاب الحاجز,drückt das Zwerchfell von oben
+27,Technik,das Überdruckventil,صمام تنفيس الضغط,wie ein Überdruckventil nach oben wirkt
+28,Technik,nach unten pressen,يضغط لتحت,statt nach unten auf den Beckenboden zu pressen
+29,Technik,der Beckenboden,قاع الحوض,statt nach unten auf den Beckenboden zu pressen
+30,Alltag,der Arbeitsalltag,يوم الشغل,für Ihren Arbeitsalltag
+31,Alltag,abends nach der Arbeit,بالليل بعد الشغل,Genau abends nach der Arbeit im Gartencenter
+32,Alltag,die Kiste,الصندوق / الكرتونة,Stellen Sie sich mal hier vor die Kiste
+33,Alltag,die Luft anhalten,يحبس النفس,statt die Luft anzuhalten
+34,Alltag,die Verkäuferin im Gartencenter,البائعة في المشتل,Verkäuferin im Gartencenter

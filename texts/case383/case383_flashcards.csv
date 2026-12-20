@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Kubitaltunnelsyndrom,متلازمة النفق الزندي عند الكوع (تهيّج العصب الزندي),Konservative Therapie bei Kubitaltunnelsyndrom
+2,Klinik,der Ellennerv,العصب الزندي,mein Ellennerv links ist am Ellbogen leicht gereizt
+3,Klinik,der Ellbogen,الكوع,ist am Ellbogen leicht gereizt
+4,Klinik,gereizt,متهيّج,am Ellbogen leicht gereizt
+5,Klinik,die OP (Operation),العملية الجراحية,aber eine OP ist noch nicht nötig
+6,Klinik,der Neurologe,دكتور المخ والأعصاب,Mein Neurologe meinte
+7,Klinik,eingeschlafen,نايم من التنميل,morgens wache ich oft mit eingeschlafenem kleinen Finger
+8,Klinik,der kleine Finger,الخنصر (الصباع الصغير),eingeschlafenem kleinen Finger
+9,Klinik,der Ringfinger,البنصر,kleinen Finger und Ringfinger
+10,Klinik,das Kribbeln,نمنمة / تنميل,sanftes Nervengleiten ohne Kribbeln
+11,Anatomie,der Sulcus ulnaris,الأخدود الزندي عند الكوع,Sulcus-ulnaris-Reizung
+12,Anatomie,die Reizung,تهيّج,Sulcus-ulnaris-Reizung
+13,Anatomie,innen am Ellbogen,من جوه عند الكوع,wird der Nerv innen am Ellbogen langgezogen und gedrückt
+14,Anatomie,langgezogen,مشدود / ممدود,langgezogen und gedrückt
+15,Anatomie,gedrückt,مضغوط عليه,langgezogen und gedrückt
+16,Anatomie,einknicken,يتقفل / ينثني لآخره,damit er nicht voll einknickt
+17,Untersuchung,anwinkeln,يحني (الكوع),Nachts winkelt man den Arm im Schlaf oft stark an
+18,Untersuchung,sich aufstützen,يركن / يتسند على,Stützen Sie den linken Ellbogen tagsüber auch oft auf der harten Schreibtischkante auf?
+19,Untersuchung,die Schreibtischkante,حرف المكتب,auf der harten Schreibtischkante auf
+20,Untersuchung,tagsüber,بالنهار / طول اليوم,tagsüber auch oft
+21,Therapie,der Dauerdruck,الضغط المستمر,diesen Dauerdruck raus
+22,Therapie,abpolstern,يبطّن / يحط حاجة طرية,polstern Sie die Armlehne weich ab
+23,Therapie,die Armlehne,مسند الدراع,polstern Sie die Armlehne weich ab
+24,Therapie,weich,طري / ناعم,die Armlehne weich ab
+25,Therapie,das Handtuch,الفوطة,ein lockeres Handtuch um den Ellbogen
+26,Therapie,locker,مرتخي / سايب,ein lockeres Handtuch
+27,Therapie,umwickeln,يلف حوالين,nachts wickeln Sie ein lockeres Handtuch um den Ellbogen
+28,Therapie,das Nervengleiten,تمرين انزلاق العصب,sanftes Nervengleiten ohne Kribbeln
+29,Therapie,sanft,هادي / بالراحة,sanftes Nervengleiten
+30,Therapie,der Anschlagpuffer,وسادة طرية بتمنع الرجوع لآخر المدى,wie ein weicher Anschlagpuffer
+31,Alltag,der Schlaf,النوم,Nachts winkelt man den Arm im Schlaf oft stark an
+32,Alltag,beim Tippen,وقت الكتابة على الكيبورد,"Tatsächlich ja, beim Tippen lehne ich mich fast immer auf dem linken Ellbogen ab"
+33,Alltag,sich ablehnen,يتسند / يستند,lehne ich mich fast immer auf dem linken Ellbogen ab
+34,Alltag,sich umsetzen lassen,ينفع يتنفّذ,lässt sich super einfach umsetzen

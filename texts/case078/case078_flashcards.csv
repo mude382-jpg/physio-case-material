@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Rippenprellung,كدمة في الضلوع,ein Rezept über Krankengymnastik nach einer Rippenprellung rechts
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Du bringst uns heute ein Rezept über Krankengymnastik nach einer Rippenprellung rechts mit?
+3,Rezept,das Rezept,الروشتة,Du bringst uns heute ein Rezept über Krankengymnastik
+4,Rezept,das Röntgen,الأشعة السينية,Ein Bruch wurde beim Röntgen ausgeschlossen
+5,Rezept,der Bruch,الكسر,"Ein Bruch wurde beim Röntgen ausgeschlossen, aber es zieht immer noch ziemlich."
+6,Klinik,der Handball,كرة اليد,vor vier Wochen habe ich beim Handball einen Ellbogen genau auf die rechten Rippen bekommen
+7,Klinik,der Ellbogen,الكوع,habe ich beim Handball einen Ellbogen genau auf die rechten Rippen bekommen
+8,Klinik,die Rippen,الضلوع,genau auf die rechten Rippen bekommen
+9,Klinik,der Brustkorb,القفص الصدري,hat sich dein Brustkorb auf der rechten Seite wahrscheinlich etwas zusammengezogen
+10,Klinik,die Brustkorbseite,ناحية القفص الصدري,sticht es an der rechten Brustkorbseite
+11,Klinik,stechen,وخزة / بيخز,sticht es an der rechten Brustkorbseite
+12,Klinik,ziehen,شدّ,aber es zieht immer noch ziemlich
+13,Klinik,die Atemnot,ضيق النفس,"Hast du aktuell noch Atemnot in Ruhe, Fieber oder blutigen Husten bemerkt?"
+14,Klinik,das Fieber,السخونية,"Atemnot in Ruhe, Fieber oder blutigen Husten"
+15,Klinik,blutiger Husten,كحة فيها دم,"Atemnot in Ruhe, Fieber oder blutigen Husten bemerkt?"
+16,Klinik,der Aufprall,الخبطة / الاصطدام,Die Muskeln zwischen deinen rechten Rippen sind nach dem Aufprall noch fest verkrampft
+17,Klinik,verkrampft,متكربن / مشدود,nach dem Aufprall noch fest verkrampft
+18,Untersuchung,die Beweglichkeit,الحركة / المرونة,Ich schaue mir jetzt die Beweglichkeit deiner rechten Rippen beim Einatmen an
+19,Untersuchung,abtasten,يتحسّس بالفحص,taste behutsam die Zwischenrippenmuskulatur ab
+20,Untersuchung,die Zwischenrippenmuskulatur,العضلات اللي بين الضلوع,und taste behutsam die Zwischenrippenmuskulatur ab
+21,Untersuchung,einatmen,ياخد نفس / شهيق,die Beweglichkeit deiner rechten Rippen beim Einatmen
+22,Untersuchung,das Luftholen,أخد النفس,es tut wirklich nur beim Strecken des rechten Arms und beim tiefen Luftholen weh
+23,Therapie,die Ziehharmonika,الأكورديون,"wie eine Ziehharmonika, die auf einer Seite etwas klemmt"
+24,Therapie,die Seitenlage,النوم على الجنب,mit sanften Dehnübungen in Seitenlage
+25,Therapie,die Dehnübung,تمرين الشدّ,mit sanften Dehnübungen in Seitenlage
+26,Therapie,die Flanke,الجنب / الخاصرة,gezielter Atmung in die rechte Flanke
+27,Therapie,geschmeidig,مرن / ناعم,diese Seite wieder geschmeidig zu dehnen
+28,Therapie,die Wärmflasche,قربة الماية السخنة,Leg dir abends zu Hause eine warme Wärmflasche auf die Seite
+29,Therapie,das Pass-Training,تمرين التمرير (الباص),fang nächste Woche erst langsam wieder mit lockerem Pass-Training an
+30,Alltag,der Schreiner,النجّار,Ich mache eine Ausbildung zum Schreiner.
+31,Alltag,die Ausbildung,التدريب المهني,Wann merkst du das Ziehen im Alltag oder in deiner Ausbildung am stärksten?
+32,Alltag,das Holzbrett,لوح الخشب,sobald ich ein großes Holzbrett mit beiden Armen hochhebe
+33,Alltag,hochheben,يرفع,sobald ich ein großes Holzbrett mit beiden Armen hochhebe
+34,Alltag,gähnen,يتوب,morgens kräftig gähnen muss

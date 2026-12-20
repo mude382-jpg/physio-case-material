@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Auffahrunfall,التصادم من ورا (عربية تخبط فيك من ورا),Vier Wochen nach dem Auffahrunfall
+2,Klinik,der Aufprall,الصدمة / الاصطدام,Nach so einem plötzlichen Aufprall
+3,Klinik,die Halskrause,طوق الرقبة (الجبيرة),je länger man eine Halskrause trägt
+4,Klinik,der Nacken,الرقبة (من ورا),weil der Nacken sofort dichtmacht
+5,Klinik,die Nackenmuskulatur,عضلات الرقبة,schaltet die tiefe Nackenmuskulatur erst mal auf Schutzspannung
+6,Klinik,die Schutzspannung,شدّ وقائي (العضلة بتقفل عشان تحمي نفسها),schaltet die tiefe Nackenmuskulatur erst mal auf Schutzspannung
+7,Klinik,der Schwindel,الدوار,Haben Sie denn aktuell Schwindel oder Kribbeln in den Fingern?
+8,Klinik,das Kribbeln,التنميل / الوخز,Haben Sie denn aktuell Schwindel oder Kribbeln in den Fingern?
+9,Klinik,die Kopfschmerzen,الصداع,macht dumpfe Kopfschmerzen
+10,Klinik,dumpf,باهت (صداع تقيل مش ناخر),macht dumpfe Kopfschmerzen
+11,Klinik,das Röntgen,الأشعة السينية,ist im Röntgen und MRT zwar nichts gebrochen oder gerissen
+12,Klinik,das MRT,الرنين المغناطيسي,ist im Röntgen und MRT zwar nichts gebrochen oder gerissen
+13,Klinik,gebrochen oder gerissen,مكسور ولا مقطوع,ist im Röntgen und MRT zwar nichts gebrochen oder gerissen
+14,Klinik,das HWS-Schleudertrauma,الشدّة العنقية (إصابة السوط) في فقرات الرقبة,Chronisches HWS-Schleudertrauma
+15,Klinik,WAD Grad II,إصابة سوطية مرتبطة بالرقبة من الدرجة التانية,WAD Grad II nach Auffahrunfall
+16,Untersuchung,der Schulterblick,البصّة على الجناب قبل ما تغيّر الحارة,den Kopf beim Schulterblick zu drehen
+17,Untersuchung,sich kaum trauen,ما يقدرش يجرؤ / ما عندوش الجرأة,ich traue mich kaum
+18,Untersuchung,dichtmachen,يقفل / يتخشّب (العضلة بتقفل),weil der Nacken sofort dichtmacht
+19,Therapie,die Beweglichkeit,الحركة / المرونة,die natürliche Beweglichkeit
+20,Therapie,spielerisch,بشكل لعبي,heute spielerisch zurück
+21,Therapie,mit Gewalt ziehen,يشدّ بالعافية,ohne mit Gewalt zu ziehen
+22,Therapie,das Stirnband,شريطة على الجبهة,dieses leichte Stirnband
+23,Therapie,der Laserpointer,مؤشر الليزر,mit dem kleinen Laserpointer
+24,Therapie,der Lichtpunkt,نقطة النور,mit dem Lichtpunkt ganz ruhig
+25,Therapie,die liegende Acht,رقم ٨ نايم,eine liegende Acht an die Wand
+26,Therapie,die Tiefenmuskeln,العضلات العميقة,die kleinen Tiefenmuskeln
+27,Therapie,wie auf Schienen,زي ما يكون ماشي على قضبان (بسلاسة),flüssig wie auf Schienen
+28,Therapie,den Kopf steif halten,يخلي الراس متخشبة,den Kopf steif hält
+29,Therapie,die Sensomotorik,الحس والحركة (تحكم المخ في الحركة بالإحساس),Sensomotorik & Angstreduktion
+30,Therapie,die Angstreduktion,تقليل الخوف / القلق,Sensomotorik & Angstreduktion
+31,Beruf,die Bankkauffrau,موظفة بنك,(Bankkauffrau)
+32,Fachgebiet,die Schmerztherapie,علاج الألم,Schmerztherapie & Orthopädie
+33,Fachgebiet,die Orthopädie,تخصص العظام,Schmerztherapie & Orthopädie
+34,Alltag,die Wand,الحيطة,eine liegende Acht an die Wand

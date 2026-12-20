@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Manuelle Therapie,العلاج اليدوي (علاج بالمهارات اليدوية),Ihr Hausarzt hat Sie mit einer dringenden Verordnung über Manuelle Therapie geschickt?
+2,Rezept,die dringende Verordnung,روشتة مستعجلة / إحالة عاجلة,Ihr Hausarzt hat Sie mit einer dringenden Verordnung geschickt.
+3,Rezept,der Hausarzt,دكتور البيت,Ihr Hausarzt hat Sie geschickt.
+4,Rezept,die Sprechstunde,مواعيد العيادة / وقت الكشف,"Ich bin heilfroh, dass ich nach Sprechstundenschluss noch kommen durfte."
+5,Klinik,der Stich,طعنة حادة,Gestern hatte ich plötzlich einen so heftigen Stich in der linken Brustseite.
+6,Klinik,die Brustseite,ناحية الصدر,Ich hatte einen heftigen Stich in der linken Brustseite.
+7,Klinik,das EKG,رسم القلب,"Ja, EKG und Blutwerte in der Praxis waren völlig unauffällig."
+8,Klinik,die Blutwerte,تحاليل الدم,EKG und Blutwerte in der Praxis waren völlig unauffällig.
+9,Klinik,unauffällig,سليم / مفيش فيه حاجة,EKG und Blutwerte waren völlig unauffällig.
+10,Klinik,der Zwischenrippennerv,العصب بين الضلوع,Die Blockade reizt jetzt den Zwischenrippennerv beim Atmen.
+11,Klinik,die Interkostalneuralgie,التهاب العصب بين الضلوع,Die Blockade reizt jetzt den Zwischenrippennerv beim Atmen.
+12,Klinik,atemabhängig,مرتبط بالتنفس,Es ist wirklich streng atem- und bewegungsabhängig.
+13,Klinik,bewegungsabhängig,مرتبط بالحركة,Es ist wirklich streng atem- und bewegungsabhängig.
+14,Red Flags,die Atemnot in Ruhe,ضيق نفس وإنت مرتاح,Treten aktuell Atemnot in Ruhe auf?
+15,Red Flags,der kalte Schweiß,عرق بارد,Treten aktuell kalter Schweiß oder Ausstrahlungen in den linken Kiefer auf?
+16,Red Flags,die Ausstrahlung,امتداد الألم لمنطقة تانية,Treten aktuell Ausstrahlungen in den linken Kiefer auf?
+17,Red Flags,der Kiefer,الفك,Treten aktuell Ausstrahlungen in den linken Kiefer auf?
+18,Untersuchung,die Brustwirbelsäule,الفقرات الصدرية,Ich schaue mir jetzt im Sitzen die Beweglichkeit Ihrer Brustwirbelsäule an.
+19,Untersuchung,die Beweglichkeit,مدى الحركة,Ich schaue mir jetzt die Beweglichkeit Ihrer Brustwirbelsäule an.
+20,Untersuchung,abtasten,يتحسس بالفحص,Ich taste die kleinen Gelenke zwischen Rippen und Wirbeln ab.
+21,Untersuchung,das Rippen-Wirbel-Gelenk,المفصل بين الضلع والفقرة,Man spürt eine deutliche Blockade am fünften Rippen-Wirbel-Gelenk.
+22,Untersuchung,die Blockade,بلوكة / قفل في المفصل,Man spürt eine deutliche Blockade am fünften Rippen-Wirbel-Gelenk.
+23,Untersuchung,das Schulterblatt,لوح الكتف,Genau auf Höhe des linken Schulterblatts sitzt der Punkt.
+24,Untersuchung,sich verhaken,يتعلّق / يتشبّك,Ein kleines Gelenk hat sich verhakt.
+25,Therapie,die Verriegelung lösen,يفك القفل,"Unser Ziel ist es, diese Verriegelung zu lösen."
+26,Therapie,mobilisieren,يعمل تحريك للمفصل,Ich mobilisiere das Rippengelenk jetzt mit einer sanften Ausatemtechnik.
+27,Therapie,die Ausatemtechnik,تقنية الزفير,Ich mobilisiere das Rippengelenk jetzt mit einer sanften Ausatemtechnik.
+28,Therapie,dehnen,يشد / يمد,Ich dehne die seitliche Rumpfmuskulatur.
+29,Therapie,die Rumpfmuskulatur,عضلات الجذع,Ich dehne die seitliche Rumpfmuskulatur.
+30,Beruf,der Behandlungsstuhl,كرسي العلاج,Als Zahnarzt sitze ich acht Stunden täglich verdreht über dem Behandlungsstuhl.
+31,Beruf,verdreht sitzen,يقعد ملتوي,Als Zahnarzt sitze ich acht Stunden täglich verdreht über dem Behandlungsstuhl.
+32,Beruf,die einseitige Arbeitshaltung,قعدة الشغل على ناحية واحدة,Diese einseitige Arbeitshaltung ist klassisch.
+33,Beruf,sich nach links neigen,يميل على الشمال,"Stellen Sie Ihren Behandlungsstuhl morgen etwas höher, damit Sie sich nicht so stark nach links neigen müssen."
+34,Beruf,der Berufsklassiker,حاجة كلاسيكية في المهنة,Typischer Berufsklassiker also – man schaut selbst immer nur auf die Zähne anderer und vergisst den eigenen Rücken.

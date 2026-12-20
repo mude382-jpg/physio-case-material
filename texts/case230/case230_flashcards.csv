@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,Morbus Parkinson,مرض باركنسون (الشلل الرعاشي),Bei Morbus Parkinson werden die vorderen Rumpfmuskeln oft zu fest
+2,Klinik,der Oberkörper,الجزء العلوي من الجسم (الجذع),zieht der Oberkörper beim Gehen immer noch so stark nach vorne
+3,Klinik,nach vorne ziehen,يتشد لقدام,zieht der Oberkörper beim Gehen immer noch so stark nach vorne
+4,Klinik,nach hinten umkippen,يقع على ورا / يختل توازنه لورا,beim Zurücktreten vor dem Kleiderschrank fast nach hinten umgekippt wären
+5,Klinik,der Rücken,الضهر,beugt sich mein Rücken nach vorne über
+6,Klinik,sich nach vorne überbeugen,ينحني بضهره لقدام,desto mehr beugt sich mein Rücken nach vorne über
+7,Klinik,ins Stolpern kommen,يتعثر (خطواته تتلخبط),komme ich sofort ins Stolpern
+8,Klinik,die vorderen Rumpfmuskeln,عضلات الجذع الأمامية,Bei Morbus Parkinson werden die vorderen Rumpfmuskeln oft zu fest
+9,Klinik,zu fest werden,يتيبس / يتشد أكتر من اللازم,werden die vorderen Rumpfmuskeln oft zu fest
+10,Klinik,die Rückenstrecker,عضلات الضهر الباسطة (اللي بتعدّل القوام),während die Rückenstrecker schneller müde werden
+11,Klinik,müde werden,يتعب بسرعة,während die Rückenstrecker schneller müde werden
+12,Klinik,das Rückwärtsgehen,المشي لورا (للخلف),und beim Rückwärtsgehen fehlt dem Körper der schnelle Ausfallschritt nach hinten
+13,Anamnese,der Schwindel,الدوخة,Haben Sie denn Schmerzen im unteren Rücken oder Schwindel?
+14,Anamnese,der untere Rücken,أسفل الضهر,nur abends tut der untere Rücken vom ständigen Vorbeugen weh
+15,Anamnese,das Vorbeugen,الانحناء لقدام,vom ständigen Vorbeugen weh
+16,Anamnese,wehtun,يوجع,tut der untere Rücken vom ständigen Vorbeugen weh
+17,Anamnese,ständig,باستمرار,vom ständigen Vorbeugen
+18,Anamnese,abends,بالليل,nur abends tut der untere Rücken
+19,Therapie,das LSVT-BIG-Prinzip,مبدأ LSVT-BIG (برنامج تمارين بحركات كبيرة),Dann trainieren wir heute nach dem LSVT-BIG-Prinzip
+20,Therapie,die Aufrichtungsbewegung,حركة تعديل القوام (استقامة الضهر),"richtig große, kräftige Aufrichtungsbewegungen gegen die Wand"
+21,Therapie,gegen die Wand,قدام الحيطة,kräftige Aufrichtungsbewegungen gegen die Wand
+22,Therapie,der Barren,البار (جهاز التوازي في الجيم),und üben sichere Ausfallschritte nach hinten hier am Barren
+23,Therapie,sichere Ausfallschritte üben,يتمرن على خطوات لورا واسعة وآمنة,und üben sichere Ausfallschritte nach hinten hier am Barren
+24,Therapie,der Ausfallschritt nach hinten,خطوة واسعة لورا,fehlt dem Körper der schnelle Ausfallschritt nach hinten
+25,Therapie,das Brustbein,عظمة الصدر,"stellen Sie sich vor, Ihr Brustbein strahlt wie ein Scheinwerfer nach vorne oben"
+26,Therapie,der Scheinwerfer,الكشاف (النور القوي),Ihr Brustbein strahlt wie ein Scheinwerfer nach vorne oben
+27,Therapie,nach vorne oben strahlen,يوجّه النور لقدام وفوق,strahlt wie ein Scheinwerfer nach vorne oben
+28,Therapie,das Brustbein hochheben,يرفع عظمة الصدر لفوق,Wenn ich das Brustbein so hochhebe
+29,Therapie,trainieren,يتمرن,Dann trainieren wir heute nach dem LSVT-BIG-Prinzip
+30,Alltag,der Kleiderschrank,دولاب الهدوم,vor dem Kleiderschrank fast nach hinten umgekippt wären
+31,Alltag,einen Schritt zurückmachen,يرجع خطوة لورا,wenn ich einen Schritt zurückmache
+32,Alltag,"je länger …, desto mehr …",كل ما … كل ما … (كل ما مشي أكتر، كل ما انحنى أكتر),"je länger ich laufe, desto mehr beugt sich mein Rücken nach vorne über"
+33,Alltag,geradeaus sehen,يبص لقدام (مش على الأرض),sehe ich endlich wieder geradeaus statt nur auf meine Schuhspitzen
+34,Alltag,die Schuhspitzen,مقدم الجزمة,statt nur auf meine Schuhspitzen

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,der Neurologe,دكتور الأعصاب,Mein Neurologe hat mir bei meiner Charcot-Marie-Tooth-Erkrankung wieder KG-ZNS verschrieben
+2,Rezept,verschreiben (verschrieben),يكتب روشتة / يوصف علاج,wieder KG-ZNS verschrieben
+3,Rezept,die KG-ZNS,علاج طبيعي متخصص للجهاز العصبي (بأسلوب بوباث/فوجتا/PNF),KG-ZNS verschrieben
+4,Rezept,die Charcot-Marie-Tooth-Erkrankung,مرض شاركو-ماري-توث,bei meiner Charcot-Marie-Tooth-Erkrankung wieder KG-ZNS
+5,Rezept,die hereditäre sensomotorische Neuropathie,اعتلال عصبي وراثي حسي حركي,Hereditäre sensomotorische Neuropathie (Uhrmacher)
+6,Klinik,die Fußheber,العضلات اللي بترفع القدم,Durch die schwächeren Fußheber und die hohen Hohlfüße
+7,Klinik,der Hohlfuß (die Hohlfüße),القدم المقوسة العالية (قوس عالي في باطن القدم),die hohen Hohlfüße
+8,Klinik,das Sprunggelenk,مفصل الكاحل,fehlt dem Sprunggelenk ja oft die seitliche Führung
+9,Klinik,die seitliche Führung,التثبيت الجانبي للمفصل,fehlt dem Sprunggelenk ja oft die seitliche Führung
+10,Klinik,umknicken,يتلوى على الكاحل / يتعثر بيه,mit den Fußaußenkanten umknicke
+11,Klinik,die Fußaußenkante,حرف القدم من بره,wieder öfter mit den Fußaußenkanten umknicke
+12,Klinik,die Handmuskeln,عضلات اليد,weil die kleinen Handmuskeln schneller müde werden
+13,Klinik,müde werden,يتعب,die kleinen Handmuskeln schneller müde werden
+14,Klinik,die Nervenbahn (die langen Nervenbahnen),المسار العصبي,Weil die langen Nervenbahnen bis in die Füße und Hände
+15,Klinik,der Druck,الضغط,etwas weniger Druck ankommt
+16,Untersuchung,bemerken,يلاحظ,unbemerkten Druckstellen oder Blasen bemerkt
+17,Untersuchung,unbemerkt,من غير ما ياخد باله,irgendwelche unbemerkten Druckstellen oder Blasen
+18,Untersuchung,kontrollieren,يراجع / يفحص,ich kontrolliere meine Füße jeden Abend gründlich
+19,Untersuchung,gründlich,بدقة / كويس,ich kontrolliere meine Füße jeden Abend gründlich
+20,Untersuchung,heil,سليم / مفيش فيه حاجة,alles heil
+21,Therapie,dehnen,يمدد / يمطّ,wir dehnen zuerst ganz behutsam
+22,Therapie,behutsam,بلطف / بحذر,zuerst ganz behutsam Ihre verkürzte Waden- und Fußsohlenmuskulatur
+23,Therapie,verkürzt,متقصّر,Ihre verkürzte Waden- und Fußsohlenmuskulatur
+24,Therapie,die Wadenmuskulatur,عضلة السمانة,"Waden- und Fußsohlenmuskulatur auf, damit der Fuß flacher auftreten kann"
+25,Therapie,das Gleichgewicht,التوازن,trainieren danach das Gleichgewicht sicher am Barren
+26,Therapie,der Barren,جهاز المتوازي (البار),trainieren danach das Gleichgewicht sicher am Barren
+27,Therapie,das Spannungsgefühl,إحساس بالشد,nimmt sofort dieses enge Spannungsgefühl unter dem Fußgewölbe weg
+28,Therapie,das Fußgewölbe,قوس القدم,dieses enge Spannungsgefühl unter dem Fußgewölbe weg
+29,Therapie,geschmeidig halten,يخلي المفاصل لينة,darum halten wir die Gelenke geschmeidig
+30,Therapie,zum Ausgleich,للتعويض / للتوازن,trainieren die kräftigeren Hüft- und Schultermuskeln zum Ausgleich
+31,Alltag,die Uhrenschraube,برغي الساعة,Winzige Uhrenschrauben mit der Pinzette zu greifen
+32,Alltag,die Pinzette,الملقاط (البنسة),mit der Pinzette zu greifen kostet abends mehr Konzentration
+33,Alltag,die Konzentration,التركيز,mit der Pinzette zu greifen kostet abends mehr Konzentration
+34,Alltag,der Alltag,يومه العادي / الحياة اليومية,aber im Alltag komme ich noch gut klar

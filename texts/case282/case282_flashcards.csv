@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,auf meinem Rezept steht zwar 'Krankengymnastik'
+2,Rezept,das Rezept,الروشتة,auf meinem Rezept steht
+3,Rezept,der Steuerprüfer,مفتش ضرائب,fordert ausschließlich Massage bei chronischem Nackenschmerz (Steuerprüfer)
+4,Klinik,der Nackenschmerz,ألم الرقبة,bei chronischem Nackenschmerz
+5,Klinik,chronisch,مزمن (بيستمر شهور),bei chronischem Nackenschmerz
+6,Klinik,die Nackenmuskeln,عضلات الرقبة,Ihre Nackenmuskeln verkrampfen aus reiner Erschöpfung
+7,Klinik,sich verkrampfen,يتشنّج / يتشدّ,verkrampft der Muskel überhaupt immer wieder
+8,Klinik,die Erschöpfung,الإجهاد والإنهاك,verkrampfen aus reiner Erschöpfung
+9,Klinik,die tiefen Haltemuskeln,العضلات العميقة اللي بتثبت الجسم,weil die tiefen Haltemuskeln am Schulterblatt zu schwach sind
+10,Klinik,das Schulterblatt,لوح الكتف,die tiefen Haltemuskeln am Schulterblatt
+11,Klinik,schwach,ضعيف,am Schulterblatt zu schwach sind
+12,Klinik,hart,متشدّد / ناشف,ist der Nacken morgen am Schreibtisch wieder genauso hart wie vorher
+13,Klinik,der Nacken,الرقبة (من ورا),ist der Nacken morgen am Schreibtisch wieder genauso hart wie vorher
+14,Therapie,die Massage,التدليك,dass eine Massage sich erst mal super angenehm anfühlt
+15,Therapie,massieren,يدلّك,aber wenn wir nur massieren
+16,Therapie,durchmassieren,يدلّك بقوة ويفكّ العضلة,kräftig den Nacken durchmassieren
+17,Therapie,die Lockerung,تفكيك وإرخاء العضلة,zehn Minuten gezielte Lockerung
+18,Therapie,die Übung,تمرين,mit zwei knackigen Übungen
+19,Therapie,die Turnübungen,تمارين حركية / رياضية,Diese Turnübungen bringen bei mir sowieso nichts
+20,Therapie,der Effekt,المفعول / النتيجة,damit der Effekt auch bis nächste Woche hält
+21,Therapie,kombinieren,يجمع بين حاجتين,Wir kombinieren heute zehn Minuten gezielte Lockerung
+22,Therapie,die Patientenberatung,إرشاد وتوعية المريض,Kommunikation & Patientenberatung
+23,Kommunikation,fordern,يطالب / يطلب بإصرار,fordert ausschließlich Massage
+24,Kommunikation,ausschließlich,حصريًا / وبس,fordert ausschließlich Massage
+25,Kommunikation,ablehnen,يرفض,Patient lehnt aktive Übungen ab
+26,Kommunikation,der Vergleich,التشبيه / المقارنة,der Vergleich mit dem platten Reifen sitzt
+27,Kommunikation,Sagen Sie mal,قوللي بقى (افتتاحية كلام),"Sagen Sie mal, auf meinem Rezept"
+28,Alltag,der Schreibtisch,مكتب الشغل,morgen am Schreibtisch wieder genauso hart
+29,Alltag,am Computer sitzen,يقعد على الكمبيوتر,ich acht Stunden am Computer sitze
+30,Alltag,die Akten,الملفات / الأوراق,und Akten prüfe
+31,Alltag,acht Stunden,تمان ساعات,acht Stunden am Computer
+32,Alltag,der platte Reifen,كاوتش عجل نايم (مفرّغ من الهوا),bei einem platten Reifen
+33,Alltag,Luft nachpumpen,ينفخ هوا في الكاوتش,immer nur Luft nachpumpen
+34,Alltag,das Loch flicken,يسدّ / يرقّع الخرم,ohne das kleine Loch zu flicken

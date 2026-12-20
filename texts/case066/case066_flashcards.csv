@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Krampfader-Operation,عملية الدوالي (شق الأوردة المتوسعة وشيلها),Sie kommen vier Wochen nach einer Krampfader-Operation am rechten Bein zu uns?
+2,Rezept,der Gefäßchirurg,دكتور الأوعية (جراح أوعية),Mein Gefäßchirurg hat mir sechsmal Krankengymnastik verschrieben.
+3,Rezept,sechsmal Krankengymnastik,ست جلسات علاج طبيعي بالحركة,Mein Gefäßchirurg hat mir sechsmal Krankengymnastik verschrieben.
+4,Rezept,verschreiben,يكتب روشتة / يوصف,Mein Gefäßchirurg hat mir sechsmal Krankengymnastik verschrieben.
+5,Anamnese,die Wade,السمانة (بطة الرجل),Meine rechte Wade spannt seit dem Eingriff.
+6,Anamnese,der Eingriff,العملية / التدخل الجراحي,Seit dem Eingriff spannt meine rechte Wade noch ziemlich.
+7,Anamnese,spannen,مشدود / بيعمل شد,Meine rechte Wade spannt seit dem Eingriff noch ziemlich.
+8,Anamnese,verkrampfen,يتشنج (العضلة تقفل على نفسها),Meine rechte Wade verkrampft beim Gehen schnell.
+9,Anamnese,die Regeneration,الاستشفاء / الرجوع لحالتك,"Schön, dass Sie aktiv etwas für die Regeneration tun."
+10,Anamnese,sich bemerkbar machen,بيبان / بتحس بيه,Wie macht sich das Bein im Alltag bei Ihnen bemerkbar?
+11,Alltag,viel auf den Beinen sein,يقف ويمشي على رجله كتير,Ich arbeite im Verkauf in einem Schuhgeschäft und bin viel auf den Beinen.
+12,Alltag,das Schuhgeschäft,محل أحذية,Ich arbeite im Verkauf in einem Schuhgeschäft.
+13,Alltag,der Kompressionsstrumpf,الجورب الضاغط (جورب طبي بيضغط على الرجل),Mit dem Kompressionsstrumpf geht es tagsüber ganz gut.
+14,Alltag,abends zieht es,بالليل بيحصل شد,Abends zieht es hinten an den kleinen Narben in der Wade.
+15,Alltag,das Bein schonen,يحمي الرجل ويريحها من غير ما يحس,"Ich merke, dass ich das Bein beim Gehen unbewusst schone."
+16,Befund,die Narbe,الجرح / الأثر بعد ما يطيب,Abends zieht es hinten an den kleinen Narben in der Wade.
+17,Befund,die Schonhaltung,وضعية الحماية (بتشيل الحمل عن الرجل),Diese Schonhaltung nach kleinen Schnitten an der Wade sehen wir oft.
+18,Befund,der Schnitt,الشق / الجرح الصغير,Diese Schonhaltung nach kleinen Schnitten an der Wade sehen wir oft.
+19,Befund,geschwollen,وارم,Ist das Bein aktuell stark geschwollen?
+20,Befund,überwärmt,سخنة زيادة / سخونتها عالية,"Ist das Bein aktuell stark geschwollen, feuerrot, überwärmt?"
+21,Befund,die Atemnot,ضيق في النفس,Haben Sie plötzlich starke Schmerzen und Atemnot bekommen?
+22,Befund,die Absicherung,تأكيد / سد باب خطر,Das ist eine wichtige Absicherung.
+23,Untersuchung,der Kontroll-Ultraschall,سونار المراجعة (متابعة بعد العملية),Beim Gefäßarzt war beim Kontroll-Ultraschall gestern alles bestens.
+24,Untersuchung,die Dehnfähigkeit,المرونة / قدر العضلة على الشد,Ich prüfe die Dehnfähigkeit Ihrer Wadenmuskulatur.
+25,Untersuchung,das Abrollverhalten,طريقة لف القدم على الأرض وإنت ماشي,Ich beobachte Ihr Abrollverhalten beim Gehen.
+26,Erklärung,der Bluterguss,الكدمة / تجمع دم تحت الجلد,Durch die kleinen Schnitte und den Bluterguss nach der OP hat die Wadenmuskulatur etwas zugemacht.
+27,Erklärung,zugemacht haben,اتقفل / اتشد على نفسه,Die Wadenmuskulatur hat etwas zugemacht.
+28,Erklärung,die Muskelpumpe,مضخة العضلة (العضلة بتعصر الوريد وترجع الدم),"Unser Ziel ist es, die Muskelpumpe der Wade voll in Gang zu bringen."
+29,Erklärung,der Knoten im Tuch,عقدة في القماش (تشبيه للشد),"Fast so, als hätte man einen Knoten in ein glattes Tuch gemacht."
+30,Therapie,behutsam lockern,يفك / يرخي بهدوء,Wir lockern heute ganz behutsam die Wadenmuskulatur.
+31,Therapie,mobilisieren,يتحرك / يحرك الأنسجة والجرح,Wir mobilisieren die kleinen Narben.
+32,Therapie,das Abrollen über die Zehenspitzen,اللف على مقدمة القدم,Wir üben das aktive Abrollen über die Zehenspitzen.
+33,Therapie,die Fußkreise,لفّات القدم (دوائر بالكاحل),Machen Sie im Laden zwischendurch immer wieder kleine Fußkreise.
+34,Therapie,geschmeidig,مرن / طري,"Unser Ziel ist es, das Gewebe wieder geschmeidig zu machen."

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,schwindelig / der Schwindel,دوخة / إن الواحد يحس بدوار,Mir wird immer wieder schwindelig
+2,Klinik,das Benommenheitsgefühl,إحساس بالدوخة وعدم الاتزان في الدماغ,ein schwankendes Benommenheitsgefühl
+3,Klinik,schwankend,متمايل / بيترنح,ein schwankendes Benommenheitsgefühl
+4,Klinik,das Karussell,الكاروسيل / اللفة,wie ein Karussell dreht
+5,Klinik,sich drehen,يلف / الدنيا بيلف حواليك,wie ein Karussell dreht
+6,Klinik,zwanzig Sekunden,عشرين ثانية,für zwanzig Sekunden
+7,Klinik,kurz schwarz vor Augen,الدنيا بتبقى سودا قدام عينك لحظة,kurz schwarz vor Augen
+8,Klinik,exakt,بالظبط,Es ist exakt dieses Karussell
+9,Klinik,sich auf die rechte Seite legen,يتقلب وينام على الجنب اليمين,sobald ich mich im Bett auf die rechte Seite lege
+10,Anamnese,der Nacken,الرقبة,von meinem steifen Nacken
+11,Anamnese,steif,متشنج / ناشف,von meinem steifen Nacken
+12,Anamnese,die Nackenverspannung,شد في الرقبة,bei Nackenverspannung
+13,Anamnese,der Blutdruck,ضغط الدم,vom Blutdruck
+14,Anamnese,aufstehen,يقوم من السرير,beim schnellen Aufstehen aus dem Bett
+15,Anamnese,sich umdrehen,يتقلب / يلف جسمه,beim Umdrehen im Bett
+16,Differentialdiagnose,unterscheiden,يفرّق بين حاجتين,Das unterscheiden wir anhand von drei klaren Fragen
+17,Differentialdiagnose,drei klare Fragen,تلات أسئلة واضحة,anhand von drei klaren Fragen
+18,Differentialdiagnose,das Innenohr,الأذن الداخلية,vom Innenohr
+19,Differentialdiagnose,zervikogen,منشأه من الرقبة (عنقي المنشأ),zervikogene Einflüsse
+20,Differentialdiagnose,der Einfluss / die Einflüsse,مؤثر / تأثير,zervikogene Einflüsse
+21,Differentialdiagnose,der Lagerungsschwindel,دوار الوضع (بييجي مع تغيير الوضع),ein gutartiger Lagerungsschwindel
+22,Differentialdiagnose,gutartig,حميد,ein gutartiger Lagerungsschwindel
+23,Therapie,das Ohrsteinchen,حصوة الأذن الصغيرة (الأوتوكونيا),winzige gelöste Ohrsteinchen im Bogengang
+24,Therapie,winzig,صغير جداً,winzige gelöste Ohrsteinchen
+25,Therapie,gelöst,اتفك / انفصل عن مكانه,winzige gelöste Ohrsteinchen
+26,Therapie,der Bogengang,القناة الهلالية في الأذن الداخلية,winzige gelöste Ohrsteinchen im Bogengang
+27,Therapie,das Sandkorn / die Sandkörner,حبة رمل / حبات رمل,wie kleine Sandkörner in einer Wasserwaage
+28,Therapie,die Wasserwaage,ميزان المياه (التراز),wie kleine Sandkörner in einer Wasserwaage
+29,Therapie,das Befreiungsmanöver,منيوفر التحرير (إرجاع الحصوة لمكانها),Mit einem gezielten Befreiungsmanöver
+30,Therapie,an ihren Platz zurückbringen,يرجّعها لمكانها تاني,bringen wir die heute wieder an ihren Platz zurück
+31,Beratung,beruhigend,مطمّن,Wie beruhigend
+32,Beratung,genau unterscheiden,يفرّق بالدقة دي,dass man das so genau unterscheiden und direkt behandeln kann
+33,Beratung,direkt behandeln,يعالج على طول,dass man das so genau unterscheiden und direkt behandeln kann
+34,Beratung,ohne Nackenrenken,من غير لوي في الرقبة,ganz ohne Nackenrenken

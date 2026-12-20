@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج),Sie bringen uns heute eine Verordnung über Krankengymnastik für die rechte Schulter- und Nackenregion mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,mein Orthopäde hat mir sechsmal Krankengymnastik verordnet
+3,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat mir sechsmal Krankengymnastik verordnet
+4,Rezept,sechsmal,ست مرات,hat mir sechsmal Krankengymnastik verordnet
+5,Beruf und Anamnese,die Gebärdensprachdolmetscherin,مترجمة لغة إشارة,Ich arbeite als Gebärdensprachdolmetscherin
+6,Beruf und Anamnese,stundenlang,لساعات,bewege beide Arme und Hände oft stundenlang
+7,Beruf und Anamnese,auf Brust- und Kopfhöhe,على مستوى الصدر والراس,auf Brust- und Kopfhöhe vor dem Körper
+8,Beruf und Anamnese,das Schulterblatt,لوح الكتف,der Bereich rund um das rechte Schulterblatt brennt
+9,Beruf und Anamnese,brennen,يحرق / حرقان,der Bereich rund um das rechte Schulterblatt brennt
+10,Beruf und Anamnese,gegen Nachmittag,بعد الضهر,Gegen Nachmittag fühlt sich mein rechter Arm schwer an
+11,Beruf und Anamnese,unbewusst,من غير ما ياخد باله,die Schulter wandert unbewusst immer höher
+12,Klinik,das Kribbeln,تنميل,Haben Sie zusätzlich ein Kribbeln in den Fingern
+13,Klinik,der Schwindel,دوخة,"ein Kribbeln in den Fingern, Schwindel oder nächtliche Schmerzen bemerkt"
+14,Klinik,die nächtlichen Schmerzen,ألم بالليل,Schwindel oder nächtliche Schmerzen bemerkt
+15,Klinik,die muskuläre Erschöpfung,إجهاد عضلي,es ist wirklich nur diese muskuläre Erschöpfung am rechten Schulterblatt
+16,Klinik,der Nacken,الرقبة,dass mein Nacken abends immer so hart wird
+17,Klinik,hart werden,ينشف / يتشدّ,mein Nacken abends immer so hart wird
+18,Untersuchung,die Bewegung,الحركة,Ich schaue mir jetzt die Bewegung Ihrer beiden Schulterblätter an
+19,Untersuchung,heben und senken,يرفع وينزّل,wenn Sie die Arme langsam heben und senken
+20,Untersuchung,die stabilisierende Muskulatur,العضلات المثبّتة,prüfe die Kraft der stabilisierenden Muskulatur
+21,Untersuchung,die Halte-Muskeln,العضلات الماسكة,weil die tieferen Halte-Muskeln schneller müde werden
+22,Untersuchung,abkippen,يميل لتحت,kippt das rechte Schulterblatt leicht ab
+23,Therapie,lockern,يفك / يرخي,Wir lockern heute zuerst den oberen Nacken
+24,Therapie,der obere Nacken,الرقبة من فوق,Wir lockern heute zuerst den oberen Nacken
+25,Therapie,der vordere Sägemuskel,العضلة المنشارية الأمامية,trainieren dann gezielt den vorderen Sägemuskel
+26,Therapie,die unteren Schulterblattzieher,العضلات السفلية اللي بتشد لوح الكتف,sowie die unteren Schulterblattzieher
+27,Therapie,verankern,يثبّت,das Schulterblatt wieder stabil am Brustkorb zu verankern
+28,Therapie,das Segelboot,مركب شراعي,wie bei einem Segelboot
+29,Alltag,die Sprechpause,وقفة الكلام,in jeder kurzen Sprechpause
+30,Alltag,die Konferenz,مؤتمر,Lassen Sie bei Konferenzen in jeder kurzen Sprechpause
+31,Alltag,das Fallenlassen,الإرخاء / التنزيل,Das bewusste Fallenlassen der Arme in den Pausen
+32,Alltag,locker nach unten hängen lassen,يسيب الدراعات مرتخية لتحت,die Arme komplett locker nach unten hängen
+33,Alltag,einbauen,يدخّل في الروتين,baue ich ab morgen sofort ein
+34,Alltag,ab morgen,من بكرة,baue ich ab morgen sofort ein

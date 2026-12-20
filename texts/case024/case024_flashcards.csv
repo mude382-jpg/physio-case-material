@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Überweisung,die Verordnung,الروشتة / الإحالة المكتوبة من الدكتور,Ihr Urologe hat Sie mit einer Verordnung über spezielle Beckenbodentherapie zu uns geschickt?
+2,Überweisung,der Urologe,دكتور المسالك البولية,Ihr Urologe hat Sie zu uns geschickt.
+3,Überweisung,die Beckenbodentherapie,علاج قاع الحوض,Er hat eine Verordnung über spezielle Beckenbodentherapie ausgestellt.
+4,Klinik,die Entzündung,الالتهاب,Mein Arzt hat nach mehreren Untersuchungen eine Entzündung ausgeschlossen.
+5,Klinik,die Beschwerden,الأعراض / الشكوى,Wie äußern sich Ihre Beschwerden im Alltag?
+6,Klinik,die Beckenbodenmuskulatur,عضلات قاع الحوض,Meine Beschwerden kämen von einer extrem verspannten Beckenbodenmuskulatur.
+7,Klinik,verspannt,مشدود / متشنج,Meine Beschwerden kommen von einer extrem verspannten Beckenbodenmuskulatur.
+8,Klinik,der Dammbereich,منطقة العجان,"Ich habe ein ständiges, dumpfes Druckgefühl im Dammbereich."
+9,Klinik,das Druckgefühl,إحساس بالضغط,"Seit vier Monaten habe ich ein ständiges, dumpfes Druckgefühl."
+10,Klinik,das Ziehen,شد / وجع ساحب,Ich habe ein Ziehen bis in die Leiste.
+11,Klinik,die Leiste,المنطقة اللي بين الفخد والبطن,Das Ziehen wird nach langen Proben unerträglich.
+12,Klinik,unauffällig,طبيعي / مفيهوش حاجة غلط,Die Laborwerte waren alle völlig unauffällig.
+13,Warnzeichen,das Fieber,السخونية,Haben Sie zusätzlich Fieber bemerkt?
+14,Warnzeichen,der Schüttelfrost,رعشة وقشعريرة,Haben Sie Schüttelfrost bemerkt?
+15,Warnzeichen,das Blut im Urin,دم في البول,Haben Sie Blut im Urin bemerkt?
+16,Warnzeichen,der ungewollte Gewichtsverlust,نزول الوزن من غير سبب,Haben Sie ungewollten Gewichtsverlust bemerkt?
+17,Untersuchung,die Beckenstellung,وضعية الحوض,Ich schaue mir jetzt Ihre Beckenstellung im Sitzen an.
+18,Untersuchung,die Lendenwirbelsäule,الفقرات القطنية,Ich prüfe die Beweglichkeit Ihrer Hüften und Lendenwirbelsäule.
+19,Untersuchung,die Bauchatmung,التنفس البطني,Ich beobachte Ihre Bauchatmung im Liegen.
+20,Untersuchung,die tiefen Hüftrotatoren,العضلات الدوارة العميقة في الفخد,Ihre tiefen Hüftrotatoren halten eine unbewusste Dauerspannung.
+21,Therapie,die Dauerspannung,شد مستمر من غير ما تحس,Ihre tiefen Hüftrotatoren halten eine unbewusste Dauerspannung.
+22,Therapie,die geballte Faust,قبضة إيد مقفولة,"Das ist wie eine geballte Faust, die man stundenlang nicht öffnet."
+23,Therapie,die Kräftigung,تقوية العضلة,Hier geht es nicht um Kräftigung.
+24,Therapie,loslassen,يسيب / يفتح,Hier geht es um gezieltes Loslassen und Entspannen.
+25,Therapie,die Überaktivität,النشاط الزايد,"Unser Ziel ist es, diese Überaktivität abzubauen."
+26,Therapie,abbauen,يقلل / يفك,"Unser Ziel ist es, diese Überaktivität abzubauen."
+27,Therapie,schmerzfrei,من غير وجع,Damit Sie wieder schmerzfrei musizieren können.
+28,Übung,die Anspannungsübung,تمرين شد وتقوية,Ich habe bisher sogar Anspannungsübungen gemacht.
+29,Übung,die tiefe Bauchatmung,التنفس البطني العميق,Wir üben heute die tiefe Bauchatmung zur sanften Dehnung des Beckenbodens.
+30,Übung,die inneren Oberschenkelmuskeln,عضلات الفخد من الداخل,Wir lockern die inneren Oberschenkelmuskeln.
+31,Übung,die Probe,البروفة,Nach langen Proben wird das Ziehen unerträglich.
+32,Alltag,der Cellist,عازف تشيلو,Ich bin freiberuflicher Cellist.
+33,Alltag,das Sitzkissen,كوسن القعدة,Besorgen Sie sich für Ihre Proben ein ergonomisches Sitzkissen.
+34,Alltag,die Aussparung,الفتحة / التجويف في النص,Ein ergonomisches Sitzkissen mit Aussparung in der Mitte.

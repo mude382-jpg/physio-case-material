@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / أمر العلاج اللي الدكتور بيكتبه,Sie bringen uns heute eine Verordnung vom Chirurgen mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sechsmal Krankengymnastik hat er mir aufgeschrieben.
+3,Rezept,der Chirurg,الجراح,Sie bringen uns heute eine Verordnung vom Chirurgen mit?
+4,Rezept,das Rezept,الروشتة,Das Rezept ist formal einwandfrei.
+5,Rezept,einwandfrei,سليم / مفيهوش ولا غلطة,Das Rezept ist formal einwandfrei.
+6,Klinik,der Ellbogen,الكوع,Mein rechter Ellbogen streikt seit Monaten.
+7,Klinik,streiken,يرفض يشتغل / بطل يستجيب,Mein rechter Ellbogen streikt seit Monaten.
+8,Klinik,der Schmerz,الوجع,Bei welchen Handgriffen macht sich der Schmerz besonders bemerkbar?
+9,Klinik,stechend,ناخر زي الإبرة,Ein stechender Schmerz fährt außen in den Unterarm.
+10,Klinik,der Unterarm,الساعد,Ein stechender Schmerz fährt außen in den Unterarm.
+11,Klinik,das Einschlafen der Finger,تنميل الصوابع,Verspüren Sie ein Einschlafen der Finger?
+12,Klinik,der Kraftverlust,ضعف في القوة,Verspüren Sie einen Kraftverlust beim Zupacken?
+13,Klinik,zupacken,يقبض على حاجة,Verspüren Sie einen Kraftverlust beim Zupacken?
+14,Klinik,rutschen,يزحلق من الإيد,Manchmal rutscht mir das Bäckerbesteck aus der Hand.
+15,Klinik,druckempfindlich,حساس للضغط,Der Sehnenansatz reagiert ausgesprochen druckempfindlich.
+16,Klinik,überlasten,يحمل أكتر من طاقته,Durch das jahrelange Kneten haben sich feinste Mikrofasern überlastet.
+17,Klinik,die Mikrofaser,الليف الدقيق,Dort haben sich feinste Mikrofasern überlastet.
+18,Klinik,die Spannung,الشد,"Unser Vorhaben ist es, die Spannung aus der Unterarmmuskulatur zu nehmen."
+19,Klinik,belastbar,يتحمل الحمل,Die Sehne soll langsam wieder belastbar werden.
+20,Untersuchung,abtasten,يتحسس بالفحص,Darf ich Ihren Unterarm einmal abtasten?
+21,Untersuchung,die Streckmuskulatur,عضلات البسط اللي بتفرد الرسغ,Ich prüfe die Streckmuskulatur gegen einen sanften Widerstand.
+22,Untersuchung,der Widerstand,المقاومة,Die Streckmuskulatur gegen einen sanften Widerstand prüfen.
+23,Untersuchung,der Reizpunkt,نقطة التهيج,Um den genauen Reizpunkt zu finden.
+24,Untersuchung,der Sehnenansatz,مرتكز الوتر,Der Sehnenansatz am äußeren Knochenvorsprung reagiert druckempfindlich.
+25,Untersuchung,der Knochenvorsprung,النتوء العظمي,Der Sehnenansatz am äußeren Knochenvorsprung.
+26,Therapie,die Querfriktion,الاحتكاك العرضي (تدليك عرضي على الوتر),Wir behandeln heute mit gezielter Querfriktion am Sehnenansatz.
+27,Therapie,exzentrisch,لامركزي (العضلة بتطول وهي شايلة الحمل),Wir zeigen Ihnen exzentrische Dehnübungen.
+28,Therapie,die Dehnübung,تمرين إطالة,Wir zeigen Ihnen exzentrische Dehnübungen.
+29,Therapie,entlasten,يريح / يشيل الحمل عن,Das entlastet die Außenseite sofort.
+30,Therapie,die Handfläche,كف الإيد,Heben Sie Bleche mit den Handflächen nach oben gerichtet an.
+31,Arbeit,die Backstube,مكان العجن والمخبز,Ich stehe ab drei Uhr morgens in der Backstube.
+32,Arbeit,die Teigmulde,حِلّة العجين الكبيرة,"Sobald ich schwere Teigmulden anhebe, fährt der Schmerz ein."
+33,Arbeit,anheben,يشيل / يرفع,Sobald ich schwere Teigmulden anhebe.
+34,Arbeit,das Blech,الصينية,Heben Sie Bleche mit den Handflächen nach oben gerichtet an.
+35,Arbeit,die Hochsaison,موسم الشغل التقيل,Wir haben gerade Hochsaison.

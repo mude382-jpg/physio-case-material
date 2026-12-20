@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,verordnen,يكتب روشتة / يوصف علاج,Ihre Neurologin hat Ihnen wieder KG-ZNS verordnet
+2,Rezept,KG-ZNS,علاج طبيعي للجهاز العصبي المركزي,Ihre Neurologin hat Ihnen wieder KG-ZNS verordnet –
+3,Rezept,die Neurologin,دكتورة الأعصاب,Ihre Neurologin hat Ihnen wieder KG-ZNS verordnet
+4,Klinik,die Primäre Lateralsklerose (PLS),التصلب الجانبي الأولي,ist bei der Primären Lateralsklerose ganz typisch
+5,Klinik,die Steifigkeit,التيبس / الصلابة,wie hat sich die Steifigkeit in den Beinen in den letzten Wochen verhalten?
+6,Klinik,die Beine,الرجلين,die Steifigkeit in den Beinen
+7,Klinik,spastisch,متشنج,Weil spastische Muskeln wie ein Bremsfallschirm wirken
+8,Klinik,der Muskeltonus,شدة الشد في العضلة (التونس),damit der hohe Muskeltonus vor dem Gehtraining erst mal runterfährt
+9,Klinik,der Muskelkrampf (Pl. Muskelkrämpfe),تشنج عضلي,haben Sie Muskelkrämpfe in der Nacht?
+10,Klinik,verkrampfen,يتشنج / يتقلص بشدة,wenn die Waden kurz verkrampfen
+11,Klinik,die Wade (Pl. Waden),السمانة,wenn die Waden kurz verkrampfen
+12,Klinik,der Oberschenkel,الفخذ,werden die Oberschenkel und Waden so fest
+13,Klinik,fest werden,يتشدد / يبقى ناشف,werden die Oberschenkel und Waden so fest
+14,Klinik,der Widerstand,المقاومة,gegen einen unsichtbaren Widerstand anzulaufen
+15,Klinik,das Gefühl,الإحساس,"Dieses Gefühl, gegen einen unsichtbaren Widerstand anzulaufen"
+16,Klinik,der schwere Druck,الثقل / الضغط التقيل,nimmt tatsächlich sofort diesen schweren Druck aus den Beinen
+17,Untersuchung,stürzen,يقع / يتعثر ويقع,Sind Sie denn zuletzt mal gestürzt
+18,Untersuchung,zuletzt,آخر مرة / مؤخراً,Sind Sie denn zuletzt mal gestürzt
+19,Untersuchung,die Liege,سرير / كرسي الفحص,Legen Sie sich mal bitte ganz bequem auf die Liege
+20,Untersuchung,bequem,مرتاح,Legen Sie sich mal bitte ganz bequem auf die Liege
+21,Therapie,das Dehnen,الإطالة / الشد,Das langsame Dehnen nimmt tatsächlich sofort diesen schweren Druck aus den Beinen.
+22,Therapie,dehnen,يشد / يطوّل العضلة,ich dehne Ihre Waden- und Oberschenkelmuskulatur jetzt ganz langsam
+23,Therapie,langsam,بالراحة / ببطء,jetzt ganz langsam und rhythmisch auf
+24,Therapie,rhythmisch,بإيقاع منتظم,jetzt ganz langsam und rhythmisch auf
+25,Therapie,die Waden- und Oberschenkelmuskulatur,عضلات السمانة والفخذ,ich dehne Ihre Waden- und Oberschenkelmuskulatur
+26,Therapie,das Gehtraining,تمرين المشي,damit der hohe Muskeltonus vor dem Gehtraining erst mal runterfährt
+27,Therapie,runterfahren,يهدّي / ينزّل,vor dem Gehtraining erst mal runterfährt
+28,Therapie,der Bremsfallschirm,مظلة الفرملة (حاجة بتسحب وراك وتبطّأك),Weil spastische Muskeln wie ein Bremsfallschirm wirken
+29,Therapie,die Bremse,الفرامل,lösen wir diese Bremse immer wieder ein Stück
+30,Therapie,ohne Hektik,من غير عجلة,"durch ruhige, regelmäßige Dehnung ohne Hektik"
+31,Alltag,die Walking-Stöcke,عصايتين للمشي,geht es mit meinen zwei Walking-Stöcken ganz ordentlich
+32,Alltag,durch tiefen Schnee waten,يمشي في تلج عميق,als würde ich durch tiefen Schnee waten
+33,Alltag,gegen Nachmittag,بعد الضهر / آخر النهار,Aber gegen Nachmittag werden die Oberschenkel und Waden so fest
+34,Alltag,in Ruhe starten,يبدأ يومه بالراحة,Solange ich morgens in Ruhe starte

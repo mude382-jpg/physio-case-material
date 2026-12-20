@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Mischinkontinenz,السلس البولي المختلط (إلحاح وإجهاد مع بعض),Ihre Gynäkologin hat 'Mischinkontinenz' auf die Verordnung geschrieben
+2,Rezept,die Verordnung,الروشتة,Ihre Gynäkologin hat 'Mischinkontinenz' auf die Verordnung geschrieben
+3,Rezept,die Gynäkologin,دكتورة النساء,Ihre Gynäkologin hat 'Mischinkontinenz' auf die Verordnung geschrieben
+4,Klinik,der Urin,البول,Verlieren Sie sowohl beim Husten als auch auf dem Weg zur Toilette Urin?
+5,Klinik,auf dem Weg zur Toilette,في السكة على الحمام,als auch auf dem Weg zur Toilette Urin
+6,Klinik,beim Husten,وقت الكحة,Verlieren Sie sowohl beim Husten als auch
+7,Klinik,sowohl ... als auch,كذا وكذا مع بعض,sowohl beim Husten als auch auf dem Weg zur Toilette
+8,Klinik,nachts aufwachen,يصحى بالليل,Wenn ich nachts aufwache und schnell ins Bad muss
+9,Klinik,ins Bad müssen,يحتاج يدخل الحمام بسرعة,Wenn ich nachts aufwache und schnell ins Bad muss
+10,Klinik,im Dunkeln,في الضلمة,schaffe ich es im Dunkeln oft nicht rechtzeitig
+11,Klinik,rechtzeitig schaffen,يلحق نفسه في الوقت,schaffe ich es im Dunkeln oft nicht rechtzeitig
+12,Klinik,danebengehen,يحصل تسريب وبيطلع على الفاضي,beim Husten geht auch immer etwas daneben
+13,Klinik,tagsüber,بالنهار,und tagsüber beim Husten geht auch immer etwas daneben
+14,Klinik,die Blase,المثانة,hängt oft gar nicht nur an der Blase
+15,Klinik,im Halbschlaf,وهو نص نايم,dass man im Halbschlaf zu hastig aufsteht
+16,Klinik,hastig aufstehen,يقوم بسرعة وباستعجال,dass man im Halbschlaf zu hastig aufsteht
+17,Therapie,der Beckenboden,قاع الحوض,wie Sie den Beckenboden vor jedem Hustenstoß kurz anspannen
+18,Therapie,anspannen,يشد العضلة,wie Sie den Beckenboden vor jedem Hustenstoß kurz anspannen
+19,Therapie,der Hustenstoß,نوبة الكحة,wie Sie den Beckenboden vor jedem Hustenstoß kurz anspannen
+20,Therapie,die Bettkante,حرف السرير,nachts erst zehn Sekunden an der Bettkante sitzen bleiben
+21,Therapie,sitzen bleiben,يفضل قاعد مكانه,nachts erst zehn Sekunden an der Bettkante sitzen bleiben
+22,Therapie,durchatmen,ياخد نفس عميق,Erst kurz an der Bettkante anspannen und durchatmen statt sofort loszurennen
+23,Therapie,losrennen,يجري على طول,durchatmen statt sofort loszurennen
+24,Therapie,machbar,سهل وعملي,das klingt total machbar
+25,Therapie,ruhiger werden,يهدى ويبقى أهدى,wird die Nacht direkt ruhiger
+26,Therapie,die Haupttrinkmenge,أكبر كمية الشرب,Wenn Sie die Haupttrinkmenge auf den Vormittag und Nachmittag legen
+27,Therapie,der Schluck,الرشفة,abends nur noch kleine Schlucke nehmen
+28,Therapie,der Vormittag,قبل الضهر,auf den Vormittag und Nachmittag legen
+29,Therapie,der Nachmittag,بعد الضهر,auf den Vormittag und Nachmittag legen
+30,Alltag,der Kräutertee,شاي الأعشاب,oft noch eine große Tasse Kräutertee
+31,Alltag,die Tasse,الكوباية,oft noch eine große Tasse Kräutertee
+32,Alltag,vorm Schlafengehen,قبل النوم,Tatsächlich trinke ich vorm Schlafengehen oft noch eine große Tasse Kräutertee
+33,Alltag,abends spät,بالليل متأخر,Trinken Sie denn abends spät noch viel Tee oder Wasser?
+34,Alltag,losgehen,يمشي ويتحرك ناحية الحمام,bevor Sie losgehen

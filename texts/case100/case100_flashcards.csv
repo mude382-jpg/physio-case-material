@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Krankengymnastik am Gerät zur langfristigen Rückenstabilisation mit?
+2,Rezept,die Krankengymnastik am Gerät,علاج طبيعي بالحركة على الأجهزة,eine Verordnung über Krankengymnastik am Gerät
+3,Rezept,die Rückenstabilisation,تثبيت الضهر,zur langfristigen Rückenstabilisation
+4,Rezept,langfristig,على المدى الطويل,zur langfristigen Rückenstabilisation
+5,Rezept,der Orthopäde,دكتور العظام,aber mein Orthopäde meinte
+6,Rezept,die Rumpfmuskulatur,عضلات الجذع (الوسط),ich solle meine Rumpfmuskulatur gezielt aufbauen
+7,Rezept,gezielt aufbauen,يبني بشكل مدروس ومقصود,ich solle meine Rumpfmuskulatur gezielt aufbauen
+8,Klinik,der Hexenschuss,اللُّمبة / شدّة أسفل الضهر,nach meinem Hexenschuss im letzten Herbst
+9,Klinik,schmerzfrei,من غير أي ألم,bin ich jetzt komplett schmerzfrei
+10,Klinik,die Beschwerden,الشكوى / الأعراض,und habe keinerlei Beschwerden
+11,Klinik,keinerlei,ولا أي / مفيش خالص,und habe keinerlei Beschwerden
+12,Klinik,das Ziehen im Bein,شد نازل في الرجل,Haben Sie aktuell noch irgendein Ziehen im Bein
+13,Klinik,die Morgensteifigkeit,تصلّب الضهر الصبح,"Ziehen im Bein, Morgensteifigkeit oder Einschränkungen im Alltag?"
+14,Klinik,die Einschränkung im Alltag,أي حاجة صعبة أو معطّلة في يومك,oder Einschränkungen im Alltag
+15,Klinik,rundum fit,تمام خالص / جاهز من كل ناحية,fühle ich mich rundum fit
+16,Klinik,vorbeugend trainieren,يتمرن وقائي قبل ما الألم يرجع,"Vorbeugend zu trainieren, wenn der Schmerz weg ist"
+17,Untersuchung,die Rumpfausdauer,تحمّل عضلات الجذع,Dann testen wir heute Ihre Rumpfausdauer im Stütz
+18,Untersuchung,der Stütz,وضعية الاستناد (البلانك),Ihre Rumpfausdauer im Stütz
+19,Untersuchung,die Hebetechnik,طريقة رفع الحاجات,schauen uns Ihre Hebetechnik an
+20,Untersuchung,der Trainingsplan,خطة التمرين,einen abwechslungsreichen Trainingsplan an unseren Geräten zusammen
+21,Untersuchung,abwechslungsreich,متنوع / فيه تنويع,einen abwechslungsreichen Trainingsplan
+22,Untersuchung,die Beweglichkeit,المرونة / مدى الحركة,Ihre Beweglichkeit ist super
+23,Therapie,die Wirbelsäule,العمود الفقري,jetzt geben wir der Wirbelsäule noch die nötige Kraftausdauer
+24,Therapie,die Kraftausdauer,تحمّل القوة (تقدر تكرر المجهود),die nötige Kraftausdauer
+25,Therapie,das stabile Fundament,الأساس الثابت,wie bei einem Haus mit einem stabilen Fundament
+26,Therapie,der Ruderzug,تمرين التجديف / سحب الحبل,Wir starten heute mit dem Ruderzug
+27,Therapie,die Beinpresse,جهاز دفع الرجل,der Beinpresse und Rotationsstabilisation am Seilzug
+28,Therapie,die Rotationsstabilisation am Seilzug,تثبيت الدوران على الكابل,Rotationsstabilisation am Seilzug
+29,Therapie,das Rumpftraining,تمرين الجذع,zehn Minuten Rumpftraining in Ihren Feierabend ein
+30,Alltag,die Kindertagesstätte,الحضانة (كيـتا),Ich leite eine große Kindertagesstätte
+31,Alltag,die Spielzeugkiste,صندوق اللعب,muss oft Spielzeugkisten verräumen
+32,Alltag,sich herunterbücken,ينزل ويتني لمستوى الأطفال,mich zu den Kindern herunterbücken
+33,Alltag,das Vertrauen in den Rücken,الثقة إن الضهر هيستحمل,wieder volles Vertrauen in meinen Rücken haben
+34,Alltag,nah am Körper heben,يرفع الحاجة قريبة من جسمه,heben Sie Kisten immer nah am Körper

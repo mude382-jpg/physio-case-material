@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Guillain-Barré-Syndrom (GBS),متلازمة غيلان باريه (التهاب الأعصاب الحاد),Bei meinem Guillain-Barré-Syndrom waren ja nicht nur die Beine betroffen
+2,Klinik,die Beine,الرجلين,"waren ja nicht nur die Beine betroffen, sondern auch beide Gesichtshälften"
+3,Klinik,die Gesichtshälften,نصين الوش (جانبي الوجه),sondern auch beide Gesichtshälften und das Zwerchfell
+4,Klinik,das Zwerchfell,الحجاب الحاجز,dass das Zwerchfell noch nicht wieder voll durchzieht
+5,Klinik,die Hirnnerven,الأعصاب القحفية (أعصاب المخ والوش),Diese Hirnnerven- und Atemmuskelbeteiligung braucht nach GBS oft etwas mehr Feinarbeit.
+6,Klinik,die Atemmuskulatur,عضلات التنفس,Diese Hirnnerven- und Atemmuskelbeteiligung braucht nach GBS oft etwas mehr Feinarbeit.
+7,Klinik,die Nervenentzündung,التهاب الأعصاب,nach der Nervenentzündung wie ein Orchester
+8,Anamnese,die Puste ausgehen,النفس يخلص بسرعة (يتلهّج),beim längeren Sprechen geht mir noch schnell die Puste aus
+9,Anamnese,flach liegen,ينام مستوي من غير وسادة عالية,Bekommen Sie denn beim flachen Liegen auf dem Rücken gut Luft?
+10,Anamnese,auf dem Rücken,على ضهره,beim flachen Liegen auf dem Rücken gut Luft?
+11,Anamnese,Luft bekommen,ياخد نفسه كويس,Bekommen Sie denn beim flachen Liegen auf dem Rücken gut Luft?
+12,Anamnese,das Kissen,المخدة,Mit einem zweiten Kissen unterm Kopf schlafe ich prima
+13,Anamnese,das Treppensteigen,طلوع السلم,nur beim Treppensteigen merke ich
+14,Befund,durchziehen,يسحب / يشتغل بكامل قوته,dass das Zwerchfell noch nicht wieder voll durchzieht
+15,Befund,prima schlafen,بينام كويس جداً,Mit einem zweiten Kissen unterm Kopf schlafe ich prima
+16,Befund,die Feinarbeit,الشغل الدقيق (الضبط الناعم),braucht nach GBS oft etwas mehr Feinarbeit
+17,Befund,die Beteiligung,الإصابة / المشاركة (في عضو),Diese Hirnnerven- und Atemmuskelbeteiligung
+18,Therapie,kombinieren,يدمج / يجمع,Dann kombinieren wir heute ein sanftes Zwerchfelltraining
+19,Therapie,sanft,هادي / لطيف,ein sanftes Zwerchfelltraining
+20,Therapie,das Zwerchfelltraining,تمرين الحجاب الحاجز,Dann kombinieren wir heute ein sanftes Zwerchfelltraining
+21,Therapie,die Mimikübung,تمرين تعبيرات الوش,mit entspannten Mimikübungen vor dem Spiegel
+22,Therapie,entspannt,مرتاح / من غير شد,mit entspannten Mimikübungen vor dem Spiegel
+23,Therapie,der Spiegel,المراية,entspannten Mimikübungen vor dem Spiegel
+24,Therapie,die Rippenbögen,الضلوع من تحت (الأضلاع السفلية),Legen Sie beide Hände unten an die Rippenbögen
+25,Übung,einatmen,ياخد نفس (شهيق),atmen Sie ruhig durch die Nase ein
+26,Übung,durch die Nase,من الأنف,atmen Sie ruhig durch die Nase ein
+27,Übung,ausatmen,يطلّع النفس (زفير),und summen Sie beim Ausatmen ganz locker
+28,Übung,summen,يدندن / يهمهم,summen Sie beim Ausatmen ganz locker auf einem weichen 'Mmm'
+29,Übung,kribbeln,ينمّل / إحساس بوخز,kribbeln sogar die Lippen wieder angenehmer
+30,Erklärung,das Orchester,الأوركسترا,"wie ein Orchester sind, das erst wieder im gemeinsamen Takt spielen lernen muss"
+31,Erklärung,der Takt,الإيقاع المشترك,im gemeinsamen Takt spielen lernen muss
+32,Erklärung,die Pausen,فترات الراحة,kurze Einheiten mit vielen Pausen
+33,Erklärung,die Einheit,الوحدة التدريبية القصيرة,kurze Einheiten mit vielen Pausen
+34,Erklärung,der Erfolg,النتيجة / النجاح,bringen hier den besten Erfolg

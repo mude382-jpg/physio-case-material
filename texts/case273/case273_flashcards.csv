@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Meralgia paraesthetica,ميرالجيا باراستيتيكا — ضغط العصب الحسي الجلدي على الفخذ الخارجي,Meralgia paraesthetica rechts
+2,Klinik,eingeschlafen,نام / متنمّل (حاسس إن الجلد نام),fühlt sich die Haut an wie eingeschlafen
+3,Klinik,brennen,ينحرق / إحساس حرقة,brennt nachmittags wie ein Sonnenbrand
+4,Klinik,der Sonnenbrand,حروق الشمس,brennt nachmittags wie ein Sonnenbrand
+5,Klinik,die Beinkraft,قوة الرجل,obwohl meine Beinkraft top ist
+6,Klinik,der Oberschenkel,الفخذ,außen am rechten Oberschenkel
+7,Klinik,außen,من برا,außen am rechten Oberschenkel
+8,Klinik,nachmittags,بعد الضهر,brennt nachmittags wie ein Sonnenbrand
+9,Anamnese,der Neurologe,دكتور المخ والأعصاب,Mein Neurologe hat 'Meralgia paraesthetica rechts' festgestellt
+10,Anamnese,feststellen,يشخّص / يحدد,hat 'Meralgia paraesthetica rechts' festgestellt
+11,Anamnese,schnallen,يربط / يشد الحزام,schnalle ich mir morgens immer einen schweren Ledergürtel
+12,Anamnese,der Werkzeuggürtel,حزام الأدوات,einen schweren Werkzeuggürtel
+13,Anamnese,der Ledergürtel,حزام جلد,einen schweren Ledergürtel mit Zangen und Schere
+14,Anamnese,die Zange,البنسة,mit Zangen und Schere
+15,Anamnese,die Schere,المقص,mit Zangen und Schere
+16,Anamnese,die Hüfte,الوسط / منطقة الحوض,fest um die Hüfte
+17,Anatomie,der Hautnerv,العصب الجلدي الحسي,typisch für diesen reinen Hautnerv
+18,Anatomie,das Leistenband,الرباط الأربي,vorne direkt unter dem Leistenband hindurchläuft
+19,Anatomie,der Hüftbeuger,عضلة ثني الورك,Ihren verkürzten Hüftbeuger
+20,Anatomie,verkürzt,متقصّر / متشنج,Ihren verkürzten Hüftbeuger
+21,Anatomie,der Nerv,العصب,drückt genau dort auf den Nerv
+22,Therapie,dehnen,يمدّد / يشد العضلة,Heute dehnen wir Ihren verkürzten Hüftbeuger auf
+23,Therapie,Platz schaffen,يوسّع / يفضّي مكان,um Platz unter dem Leistenband zu schaffen
+24,Therapie,die Hosenträger,حمالات البنطلون,wechseln Sie auf Hosenträger statt Gürtel
+25,Therapie,drücken auf,يضغط على,Der Gürtel drückt genau dort auf den Nerv
+26,Therapie,der Gürtel,الحزام,Der Gürtel drückt genau dort auf den Nerv
+27,Alltag,der Gartenbau,شغل الجناين / الزراعة,bei der Arbeit im Gartenbau
+28,Alltag,die Arbeitshose,بنطلون الشغل,eng sitzende Arbeitshosen
+29,Alltag,eng sitzend,ضيّق,eng sitzende Arbeitshosen
+30,Alltag,der Hauptverdächtige,المتهم الأول (السبب الرئيسي),Da haben wir schon den Hauptverdächtigen
+31,Alltag,der Gartenschlauch,خرطوم الجناين,"wie ein Gartenschlauch, auf dem ein schwerer Stein liegt"
+32,Alltag,der Stein,الطوبة / الحجر,auf dem ein schwerer Stein liegt
+33,Alltag,tröpfeln,ينقّط,sodass es vorne nur noch tröpfelt
+34,Alltag,ausprobieren,يجرّب,probier ich morgen direkt aus

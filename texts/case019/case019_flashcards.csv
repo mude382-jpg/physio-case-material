@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Krankengymnastik für die linke Hüfte mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Mein Orthopäde hat mir sechsmal Krankengymnastik verschrieben.
+3,Rezept,das Rezept,الروشتة,Das Rezept ist gültig und vollständig.
+4,Rezept,der Orthopäde,دكتور العظام,Mein Orthopäde hat mir sechsmal Krankengymnastik verschrieben.
+5,Rezept,die Hüftaußenseite,جنب الحوض من برا,Ein Ultraschall hat eine Schleimbeutelentzündung an der Hüftaußenseite gezeigt.
+6,Klinik,die Schleimbeutelentzündung,التهاب الجراب (الكيس اللي فيه سائل جنب العظم),Nachdem ein Ultraschall eine Schleimbeutelentzündung an der Hüftaußenseite gezeigt hat.
+7,Klinik,der Schleimbeutel,الجراب (كيس صغير بين العظم والوتر),Starkes Seitwärtsdehnen drückt den Schleimbeutel nur noch mehr ein.
+8,Klinik,die pertrochantäre Bursitis,التهاب الجراب حول المدور (الاسم الطبي للحالة),Ein Ultraschall hat eine pertrochantäre Bursitis an der Hüftaußenseite gezeigt.
+9,Klinik,die bakterielle Entzündung,التهاب بكتيري,Das spricht gegen eine bakterielle Entzündung.
+10,Klinik,gerötet,محمرّ,"Nein, weder gerötet noch überwärmt."
+11,Klinik,überwärmt,سخن زيادة (حرارة موضعية),Ist die Stelle äußerlich stark gerötet oder überwärmt?
+12,Klinik,das Fieber,السخونية,Hatten Sie in letzter Zeit Fieber?
+13,Klinik,der Knochenvorsprung,النتوء العظمي,Genau auf dem Knochenvorsprung ist es sehr empfindlich.
+14,Klinik,der Oberschenkelknochen,عظمة الفخذ,Außen am linken Oberschenkelknochen fängt es an zu brennen.
+15,Klinik,brennen,يحرق / حرقان,"Wenn ich den Trolley schiebe, fängt es außen am linken Oberschenkelknochen an zu brennen."
+16,Klinik,empfindlich,حساس / بيتوجع بسرعة,Genau auf dem Knochenvorsprung ist es sehr empfindlich.
+17,Klinik,die Dauerbelastung,حمل مستمر وطويل,Das Stehen auf den harten Kabinenböden ist natürlich eine Dauerbelastung.
+18,Klinik,das Treppensteigen,طلوع السلم,Es tut einfach bei Druck und beim Treppensteigen weh.
+19,Untersuchung,der Einbeinstand,الوقوف على رجل واحدة,Ich schaue mir jetzt Ihre Beckenstabilität im Einbeinstand an.
+20,Untersuchung,die Beckenstabilität,ثبات الحوض,Ich schaue mir jetzt Ihre Beckenstabilität im Einbeinstand an.
+21,Untersuchung,abtasten,يتحسس بالفحص,Darf ich den Bereich vorsichtig abtasten?
+22,Untersuchung,die Gesäßmuskulatur,عضلات المؤخرة,"Ich prüfe, wie stark die seitliche Oberschenkel- und Gesäßmuskulatur gespannt ist."
+23,Untersuchung,die seitliche Hüftmuskulatur,عضلات الحوض من الجنب,"Ihre seitliche Hüftmuskulatur ist zu schwach, um das Becken stabil zu halten."
+24,Untersuchung,das Sehnenband,الشريط الوتر,Das straffe Sehnenband scheuert an der Außenseite über den Schleimbeutel.
+25,Untersuchung,scheuern,يحتك,Das straffe Sehnenband scheuert bei jedem Schritt über den Schleimbeutel.
+26,Therapie,die isometrische Halteübung,تمرين ثبات من غير حركة (تشد العضلة وتفضل ساكنة),Wir starten mit isometrischen Halteübungen für die tiefen Hüftstabilisatoren.
+27,Therapie,die Muskelentspannung,استرخاء العضلة,Wir starten heute mit sanfter Muskelentspannung.
+28,Therapie,das Seitwärtsdehnen,الشد على الجنب,Starkes Seitwärtsdehnen drückt den Schleimbeutel nur noch mehr ein.
+29,Therapie,ein Kissen zwischen die Knie legen,تحط مخدة بين الركبتين,Legen Sie sich im Hotel ein Kissen zwischen die Knie.
+30,Therapie,kräftigen,يقوّي,"Unser Ziel ist es, die Gesäßmuskulatur gezielt zu kräftigen."
+31,Beruf und Alltag,die Flugbegleiterin,مضيفة طيران,Ich arbeite als Flugbegleiterin auf Langstrecken.
+32,Beruf und Alltag,die Langstrecke,رحلة طويلة (طيران لمسافة بعيدة),Ich arbeite als Flugbegleiterin auf Langstrecken.
+33,Beruf und Alltag,der Trolley,عربية الخدمة في الطيارة,Wenn ich stundenlang den schweren Trolley durch die Kabine schiebe.
+34,Beruf und Alltag,die Kabine,كابينة الطائرة,Ich schiebe den schweren Trolley durch die Kabine.
+35,Beruf und Alltag,das Hotelbett,سرير الفندق,Im Hotelbett kann ich überhaupt nicht auf der linken Seite liegen.

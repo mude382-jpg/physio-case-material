@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,OP,das Daumensattelgelenk,مفصل قاعدة الإبهام (المفصل السرجي),Sechs Wochen nach dem künstlichen Daumensattelgelenk rechts
+2,OP,das künstliche Gelenk,المفصل الصناعي (الزرعة),Sechs Wochen nach dem künstlichen Daumensattelgelenk rechts
+3,OP,die Schiene,الشريحة اللي بتثبّت الإبهام (سبلينت),heute endlich ohne Schiene im Alltag
+4,OP,die Arthrose,الخشونة,Der tiefe Arthroseschmerz ist komplett weg
+5,Klinik,die Narbe,الجرح (أثر العملية),Ist die Narbe an der Daumenbasis denn reizfrei oder pocht es nachts?
+6,Klinik,die Daumenbasis,قاعدة الإبهام,Ist die Narbe an der Daumenbasis denn reizfrei oder pocht es nachts?
+7,Klinik,reizfrei,من غير تهيج,Ist die Narbe an der Daumenbasis denn reizfrei oder pocht es nachts?
+8,Klinik,pochen,ينبض بألم,Ist die Narbe an der Daumenbasis denn reizfrei oder pocht es nachts?
+9,Klinik,spannen,يشد,"es spannt nur leicht, wenn ich den Daumen weit von der Hand abspreize"
+10,Klinik,abspreizen,يفرّد الإبهام ويبعده عن اليد,"es spannt nur leicht, wenn ich den Daumen weit von der Hand abspreize"
+11,Klinik,der Daumen,الإبهام,"es spannt nur leicht, wenn ich den Daumen weit von der Hand abspreize"
+12,Klinik,der Zeigefinger,صباع السبابة,einen kleinen Uhrenverschluss zwischen Daumen und Zeigefinger zu greifen
+13,Klinik,die Muskulatur,العضلات,die feine Muskulatur muss erst wieder Vertrauen fassen
+14,Klinik,die Daumenballenmuskeln,عضلات راحة الإبهام (الضرة),die kleinen Daumenballenmuskeln wieder aufwecken
+15,Untersuchung,das Gelenk,المفصل,ich bewege das neue Gelenk ganz behutsam durch
+16,Untersuchung,behutsam,بلطف وبحذر,ich bewege das neue Gelenk ganz behutsam durch
+17,Untersuchung,durchbewegen,يحرّك المفصل في كل اتجاهاته,ich bewege das neue Gelenk ganz behutsam durch
+18,Untersuchung,geschmeidig,سلس ومرن,wie geschmeidig die Narbe mitgeht
+19,Untersuchung,das Kissen,الوسادة,Legen Sie die Hand mal bitte locker hier aufs Kissen
+20,Untersuchung,das Kugelgelenk,مفصل كروي,Das neue Gelenk gleitet wie ein frisch geöltes Kugelgelenk
+21,Therapie,Vertrauen fassen,يستعيد الثقة,die feine Muskulatur muss erst wieder Vertrauen fassen
+22,Therapie,aufwecken,يصحّي (ينشّط) العضلة,die kleinen Daumenballenmuskeln wieder aufwecken
+23,Therapie,gleiten,ينزلق بسلاسة,Das neue Gelenk gleitet wie ein frisch geöltes Kugelgelenk
+24,Therapie,führen,يوجّه,damit sie es sauber führen
+25,Therapie,die Greifbewegung,حركة المسك,heute üben wir erst mal ganz feine Greifbewegungen mit weichen Schaumstoffwürfeln
+26,Therapie,der Schaumstoffwürfel,مكعب إسفنجي,heute üben wir erst mal ganz feine Greifbewegungen mit weichen Schaumstoffwürfeln
+27,Therapie,zudrücken,يضغط بقوة,Schwere Teekannen heben oder festes Zudrücken lassen wir noch vier Wochen weg
+28,Therapie,weglassen,يسيب حاجة ويبطّلها مؤقتاً,lassen wir noch vier Wochen weg
+29,Alltag,der Alltag,الحياة اليومية,heute endlich ohne Schiene im Alltag
+30,Alltag,tagsüber,في النهار,seit gestern darf ich sie tagsüber weglassen
+31,Alltag,nachts,بالليل,Nachts ist alles ruhig und die Narbe sieht super aus
+32,Alltag,der Uhrenverschluss,إبزيم الساعة (القفل الصغير),einen kleinen Uhrenverschluss zwischen Daumen und Zeigefinger zu greifen
+33,Alltag,greifen,يمسك,einen kleinen Uhrenverschluss zwischen Daumen und Zeigefinger zu greifen
+34,Alltag,die Teekanne,براد الشاي,Schwere Teekannen heben

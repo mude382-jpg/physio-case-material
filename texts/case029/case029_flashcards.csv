@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج),Sie bringen uns heute eine Verordnung über Krankengymnastik für den rechten Vorfuß mit?
+2,Rezept,die Krankengymnastik,العلاج الطبيعي بالحركة والتمارين,Sie bringen uns heute eine Verordnung über Krankengymnastik für den rechten Vorfuß mit?
+3,Rezept,die Physiotherapie,العلاج الطبيعي,"Ja genau, mein Fußspezialist hat im MRT eine sogenannte Morton-Neuralgie zwischen dem dritten und vierten Zeh festgestellt und mir erstmal Physiotherapie statt einer Spritze empfohlen."
+4,Rezept,die Spritze,الحقنة,"Ja genau, mein Fußspezialist hat im MRT eine sogenannte Morton-Neuralgie zwischen dem dritten und vierten Zeh festgestellt und mir erstmal Physiotherapie statt einer Spritze empfohlen."
+5,Klinik,die Morton-Neuralgie,التهاب العصب المورتوني,"Ja genau, mein Fußspezialist hat im MRT eine sogenannte Morton-Neuralgie zwischen dem dritten und vierten Zeh festgestellt und mir erstmal Physiotherapie statt einer Spritze empfohlen."
+6,Klinik,der Vorfuß,مقدمة القدم,Sie bringen uns heute eine Verordnung über Krankengymnastik für den rechten Vorfuß mit?
+7,Klinik,der Zeh,الإصبع (في القدم),"Haben Sie jemals eine kalte, blasse Verfärbung der Zehen oder offene Druckstellen unter dem Fuß bemerkt?"
+8,Klinik,der Nerv,العصب,"Unser Ziel ist es, das natürliche Fußgewölbe wieder aktiv aufzurichten, damit der Nerv wieder Luft bekommt."
+9,Klinik,die Nervenreizung,تهيّج العصب,Das bestätigt die mechanische Nervenreizung.
+10,Klinik,das MRT,الرنين المغناطيسي,"Ja genau, mein Fußspezialist hat im MRT eine sogenannte Morton-Neuralgie zwischen dem dritten und vierten Zeh festgestellt und mir erstmal Physiotherapie statt einer Spritze empfohlen."
+11,Anamnese,der Schmerz,الألم,Wie äußert sich dieser Schmerz bei Ihnen im Alltag und im Beruf?
+12,Anamnese,das Brennen,الحرقة,"Nein, die Durchblutung ist völlig normal, sobald ich die Schuhe ausziehe und den Fuß massiere, lässt das Brennen schnell nach."
+13,Anamnese,der Fußballen,وسادة القدم (تحت مقدمة القدم),"Nach einer halben Stunde fühlt es sich an, als hätte ich eine glühende Murmel unter dem Fußballen, und es schießt ein elektrisierender Schmerz in die beiden Zehen."
+14,Anamnese,einschießen,يضرب فجأة (الألم),"Nach einer halben Stunde fühlt es sich an, als hätte ich eine glühende Murmel unter dem Fußballen, und es schießt ein elektrisierender Schmerz in die beiden Zehen."
+15,Anamnese,nachlassen,يهدى / يخف,"Nein, die Durchblutung ist völlig normal, sobald ich die Schuhe ausziehe und den Fuß massiere, lässt das Brennen schnell nach."
+16,Befund,das Quergewölbe,القوس العرضي للقدم,"Ihr Quergewölbe ist etwas eingesunken, sodass die Mittelfußknochen beim Abrollen zu dicht zusammenrücken und den kleinen Nervenast einklemmen – fast wie ein Kopfhörerkabel, das zwischen zwei Buchrücken gequetscht wird."
+17,Befund,eingesunken,واقع / هابط,"Ihr Quergewölbe ist etwas eingesunken, sodass die Mittelfußknochen beim Abrollen zu dicht zusammenrücken und den kleinen Nervenast einklemmen – fast wie ein Kopfhörerkabel, das zwischen zwei Buchrücken gequetscht wird."
+18,Befund,die Durchblutung,الدورة الدموية,"Nein, die Durchblutung ist völlig normal, sobald ich die Schuhe ausziehe und den Fuß massiere, lässt das Brennen schnell nach."
+19,Befund,die Druckstelle,مكان التقرّح من الضغط,"Haben Sie jemals eine kalte, blasse Verfärbung der Zehen oder offene Druckstellen unter dem Fuß bemerkt?"
+20,Befund,das Mittelfußköpfchen,رأس عظمة المشط,Ich schaue mir jetzt Ihr Quergewölbe im Stand und im Abdruck an und prüfe die Beweglichkeit der einzelnen Mittelfußköpfchen.
+21,Therapie,konservativ,تحفظي (من غير جراحة),Konservativ zu starten ist bei einem gereizten Vorfußnerv oft sehr erfolgreich.
+22,Therapie,mobilisieren,يحرّك المفصل,Wir mobilisieren heute die kleinen Mittelfußgelenke und trainieren die tiefen Fußsohlenmuskeln nach dem Prinzip der Spiraldynamik.
+23,Therapie,das Mittelfußgelenk,مفصل المشط,Wir mobilisieren heute die kleinen Mittelfußgelenke und trainieren die tiefen Fußsohlenmuskeln nach dem Prinzip der Spiraldynamik.
+24,Therapie,die Fußsohlenmuskeln,عضلات باطن القدم,Wir mobilisieren heute die kleinen Mittelfußgelenke und trainieren die tiefen Fußsohlenmuskeln nach dem Prinzip der Spiraldynamik.
+25,Therapie,die Spiraldynamik,الديناميكا الحلزونية,Wir mobilisieren heute die kleinen Mittelfußgelenke und trainieren die tiefen Fußsohlenmuskeln nach dem Prinzip der Spiraldynamik.
+26,Therapie,abtasten,يتحسس,Darf ich Ihren Vorfuß dafür behutsam abtasten?
+27,Schuhwerk,der Tanzschuh,جزمة الرقص,Ich unterrichte Salsa und Standardtanz und trage dabei oft enge Tanzschuhe mit Absatz.
+28,Schuhwerk,der Absatz,الكعب,Ich unterrichte Salsa und Standardtanz und trage dabei oft enge Tanzschuhe mit Absatz.
+29,Schuhwerk,die Zehenbox,بيت الأصابع في الجزمة,Tragen Sie im Alltag ab sofort Schuhe mit breiter Zehenbox und nutzen Sie beim Unterrichten vorübergehend breitere Trainingsschuhe.
+30,Schuhwerk,der Trainingsschuh,جزمة التدريب,Tragen Sie im Alltag ab sofort Schuhe mit breiter Zehenbox und nutzen Sie beim Unterrichten vorübergehend breitere Trainingsschuhe.
+31,Alltag,die halbe Stunde,نص ساعة,"Nach einer halben Stunde fühlt es sich an, als hätte ich eine glühende Murmel unter dem Fußballen, und es schießt ein elektrisierender Schmerz in die beiden Zehen."
+32,Alltag,abrollen,حركة لفّ القدم عند المشي,"Ihr Quergewölbe ist etwas eingesunken, sodass die Mittelfußknochen beim Abrollen zu dicht zusammenrücken und den kleinen Nervenast einklemmen – fast wie ein Kopfhörerkabel, das zwischen zwei Buchrücken gequetscht wird."
+33,Alltag,einklemmen,يزنق / يحشر,"Ihr Quergewölbe ist etwas eingesunken, sodass die Mittelfußknochen beim Abrollen zu dicht zusammenrücken und den kleinen Nervenast einklemmen – fast wie ein Kopfhörerkabel, das zwischen zwei Buchrücken gequetscht wird."
+34,Alltag,aufrichten,يرفع / يعدّل,"Unser Ziel ist es, das natürliche Fußgewölbe wieder aktiv aufzurichten, damit der Nerv wieder Luft bekommt."

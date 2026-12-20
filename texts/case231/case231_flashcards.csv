@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Querschnittlähmung,شلل الحبل الشوكي (قطع النخاع),Bei einer Querschnittlähmung oberhalb von Th6
+2,Klinik,oberhalb von Th6,فوق الفقرة الصدرية السادسة,Bei einer Querschnittlähmung oberhalb von Th6
+3,Klinik,die Lähmung,الشلل,weil unterhalb der Lähmung irgendwo ein Reiz drückt
+4,Klinik,der Reiz,المؤثر أو المنبه اللي بيشغّل المنعكس,weil unterhalb der Lähmung irgendwo ein Reiz drückt
+5,Klinik,das Nervensystem,الجهاز العصبي,Weil Ihr Nervensystem unterhalb der Verletzung wie eine Alarmanlage reagiert
+6,Klinik,die Verletzung,الإصابة (مكان الإصابة في النخاع),Ihr Nervensystem unterhalb der Verletzung
+7,Klinik,der Auslöser,السبب المباشر (المحفّز),Genau das war der Auslöser!
+8,Warnzeichen,die autonome Dysreflexie,خلل المنعكسات اللاإرادي,klassische Warnzeichen für eine autonome Dysreflexie
+9,Warnzeichen,das Warnzeichen,علامة خطر,klassische Warnzeichen für eine autonome Dysreflexie
+10,Warnzeichen,pochende Kopfschmerzen,صداع نابض (بيدق في الدماغ),sind pochende Kopfschmerzen plus Schwitzen im Gesicht
+11,Warnzeichen,der Schädel brummt,الدماغ بيدق وبطنّ,mir brummt seit zehn Minuten plötzlich der Schädel
+12,Warnzeichen,das Schwitzen,التعرق,ich schwitze total auf der Stirn
+13,Warnzeichen,die Stirn,الجبهة,"auf der Stirn, obwohl mir an den Armen kalt ist"
+14,Warnzeichen,das Gesicht,الوش,plus Schwitzen im Gesicht
+15,Warnzeichen,das Pochen im Kopf,الدق اللي في الدماغ,lässt das Pochen im Kopf schon spürbar nach
+16,Warnzeichen,der Blutdruck schießt hoch,الضغط بيطلع لفوق بسرعة,der Blutdruck schießt dabei hoch
+17,Notfall,der Blutdruck,ضغط الدم,messe direkt Ihren Blutdruck
+18,Notfall,den Blutdruck messen,يقيس ضغط الدم,messe direkt Ihren Blutdruck
+19,Notfall,aufrecht,قاعد مستقيم (معدول لفوق),Ich stelle Ihren Rollstuhl jetzt ganz aufrecht
+20,Notfall,der Rollstuhl,الكرسي المتحرك,Ich stelle Ihren Rollstuhl jetzt ganz aufrecht
+21,Notfall,den Gürtel lockern,يرخي الحزام,lockere Ihren Gürtel
+22,Notfall,der Blasenkatheter,قسطرة المثانة,Sitzt Ihr Blasenkatheter frei
+23,Notfall,der Beinbeutel,كيس البول اللي على الرجل,der Schlauch vom Beinbeutel
+24,Notfall,abknicken,يتلوى ويتقفل (الخرطوم),ist vorhin beim Umsetzen leicht abgeknickt
+25,Therapie,die anstrengende Übung,التمرين المجهد,wir machen heute gar keine anstrengenden Übungen
+26,Therapie,die Atemübung,تمرين التنفس,machen heute nur ruhige Atemübungen
+27,Therapie,kontrollieren,يتابع ويعيد الفحص,Wir kontrollieren in zehn Minuten noch mal den Blutdruck
+28,Therapie,abklingen,يهدى ويخف تدريجياً,klingt der Kopfschmerz meist in wenigen Minuten ab
+29,Therapie,die Alarmanlage,جهاز الإنذار,wie eine Alarmanlage reagiert
+30,Therapie,der Notruf,نداء الاستغاثة,die den Notruf direkt nach oben in den Kopf schickt
+31,Alltag,das Umsetzen,النقل من مكان لمكان (من الكرسي للسرير),beim Umsetzen leicht abgeknickt
+32,Alltag,trainieren,يتمرن,können wir heute überhaupt trainieren?
+33,Alltag,die Falte,الكرمشة (الثنية) في الهدوم,klemmt eine Falte in der Hose
+34,Alltag,die Hose,البنطلون,klemmt eine Falte in der Hose

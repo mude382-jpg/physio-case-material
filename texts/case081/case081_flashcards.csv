@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Manuelle Therapie für den Kiefer- und Nackenbereich mit?
+2,Rezept,die Manuelle Therapie,العلاج اليدوي (تحريك المفاصل بإيد المعالج),Sie bringen uns heute eine Verordnung über Manuelle Therapie für den Kiefer- und Nackenbereich mit?
+3,Rezept,der HNO-Arzt,دكتور الأنف والأذن والحنجرة,"Ja genau, mein HNO-Arzt meinte, meine ständige Heiserkeit und das Druckgefühl unter dem Kinn kämen von einer extrem verspannten Kiefer- und Mundbodenmuskulatur."
+4,Klinik,die Kiefer- und Mundbodenmuskulatur,عضلات الفك وقاع الفم,"Ja genau, mein HNO-Arzt meinte, meine ständige Heiserkeit und das Druckgefühl unter dem Kinn kämen von einer extrem verspannten Kiefer- und Mundbodenmuskulatur."
+5,Klinik,die Heiserkeit,البحّة,"Ja genau, mein HNO-Arzt meinte, meine ständige Heiserkeit und das Druckgefühl unter dem Kinn kämen von einer extrem verspannten Kiefer- und Mundbodenmuskulatur."
+6,Klinik,das Druckgefühl unter dem Kinn,إحساس بالضغط تحت الذقن,"Ja genau, mein HNO-Arzt meinte, meine ständige Heiserkeit und das Druckgefühl unter dem Kinn kämen von einer extrem verspannten Kiefer- und Mundbodenmuskulatur."
+7,Klinik,die Spannung,الشد / التوتر,Tatsächlich hängt die Spannung im Kiefer direkt mit dem Kehlkopf und der Stimme zusammen!
+8,Klinik,der Kehlkopf,الحنجرة (صندوق الصوت),Tatsächlich hängt die Spannung im Kiefer direkt mit dem Kehlkopf und der Stimme zusammen!
+9,Klinik,die Stimme,الصوت,"Unser Ziel ist es, diese Spannung zu lösen, damit Ihre Stimme wieder mühelos trägt."
+10,Alltag,der Beruf,المهنة / الشغل,Wie macht sich das bei Ihnen im Beruf bemerkbar?
+11,Alltag,der Theaterschauspieler,ممثل مسرح,Ich bin Theaterschauspieler und stehe gerade in intensiven Proben für ein langes Drama.
+12,Alltag,die Probe / die Proben,البروفة / التمرين,Ich bin Theaterschauspieler und stehe gerade in intensiven Proben für ein langes Drama.
+13,Alltag,die Bühne,خشبة المسرح,"Wenn ich abends laut über die Bühne sprechen muss, verkrampft mein Kieferwinkel, und morgens fühlt sich die Zungenwurzel richtig müde an."
+14,Alltag,das Lampenfieber,رهبة المسرح / التوتر قبل العرض,Das deutliche Artikulieren unter Lampenfieber beansprucht diese kleinen Muskeln enorm.
+15,Klinik,der Kieferwinkel,زاوية الفك,"Wenn ich abends laut über die Bühne sprechen muss, verkrampft mein Kieferwinkel, und morgens fühlt sich die Zungenwurzel richtig müde an."
+16,Klinik,sich verkrampfen,يتكرّمش / يتشنج,"Wenn ich abends laut über die Bühne sprechen muss, verkrampft mein Kieferwinkel, und morgens fühlt sich die Zungenwurzel richtig müde an."
+17,Klinik,die Zungenwurzel,أصل اللسان,"Wenn ich abends laut über die Bühne sprechen muss, verkrampft mein Kieferwinkel, und morgens fühlt sich die Zungenwurzel richtig müde an."
+18,Therapie,das Artikulieren,النطق / مخارج الحروف,Das deutliche Artikulieren unter Lampenfieber beansprucht diese kleinen Muskeln enorm.
+19,Therapie,beanspruchen,يستهلك / يحمّل على,Das deutliche Artikulieren unter Lampenfieber beansprucht diese kleinen Muskeln enorm.
+20,Klinik,die Schluckbeschwerden,صعوبة في البلع,"Haben Sie zusätzlich Schluckbeschwerden, ein Kloßgefühl mit Luftnot oder ein lautes Knacken im Kiefergelenk?"
+21,Klinik,das Kloßgefühl,إحساس بكتلة في الزور,"Haben Sie zusätzlich Schluckbeschwerden, ein Kloßgefühl mit Luftnot oder ein lautes Knacken im Kiefergelenk?"
+22,Untersuchung,einverstanden,موافق؟ (طلب إذن المريض),Einverstanden?
+23,Klinik,das Kiefergelenk,مفصل الفك,"Haben Sie zusätzlich Schluckbeschwerden, ein Kloßgefühl mit Luftnot oder ein lautes Knacken im Kiefergelenk?"
+24,Untersuchung,die Beweglichkeit,مدى الحركة / المرونة,Ich schaue mir jetzt die Beweglichkeit Ihrer oberen Halswirbelsäule an und taste behutsam die Mundboden- und Kaumuskulatur von außen ab.
+25,Untersuchung,die obere Halswirbelsäule,الفقرات العنقية العليا,Ich schaue mir jetzt die Beweglichkeit Ihrer oberen Halswirbelsäule an und taste behutsam die Mundboden- und Kaumuskulatur von außen ab.
+26,Untersuchung,abtasten,يتحسس بالفحص,Ich schaue mir jetzt die Beweglichkeit Ihrer oberen Halswirbelsäule an und taste behutsam die Mundboden- und Kaumuskulatur von außen ab.
+27,Therapie,behutsam,بهدوء / براحة,Wir entspannen heute behutsam die Mundbodenmuskulatur und die oberen Kopfgelenke.
+28,Klinik,das Zungenbein,عظمة اللسان (العظمة اللامية),"Die Muskeln zwischen Unterkiefer und Zungenbein stehen unter Dauerspannung – wie ein Gitarrenhals, bei dem die Saiten zu straff aufgezogen sind, sodass der Ton nicht mehr frei schwingt."
+29,Klinik,der Unterkiefer,الفك السفلي,"Die Muskeln zwischen Unterkiefer und Zungenbein stehen unter Dauerspannung – wie ein Gitarrenhals, bei dem die Saiten zu straff aufgezogen sind, sodass der Ton nicht mehr frei schwingt."
+30,Klinik,die Dauerspannung,شد مستمر,"Die Muskeln zwischen Unterkiefer und Zungenbein stehen unter Dauerspannung – wie ein Gitarrenhals, bei dem die Saiten zu straff aufgezogen sind, sodass der Ton nicht mehr frei schwingt."
+31,Therapie,die oberen Kopfgelenke,مفاصل الرقبة العلوية,Wir entspannen heute behutsam die Mundbodenmuskulatur und die oberen Kopfgelenke.
+32,Therapie,die Gähn- und Summübung,تمرين التثاؤب والهمهمة,"Machen Sie vor der Vorstellung fünf Minuten lockere Gähn- und Summübungen, um den Kiefer fallen zu lassen."
+33,Therapie,mühelos,من غير مجهود,"Unser Ziel ist es, diese Spannung zu lösen, damit Ihre Stimme wieder mühelos trägt."
+34,Alltag,der Auftritt,الطلعة على المسرح / العرض,Das Summen vor dem Auftritt baue ich sofort ein.

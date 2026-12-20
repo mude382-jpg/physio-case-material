@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Krankengymnastik für den linken Fuß mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sie bringen uns heute eine Verordnung über Krankengymnastik für den linken Fuß mit?
+3,Rezept,der Orthopäde,دكتور العظام,"Ja genau, mein Orthopäde hat eine Reizung der inneren Schienbeinsehne festgestellt, weil mein linkes Fußgewölbe in den letzten Monaten sichtbar flacher geworden ist."
+4,Rezept,die Reizung,تهيج / التهاب بسيط في الوتر,"Ja genau, mein Orthopäde hat eine Reizung der inneren Schienbeinsehne festgestellt, weil mein linkes Fußgewölbe in den letzten Monaten sichtbar flacher geworden ist."
+5,Klinik,die innere Schienbeinsehne,وتر الساق الداخلي (وتر الظنبوب الخلفي),"Ja genau, mein Orthopäde hat eine Reizung der inneren Schienbeinsehne festgestellt, weil mein linkes Fußgewölbe in den letzten Monaten sichtbar flacher geworden ist."
+6,Klinik,das Fußgewölbe,قوس القدم,"Ja genau, mein Orthopäde hat eine Reizung der inneren Schienbeinsehne festgestellt, weil mein linkes Fußgewölbe in den letzten Monaten sichtbar flacher geworden ist."
+7,Klinik,das Längsgewölbe,القوس الطولي للقدم,Diese innere Sehne hält das Längsgewölbe wie ein tragender Pfeiler.
+8,Klinik,der Innenknöchel,الكاحل من الداخل (العظمة الناتئة جوه),"Nach zwei Stunden zieht es hinter dem linken Innenknöchel nach oben in die Wade, und mir fällt es schwer, mich auf dem linken Fuß alleine auf die Zehenspitzen zu drücken."
+9,Klinik,die Wade,السماقة (عضلة السمانة),"Nach zwei Stunden zieht es hinter dem linken Innenknöchel nach oben in die Wade, und mir fällt es schwer, mich auf dem linken Fuß alleine auf die Zehenspitzen zu drücken."
+10,Klinik,die Zehenspitzen,أطراف الصوابع,"Nach zwei Stunden zieht es hinter dem linken Innenknöchel nach oben in die Wade, und mir fällt es schwer, mich auf dem linken Fuß alleine auf die Zehenspitzen zu drücken."
+11,Klinik,der einbeinige Zehenstand,الوقوف على أطراف الصوابع برجل واحدة,"Dass der einbeinige Zehenstand schwerfällt, ist ein ganz typisches Zeichen."
+12,Klinik,feuerrot,محمر جامد زي لون النار,"Ist die Stelle hinter dem Innenknöchel aktuell feuerrot, stark überwärmt oder spüren Sie ein Kribbeln in der Fußsohle?"
+13,Klinik,das Kribbeln,تنميل / وخز,"Ist die Stelle hinter dem Innenknöchel aktuell feuerrot, stark überwärmt oder spüren Sie ein Kribbeln in der Fußsohle?"
+14,Klinik,die Fußsohle,باطن القدم,"Ist die Stelle hinter dem Innenknöchel aktuell feuerrot, stark überwärmt oder spüren Sie ein Kribbeln in der Fußsohle?"
+15,Klinik,die Schwellung,ورم / تورم,"Nein, weder rot noch kribbelig, nur abends ist hinter dem Innenknöchel manchmal eine leichte Schwellung."
+16,Klinik,das Körpergewicht,وزن الجسم,"Die tiefe Sehne hinter dem Innenknöchel ist übermüdet und gibt unter dem Körpergewicht etwas nach – wie ein Spanngurt, der leicht gelockert ist, sodass die Ferse beim Auftreten ein wenig nach innen kippt."
+17,Untersuchung,die Beweglichkeit,مرونة الحركة,"Ich schaue mir jetzt Ihr Fußgewölbe im Stand von hinten an, prüfe die Beweglichkeit der Fußwurzel und teste gezielt die Kraft der inneren Schienbeinmuskulatur."
+18,Untersuchung,die Fußwurzel,عظام وسط القدم,"Ich schaue mir jetzt Ihr Fußgewölbe im Stand von hinten an, prüfe die Beweglichkeit der Fußwurzel und teste gezielt die Kraft der inneren Schienbeinmuskulatur."
+19,Untersuchung,die Schienbeinmuskulatur,عضلة الساق,"Ich schaue mir jetzt Ihr Fußgewölbe im Stand von hinten an, prüfe die Beweglichkeit der Fußwurzel und teste gezielt die Kraft der inneren Schienbeinmuskulatur."
+20,Untersuchung,die Kraft,القوة,die Kraft
+21,Untersuchung,prüfen,يفحص / يتأكد,"Ich schaue mir jetzt Ihr Fußgewölbe im Stand von hinten an, prüfe die Beweglichkeit der Fußwurzel und teste gezielt die Kraft der inneren Schienbeinmuskulatur."
+22,Untersuchung,im Stand von hinten,وإنت واقف من ورا,im Stand von hinten
+23,Therapie,mobilisieren,يحرّك المفصل بحنية (موبايلايزيشن),Wir mobilisieren heute sanft die Fußwurzelknochen und beginnen mit gezielten Kräftigungsübungen für das Fußgewölbe gegen ein leichtes Theraband.
+24,Therapie,die Kräftigungsübung,تمرين تقوية,Wir mobilisieren heute sanft die Fußwurzelknochen und beginnen mit gezielten Kräftigungsübungen für das Fußgewölbe gegen ein leichtes Theraband.
+25,Therapie,das Theraband,تيوب مقاومة (ثيراباند),Wir mobilisieren heute sanft die Fußwurzelknochen und beginnen mit gezielten Kräftigungsübungen für das Fußgewölbe gegen ein leichtes Theraband.
+26,Therapie,die Fersenkappe,الكاب الخلفي الثابت بتاع الجزمة,Tragen Sie in der Werkstatt vorübergehend Schuhe mit stabiler Fersenkappe und guter Gewölbestütze.
+27,Therapie,die Gewölbestütze,دعم قوس القدم,Tragen Sie in der Werkstatt vorübergehend Schuhe mit stabiler Fersenkappe und guter Gewölbestütze.
+28,Therapie,der Stützschuh,جزمة دعم طبية,Passende Stützschuhe baue ich mir zur Not selbst!
+29,Therapie,die tiefe Sehne,الوتر العميق,"Die tiefe Sehne hinter dem Innenknöchel ist übermüdet und gibt unter dem Körpergewicht etwas nach – wie ein Spanngurt, der leicht gelockert ist, sodass die Ferse beim Auftreten ein wenig nach innen kippt."
+30,Therapie,der Spanngurt,حزام ربط مشدود,"Die tiefe Sehne hinter dem Innenknöchel ist übermüdet und gibt unter dem Körpergewicht etwas nach – wie ein Spanngurt, der leicht gelockert ist, sodass die Ferse beim Auftreten ein wenig nach innen kippt."
+31,Alltag,die Werkstatt,الورشة,Wie macht sich das bei Ihnen in der Werkstatt oder beim Gehen bemerkbar?
+32,Alltag,die Werkbank,طاولة الشغل,Ich arbeite als Maßschuhmacherin und stehe viel an der Werkbank.
+33,Alltag,die Maßschuhmacherin,صانعة أحذية بالمقاس,Ich arbeite als Maßschuhmacherin und stehe viel an der Werkbank.
+34,Alltag,die Praxis,العيادة,"Guten Tag, Frau Schönherr, herzlich willkommen in unserer Praxis."

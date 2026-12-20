@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie haben eine Verordnung mitgebracht.
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,Es ist eine Verordnung über Manuelle Therapie.
+3,Rezept,die Fango-Wärmepackung,كمّادة فانجو الساخنة,Manuelle Therapie kombiniert mit Fango-Wärmepackungen.
+4,Rezept,ausstellen,يكتب الروشتة ويصدرها,Meine Hausärztin hat mir das direkt ausgestellt.
+5,Rezept,die Hausärztin,دكتورة الأسرة (الطب العام),Meine Hausärztin hat das Rezept ausgestellt.
+6,Rezept,formal einwandfrei,سليم من ناحية الشكل والورق,Formal ist alles einwandfrei.
+7,Rezept,kombiniert mit,مع / مشترك مع,Manuelle Therapie kombiniert mit Wärmepackungen.
+8,Klinik,das HWS-Syndrom,متلازمة الفقرات العنقية,Beim HWS-Syndrom ist der Nacken steinhart.
+9,Klinik,der Spannungskopfschmerz,صداع التوتّر,Abends bekomme ich richtige Spannungskopfschmerzen.
+10,Klinik,der Schichtdienst,الشغل بنظام الشيفتات,Ich arbeite im Schichtdienst auf der Intensivstation.
+11,Klinik,die Intensivstation,العناية المركزة,Ich arbeite auf der Intensivstation.
+12,Klinik,steinhart,متصلّب زي الحجر,Mein Nacken ist steinhart.
+13,Klinik,der Hinterkopf,مؤخرة الراس,Die Kopfschmerzen ziehen vom Hinterkopf hoch.
+14,Klinik,hochziehen,يطلع لفوق / يمتد لأعلى,Der Schmerz zieht vom Hinterkopf hoch.
+15,Klinik,dumpf,مبهّم (مش حاد ولا ناخز),Es ist wirklich dieser dumpfe Druck.
+16,Klinik,die Halswirbelsäule,الفقرات العنقية,Schichtdienst ist eine Belastung für die Halswirbelsäule.
+17,Klinik,das Umlagern,تقليب المريض وتغيير وضعيته,Durch das schwere Umlagern von Patienten ist mein Nacken steinhart.
+18,Klinik,das Taubheitsgefühl,إحساس بالتنميل,Treten Taubheitsgefühle in den Armen auf?
+19,Klinik,der Schwindel,دوخة,Tritt bei den Kopfschmerzen auch Schwindel auf?
+20,Untersuchung,abtasten,يتحسّس بيده للفحص,Ich taste die Muskulatur entlang der Halswirbelsäule ab.
+21,Untersuchung,die Muskulatur,العضلات,Ich taste die Muskulatur ab.
+22,Untersuchung,der Triggerpunkt,نقطة الزناد في العضلة,Im oberen Trapezmuskel sitzen aktive Triggerpunkte.
+23,Untersuchung,der obere Trapezmuskel,العضلة شبه المنحرفة العلوية,Im oberen Trapezmuskel sitzen aktive Triggerpunkte.
+24,Untersuchung,die Kopfdrehung,لفّة الراس,Ihre Kopfdrehung nach links ist eingeschränkt.
+25,Untersuchung,eingeschränkt,محدود / ناقص,Ihre Kopfdrehung nach links ist deutlich eingeschränkt.
+26,Untersuchung,ausstrahlen,يمتد / يضرب لو مكان تاني,Die Punkte strahlen bis in den Hinterkopf aus.
+27,Therapie,lösen,يفك / يرخي,Ich löse diese Spannung.
+28,Therapie,manuell,بالإيد,Danach lösen wir die Triggerpunkte manuell.
+29,Therapie,die Wärmepackung auflegen,يحط الكمّادة الساخنة,Wir legen zuerst für 15 Minuten die Wärmepackung auf.
+30,Therapie,die Hebetechnik,طريقة الرفع الصح,Beim nächsten Mal üben wir Hebetechniken.
+31,Therapie,rückenschonend,بيراعي الضهر ويحميه,Wir gestalten Ihren Arbeitsalltag rückenschonender.
+32,Alltag,umsetzen,يطبّق فعلاً على الأرض,Tipps die ich auf Station wirklich umsetzen kann.
+33,Alltag,auf Station,في القسم (قسم التمريض),Ich brauche Tipps für die Arbeit auf Station.
+34,Alltag,viel Wasser trinken,يشرب مية كتير,Trinken Sie heute viel Wasser!

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Langfristverordnung,روشتة طويلة المدى (علاج ممتد),eine neue Langfristverordnung für KG-ZNS aufgeschrieben
+2,Rezept,KG-ZNS (Krankengymnastik für das zentrale Nervensystem),علاج طبيعي مخصص للأعصاب المركزية,eine neue Langfristverordnung für KG-ZNS
+3,Rezept,der Neurologe,دكتور المخ والأعصاب,Mein Neurologe hat mir eine neue Langfristverordnung
+4,Rezept,aufschreiben,يكتب (روشتة),für KG-ZNS aufgeschrieben
+5,Rezept,die Verordnung,الوصفة / الروشتة الطبية,eine neue Langfristverordnung
+6,Klinik,die inkomplette Tetraparese,شلل رباعي غير مكتمل,bei einer inkompletten Tetraparese auf Höhe C6
+7,Klinik,die Tetraplegie,شلل رباعي,Inkomplette Tetraplegie
+8,Klinik,die Höhe C6,مستوى الفقرة العنقية السادسة,auf Höhe C6
+9,Klinik,das Rückenmark,النخاع الشوكي,Die verbliebenen Nervenfasern im Rückenmark
+10,Klinik,die Nervenfaser,ليف عصبي,Die verbliebenen Nervenfasern
+11,Klinik,das Signal / die Signale,إشارة / إشارات عصبية,langsam wieder mehr Signale ankommen
+12,Klinik,der Trizeps,العضلة التلاتية (الترايسبس),im linken Trizeps
+13,Klinik,die Spastik,التشنج العضلي (سباستيسيتي),eine deutliche Zunahme der Spastik in den Beinen
+14,Klinik,der Kreislauf,الدورة الدموية والضغط,Kreislauf und Blase sind komplett stabil
+15,Untersuchung,das freie Sitzen,القعدة من غير مسند,beim freien Sitzen ohne Rückenlehne
+16,Untersuchung,die Rückenlehne,مسند الضهر,beim freien Sitzen ohne Rückenlehne
+17,Untersuchung,die Rumpfbalance,توازن الجذع,trainieren die Rumpfbalance beim Greifen
+18,Untersuchung,die tiefen Rumpfmuskeln,عضلات الجذع العميقة,wenn die tiefen Rumpfmuskeln noch nicht voll mitarbeiten
+19,Untersuchung,der Schweißausbruch,تعرق مفاجئ,plötzliche Schweißausbrüche
+20,Untersuchung,die pochenden Kopfschmerzen,صداع نابض,pochende Kopfschmerzen
+21,Untersuchung,die Zunahme,الزيادة,deutliche Zunahme
+22,Therapie,die Therapieliege,كنبة العلاج (سرير العلاج),sicher auf die große Therapieliege
+23,Therapie,das Becken,الحوض,während ich Ihr Becken absichere
+24,Therapie,absichern,يأمّن / يثبّت,während ich Ihr Becken absichere
+25,Therapie,greifen,يمد إيده ويقبض,beim Greifen nach links und rechts
+26,Therapie,die Wiederholung,التكرار,Jede Wiederholung hier stärkt genau diese neuen Verbindungen
+27,Therapie,die Verbindung,الوصلة العصبية الجديدة,stärkt genau diese neuen Verbindungen
+28,Therapie,die Landstraße,الطريق الفرعي,wie eine Landstraße
+29,Therapie,die Autobahn,الطريق السريع,den ganzen Verkehr der gesperrten Autobahn
+30,Alltag,der Software-Architekt,مهندس برمجيات (معماري برمجيات),Software-Architekt
+31,Alltag,der Pullover,البلوفر,meinen Pullover anziehen können
+32,Alltag,selbstständig,لوحده من غير مساعدة,wieder selbstständig meinen Pullover anziehen
+33,Alltag,der Oberkörper,الجزء العلوي من الجسم,kippt mir der Oberkörper noch leicht weg
+34,Alltag,das Handy,الموبايل,um mein Handy vom Tisch zu nehmen

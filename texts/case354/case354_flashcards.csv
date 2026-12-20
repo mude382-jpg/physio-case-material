@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die distale Radiusfraktur,كسر في نهاية عظمة الكعبرة (كسر الرسغ),Konservativ behandelte distale Radiusfraktur nach Gipsabnahme
+2,Diagnose,die Gipsabnahme,فك الجبس,distale Radiusfraktur nach Gipsabnahme
+3,Diagnose,der Ödemabbau,تخفيف التورم وتصريف السوائل,Ödemabbau & Gelenkmobilisation
+4,Diagnose,die Gelenkmobilisation,تحريك المفصل,Ödemabbau & Gelenkmobilisation
+5,Klinik,das Handgelenk,الرسغ (مفصل الإيد),der Gips von meinem rechten Handgelenk ab
+6,Klinik,der Gips,الجبس,Gestern kam nach fünf Wochen endlich der Gips von meinem rechten Handgelenk ab
+7,Klinik,der Knochen,العضم,der Knochen ist super verheilt
+8,Klinik,verheilt (verheilen),التئم / خف,der Knochen ist super verheilt
+9,Klinik,steif,متيبس,das Handgelenk ist noch ganz steif
+10,Klinik,die Steifigkeit,التيبس,Nach fünf Wochen im Gips ist diese Schwellung und Steifigkeit völlig normal
+11,Klinik,die Schwellung,التورم,es spannt einfach nur durch die Schwellung beim Faustschluss
+12,Klinik,geschwollen,وارم / منفوخ,die Finger sind wurstig geschwollen
+13,Klinik,wurstig geschwollen,وارم وبقى زي النقانق,die Finger sind wurstig geschwollen
+14,Klinik,die Finger,الصوابع,die Finger sind wurstig geschwollen
+15,Klinik,der Faustschluss,قبض الإيد (عمل قبضة),durch die Schwellung beim Faustschluss
+16,Klinik,spannen,يكون مشدود / حاسس بشد,es spannt einfach nur durch die Schwellung
+17,Klinik,die Muskelpumpe,مضخة العضلات,weil die Muskelpumpe im Unterarm Pause hatte
+18,Klinik,der Unterarm,الساعد,weil die Muskelpumpe im Unterarm Pause hatte
+19,Warnzeichen,feuerrot,حمرا نار,Ist die Hand denn feuerrot
+20,Warnzeichen,glühend heiß,سخنة زي الجمر,glühend heiß
+21,Warnzeichen,berührungsempfindlich,بيوجع جدًا لما يتلمس,extrem berührungsempfindlich
+22,Warnzeichen,die Überreaktion,رد فعل مبالغ فيه,kein Hinweis auf eine Überreaktion
+23,Warnzeichen,der Hinweis,إشارة / دليل,kein Hinweis auf eine Überreaktion
+24,Therapie,die Lymphdrainage,التصريف اللمفاوي,sanfter Lymphdrainage für Hand und Unterarm
+25,Therapie,sanft,لطيف / هادي,Wir starten heute mit sanfter Lymphdrainage
+26,Therapie,die Flüssigkeit,السوائل المحتبسة,um die Flüssigkeit wie aus einem vollen Schwamm auszustreichen
+27,Therapie,ausstreichen,يعصر / يمسح بتدليك لطيف,um die Flüssigkeit wie aus einem vollen Schwamm auszustreichen
+28,Therapie,der Schwamm,السفنجة,wie aus einem vollen Schwamm
+29,Therapie,mobilisieren,يحرك المفصل,mobilisieren danach ganz behutsam die Handwurzelknochen
+30,Therapie,behutsam,بحرص شديد,ganz behutsam
+31,Therapie,die Handwurzelknochen,عضم الرسغ (عضمات المعصم),die Handwurzelknochen
+32,Alltag,hochlagern,يرفع الإيد لفوق,Schon beim Hochlagern und Ausstreichen
+33,Klinik,beweglich,متحرك / بقى لين,fühlen sich die Finger wieder beweglicher an
+34,Alltag,die Buchhalterin,محاسبة,(Buchhalterin)

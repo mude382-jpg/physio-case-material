@@ -1,0 +1,35 @@
+﻿nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة الإحالة للعلاج الطبيعي),Ich habe hier meine Verordnung über sechsmal Krankengymnastik
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,meine Verordnung über sechsmal Krankengymnastik für die Lendenwirbelsäule
+3,Rezept,sechsmal,ست مرات,über sechsmal Krankengymnastik
+4,Rezept,das Rezept,الروشتة,sonst erkennt die Kasse das Rezept leider nicht mehr an
+5,Rezept,das alte Rezept,الروشتة القديمة,Sie legen das alte Rezept am Empfang vor
+6,Rezept,das Ausstellungsdatum,تاريخ إصدار الروشتة,dass ich direkt aufs Ausstellungsdatum geschaut habe
+7,Rezept,ein neues Ausstellungsdatum ausstellen,يصدر تاريخ إصدار جديد,die Praxis stellt Ihnen ein neues Ausstellungsdatum aus
+8,Rezept,die Arztpraxis,عيادة الدكتور,Meistens reicht ein kurzer Anruf in der Arztpraxis
+9,Frist,die 28-Tage-Frist,مهلة الـ٢٨ يوم,überschrittene 28-Tage-Frist nach Kassenrichtlinie
+10,Frist,die Frist,المهلة / المدة المسموحة,überschrittene 28-Tage-Frist nach Kassenrichtlinie
+11,Frist,innerhalb von achtundzwanzig Kalendertagen,خلال ٢٨ يوم ميلادي,spätestens innerhalb von achtundzwanzig Kalendertagen nach dem Arztbesuch
+12,Frist,spätestens,على الأكثر / آخر ميعاد,muss eine Behandlung spätestens innerhalb von achtundzwanzig Kalendertagen
+13,Frist,der Kalendertag,اليوم الميلادي (يوم بالتقويم),innerhalb von achtundzwanzig Kalendertagen
+14,Frist,fünf Wochen,خمس أسابيع,lag sie wegen meines Urlaubs jetzt fünf Wochen bei mir zu Hause
+15,Kasse,die gesetzlichen Krankenkassen-Richtlinien,لوائح التأمين الصحي القانوني,Nach den gesetzlichen Krankenkassen-Richtlinien muss eine Behandlung
+16,Kasse,die Kasse,صندوق التأمين الصحي,sonst erkennt die Kasse das Rezept leider nicht mehr an
+17,Kasse,die Krankenkasse,شركة التأمين الصحي,gesetzlichen Krankenkassen-Richtlinien
+18,Kasse,anerkennen,يعترف بـ / يقبل,sonst erkennt die Kasse das Rezept leider nicht mehr an
+19,Kasse,die Kassenrichtlinie,لائحة التأمين الصحي,28-Tage-Frist nach Kassenrichtlinie
+20,Klinik,der Orthopäde,دكتور العظام,neu untersucht werden beim Orthopäden
+21,Klinik,die Lendenwirbelsäule,الفقرات القطنية,Krankengymnastik für die Lendenwirbelsäule
+22,Klinik,untersucht werden,يتفحص,Muss ich jetzt noch mal komplett neu untersucht werden
+23,Klinik,der Rücken,الضهر,wir starten sofort mit Ihrer Rückenbehandlung
+24,Klinik,die Rentnerin,المتقاعدة,(Rentnerin)
+25,Therapie,die Behandlung,العلاج,muss eine Behandlung spätestens innerhalb von achtundzwanzig Kalendertagen
+26,Therapie,die Rückenbehandlung,علاج الضهر,wir starten sofort mit Ihrer Rückenbehandlung
+27,Therapie,beginnen,يبدأ,nach dem Arztbesuch beginnen
+28,Therapie,starten,يبدأ / ينطلق,dann rufen Sie uns direkt an und wir starten sofort
+29,Therapie,die Praxisorganisation,تنظيم شغل العيادة,Praxisorganisation & Patientenberatung
+30,Therapie,die Patientenberatung,إرشاد وتوعية المرضى,Praxisorganisation & Patientenberatung
+31,Alltag,der Urlaub,الأجازة,leider lag sie wegen meines Urlaubs jetzt fünf Wochen bei mir zu Hause
+32,Alltag,der Arztbesuch,زيارة الدكتور,nach dem Arztbesuch beginnen
+33,Alltag,der Anruf,المكالمة / التليفون,Meistens reicht ein kurzer Anruf in der Arztpraxis
+34,Alltag,der Empfang,الاستقبال,Sie legen das alte Rezept am Empfang vor

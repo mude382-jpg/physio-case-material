@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Rheumatologin,دكتورة الروماتيزم,Ihre Rheumatologin hat uns diesmal neben der Handtherapie auch Dehnübungen für die Mundöffnung aufgeschrieben
+2,Rezept,aufschreiben (hat aufgeschrieben),تكتب / توصف في الروشتة,hat uns diesmal neben der Handtherapie auch Dehnübungen für die Mundöffnung aufgeschrieben
+3,Rezept,die Handtherapie,علاج اليد,neben der Handtherapie auch Dehnübungen für die Mundöffnung
+4,Rezept,"die Dehnübung, die Dehnübungen",تمرين تمدد,auch Dehnübungen für die Mundöffnung aufgeschrieben
+5,Klinik,die systemische Sklerose,التصلب الجلدي الجهازي (سكليروديرما),Bei der systemischen Sklerose lagert das Bindegewebe ja vermehrt Kollagen ein
+6,Klinik,das Bindegewebe,النسيج الضام,lagert das Bindegewebe ja vermehrt Kollagen ein
+7,Klinik,das Kollagen,الكولاجين,vermehrt Kollagen ein
+8,Klinik,aufgehen (der Mund geht auf),يفتح (الفم),dass der Mund nicht mehr so weit aufgeht wie früher
+9,Klinik,die Gelenkkapsel,محفظة المفصل,wodurch Haut und Gelenkkapseln fester werden
+10,Klinik,die Gesichtshaut,جلد الوش,weil die Gesichtshaut stärker spannt
+11,Klinik,spannen,يشد / متوتر,die Gesichtshaut stärker spannt
+12,Klinik,die Mundöffnung,فتحة الفم,Dehnübungen für die Mundöffnung
+13,Klinik,steif wie Wachs,متيبس زي الشمع,morgens sind die Finger trotz warmer Handschuhe steif wie Wachs
+14,Untersuchung,die offene Stelle,جرح / قرحة مفتوحة,Haben Sie denn aktuell offene Stellen an den Fingerkuppen?
+15,Untersuchung,die Fingerkuppe,بنان الصباع (طرفه),"Nein, die Fingerkuppen sind alle heil"
+16,Untersuchung,heil,سليم / ملتئم,die Fingerkuppen sind alle heil
+17,Untersuchung,gut durchblutet,دورة دموية كويسة,ich halte sie mit meinen Taschenwärmern immer gut durchblutet
+18,Therapie,das Paraffinwachs,شمع البارافين,"Dann baden wir Ihre Hände jetzt zuerst in angenehmem, warmem Paraffinwachs"
+19,Therapie,das Paraffinbad,حمام البارافين,Das warme Paraffinbad macht die Finger jedes Mal sofort wieder geschmeidig!
+20,Therapie,baden,يغمس / يعمل حمام دافي,Dann baden wir Ihre Hände jetzt zuerst
+21,Therapie,das Gewebe,الأنسجة,damit das Gewebe weich wird
+22,Therapie,weich wie Knetmasse,طري زي العجين,damit das Gewebe weich wird wie Knetmasse
+23,Therapie,dehnen,يمدد,danach dehnen wir behutsam jedes Fingergelenk durch
+24,Therapie,behutsam,بلطف / بحذر,dehnen wir behutsam jedes Fingergelenk durch
+25,Therapie,das Fingergelenk,مفصل الصباع,jedes Fingergelenk durch
+26,Therapie,die Lippendehnung,تمديد الشفايف,zeigen Ihnen sanfte Lippen- und Wangendehnungen mit den eigenen Daumen
+27,Therapie,die Wangendehnung,تمديد الخدود,sanfte Lippen- und Wangendehnungen
+28,Therapie,der Daumen,الإبهام,mit den eigenen Daumen für zu Hause
+29,Therapie,geschmeidig,ناعم / مرن,macht die Finger jedes Mal sofort wieder geschmeidig
+30,Therapie,die Wärme,الدفا / الحرارة,regelmäßige Wärme und Dehnung wirken dem super entgegen
+31,Alltag,die warmen Handschuhe,الجوانتي الدافي,trotz warmer Handschuhe steif wie Wachs
+32,Alltag,der Taschenwärmer,دفاية الجيب,ich halte sie mit meinen Taschenwärmern
+33,Alltag,beim Abbeißen von einem Apfel,وهو بيعض تفاحة,besonders beim Abbeißen von einem Apfel oder beim Zahnarzt
+34,Alltag,der Zahnarzt,دكتور الأسنان,oder beim Zahnarzt merke ich

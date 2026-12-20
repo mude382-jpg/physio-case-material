@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Umknicken,الالتواء (إن الكاحل بيتلوى),Seit ich vor vier Wochen umgeknickt bin
+2,Klinik,das Umknicktrauma,إصابة الالتواء,Subluxation nach Umknicktrauma
+3,Klinik,der Knöchel,الكاحل,außen hinter dem rechten Knöchel
+4,Klinik,der Außenknöchel,الكاحل الخارجي,hinter dem Außenknöchel
+5,Klinik,das Schnappen,إحساس النطر / الطقطقة,es ist nur ein extrem unangenehmes Schnappen
+6,Klinik,schnappen,ينطر / يطقطق,schnappt bei mir außen hinter dem rechten Knöchel
+7,Klinik,die Seitwärtsbewegung,الحركة الجانبية,bei schnellen Seitwärtsbewegungen
+8,Klinik,dauerhaft weh tun,يوجع على طول,Tut es denn dauerhaft weh
+9,Klinik,heiß,سخن (علامة التهاب),ist der Knöchel heiß?
+10,Anatomie,die Peronealsehnen,أوتار الشظية,Das sind die Peronealsehnen
+11,Anatomie,die Sehne,الوتر,sodass die Sehnen herausspringen
+12,Anatomie,die knöcherne Rinne,الأخدود العظمي,in einer knöchernen Rinne hinter dem Außenknöchel laufen
+13,Anatomie,die Rinne,الأخدود,die ein Seil in seiner Rinne hält
+14,Anatomie,das Halteband,الحزام المثبّت (الرتيناكولوم),wurde das kleine Halteband darüber überdehnt
+15,Anatomie,das Retinaculum,الرتيناكولوم,Retinaculum-Schutz & Stabilisation
+16,Anatomie,die Fußmuskeln,عضلات القدم,die schnelle Reaktion deiner Fußmuskeln
+17,Anatomie,der Strang,الحبل / الشريط,so ein Strang nach vorne über den Knochen
+18,Untersuchung,die Luxation,الخلع,Peronealsehnen-Luxation
+19,Untersuchung,die Subluxation,تحت الخلع,Subluxation nach Umknicktrauma
+20,Untersuchung,überdehnt,متمدد أكتر من اللازم,das kleine Halteband darüber überdehnt
+21,Untersuchung,herausspringen,ينطر برة من مكانه,sodass die Sehnen herausspringen
+22,Untersuchung,nach vorne über den Knochen,بينطر لفوق على العضم,nach vorne über den Knochen
+23,Therapie,die Stabilisation,التثبيت,Retinaculum-Schutz & Stabilisation
+24,Therapie,das Stabilisationstape,شريط لاصق للتثبيت,mit einem gezielten Stabilisationstape
+25,Therapie,das Tape,الشريط اللاصق,Mit dem Tape bleibt die Sehne
+26,Therapie,die Sehnenbahn,مسار الوتر,sichern wir die Sehnenbahn heute zuerst
+27,Therapie,sichern,يأمّن / يثبّت,Dann sichern wir die Sehnenbahn
+28,Therapie,die Führungsschiene,سكة توجيه,wie eine kleine Führungsschiene
+29,Therapie,der Einbeinstand,الوقوف على رجل واحدة,trainieren im Einbeinstand
+30,Therapie,das Wackelbrett,لوح التوازن المتحرك,auf dem Wackelbrett
+31,Alltag,die Handballerin,لاعبة كرة يد,Stabilisation (Handballerin)
+32,Alltag,der Schutz,الحماية,Retinaculum-Schutz
+33,Alltag,den Fuß nach oben außen ziehen,تسحب القدم لفوق وبرة,sobald ich den Fuß nach oben außen ziehe
+34,Alltag,sauber liegen bleiben,يفضل في مكانه مظبوط,bleibt die Sehne beim Anziehen sofort sauber hinter dem Knöchel liegen

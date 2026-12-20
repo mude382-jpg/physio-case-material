@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Verordnung,die Achillessehnen-OP,عملية خياطة وتر أخيل (وتر الكعب),Deine Achillessehnen-OP liegt jetzt zwölf Wochen zurück
+2,Verordnung,die Verordnung,الروشتة (ورقة العلاج),du kommst mit einer neuen Verordnung zum weiteren Kraftaufbau
+3,Verordnung,der Kraftaufbau,بناء القوة,mit einer neuen Verordnung zum weiteren Kraftaufbau
+4,Verordnung,der Orthopäde,دكتور العظام,mein Orthopäde war bei der Dreimonatskontrolle super zufrieden
+5,Verordnung,die Dreimonatskontrolle,متابعة التلات شهور,mein Orthopäde war bei der Dreimonatskontrolle super zufrieden mit der Sehne
+6,Klinik,die Sehne,الوتر,super zufrieden mit der Sehne
+7,Klinik,die Belastungsstufe,مرحلة التحميل,die nächsten Belastungsstufen angehen
+8,Klinik,der Abschnitt,مرحلة / فترة,Zwölf Wochen sind ein wichtiger Abschnitt
+9,Alltag,zügig,سريع,Zügiges Gehen klappt komplett flüssig und schmerzfrei
+10,Alltag,flüssig,سلس / ماشي طبيعي,Zügiges Gehen klappt komplett flüssig
+11,Klinik,schmerzfrei,من غير ألم,Zügiges Gehen klappt komplett flüssig und schmerzfrei
+12,Untersuchung,beidbeinig,على الاتنين رجلين,beidbeinig komme ich schon locker auf die Zehenspitzen
+13,Untersuchung,auf die Zehenspitzen kommen,يطلع على أطراف صوابع رجله,beidbeinig komme ich schon locker auf die Zehenspitzen
+14,Alltag,der Kurierdienst,خدمة الشحن والتوصيل,Ich arbeite im Kurierdienst
+15,Alltag,das Lauftraining,تمرين الجري,möchte bald wieder mit ganz lockerem Lauftraining anfangen
+16,Klinik,geschwollen,متورم,Ist die Sehne nach langen Tagen noch deutlich geschwollen
+17,Klinik,überwärmt,سخن / فيه سخونة,"noch deutlich geschwollen, überwärmt oder schmerzt sie morgens"
+18,Klinik,beim Aufstehen,وقت ما تقوم من السرير,schmerzt sie morgens beim Aufstehen
+19,Klinik,belastbar,بيستحمل / قوي,sie fühlt sich wirklich belastbar an
+20,Untersuchung,der Funktionstest,اختبار الوظيفة,Dann machen wir heute den entscheidenden Funktionstest
+21,Untersuchung,der Fersenheber,رفعة الكعب (الفرد على أطراف الصوابع),wie viele kontrollierte einbeinige Fersenheber du auf der operierten Seite schaffst
+22,Untersuchung,einbeinig,على رجل واحدة,kontrollierte einbeinige Fersenheber
+23,Untersuchung,die operierte Seite,الرجل اللي اتعملتلها العملية,Fersenheber du auf der operierten Seite schaffst
+24,Untersuchung,die Beinachse,محاذاة الرجل,und schaue mir deine Beinachse bei kleinen Federsprüngen an
+25,Untersuchung,der Federsprung,نطة مرنة صغيرة,deine Beinachse bei kleinen Federsprüngen an
+26,Therapie,die Wiederholung,عدّة (تكرار),Du schaffst schon acht saubere einbeinige Wiederholungen
+27,Therapie,kontrolliert,بتحكم,wie viele kontrollierte einbeinige Fersenheber
+28,Therapie,das Sprungbrett,لوح النط,Die Sehne arbeitet beim Laufen wie ein starkes Sprungbrett
+29,Therapie,die Wadenmuskulatur,عضلة السمانة,Erst wenn die Wadenmuskulatur genug Kraft hat
+30,Therapie,abfedern,يمتص الصدمة,dieses Sprungbrett abzufedern
+31,Therapie,das exzentrische Wadentraining,تمرين السمانة اللامركزي,Wir steigern heute das exzentrische Wadentraining an der Stufe
+32,Therapie,das Zusatzgewicht,وزن زيادة,mit leichtem Zusatzgewicht
+33,Therapie,der Fußgelenksprung,نطة من مفصل الكاحل,"und üben schnelle, kleine Fußgelenksprünge auf beiden Beinen"
+34,Ziel,das Laufintervall,فترة جري,ob es für die ersten Laufintervalle reicht

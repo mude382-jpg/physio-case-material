@@ -1,0 +1,37 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / أمر العلاج,Sie bringen eine langfristige Verordnung Ihres Rheumatologen mit?
+2,Rezept,der Rheumatologe,دكتور الروماتيزم,Mein Rheumatologe legt großen Wert auf regelmäßige Bewegungstherapie.
+3,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sie bringen eine Verordnung über Krankengymnastik mit?
+4,Rezept,langfristig,طويل الأمد,Sie bringen eine langfristige Verordnung mit?
+5,Rezept,die Bewegungstherapie,العلاج بالحركة,Mein Arzt legt großen Wert auf regelmäßige Bewegungstherapie.
+6,Klinik,der Morbus Bechterew,مرض بختيريف (التهاب الفقار المحوري),Bei mir wurde vor einem Jahr Morbus Bechterew diagnostiziert.
+7,Klinik,diagnostizieren,يتشخّص / يتم تشخيصه,Bei mir wurde vor einem Jahr Morbus Bechterew diagnostiziert.
+8,Klinik,die Wirbelsäule,العمود الفقري,Es betrifft wirklich hauptsächlich die Wirbelsäule und den Brustkorb.
+9,Klinik,der Brustkorb,القفص الصدري,Es betrifft hauptsächlich die Wirbelsäule und den Brustkorb.
+10,Klinik,der Kreuzschmerz,ألم في وسط الضهر,Morgens wache ich oft schon um fünf Uhr mit einem tiefen Kreuzschmerz auf.
+11,Klinik,die Morgensteifigkeit,التيبس الصباحي,Diese typische Morgensteifigkeit wird durch Bewegung besser.
+12,Klinik,beweglich,متحرك / قادر يتحرك,"Ich brauche fast eine Stunde, bis ich wieder beweglich bin."
+13,Klinik,die Sehstörung,اضطراب في النظر,Haben Sie aktuell akute Sehstörungen bemerkt?
+14,Klinik,das gerötete Auge,عين محمرة,Haben Sie ein gerötetes schmerzendes Auge bemerkt?
+15,Klinik,die Schwellung,تورم,Haben Sie plötzliche Schwellungen an den Knien bemerkt?
+16,Klinik,unauffällig,سليم / مافيهوش حاجة,Meine Augen und die großen Gelenke sind völlig unauffällig.
+17,Klinik,die Elastizität verlieren,يفقد المرونة,Die Bänder entlang der Wirbelsäule verlieren langsam ihre Elastizität.
+18,Befund,die Beweglichkeit messen,يقيس المرونة / مدى الحركة,Ich messe jetzt die Beweglichkeit Ihrer Wirbelsäule.
+19,Befund,das Vor- und Rückneigen,الميل لقدام ولورا,Ich messe die Beweglichkeit beim Vor- und Rückneigen.
+20,Befund,die Ausdehnung des Brustkorbs,اتساع القفص الصدري,Ich messe die Ausdehnung Ihres Brustkorbs beim tiefen Einatmen.
+21,Befund,tief einatmen,ياخد شهيق عميق,Ich messe die Ausdehnung des Brustkorbs beim tiefen Einatmen.
+22,Befund,eingeschränkt,محدود / ناقص,Die Aufrichtung der Brustwirbelsäule ist etwas eingeschränkt.
+23,Befund,die Rippenbeweglichkeit,حركة الضلوع,Die Rippenbeweglichkeit ist etwas eingeschränkt.
+24,Befund,die Brustwirbelsäule,الفقرات الصدرية,Die Aufrichtung der Brustwirbelsäule ist etwas eingeschränkt.
+25,Therapie,die Mobilisation,التحريك,Regelmäßige Mobilisation ist hier die wichtigste Säule.
+26,Therapie,die Aufrichtung,الفرد / الوقفة المستقيمة,Wir üben gezielte Aufrichtungsübungen für die Brustwirbelsäule.
+27,Therapie,die Drehdehnübung,تمرين لف وشد,Wir üben heute Drehdehnübungen für die Brustwirbelsäule.
+28,Therapie,die Streckung und Drehung,الفرد واللف,Wir führen die Wirbelsäule täglich in die Streckung und Drehung.
+29,Therapie,die Brustkorbatmung,التنفس العميق للقفص الصدري,Wir üben heute tiefe Brustkorbatmung.
+30,Therapie,aufrecht bleiben,يفضل واقف مستقيم,Damit Sie aufrecht bleiben.
+31,Alltag,die Werkbank,طربيزة الشغل,Als Uhrmacher sitze ich tagsüber stark vorgebeugt an der Werkbank.
+32,Alltag,vorgebeugt,منحني لقدام,Ich sitze tagsüber stark vorgebeugt an der Werkbank.
+33,Alltag,das Podest,منصة صغيرة,Stellen Sie sich ein kleines Podest für die Uhrengehäuse auf.
+34,Alltag,die Matte,المات,Machen Sie morgens fünf Minuten Streckübungen auf der Matte.
+35,Alltag,das Uhrengehäuse,جسم الساعة (العلبة),Stellen Sie ein kleines Podest für die Uhrengehäuse auf.
+36,Alltag,umsetzbar,ممكن يتنفّذ,Ein höherer Arbeitstisch ist sofort umsetzbar.

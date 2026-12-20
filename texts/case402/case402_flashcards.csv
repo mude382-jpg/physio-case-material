@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Karpaltunnelsyndrom (CTS),انضغاط العصب الأوسط في نفق الرسغ,Beim Karpaltunnelsyndrom wachen Patienten typischerweise nachts mit eingeschlafenen Fingern auf
+2,Klinik,das Bandscheibenproblem,مشكلة في غضروف الفقرات,ein Bandscheibenproblem in der Halswirbelsäule sein!
+3,Klinik,die Halswirbelsäule (HWS),الفقرات العنقية,Bandscheibenproblem in der Halswirbelsäule
+4,Klinik,die zervikale Nervenwurzelreizung,تهيج جذر العصب العنقي,bei einer zervikalen Nervenwurzelreizung hingegen ziehen die Beschwerden oft vom Schulterblatt aus
+5,Klinik,der Daumen,الإبهام,"Daumen, Zeige- und Mittelfinger der rechten Hand ein"
+6,Klinik,der Zeigefinger,السبابة,"Mir schlafen nachts oft Daumen, Zeige- und Mittelfinger"
+7,Klinik,der Mittelfinger,الوسطى,kribbelt sofort der Mittelfinger!
+8,Klinik,einschlafen (mir schlafen … ein),بيتنمّل / ينام,"Mir schlafen nachts oft Daumen, Zeige- und Mittelfinger der rechten Hand ein"
+9,Klinik,das Kribbeln,التنميل / النمنمة,das Beugen des Handgelenks löst das Kribbeln direkt aus
+10,Klinik,ausschütteln,يرجّ إيده / يفضضها,sodass ich sie ausschütteln muss
+11,Klinik,das Schulterblatt,لوح الكتف,ziehen die Beschwerden oft vom Schulterblatt aus
+12,Klinik,der Nacken,الرقبة من ورا,und der Nacken selbst ist meist frei
+13,Klinik,der Hausarzt,دكتور الأسرة,mein Hausarzt meinte
+14,Untersuchung,gezielte Tests,اختبارات موجّهة,Das grenzen wir mit gezielten Tests sauber ein
+15,Untersuchung,abgrenzen,يفرّق / يحدد الفرق,Das grenzen wir mit gezielten Tests
+16,Untersuchung,das Handgelenk,الرسغ,das Beugen des Handgelenks
+17,Untersuchung,beugen,يثني,das Beugen des Handgelenks löst das Kribbeln
+18,Untersuchung,nach innen knicken,يثني الرسغ لجوه,sobald ich das Handgelenk nach innen knicke
+19,Untersuchung,der Karpaltunnel,نفق الرسغ,im Karpaltunnel am Handgelenk
+20,Untersuchung,die Nervenwurzel,جذر العصب,zervikalen Nervenwurzelreizung
+21,Untersuchung,typischerweise,عادةً / في الغالب,Patienten typischerweise nachts mit eingeschlafenen Fingern auf
+22,Therapie,das Sehnengleiten,تمرين انزلاق الوتر,sanftes Sehnen- und Nervengleiten
+23,Therapie,das Nervengleiten,تمرين انزلاق العصب,Sehnen- und Nervengleiten
+24,Therapie,die Handgelenksschiene,شريحة / جبيرة الرسغ,tragen Sie eine gerade Handgelenksschiene
+25,Therapie,gerade (Schiene),مستقيمة (مش مثنية),eine gerade Handgelenksschiene
+26,Therapie,sanft,لطيف / خفيف,Wir machen heute sanftes Sehnen- und Nervengleiten
+27,Therapie,die Einengung,ضيق / انضغاط موضعي,eine lokale Einengung im Karpaltunnel am Handgelenk
+28,Therapie,das Armband,الأسورة,unter einem straffen Armband gedrückt wird
+29,Alltag,der Kopf,الراس,den Kopf nach hinten und zur rechten Seite neigen
+30,Alltag,die rechte Hand,اليد اليمنى,der rechten Hand ein
+31,Alltag,die Nackenübung,تمرين الرقبة,warum Nackenübungen allein nachts nichts verändert haben!
+32,Alltag,beim Kopfdrehen,عند لف الراس,Beim Kopfdrehen passiert in der Hand gar nichts
+33,Alltag,sich verstärken,بيزيد,"verstärken sich, wenn wir den Kopf nach hinten und zur rechten Seite neigen!"
+34,Alltag,die Beschwerden,الأعراض / الشكوى,die Beschwerden oft vom Schulterblatt aus

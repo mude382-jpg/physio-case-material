@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,sechsmal Krankengymnastik aufgeschrieben
+2,Rezept,der Orthopäde,دكتور العظام,Ich komme direkt vom Orthopäden
+3,Rezept,aufschreiben,يكتب (روشتة / جلسات),sechsmal Krankengymnastik aufgeschrieben
+4,Klinik,die Bandplastik,ترقيع / إصلاح الأربطة,nach Bandplastik am rechten Sprunggelenk
+5,Klinik,das Sprunggelenk,مفصل الكاحل,nach Bandplastik am rechten Sprunggelenk
+6,Klinik,der Spezialstiefel,الجزمة الطبية الخاصة,Und der Spezialstiefel ist schon ab?
+7,Klinik,ab sein,اتشال / خلص (الجزمة),der Spezialstiefel ist schon ab
+8,Beruf,der Straßenbahnfahrer,سواق الترام,Ich bin Straßenbahnfahrer
+9,Beruf,die Pedale,الدواسة (بنزين وفرامل),sicher auf die Pedale treten
+10,Beruf,treten,يدوس,auf die Pedale treten können
+11,Alltag,geradeaus laufen,يمشي على طول,Geradeaus laufen klappt ganz okay
+12,Alltag,klappen,يمشي الحال / يظبط,Geradeaus laufen klappt ganz okay
+13,Alltag,das Treppenruntergehen,نزول السلم,beim Treppenruntergehen blockiert es vorne am Knöchel
+14,Klinik,blockieren,يقفش / يقفل,beim Treppenruntergehen blockiert es
+15,Klinik,der Knöchel,الكاحل (العظمة البارزة),blockiert es vorne am Knöchel
+16,Klinik,die Stiefel-Zeit,فترة لبس الجزمة,Das kennen wir direkt nach der Stiefel-Zeit
+17,Klinik,dick und heiß,متورم وسخن,Wird der Knöchel abends noch richtig dick und heiß
+18,Klinik,pochen,ينقّز بألم,oder pochen die Narben in Ruhe?
+19,Klinik,die Narbe,الجرح / أثر العملية,pochen die Narben in Ruhe
+20,Klinik,in Ruhe,وقت الراحة,in Ruhe merk ich gar nichts
+21,Klinik,anschwellen,يتورم,nur nach längerem Laufen schwillt es leicht an
+22,Untersuchung,die Kante,حرف / طرف المكان,Setzen Sie sich mal bitte hier auf die Kante
+23,Untersuchung,vorsichtig anfassen,يتحسس بحرص,ich fasse vorsichtig an Ihr Sprunggelenk
+24,Untersuchung,nach oben ziehen,يرفع لفوق,wie weit sich der Fuß schon nach oben ziehen lässt
+25,Untersuchung,die Kapsel,المحفظة (غلاف المفصل),Die Kapsel vorne ist nach der langen Ruhezeit noch etwas zäh
+26,Untersuchung,zäh,متصلب / لزج,noch etwas zäh wie kaltes Kaugummi
+27,Untersuchung,nachgeben,يطرى ويستسلم للحركة,damit es nachgibt
+28,Therapie,mobilisieren,يحرك المفصل,Genau das mobilisieren wir jetzt ganz sanft
+29,Therapie,sanft,بهدوء / بلطف,mobilisieren wir jetzt ganz sanft
+30,Therapie,die Wade,السمانة,die Kontrolle in der Wade
+31,Therapie,die Kontrolle,التحكم,fürs Treppenabsteigen üben wir gleich noch die Kontrolle in der Wade
+32,Therapie,das Gelenk,المفصل,das Gelenk klebt fest
+33,Therapie,festkleben,يلزق / يقفول,das Gelenk klebt fest
+34,Alltag,der erste Schritt morgens,أول خطوة الصبح,beim ersten Schritt morgens

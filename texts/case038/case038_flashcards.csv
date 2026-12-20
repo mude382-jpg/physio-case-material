@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (الورقة اللي الدكتور بيكتب فيها العلاج),Sie bringen uns heute eine Verordnung über Krankengymnastik nach einer Sprunggelenksoperation mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Ich bringe eine Verordnung über Krankengymnastik mit.
+3,Rezept,die Sprunggelenksoperation,عملية مفصل الكاحل,Acht Wochen nach der Sprunggelenksoperation darf ich wieder voll belasten.
+4,Rezept,die Vollbelastung / voll belasten,التحميل الكامل على الرجل,Seit einer Woche darf ich wieder voll belasten.
+5,Anamnese,der Außendreh,التصوير الخارجي برة (لوكيشن),Vor acht Wochen habe ich mir bei einem Außendreh das linke Wadenbein gebrochen.
+6,Anamnese,das Wadenbein,عظمة الشظية (اللي جنب الساق من برة),Das linke Wadenbein wurde mit einer Platte und Schrauben versorgt.
+7,Anamnese,die Platte und die Schrauben,الشريحة والمسامير (تثبيت داخلي),Ich schaue mir die Narben über der Platte an.
+8,Anamnese,die Teilbelastung,التحميل الجزئي (حمل جزء من الوزن),Nach acht Wochen Teilbelastung ist diese abendliche Schwellneigung ganz normal.
+9,Anamnese,die Beweglichkeit,مرونة المفصل ومدى حركته,Im Moment fehlt mir im oberen Sprunggelenk noch die Beweglichkeit beim Abrollen.
+10,Anamnese,das Abrollen,تلف القدم على الأرض وإحنا بنمشي,Genau dieses fehlende Nachgeben beim Abrollen bremst mich beim Gehen aus.
+11,Klinik,der Knöchel,الكاحل (العظمة البارزة من برة),Abends schwillt der Knöchel an.
+12,Klinik,die Schwellneigung,الميل للتورم,Nach acht Wochen Teilbelastung ist diese abendliche Schwellneigung ganz normal.
+13,Klinik,gerötet,محمرّ (علامة التهاب),Ist der Knöchel aktuell stark gerötet?
+14,Klinik,die Luftnot,ضيق النفس,Haben Sie plötzlich Luftnot bekommen?
+15,Klinik,die Wadenschmerzen,وجع في السمانة,Haben Sie plötzlich Wadenschmerzen bekommen?
+16,Klinik,schmerzfrei,من غير وجع,Die Wade ist völlig weich und schmerzfrei.
+17,Klinik,die Thrombose,الجلطة (جلطة وريدية),Damit schließen wir eine Thrombose oder Infektion aus.
+18,Klinik,die Infektion,العدوى / الالتهاب الميكروبي,Wir schließen eine Infektion aus.
+19,Untersuchung,das obere Sprunggelenk,مفصل الكاحل العلوي (بين الساق والكعب),Wir mobilisieren heute das obere Sprunggelenk manuell in die Fußhebung.
+20,Untersuchung,die Fußhebung,رفع القدم لأعلى (ثني ظهر القدم),Beim Anziehen der Fußspitze nach oben fehlen noch etwa zehn Grad.
+21,Untersuchung,der Seitenvergleich,مقارنة الرجل المصابة بالسليمة,Ich messe jetzt die Beweglichkeit beim Hochziehen und Strecken des Fußes im Seitenvergleich.
+22,Untersuchung,die Narbe,الجرح / أثر العملية,Ich schaue mir die Narben über der Platte an.
+23,Untersuchung,die Gelenkkapsel,كبسولة المفصل,Die Gelenkkapsel ist nach der Ruhigstellung noch wie ein leicht eingelaufener Wollpullover.
+24,Therapie,die Ruhigstellung,التثبيت والراحة بعد العملية,Nach der Ruhigstellung muss die Gelenkkapsel wieder vorsichtig in Form gezogen werden.
+25,Therapie,freigeben,يحرّر الحركة ويرجّعها,"Unser Ziel ist es, diese Beweglichkeit freizugeben."
+26,Therapie,mobilisieren,يحرّك المفصل بإيده,Heute mobilisieren wir das obere Sprunggelenk manuell in die Fußhebung.
+27,Therapie,das Gewebe lockern,يرخي الأنسجة حوالين الجرح,Wir lockern das Gewebe rund um die Narbe.
+28,Therapie,die Standfestigkeit,الثبات وإنت واقف,"Unser Ziel ist es, Ihre Standfestigkeit für den Dreh wiederherzustellen."
+29,Therapie,das Nachgeben,استجابة القدم وإعطاؤها وقت الحركة,Das fehlende Nachgeben beim Abrollen bremst mich beim Gehen aus.
+30,Alltag,die Dreharbeiten,التصوير (شغل الكاميرا),Bei Dreharbeiten muss ich oft rückwärts oder über Kabelbrücken gehen.
+31,Alltag,die Kabelbrücke,كوبري الكابلات على الأرض في اللوكيشن,Bei Dreharbeiten muss ich oft über Kabelbrücken gehen.
+32,Alltag,rückwärts gehen,يمشي لورا (بالضهر),Bei Dreharbeiten muss ich oft rückwärts gehen.
+33,Alltag,der unebene Boden,أرض مش مستوية,Mit schwerer Kamera auf unebenem Boden warten wir noch drei Wochen.
+34,Alltag,hochlegen,يرفع الرجل لفوق,Legen Sie das Bein abends nach der Arbeit für zwanzig Minuten hoch.

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Heilmittelverordnung,روشتة العلاج الطبيعي (الورقة اللي الدكتور بيكتب فيها العلاج),Haben Sie Ihre Heilmittelverordnung mitgebracht?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Hier ist das Rezept vom Orthopäden über sechsmal Krankengymnastik.
+3,Rezept,das Rezept,الروشتة,Das Rezept ist korrekt ausgestellt.
+4,Rezept,die 28-Tage-Frist,مهلة الـ 28 يوم من تاريخ الإصدار,Die 28-Tage-Frist haben Sie wunderbar eingehalten.
+5,Rezept,der Orthopäde,دكتور العظام,Hier ist das Rezept vom Orthopäden.
+6,Rezept,der MRT-Befund,تقرير الرنين المغناطيسي,Hier ist der schriftliche MRT-Befund von letzter Woche.
+7,Rezept,die Befunde,التقارير الطبية,Haben Sie eventuelle Befunde mitgebracht?
+8,Klinik,der Bandscheibenvorfall,الانزلاق الغضروفي,Vor drei Monaten hatte ich einen Bandscheibenvorfall im unteren Rücken.
+9,Klinik,die Beschwerden,الأعراض / الشكوى,Wie sich Ihre Beschwerden aktuell bemerkbar machen.
+10,Klinik,das Taubheitsgefühl,إحساس بالتنميل,Haben Sie ein Taubheitsgefühl im Bereich der Oberschenkelinnenseite bemerkt?
+11,Klinik,die Oberschenkelinnenseite,الفخذ من الداخل,Haben Sie ein Taubheitsgefühl im Bereich der Oberschenkelinnenseite bemerkt?
+12,Klinik,das Wasserlassen,التبول,Haben Sie Probleme beim Wasserlassen bemerkt?
+13,Klinik,ins Bein ziehen,شد نازل في الرجل,Es zieht mir immer noch leicht ins linke Bein.
+14,Klinik,der hintere Oberschenkel,الفخذ من ورا,Es ist wirklich nur dieses leichte Ziehen im hinteren Oberschenkel.
+15,Klinik,der Schmerz / die Schmerzen,الألم,Die extremen Schmerzen sind durch Schmerzmittel und Ruhe weg.
+16,Klinik,das Schmerzmittel,المسكن,Die extremen Schmerzen sind durch Schmerzmittel weg.
+17,Klinik,die Nervenkompression,ضغط حاد على العصب,Um eine akute Nervenkompression auszuschließen.
+18,Klinik,der gereizte Nerv,العصب المتهيج,Stellen Sie sich den gereizten Nerv wie ein leicht gedehntes Kabel vor.
+19,Untersuchung,die Rumpfbeugung,انحناء الجذع,Dann schaue ich mir jetzt Ihre Rumpfbeugung im Stand an.
+20,Untersuchung,der Nervendehnungstest,اختبار شد العصب,Ich mache im Liegen einen sanften Nervendehnungstest.
+21,Untersuchung,der Kraft- und Reflexcheck,فحص القوة وردود الفعل,Ich mache einen kurzen Kraft- und Reflexcheck an beiden Füßen.
+22,Untersuchung,die Reflexe,ردود الفعل العصبية,Ihre Kraft und Reflexe sind auf beiden Seiten völlig intakt.
+23,Untersuchung,intakt,سليم / شغال تمام,Ihre Kraft und Reflexe sind auf beiden Seiten völlig intakt.
+24,Untersuchung,abtasten,يتحسس بالفحص,"Ist es für Sie in Ordnung, wenn ich Ihre Rückenmuskulatur abtaste?"
+25,Therapie,die Entlastungslagerung,وضعية إراحة لتخفيف الحمل عن الفقرات,Wir beginnen heute mit einer sanften Entlastungslagerung.
+26,Therapie,die Spannungsübung,تمرين شد العضلة,Wir beginnen mit einer sanften Entlastungslagerung und ersten Spannungsübungen.
+27,Therapie,die tiefe Rumpfmuskulatur,عضلات الجذع العميقة,Ihre tiefe Rumpfmuskulatur wie ein natürliches Korsett aufzubauen.
+28,Therapie,das natürliche Korsett,حزام دعم طبيعي,Ihre tiefe Rumpfmuskulatur wirkt wie ein natürliches Korsett.
+29,Alltag,der Schreibtisch,مكتب الشغل,Als Softwareentwickler sitze ich viel am Schreibtisch.
+30,Alltag,das Homeoffice,الشغل من البيت,Im Homeoffice sitze ich viel am Schreibtisch.
+31,Alltag,alle 45 Minuten aufstehen,يقوم كل 45 دقيقة,Im Homeoffice sollten Sie alle 45 Minuten kurz aufstehen.
+32,Alltag,leicht joggen gehen,يروح يجري جري خفيف,Wann darf ich denn wieder leicht joggen gehen?
+33,Alltag,sich etwas zutrauen,يثق إنه يقدر يعمل حاجة,"Ich bin unsicher, welche Bewegungen ich mir wieder zutrauen darf."
+34,Alltag,der Arbeitstag,يوم الشغل,Damit Sie Ihren Arbeitstag wieder ohne dieses Ziehen schaffen.

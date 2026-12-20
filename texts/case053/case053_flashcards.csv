@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Manuelle Therapie für den rechten Unterarm mit?
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,Sie bringen uns heute eine Verordnung über Manuelle Therapie für den rechten Unterarm mit?
+3,Rezept,der Neurologe,دكتور الأعصاب,"Mein Neurologe hat festgestellt, dass mein Mittelarmnerv nicht am Handgelenk, sondern weiter oben im Unterarm durch einen Muskel eingeengt wird"
+4,Rezept,feststellen,يحدد / يشخّص,"Mein Neurologe hat festgestellt, dass mein Mittelarmnerv nicht am Handgelenk, sondern weiter oben im Unterarm durch einen Muskel eingeengt wird"
+5,Klinik,der Mittelarmnerv,العصب المتوسط,"Mein Neurologe hat festgestellt, dass mein Mittelarmnerv nicht am Handgelenk, sondern weiter oben im Unterarm durch einen Muskel eingeengt wird"
+6,Klinik,das Handgelenk,الرسغ (مفصل الإيد),"Mein Neurologe hat festgestellt, dass mein Mittelarmnerv nicht am Handgelenk, sondern weiter oben im Unterarm durch einen Muskel eingeengt wird"
+7,Klinik,der Unterarm,الساعد,"Mein Neurologe hat festgestellt, dass mein Mittelarmnerv nicht am Handgelenk, sondern weiter oben im Unterarm durch einen Muskel eingeengt wird"
+8,Klinik,einengen,يضغط على / يضيّق على,"Mein Neurologe hat festgestellt, dass mein Mittelarmnerv nicht am Handgelenk, sondern weiter oben im Unterarm durch einen Muskel eingeengt wird"
+9,Klinik,das Pronator-Syndrom,متلازمة العضلة الكابّة,Pronator-Syndrom nannte er das.
+10,Klinik,das Karpaltunnelsyndrom,متلازمة النفق الرسغي,Das ist tatsächlich eine sehr spannende Differentialdiagnose zum klassischen Karpaltunnelsyndrom!
+11,Klinik,die Töpferscheibe,دولاب الفخار,Ich betreibe eine kleine Töpferei und drehe Gefäße auf der Töpferscheibe.
+12,Klinik,einwärts gedreht,ملفوف لداخل,Dabei drücke ich den schweren Ton mit einwärts gedrehtem Unterarm und gebeugtem Ellbogen fest gegen die Scheibe.
+13,Klinik,pelzig,مُخدّر / حاسس بنملة,"Nach einer Stunde schmerzt der obere Unterarm, und Daumen sowie Zeigefinger fühlen sich pelzig an."
+14,Klinik,der Daumen,الإبهام,"Nach einer Stunde schmerzt der obere Unterarm, und Daumen sowie Zeigefinger fühlen sich pelzig an."
+15,Klinik,der Zeigefinger,السبابة,"Nach einer Stunde schmerzt der obere Unterarm, und Daumen sowie Zeigefinger fühlen sich pelzig an."
+16,Klinik,die Schwäche,الضعف,"Haben Sie nachts starke Schmerzen, die Sie wecken, oder eine sichtbare Schwäche beim Halten von Tassen bemerkt?"
+17,Untersuchung,abtasten,يتحسّس بالفحص,Ich taste jetzt den Einwärtsdreher unterhalb der Ellenbeuge ab und prüfe die Gleitfähigkeit des Mittelarmnervs mit einem sanften Armtest.
+18,Untersuchung,die Ellenbeuge,ثنية الكوع (الكوع من جوه),Direkt unterhalb der Ellenbeuge ist der Muskelbauch steinhart und löst bei leichtem Druck genau das bekannte Kribbeln aus.
+19,Untersuchung,der Muskelbauch,بطن العضلة,Direkt unterhalb der Ellenbeuge ist der Muskelbauch steinhart und löst bei leichtem Druck genau das bekannte Kribbeln aus.
+20,Untersuchung,steinhart,ناشف زي الحجر,Direkt unterhalb der Ellenbeuge ist der Muskelbauch steinhart und löst bei leichtem Druck genau das bekannte Kribbeln aus.
+21,Untersuchung,das Kribbeln,التنميل / النمل,Direkt unterhalb der Ellenbeuge ist der Muskelbauch steinhart und löst bei leichtem Druck genau das bekannte Kribbeln aus.
+22,Untersuchung,die Gleitfähigkeit,القدرة على الانزلاق,Ich taste jetzt den Einwärtsdreher unterhalb der Ellenbeuge ab und prüfe die Gleitfähigkeit des Mittelarmnervs mit einem sanften Armtest.
+23,Therapie,der Einwärtsdreher,العضلة اللي بتلف الساعد لداخل,Ich taste jetzt den Einwärtsdreher unterhalb der Ellenbeuge ab und prüfe die Gleitfähigkeit des Mittelarmnervs mit einem sanften Armtest.
+24,Therapie,die Faszientechnik,تقنية الفاشيا (فك الأنسجة الضامة),Wir lösen heute diese Muskelverhärtung mit gezielten Faszientechniken und zeigen Ihnen sanfte Nervengleitübungen.
+25,Therapie,die Nervengleitübung,تمرين انزلاق العصب,Wir lösen heute diese Muskelverhärtung mit gezielten Faszientechniken und zeigen Ihnen sanfte Nervengleitübungen.
+26,Therapie,lockern,يرخّي / يفك,"Unser Ziel ist es, diesen Muskel zu lockern und den Nerv wieder frei gleiten zu lassen."
+27,Therapie,die Muskelverhärtung,تصلّب العضلة,Wir lösen heute diese Muskelverhärtung mit gezielten Faszientechniken und zeigen Ihnen sanfte Nervengleitübungen.
+28,Therapie,das Ziel,الهدف,"Unser Ziel ist es, diesen Muskel zu lockern und den Nerv wieder frei gleiten zu lassen."
+29,Alltag,eine Pause einlegen,ياخد وقفة / بريك,"Legen Sie an der Töpferscheibe alle dreißig Minuten eine kurze Pause ein, in der Sie den Arm ausstrecken und die Handfläche nach oben drehen."
+30,Alltag,alle dreißig Minuten,كل تلاتين دقيقة,"Legen Sie an der Töpferscheibe alle dreißig Minuten eine kurze Pause ein, in der Sie den Arm ausstrecken und die Handfläche nach oben drehen."
+31,Alltag,ausstrecken,يمدّ,"Legen Sie an der Töpferscheibe alle dreißig Minuten eine kurze Pause ein, in der Sie den Arm ausstrecken und die Handfläche nach oben drehen."
+32,Alltag,die Handfläche,راحة الإيد,"Legen Sie an der Töpferscheibe alle dreißig Minuten eine kurze Pause ein, in der Sie den Arm ausstrecken und die Handfläche nach oben drehen."
+33,Alltag,das Körpergefühl,إحساس الجسم,Ihr Körpergefühl hat Sie da ganz richtig geleitet.
+34,Alltag,sich leicht einbauen lassen,سهل يدخل في روتين الشغل,Das Ausstrecken zwischendurch lässt sich leicht einbauen.

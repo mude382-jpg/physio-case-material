@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Stich,الوخزة / الطعنة,Dieser fiese Stich auf den ersten Schritten am Morgen
+2,Klinik,die Fußsohlenfaszie,اللفافة اللي في باطن القدم (شريط النسيج اللي بيمسك قوس القدم),eine überlastete Fußsohlenfaszie
+3,Klinik,überlastet,محمّل عليه أكتر من طاقته,eine überlastete Fußsohlenfaszie
+4,Klinik,das Fußgewölbe,قوس القدم,Abends brennt das ganze Fußgewölbe wie Feuer.
+5,Klinik,brennen,يولّع / بيحرق,brennt das ganze Fußgewölbe wie Feuer
+6,Klinik,die Ferse,الكعب,"Ist die Ferse denn feuerrot, dick angeschwollen oder kribbeln die Zehen?"
+7,Klinik,feuerrot,أحمر زي النار,Ist die Ferse denn feuerrot
+8,Klinik,angeschwollen,وارم,dick angeschwollen
+9,Klinik,kribbeln,تنميل / نمنمة,oder kribbeln die Zehen?
+10,Klinik,die Zehen,صوابع الرجل,kribbeln die Zehen
+11,Klinik,stramm ziehen,يشد جامد,es zieht einfach nur stramm von der Ferse bis zu den Zehen vor
+12,Klinik,der Sehnenstrang,حبل اللفافة الممتد تحت القدم,den Sehnenstrang unterm Fuß
+13,Klinik,die Wade,السمانة,wie fest die Wade daran zieht
+14,Klinik,steinhart,متحجر / زي الحجر,genau da mittig unterm Gewölbe ist es steinhart
+15,Klinik,das Gewölbe,القوس (باطن القدم),mittig unterm Gewölbe
+16,Untersuchung,abtasten,يتحسس بإيده,ich taste vorsichtig den Sehnenstrang unterm Fuß ab
+17,Untersuchung,prüfen,يتأكد / يفحص,"und prüfe, wie fest die Wade daran zieht"
+18,Untersuchung,der Schuh,الجزمة,Ziehen Sie mal bitte Schuh und Socke aus
+19,Untersuchung,die Socke,الشراب,Schuh und Socke aus
+20,Therapie,massieren,يعمل مساج,Wir massieren das Gewebe jetzt locker
+21,Therapie,das Gewebe,الأنسجة,das Gewebe jetzt locker
+22,Therapie,die Einlage,النعل الداخلي (الحشوة),eine feste Einlage mit Stahlgelenk in die Stiefel
+23,Therapie,das Stahlgelenk,مفصلة من الصلب,Einlage mit Stahlgelenk
+24,Therapie,der Stiefel,البوط / الجزمة الطويلة,in die Stiefel
+25,Therapie,sich durchbiegen,ينثني / يتقوس,damit sich der Schuh auf der Sprosse nicht mehr durchbiegt
+26,Arbeit,der Obstbau,زراعة الفاكهة,Ich arbeite im Obstbau
+27,Arbeit,die Ernte,الحصاد,stehe bei der Ernte oft stundenlang
+28,Arbeit,die Leitersprosse,درجة السلم,auf schmalen Aluminium-Leitersprossen
+29,Arbeit,der Mittelfuß,وسط القدم,mit dem Mittelfuß auf schmalen Aluminium-Leitersprossen
+30,Arbeit,stundenlang,ساعات طويلة,oft stundenlang
+31,Arbeit,der Untergrund,الأرض / السطح اللي واقف عليه,auf hartem Untergrund
+32,Alltag,der Orthopäde,دكتور العظام,Mein Orthopäde meinte
+33,Alltag,beim Aufstehen,وقت القيام من السرير,morgens beim Aufstehen
+34,Alltag,der Gürtel,الحزام,wie ein zu eng gezogener Gürtel

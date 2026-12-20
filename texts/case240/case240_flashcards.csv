@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,der künstliche Darmausgang,الكيس / الفتحة الصناعية (الستوما),mein künstlicher Darmausgang vor sechs Wochen zurückverlegt wurde
+2,Anamnese,die Rückverlegung,إرجاع الأمعاء وقفل الكيس,Nach einer Rückverlegung muss sich der Enddarm erst wieder an seine Speicherfunktion gewöhnen
+3,Anamnese,heilfroh,مبسوط جداً / فرحان من قلبه,bin ich zwar heilfroh
+4,Anamnese,sechsmal am Tag,ست مرات في اليوم,manchmal sechsmal am Tag ganz plötzlich zur Toilette rennen
+5,Anamnese,plötzlich,فجأة,ganz plötzlich zur Toilette rennen
+6,Anamnese,die Toilette,الحمام,zur Toilette rennen
+7,Klinik,der Enddarm,المستقيم (الجزء الطرفي من الأمعاء),muss sich der Enddarm erst wieder an seine Speicherfunktion gewöhnen
+8,Klinik,die Speicherfunktion,وظيفة التخزين,an seine Speicherfunktion gewöhnen
+9,Klinik,das LARS-Syndrom,متلازمة LARS (اضطراب الإخراج بعد استئصال المستقيم),dieses sogenannte LARS-Syndrom kennen wir gut
+10,Klinik,die Narbe,الجرح / الأثر,Ist die Narbe am Bauch denn komplett reizfrei verheilt?
+11,Klinik,reizfrei,من غير أي تهيج,komplett reizfrei verheilt
+12,Klinik,verheilt,خف / التأم,komplett reizfrei verheilt
+13,Klinik,die Ausdauer,التحمل / الاستمرار,es fehlt unten einfach noch die Ausdauer zum Einhalten
+14,Klinik,das Einhalten,التحكم / حبس البراز,"die Ausdauer zum Einhalten, wenn der Drang kommt"
+15,Klinik,der Drang,الحاجة (الرغبة المفاجئة في الحمام),wenn der Drang kommt
+16,Klinik,die Drangwelle,موجة الحاجة,bei einer Drangwelle sicher ein paar Minuten Zeit gewinnen
+17,Klinik,der Speicher,المخزن,wie ein kleiner Speicher
+18,Klinik,sich dehnen,يتمدد,sich schrittweise zu dehnen
+19,Therapie,der Schließmuskel,العضلة العاصرة,schnellem Zukneifen des Schließmuskels
+20,Therapie,das Zukneifen,القفل / الضم,die Kombination aus schnellem Zukneifen des Schließmuskels
+21,Therapie,die Ausatmung,الزفير,und ruhiger Ausatmung
+22,Therapie,die Wahrnehmung,الإحساس / الوعي الحسي,wir üben zuerst die feine Wahrnehmung
+23,Therapie,der Hocker,الكرسي الثابت (من غير ظهر),Setzen Sie sich mal bequem auf diesen festen Hocker
+24,Therapie,hochziehen,يشد لفوق,den Schließmuskel sanft hochziehe
+25,Therapie,nachlassen,يخف / يهدى,lässt die Welle tatsächlich schneller nach
+26,Therapie,sanft,بلطف / بالراحة,den Schließmuskel sanft hochziehe
+27,Therapie,gestärkt,متقوي / بقى أقوى,Ihr gestärkter Schließmuskel
+28,Therapie,die Sicherheit,الأمان / الثقة,gibt ihm dabei die nötige Sicherheit
+29,Therapie,die Kombination,التركيبة / الدمج,die Kombination aus schnellem Zukneifen des Schließmuskels und ruhiger Ausatmung
+30,Therapie,trainieren,يتمرن / يدرّب,können es super trainieren
+31,Therapie,schrittweise,بالتدريج,sich schrittweise zu dehnen
+32,Therapie,nötig,ضروري / لازم,die nötige Sicherheit
+33,Alltag,panisch,برعب / بخضة,als wenn ich panisch losrenne
+34,Alltag,losrennen,يجري من غير تفكير,als wenn ich panisch losrenne

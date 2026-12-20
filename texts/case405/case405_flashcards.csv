@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Schienbeinkantensyndrom,التهاب حافة عظمة الساق (شين سب لينتس) — الوجع المنتشر على حافة العظم,ist das ein harmloses Schienbeinkantensyndrom
+2,Klinik,der Ermüdungsbruch,الكسر الإجهادي (كسر من الإجهاد المتكرر),muss ich mir Sorgen wegen einem Ermüdungsbruch machen
+3,Klinik,das Schienbein,عظمة الساق (الظنبوب),innen an der unteren Hälfte vom rechten Schienbein
+4,Klinik,die untere Hälfte,النص السفلي,an der unteren Hälfte vom rechten Schienbein
+5,Klinik,es zieht (ziehen),بيشدّ / شدّ مستمر,Mir zieht es seit zwei Wochen innen
+6,Klinik,der Druckschmerz,وجع عند الضغط باليد,erstreckt sich der Druckschmerz flächig über mindestens fünf Zentimeter
+7,Klinik,flächig,منتشر على مساحة (مش نقطة واحدة),erstreckt sich der Druckschmerz flächig
+8,Klinik,messerscharf,زي حدّ السكينة (وجع حاد ومحدد),schmerzt messerscharf an einem einzigen winzigen Punkt
+9,Klinik,die Knochenkante,حافة العظمة,entlang der inneren Knochenkante
+10,Klinik,die Überlastung,الحمل الزايد على الأنسجة,Das spricht klassisch für eine Überlastung
+11,Klinik,die Muskel- und Faszienansätze,مرتكزات العضلات واللفافة (الفاشيا),eine Überlastung der Muskel- und Faszienansätze an der Schienbeinkante
+12,Klinik,schmerzen (der Schmerz),بيوجع / الألم,ein Ermüdungsbruch dagegen schmerzt messerscharf
+13,Untersuchung,das Merkmal,العلامة / الصفة المميزة,Das grenzen wir über drei klare Merkmale ab
+14,Untersuchung,abgrenzen,يفرّق بين حالة وحالة,über drei klare Merkmale ab
+15,Untersuchung,das Aufwärmen,التسخين قبل الجري,wird nach dem Aufwärmen beim Laufen oft zunächst besser
+16,Untersuchung,das einbeinige Hüpfen,النطّ على رجل واحدة,tut beim einbeinigen Hüpfen sofort weh
+17,Untersuchung,sofort weh tun,بيوجع على طول فورًا,tut beim einbeinigen Hüpfen sofort weh
+18,Untersuchung,der winzige Punkt,النقطة الصغيرة جدًا,an einem einzigen winzigen Punkt direkt auf dem Knochen
+19,Untersuchung,fünf Zentimeter,خمسة سنتيمتر,mindestens fünf Zentimeter entlang der inneren Knochenkante
+20,Untersuchung,zunächst besser werden,بيتحسّن في الأول,oft zunächst besser
+21,Therapie,die Laufumfänge,مسافات / كميات الجري الأسبوعية,Wir reduzieren die Laufumfänge kurzfristig
+22,Therapie,reduzieren,يقلّل,Wir reduzieren die Laufumfänge kurzfristig
+23,Therapie,kräftigen,يقوّي,kräftigen Waden- und Fußmuskulatur
+24,Therapie,die Wadenmuskulatur,عضلة السمانة,kräftigen Waden- und Fußmuskulatur
+25,Therapie,die Fußmuskulatur,عضلات القدم,kräftigen Waden- und Fußmuskulatur
+26,Therapie,die Schrittfrequenz,وتيرة الخطوات (عدد الخطوات في الدقيقة),optimieren deine Schrittfrequenz
+27,Therapie,das gespannte Segel,الشراع المشدود (تشبيه للمعالج),wie ein zu straff gespanntes Segel
+28,Therapie,der Mast,الصارية (عمود الشراع),das an seinem Mast zerrt
+29,Alltag,die Laufpause,التوقف عن الجري,dann muss ich keine komplette Laufpause einlegen
+30,Alltag,eine Pause einlegen,يعمل توقف / ياخد راحة,keine komplette Laufpause einlegen
+31,Alltag,die Belastung,الحمل (مقدار الشغل على الجسم),passe die Belastung schlau an
+32,Alltag,anpassen,يظبّط / يعدّل,passe die Belastung schlau an
+33,Alltag,schlau,بذكاء,passe die Belastung schlau an
+34,Alltag,Mega gut erklärt,شرح ممتاز جدًا (عامية),Mega gut erklärt

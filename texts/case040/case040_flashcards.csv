@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / ورقة الإحالة,Sie kommen auf Verordnung eines Gefäß- und Nervenzentrums mit der Diagnose Thoracic-Outlet-Syndrom zu uns?
+2,Rezept,das Gefäß- und Nervenzentrum,مركز الأوعية والأعصاب,Sie kommen auf Verordnung eines Gefäß- und Nervenzentrums mit der Diagnose Thoracic-Outlet-Syndrom zu uns?
+3,Klinik,das Thoracic-Outlet-Syndrom (TOS),متلازمة مخرج الصدر,mit der Diagnose Thoracic-Outlet-Syndrom zu uns?
+4,Klinik,die knöcherne Fehlbildung,تشوه عظمي (خلقي في العضم),nach ausführlichen Untersuchungen wurde eine knöcherne Fehlbildung ausgeschlossen
+5,Klinik,die funktionelle Engstelle,ضيقة وظيفية (مش بسبب عظمة),es sei eine funktionelle Engstelle im Schultergürtel
+6,Anatomie,der Schultergürtel,حزام الكتف,es sei eine funktionelle Engstelle im Schultergürtel
+7,Therapie,die gezielte Physiotherapie,علاج طبيعي موجّه ومركّز,Für die funktionelle Form ist gezielte Physiotherapie die erste Wahl.
+8,Anamnese,im Alltag spüren,يحس بالحاجة في يومه العادي,Wann spüren Sie diese Engstelle im Alltag besonders deutlich?
+9,Arbeit,die Gemälderestauratorin,مرمّمة لوحات فنية,Ich arbeite als Gemälderestauratorin
+10,Arbeit,das Gerüst,السقالة,stehe oft auf einem Gerüst
+11,Arbeit,der erhobene Arm,الذراع المرفوعة,um Deckenfresken mit erhobenem rechtem Arm zu bearbeiten
+12,Arbeit,über Kopf arbeiten,يشتغل فوق راسه,Arbeiten über Kopf kombiniert mit schwerem Tragen verengt den Raum zwischen Schlüsselbein und erster Rippe deutlich.
+13,Arbeit,das schwere Tragen,شيل الأحمال التقيلة,kombiniert mit schwerem Tragen
+14,Klinik,bleischwer,تقل زي الرصاص,Nach zehn Minuten wird der ganze Arm bleischwer
+15,Klinik,sich kühl anfühlen,يحس ببرودة,die Hand fühlt sich kühl an
+16,Klinik,kribbeln,ينمّل,der kleine Finger beginnt zu kribbeln
+17,Klinik,tiefblau anlaufen,يزرقّ غامق فجأة,Ist der Arm jemals plötzlich tiefblau angelaufen
+18,Klinik,anschwellen,يتورم,stark angeschwollen
+19,Klinik,der akute Brustschmerz,ألم حاد في الصدر,haben Sie akute Brustschmerzen bemerkt?
+20,Klinik,ausschütteln,ينفض / يرجّرج,sobald ich den Arm herunternehme und ausschüttle
+21,Klinik,die lageabhängige Einengung,ضيقة بتزيد مع وضع معين,Das bestätigt die lageabhängige Einengung.
+22,Untersuchung,die Stellung der Schulterblätter,وضع لوح الكتف,Ich schaue mir jetzt die Stellung Ihrer Schulterblätter und der ersten Rippe an
+23,Untersuchung,die erste Rippe,الضلع الأول,Ich schaue mir jetzt die Stellung Ihrer Schulterblätter und der ersten Rippe an
+24,Untersuchung,die seitliche Halsmuskulatur,عضلات الرقبة الجانبية,prüfe die Spannung Ihrer seitlichen Hals- und Brustmuskulatur
+25,Untersuchung,behutsam abtasten,يتحسس بهدوء,Darf ich den Bereich oberhalb des Schlüsselbeins behutsam abtasten?
+26,Untersuchung,verkürzt,متقصّرة (مشدودة),die vordere Hals- sowie kleine Brustmuskulatur sind stark verkürzt
+27,Anatomie,das Schlüsselbein,عظمة الترقوة,schwere Taschen ziehen das Schlüsselbein noch tiefer
+28,Anatomie,das Nadelöhr,خرم الإبرة (الممر الضيق),Nerven und Blutgefäße laufen zwischen Schlüsselbein und erster Rippe wie durch ein schmales Nadelöhr
+29,Anatomie,die kleine Brustmuskulatur,العضلة الصدرية الصغيرة,die vordere Hals- sowie kleine Brustmuskulatur sind stark verkürzt
+30,Therapie,die erste Rippe mobilisieren,يحرّك الضلع الأول,Wir mobilisieren heute behutsam die erste Rippe
+31,Therapie,die Schulterblatt-Heber kräftigen,يقوّي رافعات لوح الكتف,dehnen die vordere Brustmuskulatur und kräftigen die Schulterblatt-Heber
+32,Therapie,das Schulterblatt aufrichten,يعدّل لوح الكتف,"Unser Ziel ist es, das Schulterblatt wieder aufzurichten"
+33,Alltag,der Rucksack,شنطة الضهر,Tragen Sie Taschen ab sofort nur noch als Rucksack oder diagonal über die andere Seite.
+34,Alltag,diagonal über die andere Seite,بالعرض على الناحية التانية,oder diagonal über die andere Seite

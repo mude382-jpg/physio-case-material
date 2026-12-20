@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / إحالة العلاج من الدكتور,hier ist die Verordnung vom Chirurgen
+2,Rezept,der Chirurg,الجراح,hier ist die Verordnung vom Chirurgen
+3,Rezept,die Bauch-OP,عملية البطن,Sieben Wochen nach meiner Bauch-OP
+4,Rezept,reizfrei verheilt,التحم تماماً من غير أي التهاب,"Schön, dass alles so reizfrei verheilt ist"
+5,Beruf,das Binnenschiff,المركب النهري (بتاع النقل الداخلي),Ich fahre beruflich Binnenschiff auf dem Rhein.
+6,Beruf,der Rhein,نهر الراين,Ich fahre beruflich Binnenschiff auf dem Rhein.
+7,Beruf,das Ruderhaus,غرفة القيادة / الكابينة في المركب,Beim Steuern im Ruderhaus merk ich nichts
+8,Beruf,das Tau festmachen,يربط الحبل ويشده,"sobald ich mich bücke, um ein Tau festzumachen"
+9,Beruf,aus den Knien heraus,من الركب مش من الضهر,schwere Taue ziehen Sie noch drei Wochen aus den Knien heraus
+10,Klinik,die Narbe,أثر العملية / الجرح,spannt die Narbe am Oberbauch noch ziemlich
+11,Klinik,der Oberbauch,أعلى البطن,spannt die Narbe am Oberbauch noch ziemlich
+12,Klinik,die Bauchdecke,جدار البطن / عضلات البطن,muss die Bauchdecke ja ordentlich gegenhalten
+13,Klinik,die Vorwölbung,نتوء بارز في مكان الجرح,eine neue Vorwölbung an der Narbe bemerkt
+14,Klinik,das Fieber,السخونية,oder Fieber gehabt?
+15,Klinik,die Naht,الغرزة / الخياطة,die Naht ist bombenfest und trocken
+16,Klinik,bombenfest,ثابت جداً / ماسك جامد,die Naht ist bombenfest und trocken.
+17,Klinik,trocken,ناشف (من غير إفرازات),die Naht ist bombenfest und trocken.
+18,Untersuchung,sich auf den Rücken legen,يتمدد على ضهره,Legen Sie sich mal ganz bequem auf den Rücken
+19,Untersuchung,die Beweglichkeit,مرونة الحركة / مدى الحركة,ich schaue mir die Beweglichkeit der Narbe an
+20,Untersuchung,das Zwerchfell,الحجاب الحاجز,wie locker Ihr Zwerchfell beim tiefen Einatmen nach unten schwingt
+21,Untersuchung,tief einatmen,ياخد نفس عميق,beim tiefen Einatmen nach unten schwingt
+22,Untersuchung,nach unten schwingen,ينزل لتحت ويتحرك مع النفس,beim tiefen Einatmen nach unten schwingt
+23,Therapie,das Gewebe,الأنسجة,das Gewebe rund um die Narbe hält noch leicht fest
+24,Therapie,festhalten,يمسك / يفضل ثابت,hält noch leicht fest
+25,Therapie,mobilisieren,يحرك الأنسجة ويفكها,Wir mobilisieren das jetzt ganz sanft
+26,Therapie,sanft,بلطف / بهدوء,Wir mobilisieren das jetzt ganz sanft
+27,Therapie,leichtgängig,سهل الحركة ومن غير مقاومة,damit es wieder leichtgängig läuft
+28,Therapie,aufdrücken,يزق براحة / يضغط عليه,vorsichtig aufgedrückt werden muss
+29,Therapie,gegenhalten,يشيل الحمل ويقاومه,muss die Bauchdecke ja ordentlich gegenhalten
+30,Alltag,sich bücken,ينحني,sobald ich mich bücke
+31,Alltag,ziehen,يشد,Beim Bücken und Ziehen
+32,Alltag,das schwere Tau,الحبل التقيل,schwere Taue ziehen Sie noch drei Wochen aus den Knien heraus
+33,Alltag,drei Wochen,تلات أسابيع,noch drei Wochen aus den Knien heraus
+34,Alltag,der Vergleich,المقارنة / التشبيه,danke für den Vergleich!

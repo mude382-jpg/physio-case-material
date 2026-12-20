@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Gürtelrose,الحزام الناري (هيربس زوستر),Der Hautausschlag meiner Gürtelrose rechts am Brustkorb
+2,Klinik,der Hautausschlag,الطفح الجلدي,Der Hautausschlag meiner Gürtelrose rechts am Brustkorb ist seit sechs Wochen abgeheilt
+3,Klinik,der Brustkorb,القفص الصدري / منطقة الصدر,meiner Gürtelrose rechts am Brustkorb
+4,Klinik,abheilen,يخف ويشفى تماماً (بعد التهاب),ist seit sechs Wochen abgeheilt
+5,Klinik,die Reibung,الاحتكاك,aber schon die Reibung von einem normalen Baumwollhemd
+6,Klinik,das Baumwollhemd,قميص قطن,die Reibung von einem normalen Baumwollhemd brennt auf der Haut wie Feuer
+7,Klinik,brennen wie Feuer,بيحرق زي النار,brennt auf der Haut wie Feuer
+8,Klinik,die Allodynie,الألودينيا: ألم من لمسة خفيفة,Diese sogenannte Allodynie
+9,Klinik,die Berührung,اللمس,wenn selbst leichte Berührung als Schmerz ankommt
+10,Klinik,die Post-Zoster-Neuralgie,ألم عصبي بعد الحزام الناري,ist bei einer Post-Zoster-Neuralgie ganz typisch
+11,Befund,die Bläschen,الحويصلات / البثور,Sind die Bläschen denn komplett verkrustet und abgeheilt?
+12,Befund,verkrustet,عليه قشور / متقشر,komplett verkrustet und abgeheilt
+13,Befund,völlig glatt,ناعم تماماً,"Ja, die Haut ist völlig glatt und zu"
+14,Befund,die Schulter,الكتف,ich halte die rechte Schulter vor lauter Vorsicht ganz steif
+15,Befund,steif halten,يخلي العضو متيبس,ich halte die rechte Schulter vor lauter Vorsicht ganz steif
+16,Befund,verkrampft,متشنج,dass der ganze obere Rücken dadurch verkrampft
+17,Erklärung,der obere Rücken,أعلى الظهر,dass der ganze obere Rücken dadurch verkrampft
+18,Erklärung,die Brustwirbelsäule,الفقرات الصدرية,lockern erst mal behutsam Ihre Brustwirbelsäule und Schultern
+19,Erklärung,die Hautstelle,مكان الجلد / منطقة الجلد,Wir fassen die empfindliche Hautstelle heute gar nicht direkt an
+20,Erklärung,empfindlich,حساس,die empfindliche Hautstelle
+21,Erklärung,abschirmen,يعزل ويحمي (يمنع أي لمس),Dass ich die empfindliche Haut nicht komplett abschirmen darf
+22,Erklärung,der Bewegungsmelder,حساس الحركة (سنسور),wie ein überempfindlicher Bewegungsmelder reagiert
+23,Erklärung,überempfindlich,حساس زيادة عن اللزوم,wie ein überempfindlicher Bewegungsmelder
+24,Erklärung,der Reiz,المؤثر / المنبه العصبي,"durch ganz behutsame, angenehme Reize"
+25,Therapie,behutsam,بحرص ولطف,lockern erst mal behutsam Ihre Brustwirbelsäule
+26,Therapie,lockern,يفك ويرخي,lockern erst mal behutsam Ihre Brustwirbelsäule und Schultern
+27,Therapie,das Seidentuch,قماش حرير,mit einem weichen Seidentuch oder Pinsel
+28,Therapie,der Pinsel,فرشاة ناعمة,mit einem weichen Seidentuch oder Pinsel
+29,Therapie,der Randbereich,المنطقة الطرفية / الحافة,über den Randbereich
+30,Therapie,gewöhnen an,يعوّد على,um den Nerv wieder an normale Berührung zu gewöhnen
+31,Alltag,die Vorsicht,الحذر,vor lauter Vorsicht ganz steif
+32,Alltag,das Hemd,القميص,damit das Hemd nicht rutscht
+33,Alltag,rutschen,يزحلق / يتحرك من مكانه,damit das Hemd nicht rutscht
+34,Alltag,die Gefahr,الخطر,dass ein Hemd keine Gefahr bedeutet

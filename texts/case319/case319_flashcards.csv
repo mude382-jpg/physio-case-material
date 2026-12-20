@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Muskelfaserriss,تمزق ألياف العضلة,im Ultraschall kam ein kleiner Muskelfaserriss raus
+2,Klinik,der Oberschenkel,الفخذ,hinten im linken Oberschenkel reingestochen
+3,Klinik,wie ein Messerstich,زي غرزة السكينة,reingestochen wie ein Messerstich
+4,Klinik,der Bluterguss,الورم الدموي (الكدمة الجامدة تحت الجلد),Ist denn ein großer Bluterguss sichtbar
+5,Klinik,der blaue Fleck,الكدمة الزرقاء,Ein kleiner blauer Fleck ist weiter unten rausgekommen
+6,Klinik,das Hinken,العرَج,aber normal gehen klappt schon ohne Hinken
+7,Klinik,die gerissenen Muskelfasern,ألياف العضلة الممزقة,Die gerissenen Muskelfasern kleben gerade erst wieder zusammen
+8,Klinik,die frische Brücke,الوصلة الجديدة (الجسر اللحمي اللي لسه بيتكون),reißt die frische Brücke sofort wieder auf
+9,Klinik,verkürzen,يقصر (العضلة تقصر),damit er nicht verkürzt
+10,Klinik,es schmerzt,بيوجع,oder schmerzt es beim normalen Gehen
+11,Klinik,sichtbar,باين / ظاهر,Ist denn ein großer Bluterguss sichtbar
+12,Klinik,weiter unten,تحت خالص / أسفل,ist weiter unten rausgekommen
+13,Diagnostik,der Ultraschall,السونار,im Ultraschall kam ein kleiner Muskelfaserriss raus
+14,Diagnostik,beim Sprinten,وقت الجري السريع,Vor fünf Tagen hat es mir beim Sprinten
+15,Diagnostik,vor fünf Tagen,من خمسة أيام,Vor fünf Tagen hat es mir beim Sprinten
+16,Diagnostik,die erste Woche,الأسبوع الأول,Bloß nicht kräftig dehnen in der ersten Woche
+17,Diagnostik,das Dehnen,الشد / الإطالة,dann starten wir heute statt mit Dehnen
+18,Therapie,dehnen,يشد / يطوّل العضلة,Bloß nicht kräftig dehnen
+19,Therapie,aufdehnen,يفرد العضلة بالشد,Soll ich den Muskel jetzt schon kräftig aufdehnen
+20,Therapie,die Anspannung,الشدّ العضلي (تقلص بدون حركة),"mit ganz sanfter, schmerzfreier Anspannung im Liegen"
+21,Therapie,schmerzfrei,من غير وجع,"ganz sanfter, schmerzfreier Anspannung"
+22,Therapie,die Lymphdrainage,التصريف الليمفاوي,lockerer Lymphdrainage rund um den Bluterguss
+23,Therapie,im Liegen,في وضع الاستلقاء / وإنت نايم,Anspannung im Liegen
+24,Therapie,rund um,حوالين,rund um den Bluterguss
+25,Therapie,die Heilung,الشفاء,damit die Heilung sauber vorangeht
+26,Therapie,sauber vorangehen,يمشي نضيف (الشفاء يمشي صح),damit die Heilung sauber vorangeht
+27,Therapie,die frisch geleimte Holzleiste,خشبة لسه محطوط عليها غرا,wie eine frisch geleimte Holzleiste
+28,Therapie,zusammenkleben,يلزق في بعض,kleben gerade erst wieder zusammen
+29,Therapie,voll dran ziehen,يشد بكل قوته,wenn du da jetzt voll dran ziehst
+30,Therapie,wieder aufreißen,يتقطع تاني,ich hätte es glatt wieder aufgerissen
+31,Therapie,starten,نبدأ,dann starten wir heute statt mit Dehnen
+32,Alltag,auf eigene Faust,من دماغه / لوحده من غير ما يسأل,nicht selbst auf eigene Faust gedehnt habe
+33,Alltag,glatt (umgangssprachlich),بسهولة / خلاص,ich hätte es glatt wieder aufgerissen
+34,Alltag,das normale Gehen,المشي العادي,schmerzt es beim normalen Gehen

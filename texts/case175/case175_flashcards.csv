@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die zerebelläre Ataxie,الرنح المخيخي (اختلال التناسق والتوازن اللي سببه المخيخ),zerebelläre Ataxie nach Kleinhirninfarkt
+2,Klinik,der Kleinhirninfarkt,جلطة في المخيخ,nach Kleinhirninfarkt
+3,Klinik,das Kleinhirn,المخيخ,typisch fürs Kleinhirn
+4,Klinik,der Neurologe,دكتور الأعصاب,Ihr Neurologe hat
+5,Klinik,schwanken,يتأرجح / يترنح,schwankt das Gehen immer noch so
+6,Klinik,breitbeinig gehen,يمشي ورجليه مفتوحين (خطوات واسعة),Ich gehe breitbeinig
+7,Klinik,umkippen,يقع / يفقد توازنه,damit ich nicht umkippe
+8,Klinik,der Intentionstremor,الرعشة القصدية (بتبدأ قرب الهدف),Dieses sogenannte Intentionstremor-Zittern
+9,Klinik,das Zittern,الرعشة / الرجفة,dieses Zittern zu schaffen
+10,Klinik,der Drehschwindel,دوخة دورانية (إحساس إن الدنيا بتلف),akuten Drehschwindel
+11,Klinik,die Doppelbilder,رؤية مزدوجة (بتشوف الحاجة مرتين),Doppelbilder oder starke Übelkeit
+12,Klinik,die Übelkeit,الغثيان / الميل للقيء,starke Übelkeit
+13,Klinik,die Koordination,التناسق الحركي,die Koordination stimmt einfach nicht mehr
+14,Untersuchung,zwischen den Barren,بين المتوازيين (الباراليل بارز),zwischen den Barren
+15,Untersuchung,zielgenau greifen,يمسك بدقة ويستهدف,zielgenau nach einer Tasse greife
+16,Untersuchung,das Gefühl für die Mitte,الإحساس بمركز الجسم,ein klares Gefühl für seine Mitte
+17,Therapie,die Gewichtsverlagerung,نقل الوزن من رجل للتانية,gezielte Gewichtsverlagerungen
+18,Therapie,die Manschette,الكفة / الحزام اللي بيتعلق فيه الوزن,mit schweren Manschetten
+19,Therapie,das Handgelenk,مفصل الرسغ,an den Hand- und Fußgelenken
+20,Therapie,das Fußgelenk,مفصل الكاحل,an den Hand- und Fußgelenken
+21,Therapie,das Gewicht,الوزن / الثقل,mit dem kleinen Gewicht am Handgelenk
+22,Therapie,das Zusatzgewicht,الوزن الإضافي,durch das leichte Zusatzgewicht
+23,Therapie,das Navigationssystem,نظام الملاحة,wie ein feines Navigationssystem arbeitet
+24,Therapie,nachkorrigieren,يصحح مساره باستمرار,das ständig nachkorrigiert
+25,Therapie,die Rückmeldung,رد الفعل الحسي / التغذية الراجعة,bekommt der Arm mehr Rückmeldung
+26,Therapie,in der Spur laufen,يمشي في خطه / مساره,läuft ruhiger in der Spur
+27,Therapie,die Koordinationsübung,تمرين التناسق,Genau solche Koordinations- und Gleichgewichtsübungen
+28,Therapie,die Gleichgewichtsübung,تمرين التوازن,Genau solche Koordinations- und Gleichgewichtsübungen
+29,Alltag,der Uhrmacher,صانع الساعات,als Uhrmacher macht mir
+30,Alltag,die Tasse,الفنجان / الكوباية,nach einer Tasse greife
+31,Alltag,der Alltag,يومك العادي / الحياة اليومية,regelmäßig in Ihren Alltag ein
+32,Alltag,regelmäßig,بانتظام,bauen wir jetzt regelmäßig
+33,Alltag,auf hoher See,في عرض البحر,genau wie auf hoher See
+34,Alltag,das Schiff,المركب,als wären Sie auf einem Schiff unterwegs

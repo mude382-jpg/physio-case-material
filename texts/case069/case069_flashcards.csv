@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة,Du bringst uns heute ein Rezept wegen Leistenschmerzen rechts mit?
+2,Rezept,der Sportarzt,دكتور الرياضة,Mein Sportarzt hat im Ultraschall einen Leistenbruch und einen Muskelriss ausgeschlossen.
+3,Rezept,der Ultraschall,السونار,Mein Sportarzt hat im Ultraschall einen Leistenbruch ausgeschlossen.
+4,Rezept,der Leistenbruch,الفتق الأربي,Im Ultraschall wurde ein Leistenbruch ausgeschlossen.
+5,Rezept,der Muskelriss,تمزق العضلة,Der Sportarzt hat einen Muskelriss ausgeschlossen.
+6,Anamnese,die Leistenschmerzen,وجع في الأربية,Ich habe Leistenschmerzen rechts.
+7,Anamnese,das Ziehen,الشد,Wann merkst du dieses Ziehen in der rechten Leiste am stärksten?
+8,Anamnese,ziepen,بوخز وشد خفيف,Es ziept tief vorne in der Leiste.
+9,Anamnese,der Hürdenlauf,عدو الحواجز,Ich studiere Sport und trainiere Hürdenlauf.
+10,Anamnese,die Vorlesung,المحاضرة,Nach einer langen Vorlesung im Hörsaal stehe ich auf.
+11,Anamnese,der Hörsaal,المدرج,Nach einer langen Vorlesung im Hörsaal ziept es tief vorne in der Leiste.
+12,Anamnese,explosiv,انفجاري,"Sobald ich das rechte Bein explosiv nach vorne oben reiße, ziept es."
+13,Anamnese,das Knieheben,رفع الركبة,Es ist wirklich nur dieses Ziepen beim schnellen Knieheben.
+14,Warnzeichen,die Schwellung,الورم,Hast du eine sichtbare Schwellung in der Leiste?
+15,Warnzeichen,das Schnappen,الطقطقة,Hast du ein Schnappen mit starkem Schmerz?
+16,Warnzeichen,der Husten,الكحة,Hast du Schmerzen beim Husten?
+17,Warnzeichen,ausschließen,يستبعد,Im Ultraschall hat der Arzt einen Leistenbruch ausgeschlossen.
+18,Warnzeichen,die Überlastung,التحميل الزائد,Das passt klassisch zu einer Überlastung des Iliopsoas.
+19,Untersuchung,der Hüftbeuger,عضلة ثني الورك,Ich teste die Kraft des Hüftbeugers im Seitenvergleich.
+20,Untersuchung,die Hüftstreckung,فرد الورك,Ich prüfe jetzt die Beweglichkeit deiner Hüftstreckung.
+21,Untersuchung,die Beweglichkeit,المرونة والمدى الحركي,Ich prüfe jetzt die Beweglichkeit deiner Hüftstreckung auf der Liege.
+22,Untersuchung,der Seitenvergleich,المقارنة بين الناحيتين,Ich teste die Kraft im Seitenvergleich.
+23,Untersuchung,verkürzt,متقصر,Dein rechter Hüftbeuger ist deutlich verkürzt.
+24,Befund,der Iliopsoas,عضلة الإليوبسواس,Mein tiefer Hüftbeuger ist komplett überlastet.
+25,Befund,der untere Rücken,أسفل الظهر,Der Muskel zieht vom unteren Rücken bis zum Oberschenkel.
+26,Befund,der Oberschenkel,الفخذ,Es zieht bis zum Oberschenkel.
+27,Befund,das Gummiseil,الحبل المطاطي,"Der Muskel ist wie ein Gummiseil, das beim Sitzen locker durchhängt."
+28,Befund,die Gesäßmuskulatur,عضلات المؤخرة,"Unser Ziel ist es, die Gesäßmuskulatur als Gegenspieler zu stärken."
+29,Befund,der Gegenspieler,العضلة المعاكسة,Die Gesäßmuskulatur ist der Gegenspieler des Hüftbeugers.
+30,Therapie,dehnen,يفك الشد ويمطط,Wir dehnen heute behutsam den Hüftbeuger auf.
+31,Therapie,behutsam,بهدوء وبحرص,Ich dehne den Hüftbeuger behutsam auf.
+32,Therapie,das Aufwärmprogramm,برنامج التسخين,Mach vor dem Training ein längeres Aufwärmprogramm für die Hüfte.
+33,Therapie,verzichten auf,يبطل ويستغنى عن,Verzichte diese Woche noch auf volle Hürdensprints.
+34,Therapie,der Hürdensprint,عدو الحواجز بأقصى سرعة,Beim Hürdensprint wird der Hüftbeuger plötzlich auf volle Länge gespannt.
+35,Therapie,das lockere Lauftraining,الجري الخفيف,Ich bleibe diese Woche beim lockeren Lauftraining.

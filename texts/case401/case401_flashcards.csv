@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Frozen Shoulder,الكتف المتجمدة (تيبس الكتف اللي بيمنع الحركة),Wie merken Sie den Unterschied zur Frozen Shoulder?
+2,Diagnose,die adhäsive Kapsulitis,التهاب المحفظة اللاصق (الاسم الطبي للكتف المتجمدة),die adhäsive Kapsulitis in der Einfrierphase
+3,Diagnose,die Einfrierphase,مرحلة التجميد (أول مرحلة: الألم والتيبس بيزيدوا),die adhäsive Kapsulitis in der Einfrierphase
+4,Diagnose,die Gelenkkapsel,محفظة المفصل (الغلاف اللي بيلف مفصل الكتف),Die Gelenkkapsel ist wie ein zu eng geschrumpfter Pullover
+5,Diagnose,die geschrumpfte Gelenkkapsel,المحفظة المتقلصة (اللي اتقصرت وبقت ضيقة),blockiert die geschrumpfte Gelenkkapsel auch mein passives Bewegen
+6,Diagnose,der Sehnenriss,تمزق الوتر,Bei einem großen Sehnenriss kann ich Ihren Arm im Liegen passiv meist ganz normal bis nach oben führen
+7,Diagnose,die Sehne,الوتر,"meine Nachbarin meinte, da ist bestimmt eine Sehne gerissen"
+8,Diagnose,reißen (gerissen),يتمزق / متمزق,dass keine Sehne gerissen ist
+9,Diagnose,die Rotatorenmanschette,الكفة المدورة (أوتار عضلات الكتف),Rotatorenmanschetten-Ruptur / Pseudoparalyse
+10,Diagnose,die Pseudoparalyse,الشلل الكاذب (فقدان القدرة على رفع الدراع من غير ما يكون الوتر مقطوع تماماً),Rotatorenmanschetten-Ruptur / Pseudoparalyse
+11,Diagnose,der Unterschied,الفرق,Wie merken Sie den Unterschied zur Frozen Shoulder?
+12,Diagnose,der zu eng geschrumpfte Pullover,البلوفر اللي اتقلص وبقى ضيّق (تشبيه المحفظة المتقلصة),Die Gelenkkapsel ist wie ein zu eng geschrumpfter Pullover
+13,Untersuchung,die aktive Beweglichkeit,الحركة النشطة (اللي المريض بيعملها بنفسه),über den Vergleich von aktiver und passiver Beweglichkeit
+14,Untersuchung,die passive Beweglichkeit,الحركة السلبية (اللي المعالج بيعملها للمريض),aktiver und passiver Beweglichkeit
+15,Untersuchung,passiv bis nach oben führen,يرفع الدراع لحد فوق بالحركة السلبية,kann ich Ihren Arm im Liegen passiv meist ganz normal bis nach oben führen
+16,Untersuchung,die Kraft,القوة العضلية,"nur Sie selbst haben nicht die Kraft, ihn dort zu halten"
+17,Untersuchung,im Liegen,وإنت نايم على ضهرك,kann ich Ihren Arm im Liegen passiv
+18,Untersuchung,der mechanische Anschlag,المصد الميكانيكي (الحركة بتقف فجأة كأن فيه حاجة صلبة سادّة),wie ein mechanischer Anschlag
+19,Untersuchung,die Außendrehung,اللف للخارج (فتح الدراع للبرة),besonders bei der Außendrehung
+20,Untersuchung,nach außen drehen,يلف الدراع للخارج,ganz vorsichtig nach außen drehen wollen
+21,Untersuchung,es macht sofort dicht,بيقفل على طول,macht es sofort dicht
+22,Therapie,die Traktion,الشد (تراكشن),mit sanfter Traktion und schmerzfreier Mobilisation
+23,Therapie,die sanfte Traktion,الشد اللطيف,mit sanfter Traktion und schmerzfreier Mobilisation
+24,Therapie,die Mobilisation,التحريك (موبيلايزيشن),mit sanfter Traktion und schmerzfreier Mobilisation
+25,Therapie,schmerzfrei,من غير ألم,mit sanfter Traktion und schmerzfreier Mobilisation
+26,Therapie,schrittweise wieder dehnen,يمدّه تاني بالتدريج,schrittweise wieder dehnen
+27,Therapie,mit Gewalt zerreißen,يقطعه بالعافية,nicht mit Gewalt zerreißen
+28,Therapie,bestätigen,يأكد,Und genau das bestätigt die adhäsive Kapsulitis in der Einfrierphase
+29,Alltag,der Arm,الدراع,Ich kriege meinen rechten Arm kaum noch zur Seite hoch
+30,Alltag,zur Seite hoch,على الجنب لفوق,kaum noch zur Seite hoch oder hinten an den Rücken
+31,Alltag,hinten an den Rücken,ورا الضهر,kaum noch zur Seite hoch oder hinten an den Rücken
+32,Alltag,die Nachbarin,الجارة,"meine Nachbarin meinte, da ist bestimmt eine Sehne gerissen"
+33,Alltag,beruhigend,مطمّن,"Wie beruhigend, dass keine Sehne gerissen ist"
+34,Alltag,gewaltsam am Arm zerren,يشد الدراع بالعافية,nicht gewaltsam am Arm zerren müssen

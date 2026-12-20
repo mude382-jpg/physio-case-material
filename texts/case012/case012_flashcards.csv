@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (الورقة اللي الدكتور بيكتب فيها العلاج),Sie bringen eine Verordnung über Manuelle Lymphdrainage mit anschließender Kompressionsbandagierung mit.
+2,Rezept,die langfristige Verordnung,روشتة طويلة المدى,Meine Onkologin hat mir eine langfristige Verordnung ausgestellt.
+3,Rezept,die Manuelle Lymphdrainage (MLD),التصريف اللمفاوي اليدوي,Sie bringen eine Verordnung über Manuelle Lymphdrainage mit.
+4,Rezept,die Kompressionsbandagierung,التربيطة الضاغطة (لف الدراع بأربطة ضاغطة),Sie bringen eine Verordnung über Manuelle Lymphdrainage mit anschließender Kompressionsbandagierung mit.
+5,Rezept,die Onkologin,دكتورة الأورام,Meine Onkologin hat mir eine langfristige Verordnung ausgestellt.
+6,Rezept,die Nachsorge,المتابعة بعد العلاج,Für die langfristige Nachsorge ist das genau der richtige Weg.
+7,Klinik,die Lymphknotenentfernung,استئصال الغدد اللمفاوية,Seit der Lymphknotenentfernung im letzten Jahr wird mein linker Arm immer schwerer.
+8,Klinik,die Schwellung,الورم / التورم,Wie macht sich diese Schwellung bei Ihnen in der Bibliothek oder zu Hause bemerkbar?
+9,Klinik,das Spannungsgefühl,إحساس الشد,Dieses Spannungsgefühl kann im Alltag sehr belastend sein.
+10,Klinik,prall,منفوخ / مشدود,Der ganze Arm fühlt sich prall und bleischwer an.
+11,Klinik,bleischwer,تقيل زي الرصاص,Der ganze Arm fühlt sich prall und bleischwer an.
+12,Klinik,die Rötung,احمرار,Haben Sie in letzter Zeit eine plötzliche Rötung bemerkt?
+13,Klinik,die Überwärmung,سخونة موضعية في الجلد,Haben Sie eine Überwärmung der Haut bemerkt?
+14,Klinik,die akute Entzündung,التهاب حاد,Damit schließen wir eine akute Entzündung aus.
+15,Klinik,der Armumfang,محيط الدراع,Ich messe jetzt an mehreren Punkten den Armumfang.
+16,Klinik,die Achsel,تحت الإبط,"Da einige Lymphknoten in der Achsel fehlen, staut sich die Gewebeflüssigkeit."
+17,Klinik,die Gewebeflüssigkeit,سائل الأنسجة,"Da einige Lymphknoten in der Achsel fehlen, staut sich die Gewebeflüssigkeit wie auf einer Autobahn."
+18,Klinik,sich stauen,يتحبس / يتكوّم,"Da einige Lymphknoten in der Achsel fehlen, staut sich die Gewebeflüssigkeit."
+19,Klinik,der Unterarm,الساعد,Am Unterarm liegt der Umfang derzeit zweieinhalb Zentimeter über der rechten Seite.
+20,Klinik,die Umgehungsstraße,طريق بديل / شارع جانبي,"Unser Ziel ist es, den Verkehr über benachbarte Umgehungsstraßen umzuleiten."
+21,Untersuchung,das Maßband,شريط القياس,Ich messe den Armumfang mit dem Maßband.
+22,Untersuchung,der Fingerdruck,الضغط بأطراف الصوابع,"Ich prüfe mit sanftem Fingerdruck, wie weich oder fest das Gewebe ist."
+23,Untersuchung,das Gewebe,الأنسجة,"Ich prüfe mit sanftem Fingerdruck, wie weich oder fest das Gewebe ist."
+24,Untersuchung,deutlich dicker,أتخن بشكل واضح,"Die Haut ist ganz normal blass, nur eben deutlich dicker als rechts."
+25,Therapie,die Pumpgriffe,مسكات الضخ,"Ich beginne heute mit sehr sanften, rhythmischen Pumpgriffen am Hals und Rumpf."
+26,Therapie,rhythmisch,منتظم / بإيقاع,"Ich beginne mit sehr sanften, rhythmischen Pumpgriffen am Hals und Rumpf."
+27,Therapie,der Rumpf,الجذع,Ich beginne mit sehr sanften Pumpgriffen am Hals und Rumpf.
+28,Therapie,ausstreichen,يمشّط الدراع باتجاه واحد,Bevor ich den Arm ausstreiche und wickle.
+29,Therapie,wickeln,يلف بالتربيطة,Bevor ich den Arm ausstreiche und wickle.
+30,Therapie,in den Griff bekommen,يمسك الموضوع / يسيطر عليه,Mit regelmäßiger Behandlung bekommen wir das prima in den Griff.
+31,Alltag,der Ärmel,الكم,Ab mittags spannt der Ärmel meiner Bluse.
+32,Alltag,der Ehering,خاتم الجواز,Abends passt mein Ehering kaum noch über den Finger.
+33,Alltag,Bücher einsortieren,يرتب الكتب,Ich sortiere täglich Bücher ein.
+34,Alltag,hochlagern,يرفع الدراع ويحطه على وسادة,"Achten Sie zu Hause darauf, den Arm beim Lesen hochzulagern."
+35,Alltag,die Verletzung,جرح / إصابة,Vermeiden Sie kleine Verletzungen an den Fingern.

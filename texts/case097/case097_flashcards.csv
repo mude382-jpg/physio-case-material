@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,ein Rezept über Krankengymnastik nach einer Brustbeinprellung
+2,Rezept,das Rezept,الروشتة,Du bringst uns heute ein Rezept über Krankengymnastik
+3,Rezept,die Brustbeinprellung,كدمة في عظمة الصدر,nach einer Brustbeinprellung
+4,Klinik,der Schlagschuss,تسديدة قوية بالقرص,einen harten Schlagschuss genau auf die Brust
+5,Klinik,der Bruch,الكسر,Ein Bruch wurde im Krankenhaus ausgeschlossen
+6,Klinik,der Brustkorb,القفص الصدري,der obere Brustkorb zieht immer noch
+7,Klinik,das Brustbein,عظمة الصدر,die kleinen Knorpelübergänge neben dem Brustbein
+8,Klinik,die Rippen,الضلوع,am Übergang zwischen Rippen und Brustbein
+9,Klinik,die Prellung,الكدمة,Wie merkst du diese Prellung aktuell im Alltag
+10,Klinik,die Atemnot,ضيق النفس,Hast du aktuell noch Atemnot in Ruhe
+11,Klinik,das Herzstolpern,دقات قلب بترتبك,Herzstolpern oder starke Schmerzen beim Husten
+12,Klinik,der Aufprall,الاصطدام,Durch den Schreck und den Aufprall
+13,Klinik,das Ziehen,الشد,nur dieses oberflächliche Ziehen bei weiten Armbewegungen
+14,Untersuchung,die Beweglichkeit,المدى الحركي وسهولة الحركة,Ich schaue mir jetzt die Beweglichkeit deiner Brustwirbelsäule an
+15,Untersuchung,die Brustwirbelsäule,الفقرات الصدرية,die Beweglichkeit deiner Brustwirbelsäule
+16,Untersuchung,abtasten,يتحسس بالفحص,und taste vorsichtig die kleinen Knorpelübergänge neben dem Brustbein ab
+17,Untersuchung,der Knorpelübergang,وصلة الغضروف,die kleinen Knorpelübergänge neben dem Brustbein
+18,Untersuchung,einverstanden,موافق؟,Einverstanden?
+19,Therapie,dichtmachen,العضلة تقفل على نفسها,hat die vordere Brustmuskulatur wahrscheinlich dichtgemacht
+20,Therapie,die Schutzspannung,شدّ الحماية,noch eine leichte Schutzspannung
+21,Therapie,die Brustmuskulatur,عضلات الصدر,Die vordere Brustmuskulatur und die kleinen Rippenansätze
+22,Therapie,der Rippenansatz,طرف الضلع عند عظمة الصدر,die kleinen Rippenansätze
+23,Therapie,lockern,يفك / يرخي,Wir lockern heute behutsam die vordere Brustmuskulatur
+24,Therapie,behutsam,بهدوء وبحذر,behutsam die vordere Brustmuskulatur
+25,Therapie,aufdehnen,يفك الشد بالتمديد,diese Spannung sanft aufzudehnen
+26,Therapie,mobilisieren,يحرك / يفكك,mobilisieren die Brustwirbelsäule in die Aufrichtung
+27,Therapie,die Aufrichtung,الاستقامة وفرد القامة,in die Aufrichtung
+28,Sport,das Schutzpolster,الواقي اللي على الصدر,Auch mit Schutzpolster hat so ein Puck ordentlich Wucht
+29,Sport,der Puck,قرص الهوكي,hat so ein Puck ordentlich Wucht
+30,Sport,die Wucht,القوة والاندفاع,ordentlich Wucht
+31,Sport,das Eishockey-Training,تمرين الهوكي على الجليد,beim Eishockey-Training einen harten Schlagschuss
+32,Sport,das Schlittschuhlaufen,التزحلق على الجليد,mit lockerem Schlittschuhlaufen ohne Schussblock-Training
+33,Sport,das Schussblock-Training,تدريب صد الكرات,ohne Schussblock-Training
+34,Sport,das Lauftraining auf dem Eis,تمرين الجري على الجليد,beim reinen Lauftraining auf dem Eis

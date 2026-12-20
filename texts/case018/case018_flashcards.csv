@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (الورقة اللي الدكتور بيكتب فيها العلاج),Hier ist die Verordnung vom Neurologen über Krankengymnastik nach Bobath.
+2,Rezept,der Neurologe,دكتور المخ والأعصاب,Hier ist die Verordnung vom Neurologen über Krankengymnastik nach Bobath.
+3,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Hier ist die Verordnung vom Neurologen über Krankengymnastik nach Bobath.
+4,Rezept,nach Bobath,بطريقة بوبات في التأهيل العصبي,Hier ist die Verordnung vom Neurologen über Krankengymnastik nach Bobath.
+5,Rezept,die stationäre Reha,التأهيل وإنت نايم في المستشفى,"Schön, dass Sie den Weg nach Ihrer stationären Reha zu uns gefunden haben."
+6,Klinik,der Schlaganfall,الجلطة الدماغية,Ihr Schlaganfall liegt jetzt vier Monate zurück.
+7,Klinik,der Apoplex,الجلطة (الاسم الطبي),Der Apoplex liegt jetzt vier Monate zurück.
+8,Klinik,der Blutdruck,ضغط الدم,Mein Blutdruck ist stabil eingestellt.
+9,Klinik,die Alltagsbewegung,حركة من حركات اليوم العادي,Welche Alltagsbewegungen fallen Ihnen aktuell mit der rechten Seite noch schwer?
+10,Klinik,die rechte Seite,الناحية اليمين,Welche Alltagsbewegungen fallen Ihnen mit der rechten Seite noch schwer?
+11,Klinik,die Feinmotorik,المهارات الحركية الدقيقة,"Für jemanden, der sein Leben lang Klavier gespielt hat, ist die Feinmotorik natürlich ein Herzensanliegen."
+12,Klinik,die Muskelspannung,شد العضلة / التوتر العضلي,Ich schaue mir jetzt die Muskelspannung in Ihrem rechten Arm und der Schulter an.
+13,Klinik,die Beugemuskeln,عضلات الثني,In den Beugemuskeln des Unterarms zeigt sich noch eine leichte Grundspannung.
+14,Klinik,die Strecker,عضلات الفرد,Die Strecker brauchen noch mehr Unterstützung.
+15,Klinik,die Grundspannung,الشد الأساسي (التيبس الأساسي),In den Beugemuskeln des Unterarms zeigt sich noch eine leichte Grundspannung.
+16,Klinik,die Nervenbahn,المسار العصبي,Ihr Gehirn knüpft gerade neue Nervenbahnen.
+17,Klinik,die Ansteuerung,التوصيل العصبي للعضلة,"Unser Ziel ist es, genau diese Ansteuerung für Schulter, Arm und Hand wieder zu wecken."
+18,Klinik,der Schwindel,الدوخة,Haben Sie in letzter Zeit neuen Schwindel bemerkt?
+19,Klinik,steif,متيبس,Die Finger fühlen sich noch steif an.
+20,Untersuchung,der Gehstock,العكاز,Das Gehen auf ebenem Boden klappt mit dem Gehstock schon recht ordentlich.
+21,Untersuchung,auf ebenem Boden,على أرض مستوية,Das Gehen auf ebenem Boden klappt mit dem Gehstock schon recht ordentlich.
+22,Untersuchung,passiv und aktiv bewegen,يتحرك بالمساعدة وبمجهوده,"Ich prüfe, wie sich Handgelenk und Finger passiv und aktiv bewegen lassen."
+23,Untersuchung,das Handgelenk,الرسغ,"Ich prüfe, wie sich Handgelenk und Finger passiv und aktiv bewegen lassen."
+24,Untersuchung,behutsam führen,يمسك ويوجه بحنية,Darf ich Ihren Arm dafür behutsam führen?
+25,Therapie,das Schulterblatt,لوح الكتف,Wir mobilisieren heute zuerst Ihr Schulterblatt.
+26,Therapie,mobilisieren,يحرك / يفتح الحركة,Wir mobilisieren heute zuerst Ihr Schulterblatt.
+27,Therapie,das gezielte Greifen,القبض المتعمد,Wir üben das gezielte Greifen und Loslassen mit unterschiedlich großen Gegenständen.
+28,Therapie,loslassen,يفك / يسيب,Wir üben das gezielte Greifen und Loslassen.
+29,Therapie,die Wiederholung,التكرار,Geduld und Wiederholung sind hier der Schlüssel.
+30,Therapie,die Geduld,الصبر,Geduld und Wiederholung sind hier der Schlüssel.
+31,Alltag,abtrocknen,ينشّف,Beziehen Sie Ihre rechte Hand zu Hause beim Abtrocknen bewusst mit ein.
+32,Alltag,den Tisch abwischen,يمسح الترابيزة,Beziehen Sie Ihre rechte Hand beim Tischabwischen bewusst mit ein.
+33,Alltag,bewusst einbeziehen,يشارك بقصد,Beziehen Sie Ihre rechte Hand zu Hause beim Abtrocknen oder Tischabwischen immer bewusst mit ein.
+34,Alltag,dranbleiben,يكمل وميسيبش,"Das Bild mit den neuen Wegen macht mir wirklich Mut, weiter dranzubleiben."

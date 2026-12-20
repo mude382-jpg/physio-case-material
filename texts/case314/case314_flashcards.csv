@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,OP & Diagnose,die hintere Kreuzband-OP,عملية الرباط الصليبي الخلفي,Fünf Wochen nach meiner hinteren Kreuzband-OP links
+2,OP & Diagnose,die Kreuzbandplastik,إعادة بناء الرباط الصليبي,Postoperative Reha nach Hinterer Kreuzbandplastik
+3,OP & Diagnose,das hintere Kreuzband (HKB),الرباط الصليبي الخلفي,an deinem neuen hinteren Kreuzband zerrt
+4,OP & Diagnose,die postoperative Reha,التأهيل بعد العملية,Postoperative Reha nach Hinterer Kreuzbandplastik
+5,OP & Diagnose,die Tibia-Subluxation,انزلاق عظم الساق للخلف,Tibia-Subluxationsschutz (Handballer)
+6,OP & Diagnose,der Subluxationsschutz,الحماية من الانزلاق للخلف,HKB - Tibia-Subluxationsschutz
+7,OP & Diagnose,die Kniechirurgie,جراحة الركبة,Kniechirurgie & Sporttraumatologie
+8,OP & Diagnose,die Sporttraumatologie,طب إصابات الملاعب,Kniechirurgie & Sporttraumatologie
+9,OP & Diagnose,der Handballer,لاعب كرة يد,Tibia-Subluxationsschutz (Handballer)
+10,Anatomie,der Beinbeuger,عضلة أوتار الركبة (الفخد من ورا),wieder Beinbeuger an der Maschine machen
+11,Anatomie,die hintere Oberschenkelmuskulatur,عضلات الفخد من ورا,weil die hintere Oberschenkelmuskulatur das Schienbein nach hinten zieht
+12,Anatomie,das Schienbein,عظم الساق (الشين),das Schienbein nach hinten zieht
+13,Anatomie,der Unterschenkel,الساق من تحت الركبة,dass der Unterschenkel nach hinten durchsackt
+14,Anatomie,der Oberschenkel hinten,الفخد من ورا,damit der Oberschenkel hinten wieder kräftig wird
+15,Anatomie,der vordere Quadrizeps,العضلة الرباعية الأمامية,gezielt deinen vorderen Quadrizeps
+16,Anatomie,das Gelenk,المفصل,ein dumpfes Ziehen hinten im Gelenk
+17,Anatomie,das Band,الرباط,Dein neues Band wirkt jetzt wie ein Sicherheitsgurt
+18,Klinik,das Knie,الركبة,Wie fühlt sich das Knie aktuell
+19,Klinik,das dumpfe Ziehen,شد مكتوم / مش واضح,danach merke ich ein dumpfes Ziehen hinten im Gelenk
+20,Klinik,das Ziehen,شد / جذب,ein dumpfes Ziehen hinten im Gelenk
+21,Klinik,nach hinten ziehen,يشد لورا,das Schienbein nach hinten zieht
+22,Klinik,zerren,يشد ويزعّل,an deinem neuen hinteren Kreuzband zerrt
+23,Klinik,durchsacken,ينزل لورا ويسقط,der Unterschenkel nach hinten durchsackt
+24,Untersuchung,das Anwinkeln,ثني الركبة,beim lockeren Anwinkeln in Bauchlage
+25,Untersuchung,die Bauchlage,وضع النوم على البطن,beim lockeren Anwinkeln in Bauchlage
+26,Untersuchung,achtzig Grad,تمانين درجة,Bis achtzig Grad geht es gut
+27,Therapie,der Sicherheitsgurt,حزام الأمان,wirkt jetzt wie ein Sicherheitsgurt
+28,Therapie,das Schutzsignal,إشارة الحماية,Das ist dein Schutzsignal
+29,Therapie,abstützen,يسند / يدعم,stützen das Schienbein beim Üben sauber ab
+30,Therapie,die Maschine,جهاز التمرين,Beinbeuger an der Maschine machen
+31,Therapie,komplett weglassen,يسيبه خالص,lassen wir die nächsten Wochen noch komplett weg
+32,Alltag & Sport,die Gewohnheit,العادة,ich hätte sonst aus Gewohnheit direkt wieder hinten angezogen
+33,Alltag & Sport,hinten anziehen,يشد من ورا,direkt wieder hinten angezogen
+34,Alltag & Sport,wieder kräftig werden,يرجع يقوى تاني,damit der Oberschenkel hinten wieder kräftig wird

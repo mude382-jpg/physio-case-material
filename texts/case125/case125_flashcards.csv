@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / التوصية الطبية,Sie bringen uns heute eine Verordnung über Krankengymnastik für die Brustwirbelsäule und Atemtherapie mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,mein Hausarzt hat mir sechsmal Krankengymnastik verordnet
+3,Rezept,die Atemtherapie,علاج تنفسي,Krankengymnastik für die Brustwirbelsäule und Atemtherapie mit?
+4,Rezept,der Hausarzt,دكتور الأسرة / الدكتور العام,mein Hausarzt hat mir sechsmal Krankengymnastik verordnet
+5,Rezept,die Brustwirbelsäule (BWS),الفقرات الصدرية,Ich schaue mir jetzt Ihre Brustwirbelsäulenbeweglichkeit im Sitzen an
+6,Klinik,sich eng anfühlen,يحس بضيق / بتكتيف,weil sich mein Brustkorb beim tiefen Einatmen oft eng anfühlt
+7,Klinik,der Brustkorb,القفص الصدري,drückt der Brustkorb direkt auf das Zwerchfell
+8,Klinik,tief einatmen,يشهيق بعمق,weil sich mein Brustkorb beim tiefen Einatmen oft eng anfühlt
+9,Klinik,der mittlere Rücken,وسط الظهر,und der mittlere Rücken schmerzt
+10,Klinik,das Engegefühl,إحساس التكتيف / الضيق,Wann merken Sie dieses Engegefühl im Alltag am stärksten?
+11,Klinik,unauffällig,سليم / طبيعي (في الفحوصات),EKG und Lungenfunktion waren komplett unauffällig.
+12,Klinik,die Lungenfunktion,وظائف الرئة,EKG und Lungenfunktion waren komplett unauffällig.
+13,Klinik,das EKG,رسم القلب,EKG und Lungenfunktion waren komplett unauffällig.
+14,Klinik,die Luftnot,ضيق النفس,Haben Sie zusätzlich Luftnot in Ruhe
+15,Klinik,der Brustschmerz,ألم في الصدر,plötzliche Brustschmerzen bei Anstrengung
+16,Klinik,das Fieber,سخونة / حرارة,oder Fieber bemerkt?
+17,Klinik,das Ziehen zwischen den Rippen,شد بين الضلوع,und zwischen den Rippen zieht es
+18,Klinik,zusammengesunken sitzen,يقعد مكوّر / مدلدل,sitze oft stundenlang zusammengesunken vor dem Bildschirm
+19,Klinik,der Bildschirm,الشاشة,sitze oft stundenlang zusammengesunken vor dem Bildschirm
+20,Klinik,der Software-Tester,مختبر برمجيات,Ich arbeite als Software-Tester
+21,Untersuchung,die Brustwirbelsäulenbeweglichkeit,حركة الفقرات الصدرية,Ich schaue mir jetzt Ihre Brustwirbelsäulenbeweglichkeit im Sitzen an
+22,Untersuchung,der Rippenbogen,الضلع السفلي / حرف الضلوع,und beobachte Ihre Atembewegung am Rippenbogen
+23,Untersuchung,die Atembewegung,حركة التنفس,und beobachte Ihre Atembewegung am Rippenbogen
+24,Therapie,das Zwerchfell,الحجاب الحاجز,drückt der Brustkorb direkt auf das Zwerchfell
+25,Therapie,sich ausdehnen,يتمدد / يتوسع,"hat das Zwerchfell kaum noch Platz, sich nach unten auszudehnen"
+26,Therapie,aufrichten,يعدّل / يفرد,damit das Becken aufgerichtet bleibt
+27,Therapie,frei schwingen,يتحرك بحرية,damit das Zwerchfell frei schwingen kann
+28,Therapie,mobilisieren,يحرك / يفك,Wir mobilisieren heute Ihre Brustwirbelsäule in die Aufrichtung
+29,Atmung,die Flankenatmung,تنفس بالجوانب,üben eine ruhige Flanken- und Bauchatmung im Sitzen und Liegen
+30,Atmung,die Bauchatmung,تنفس بالبطن,üben eine ruhige Flanken- und Bauchatmung im Sitzen und Liegen
+31,Atmung,flach in die Brust atmen,يتنفس تنفس سطحي في الصدر,dass ich immer nur flach in die Brust atme
+32,Alltag,das Kissen,المخدة / الوسادة الصغيرة,Legen Sie sich im Büro ein kleines Kissen in den unteren Rücken
+33,Alltag,sich strecken,يتمطط / يفرد جسمه,strecken Sie sich jede Stunde einmal lang nach oben
+34,Alltag,der Regenschirm / der Schirmständer,الشمسية وحاملها,"wie ein Regenschirm, der in einem zu engen Schirmständer steckt"
+35,Alltag,die Sitzhaltung,وضعية القعدة,Das bestätigt perfekt den Zusammenhang mit Ihrer Sitzhaltung.

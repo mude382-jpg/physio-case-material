@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة الدكتور),Sie bringen uns heute eine Verordnung über Krankengymnastik für das rechte Handgelenk mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,eine Verordnung über Krankengymnastik für das rechte Handgelenk
+3,Rezept,der Hausarzt,دكتور البيت,"mein Hausarzt meinte, ich hätte mir durch zu viel Stricken eine leichte Sehnenreizung am Handgelenk zugezogen"
+4,Rezept,die Sehnenreizung,تهيّج في الوتر,ich hätte mir durch zu viel Stricken eine leichte Sehnenreizung am Handgelenk zugezogen
+5,Rezept,das Handgelenk,الرسغ,eine leichte Sehnenreizung am Handgelenk
+6,Klinik,die Handarbeiterin,الست اللي بتشتغل شغل يدوي,Das kommt bei begeisterten Handarbeiterinnen tatsächlich häufig vor!
+7,Klinik,der Schmerz,الألم,Wann meldet sich dieser Schmerz im Alltag am stärksten?
+8,Klinik,stricken,يحيك,Ich stricke gerade an dicken Wollpullovern für meine Enkelkinder.
+9,Klinik,der äußere Rand,الحرف من برا,wie der äußere Rand des rechten Handgelenks zieht
+10,Klinik,ziehen (es zieht),بيشد,wie der äußere Rand des rechten Handgelenks zieht
+11,Klinik,ausgießen,يفضّي / يصب,beim Ausgießen einer vollen Teekanne
+12,Klinik,die Teekanne,براد الشاي,beim Ausgießen einer vollen Teekanne fehlt mir plötzlich die Kraft
+13,Klinik,die Kraft,القوة,fehlt mir plötzlich die Kraft
+14,Klinik,feuerrot,محمرّ جداً,"Ist das Handgelenk aktuell feuerrot, stark überwärmt oder kribbeln die Finger nachts?"
+15,Klinik,überwärmt,سخن أوي,"Ist das Handgelenk aktuell feuerrot, stark überwärmt oder kribbeln die Finger nachts?"
+16,Klinik,kribbeln,ينمل,oder kribbeln die Finger nachts?
+17,Untersuchung,die Wiederholung,التكرار,Die feinen Handgelenksmuskeln leisten beim Stricken tausende kleine Wiederholungen.
+18,Untersuchung,die Handgelenksmuskeln,عضلات الرسغ,Die feinen Handgelenksmuskeln leisten beim Stricken tausende kleine Wiederholungen.
+19,Untersuchung,die Entzündung,الالتهاب,dann liegt keine akute Entzündung vor
+20,Untersuchung,die Beweglichkeit,مرونة الحركة,Ich schaue mir jetzt die Beweglichkeit Ihres Handgelenks an
+21,Untersuchung,abtasten,يتحسس بالفحص,taste behutsam die Sehnen an der Außenseite des Unterarms ab
+22,Untersuchung,behutsam,براحة / بحنية,taste behutsam die Sehnen an der Außenseite des Unterarms ab
+23,Untersuchung,der Unterarm,الساعد,die Sehnen an der Außenseite des Unterarms ab
+24,Untersuchung,die Strecksehne,وتر البسط,Die Strecksehnen am Handgelenk sind durch die vielen kleinen Strickbewegungen etwas übermüdet
+25,Therapie,übermüdet,مرهق / تعبان,durch die vielen kleinen Strickbewegungen etwas übermüdet
+26,Therapie,das Gummiband,الأستيك,"wie ein Gummiband, das stundenlang immer wieder gedehnt wird"
+27,Therapie,lockern,يرخّي,"Unser Ziel ist es, den Unterarm zu lockern"
+28,Therapie,die Pausenregel,قاعدة الراحات,Ihnen geschickte Pausenregeln an die Hand zu geben
+29,Therapie,massieren,يعمل مساج,Wir massieren heute sanft die Unterarmmuskulatur
+30,Therapie,die Dehnübung,تمرين شد,zeigen Ihnen lockere Dehnübungen für Handgelenk und Finger
+31,Therapie,die Bambusnadel,إبرة بامبو,nutzen Sie leichtere Bambusnadeln
+32,Alltag,am Stück,على التوالي,Ich habe tatsächlich oft zwei Stunden am Stück gestrickt
+33,Alltag,die Nadeln weglegen,يسيب الإبرة,ohne einmal die Nadeln wegzulegen
+34,Alltag,über den Tag verteilt,موزع على اليوم,dreimal zwanzig Minuten über den Tag verteilt

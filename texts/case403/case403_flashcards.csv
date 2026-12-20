@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,das Röntgenbild,صورة الأشعة السينية,Ein Röntgenbild zeigt nur die Knochenstruktur
+2,Diagnose,die Knochenstruktur,تركيب العظام,Ein Röntgenbild zeigt nur die Knochenstruktur
+3,Diagnose,die Kniearthrose,خشونة الركبة,Im Röntgen wurde bei mir eine leichte Kniearthrose festgestellt
+4,Diagnose,das künstliche Kniegelenk,المفصل الصناعي للركبة,brauche ich jetzt etwa schon bald ein künstliches Kniegelenk
+5,Diagnose,die Arthrose im Gelenk,خشونة المفصل نفسه,dass der Schmerz gar nicht von der Arthrose im Gelenk kommt
+6,Klinik,innen am linken Knie,من الداخل في الركبة الشمال,jetzt tut es mir innen am linken Knie weh
+7,Klinik,der Schmerz,الألم / الوجع,erklärt aber nicht automatisch Ihren aktuellen Schmerz
+8,Klinik,nachts,بالليل,"besonders nachts, wenn das andere Knie darauf liegt"
+9,Klinik,das Treppensteigen,طلوع ونزول السلم,und beim Treppensteigen
+10,Klinik,die Sehnenreizung,تهيّج الوتر,Das ist eine klassische Pes-anserinus-Sehnenreizung
+11,Klinik,die Pes-anserinus-Sehnenreizung,تهيّج وتر البيس أنسيرينوس (وتر الأوزة),Das ist eine klassische Pes-anserinus-Sehnenreizung außerhalb des eigentlichen Gelenks
+12,Klinik,außerhalb des eigentlichen Gelenks,بره المفصل نفسه,außerhalb des eigentlichen Gelenks
+13,Untersuchung,abtasten,يتحسس بالفحص,Wenn wir genau abtasten
+14,Untersuchung,der Gelenkspalt,خط المفصل (المسافة بين عظمتي المفصل),Ihr Gelenkspalt selbst ist völlig schmerzfrei
+15,Untersuchung,schmerzfrei,من غير ألم,Ihr Gelenkspalt selbst ist völlig schmerzfrei
+16,Untersuchung,voll beweglich,متحرك تماماً,und voll beweglich
+17,Untersuchung,drei Fingerbreit,بعرض تلات صوابع,aber drei Fingerbreit tiefer am Schienbein
+18,Untersuchung,das Schienbein,عظمة الساق (القصبة),drei Fingerbreit tiefer am Schienbein
+19,Untersuchung,die Oberschenkelsehne,وتر من أوتار الفخذ,wo drei Oberschenkelsehnen gemeinsam ansetzen
+20,Untersuchung,ansetzen,بترتكز / بتتصل بالعضم,wo drei Oberschenkelsehnen gemeinsam ansetzen
+21,Untersuchung,der Druck,الضغط,springen Sie bei leichtem Druck fast von der Liege
+22,Untersuchung,von der Liege springen,ينط من على السرير من شدة الألم,springen Sie bei leichtem Druck fast von der Liege
+23,Therapie,die Dehnung,التمدد / الشد,Mit gezielter Dehnung
+24,Therapie,gezielt,موجّه / مخصوص للحالة,Mit gezielter Dehnung
+25,Therapie,die Kräftigung,التقوية,Kräftigung der Hüftstabilisatoren
+26,Therapie,der Hüftstabilisator,مثبّت الحوض,Kräftigung der Hüftstabilisatoren
+27,Therapie,konservativ,علاج تحفظي من غير جراحة,kriegen wir das konservativ super in den Griff
+28,Therapie,in den Griff kriegen,نمسك الحالة / نسيطر عليها,kriegen wir das konservativ super in den Griff
+29,Therapie,das Kissen zwischen den Knien,المخدة بين الركبتين,einem Kissen zwischen den Knien nachts
+30,Alltag,überlastet,محمّل أكتر من طاقته,wie ein überlasteter Zughaken an einer Hauswand
+31,Alltag,der Zughaken,الخطاف اللي بيتعلّق فيه الحمل,wie ein überlasteter Zughaken an einer Hauswand
+32,Alltag,die Hauswand,حيطة البيت,wie ein überlasteter Zughaken an einer Hauswand
+33,Alltag,stabil,ثابت / متين,während drinnen im Haus noch alles stabil ist
+34,Alltag,die Erleichterung,الارتياح / الراحة النفسية,Was für eine Erleichterung

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anatomie,das Brustbein,عظمة القص (عظمة الصدر),oben am Brustbein
+2,Anatomie,das Schlüsselbein,عظمة الترقوة (الكلافيكولا),das innere Ende meines Schlüsselbeins
+3,Anatomie,das innere Schlüsselbeinende,الطرف الداخلي للترقوة,Bei beweglicher Gelenkkapsel rutscht das innere Schlüsselbeinende
+4,Anatomie,das Sternoklavikulargelenk,مفصل الترقوة والقص,es sei eine lockere Kapsel im Sternoklavikulargelenk
+5,Anatomie,die Gelenkkapsel,كبسولة المفصل,Bei beweglicher Gelenkkapsel
+6,Anatomie,der Schultergürtel,حزام الكتف,die halten den gesamten Schultergürtel
+7,Anatomie,der Brustkorb,القفص الصدري,wie ein stabiles Fundament auf dem Brustkorb
+8,Anatomie,die Luftröhre,القصبة الهوائية,Drückt es denn nach hinten auf die Luftröhre
+9,Anatomie,der untere Schulterblattzieher,العضلة اللي بتسحب لوح الكتف لتحت,deine unteren Schulterblattzieher und den vorderen Sägemuskel
+10,Anatomie,der vordere Sägemuskel,العضلة المنشارية الأمامية,deine unteren Schulterblattzieher und den vorderen Sägemuskel
+11,Klinik,die lockere Kapsel,كبسولة مرتخية,es sei eine lockere Kapsel im Sternoklavikulargelenk
+12,Klinik,die Subluxation,خلع جزئي (زحلقة بسيطة),"Super, eine vordere Subluxation lässt sich wunderbar muskulär stabilisieren"
+13,Klinik,das Ploppen,الطقطقة,es ploppt nur beim weiten Ausholen
+14,Klinik,nach vorne rutschen,يزحلق لقدام,ploppt oben am Brustbein das innere Ende meines Schlüsselbeins leicht nach vorne
+15,Klinik,nach hinten rutschen,يزحلق لورا,nach hinten rutscht nichts
+16,Klinik,weh tun,يوجع,in Ruhe tut es gar nicht weh
+17,Klinik,in Ruhe,وقت الراحة,in Ruhe tut es gar nicht weh
+18,Klinik,schmerzen (Verb),يوجع / بيوجع,oder schmerzt es in Ruhe?
+19,Klinik,der Sportarzt,دكتور الرياضة,mein Sportarzt meinte
+20,Untersuchung,die Überkopfbewegung,حركة فوق الراس,bei Überkopfbewegungen manchmal leicht nach vorne
+21,Untersuchung,beweglich,مرن / متحرك,Bei beweglicher Gelenkkapsel
+22,Untersuchung,absichtlich vorführen,يستعرض بالعمد,das Ploppen nicht ständig absichtlich vorführen
+23,Untersuchung,weit ausholen,يمدّ بمدى واسع,es ploppt nur beim weiten Ausholen
+24,Therapie,muskulär stabilisieren,يثبّت بالعضلات,eine vordere Subluxation lässt sich wunderbar muskulär stabilisieren
+25,Therapie,kräftigen,يقوّي,Wir kräftigen heute gezielt
+26,Therapie,gezielt,بشكل موجّه / محدد,Wir kräftigen heute gezielt
+27,Therapie,das stabile Fundament,قاعدة ثابتة,wie ein stabiles Fundament auf dem Brustkorb
+28,Therapie,sauber in seiner Pfanne bleiben,يفضل في مكانه مظبوط,sodass das Schlüsselbein sauber in seiner Pfanne bleibt
+29,Therapie,die Pfanne,التجويف (مكان استقرار العظمة),sodass das Schlüsselbein sauber in seiner Pfanne bleibt
+30,Alltag,das Rückenschwimmen,سباحة الظهر,Immer wenn ich beim Rückenschwimmen den linken Arm weit nach hinten führe
+31,Alltag,den Arm nach hinten führen,يرجّع الذراع لورا,den linken Arm weit nach hinten führe
+32,Alltag,austesten,يفضل يجرّب ويختبر,das Ploppen ständig auszutesten
+33,Alltag,aufhören,يبطل,dann höre ich ab sofort auf
+34,Alltag,ab sofort,من دلوقتي,dann höre ich ab sofort auf

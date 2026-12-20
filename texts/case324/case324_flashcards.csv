@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Schlüsselbeinbruch,كسر الترقوة,Vier Wochen nach Ihrem Schlüsselbeinbruch links
+2,Klinik,das Schlüsselbein,عظمة الترقوة,oben auf dem Schlüsselbein ist noch eine kleine knöcherne Beule
+3,Klinik,die Schulter,الكتف,wie fühlt sich die Schulter jetzt ohne den Gurt an?
+4,Klinik,befreiend,مريح، بيحسّس إن الواحد اتحرر,"Erst mal befreiend, weil nichts mehr unter den Achseln drückt!"
+5,Klinik,die Achseln,الإبطين,weil nichts mehr unter den Achseln drückt
+6,Klinik,drücken,يضغط,weil nichts mehr unter den Achseln drückt
+7,Klinik,verschieben (sich),يتزحزح من مكانه,dass diese Beule einfach nur neuer Knochen ist und nichts verschoben
+8,Befund,die Schulterhöhe,مستوى الكتف,Aber den linken Arm über Schulterhöhe zu heben trau ich mich noch kaum
+9,Befund,heben,يرفع,den linken Arm über Schulterhöhe zu heben
+10,Befund,knöchern,عظمي (من عظم),eine kleine knöcherne Beule
+11,Befund,die Beule,بروز صغير بارز تحت الجلد,eine kleine knöcherne Beule
+12,Befund,verspannt,مشدود (العضلة),Heute lockern wir Ihre verspannte Nackenmuskulatur
+13,Befund,die Nackenmuskulatur,عضلات الرقبة,"Ihre verspannte Nackenmuskulatur, die den Verband vier Wochen lang ausgleichen musste"
+14,Heilung,der Heilungskallus,كالّوس الالتئام (العظم الجديد اللي بيلحم الكسر),Diese kleine Beule ist ganz normaler Heilungskallus
+15,Heilung,der Knochenkitt,العظم الجديد اللي بيلمّ الكسر زي اللزق,"also neuer Knochenkitt, der die Bruchstelle stabil zusammenhält"
+16,Heilung,die Bruchstelle,مكان الكسر,der die Bruchstelle stabil zusammenhält
+17,Heilung,stabil zusammenhalten,يمسك ويثبّت,der die Bruchstelle stabil zusammenhält
+18,Heilung,der Knochen,العظم,dass diese Beule einfach nur neuer Knochen ist
+19,Therapie,der Rucksackverband,حزام تثبيت الترقوة (حزام بيتلفّ حوالين الكتفين),durften Sie den Rucksackverband gestern endlich ablegen
+20,Therapie,ablegen,ينزع / يخلع,durften Sie den Rucksackverband gestern endlich ablegen
+21,Therapie,der Gurt,الحزام,wie fühlt sich die Schulter jetzt ohne den Gurt an?
+22,Therapie,neunzig Grad,تسعين درجة,noch nicht über neunzig Grad nach oben oder zur Seite heben
+23,Therapie,zur Seite,على الجنب,nach oben oder zur Seite heben
+24,Therapie,schwingen,يتمايل / يتحرك حر,darf der Arm jetzt schon wieder locker schwingen
+25,Therapie,locker,مرتاح، من غير شد,darf der Arm jetzt schon wieder locker schwingen
+26,Therapie,die nächsten zwei Wochen,الأسبوعين الجايين,Solange wir die nächsten zwei Wochen noch nicht über neunzig Grad nach oben
+27,Therapie,lockern,يفكّ الشد / يرخي,Heute lockern wir Ihre verspannte Nackenmuskulatur
+28,Therapie,der Verband,الرباط / الحزام,die den Verband vier Wochen lang ausgleichen musste
+29,Therapie,ausgleichen,يعوّض / يوازن,die den Verband vier Wochen lang ausgleichen musste
+30,Therapie,die Pendelübung,تمرين البندول (الإيد بتتعلق وتتمايل),machen sanfte Pendelübungen
+31,Therapie,sanft,لطيف / هادي,machen sanfte Pendelübungen
+32,Alltag,sich trauen,يتشجع / يجرؤ,trau ich mich noch kaum
+33,Alltag,gut zu wissen,كويس إن الواحد يعرف,"Gut zu wissen, dass diese Beule einfach nur neuer Knochen ist"
+34,Alltag,völlig normal,عادي خالص,Völlig normal! Heute lockern wir Ihre verspannte Nackenmuskulatur

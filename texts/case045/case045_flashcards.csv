@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (وصفة العلاج),Sie kommen mit einer Verordnung über spezielle Atem- und Bewegungstherapie zu uns.
+2,Rezept,die Atem- und Bewegungstherapie,علاج تنفسي وحركي,Spezielle Atem- und Bewegungstherapie nach der Operation.
+3,Rezept,die Praxis,العيادة,Herzlich willkommen in unserer Praxis.
+4,Rezept,der Brustkorb,القفص الصدري,Sie kommen nach Ihrer Operation am Brustkorb zu uns.
+5,Anamnese,der Lungenflügel,فص الرئة,Am rechten Lungenflügel wurde ein Knoten entfernt.
+6,Anamnese,der Knoten,عقدة / كتلة,Es war ein gutartiger Knoten am rechten Lungenflügel.
+7,Anamnese,gutartig,حميد (مش سرطاني),Vor fünf Wochen wurde mir ein gutartiger Knoten entfernt.
+8,Anamnese,minimalinvasiv,بعملية بسيطة مش مفتوحة,Der Knoten wurde minimalinvasiv entfernt.
+9,Anamnese,der Eingriff,التدخل الجراحي,"Schön, dass Sie den Eingriff gut überstanden haben."
+10,Klinik,die Wunde,الجرح,Die Wunden sind gut verheilt.
+11,Klinik,das Engegefühl,إحساس بالضيق والشد,Die rechte Brustkorbseite fühlt sich noch sehr eng an.
+12,Klinik,die Schonatmung,تنفس متحفظ خوفاً من الألم,Diese Schonatmung aus Angst vor dem Wundschmerz sehen wir ganz häufig.
+13,Klinik,der Wundschmerz,ألم الجرح,Diese Schonatmung aus Angst vor dem Wundschmerz sehen wir ganz häufig.
+14,Klinik,das Fieber,السخونية,Haben Sie aktuell Fieber?
+15,Klinik,der eitrige Auswurf,بلغم فيه صديد,Haben Sie eitrigen Auswurf bemerkt?
+16,Klinik,die Luftnot,ضيق النفس,Kein Fieber und auch keine akute Luftnot.
+17,Klinik,kurzatmig werden,يتنفس بسرعة ويجيله نهجان,Ich werde rechts schnell kurzatmig.
+18,Klinik,der Gürtel,حزام,Es ist wie ein enger Gürtel um die rechte Rippenhälfte.
+19,Untersuchung,die Rippe,الضلع,Es zieht sofort zwischen den rechten Rippen.
+20,Untersuchung,die Zwischenrippenmuskulatur,عضلات ما بين الضلوع,Die Zwischenrippenmuskulatur hat auf Schutzspannung geschaltet.
+21,Untersuchung,die Schutzspannung,شد وقائي,Die Zwischenrippenmuskulatur hat auf Schutzspannung geschaltet.
+22,Untersuchung,die Brustkorbhälfte,نص القفص الصدري,Die rechte Brustkorbseite weitet sich beim Einatmen noch deutlich weniger.
+23,Untersuchung,sich weiten,يتفتح ويتوسع,Die rechte Brustkorbseite weitet sich beim Einatmen noch deutlich weniger.
+24,Untersuchung,abtasten,يتحسس بالفحص,Ich taste behutsam das Gewebe rund um die kleinen Narben ab.
+25,Untersuchung,die Narbe,الندبة,Ich taste behutsam das Gewebe rund um die kleinen Narben ab.
+26,Therapie,die Rippenmobilisation,تحريك الضلوع,Wir kombinieren sanfte Rippenmobilisation und Narbenpflege.
+27,Therapie,die Narbenpflege,العناية بالندوب,Wir kombinieren sanfte Rippenmobilisation und Narbenpflege.
+28,Therapie,die Kontaktatmung,تنفس بلمسة موجّهة,Wir arbeiten mit gezielter Kontaktatmung in die rechte Flanke.
+29,Therapie,die Flanke,الجنب / الخصر,Gezielte Kontaktatmung in die rechte Flanke.
+30,Therapie,das Atemvolumen,حجم التنفس,"Unser Ziel ist es, Ihr volles Atemvolumen zurückzugewinnen."
+31,Therapie,abhusten,يكح بقوة,"Ich traue mich kaum, kräftig abzuhusten."
+32,Alltag,das Kissen,المخدة,Beim Husten ein kleines Kissen gegen die rechte Seite drücken.
+33,Alltag,das Segel,الشراع,"Das ist wie ein Segel, das noch nicht ganz gesetzt ist."
+34,Alltag,die Seeluft,هوا البحر,Ich liebe frische Seeluft.

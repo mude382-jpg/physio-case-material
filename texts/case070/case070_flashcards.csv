@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,die Bettruhe,الراحة في السرير / ملازمة الفراش,Ich lag wegen einer schweren Grippe fast drei Wochen überwiegend im Bett.
+2,Anamnese,die Grippe,الإنفلونزا,Ich lag wegen einer schweren Grippe fast drei Wochen im Bett.
+3,Anamnese,die Hausärztin,طبيبة الأسرة,Ihre Hausärztin hat Ihnen sechsmal Krankengymnastik verordnet.
+4,Anamnese,verordnen,يكتب روشتة / يوصف علاج,Ihre Hausärztin hat Ihnen sechsmal Krankengymnastik verordnet.
+5,Anamnese,die Krankengymnastik,علاج طبيعي بالحركة,Sechsmal Krankengymnastik zum Wiederaufbau nach einem langen Infekt.
+6,Anamnese,wieder auf den Beinen sein,بقى واقف على رجله تاني,"Schön, dass Sie wieder auf den Beinen sind!"
+7,Anamnese,das Fieber,السخونية / الحمى,Fieber habe ich seit zehn Tagen keines mehr.
+8,Anamnese,der Schwindel beim Aufstehen,الدوخة وإنت بتقوم,Haben Sie Schwindel beim Aufstehen?
+9,Anamnese,die Luftnot in Ruhe,ضيق النفس وإنت مرتاح,Haben Sie Luftnot in Ruhe?
+10,Anamnese,der Kreislauf,الدورة الدموية,Der Kreislauf ist auch stabil.
+11,Anamnese,der Wiederaufbau,إعادة البناء / استعادة اللياقة,Sechsmal Krankengymnastik zum Wiederaufbau.
+12,Klinik,steif,متخشب,Mein ganzer Rücken ist steif.
+13,Klinik,der untere Rücken,أسفل الظهر,Nach zehn Minuten wird mein unterer Rücken müde.
+14,Klinik,wie Wackelpudding,زي الجيلي / رجراج,Die Beine fühlen sich noch wie Wackelpudding an.
+15,Klinik,nach vorne einsinken,يميل لقدام ويغرق,Ich sinke leicht nach vorne ein.
+16,Klinik,die Kraft abbauen,يفقد القوة,Nach drei Wochen Bettruhe baut der Körper Kraft ab.
+17,Klinik,die Beweglichkeit,المرونة / القدرة على الحركة,Nach drei Wochen Bettruhe baut der Körper Kraft und Beweglichkeit ab.
+18,Untersuchung,die Aufrichtung,الوقفة المستقيمة / القوام,Ich schaue mir Ihre Aufrichtung im Sitzen und Stehen an.
+19,Untersuchung,die Bein- und Rückenmuskulatur,عضلات الرجل والظهر,Ich prüfe ganz locker die Kraft Ihrer Bein- und Rückenmuskulatur.
+20,Untersuchung,überfordern,يتعب أكتر من طاقته,Ohne Sie heute zu überfordern.
+21,Untersuchung,es langsam angehen,يمشي على مهله,"Ich bin froh, wenn wir es langsam angehen."
+22,Therapie,die Mobilisationsübung,تمرين تحريك,Wir machen heute lockere Mobilisationsübungen für die Wirbelsäule.
+23,Therapie,die Wirbelsäule,العمود الفقري,Lockere Mobilisationsübungen für die Wirbelsäule im Sitzen.
+24,Therapie,die Kniebeuge,القرفصاء,Wir machen sanfte Kniebeugen mit Festhalten am Stuhl.
+25,Therapie,sich am Stuhl festhalten,يمسك في الكرسي,Sanfte Kniebeugen mit Festhalten am Stuhl.
+26,Therapie,behutsam,بحنية / بحذر,Ihre Ausdauer ganz behutsam wieder hochzufahren.
+27,Therapie,die Ausdauer,التحمّل,Ihre Ausdauer und Rückenmuskulatur ganz behutsam wieder hochzufahren.
+28,Therapie,Schritt für Schritt,خطوة بخطوة,Das kriegen wir Schritt für Schritt wieder hin!
+29,Alltag,der Spaziergang,المشوار / الخروجة,Wie klappen Ihre ersten kleinen Spaziergänge draußen?
+30,Alltag,spazieren gehen,يتمشى,Gehen Sie zu Hause lieber zweimal täglich zehn Minuten spazieren.
+31,Alltag,zweimal täglich,مرتين في اليوم,Gehen Sie lieber zweimal täglich zehn Minuten spazieren.
+32,Alltag,ausreichend Wasser trinken,يشرب مية كفاية,Trinken Sie ausreichend Wasser.
+33,Alltag,die tägliche Runde,اللفة اليومية,Ich möchte meine tägliche Runde durch den Stadtpark drehen.
+34,Alltag,lebendiger,فيه حياة أكتر / أنشط,Das fühlt sich jetzt schon viel lebendiger an.

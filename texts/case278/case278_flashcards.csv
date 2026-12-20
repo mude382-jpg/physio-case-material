@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,der Reitunfall,حادثة السقوط من على الحصان (حادثة ركوب),Zehn Wochen nach meinem Reitunfall
+2,Anamnese,der vordere Beckenring,حلقة الحوض الأمامية,der Plattenosteosynthese am vorderen Beckenring
+3,Anamnese,die Plattenosteosynthese,تثبيت الكسر ببلاطة ومسامير,der Plattenosteosynthese am vorderen Beckenring
+4,Anamnese,der Beckenring,حلقة الحوض,dass der Beckenring wieder stabil verheilt ist
+5,Anamnese,stabil verheilt,التحم والتئم وبقى ثابت,dass der Beckenring wieder stabil verheilt ist
+6,Freigabe,die Freigabe,التصريح الطبي (الموافقة على التحميل),hier ist die Freigabe vom Unfallchirurgen
+7,Freigabe,der Unfallchirurg,جراح الحوادث,hier ist die Freigabe vom Unfallchirurgen
+8,Freigabe,die Teilbelastung,التحميل الجزئي (وزن جزء من الجسم على الرجل),von Teilbelastung auf Vollbelastung
+9,Freigabe,die Vollbelastung,التحميل الكامل,von Teilbelastung auf Vollbelastung übergehen
+10,Freigabe,der Übergang,الانتقال من مرحلة لمرحلة,Wie fühlt sich der Übergang ohne Unterarmgehstützen beim normalen Gehen an?
+11,Klinik,die Entlastung,تخفيف الحمل / عدم التحميل على الرجل,ist nach zehn Wochen Entlastung ganz typisch
+12,Klinik,typisch,طبيعي ومتوقع في الحالة دي,ist nach zehn Wochen Entlastung ganz typisch
+13,Klinik,die seitliche Hüftmuskulatur,العضلات الجانبية للورك (المبعدات),weil die seitliche Hüftmuskulatur auf der linken Seite
+14,Klinik,zu schwach zum Halten,ضعيفة عن إنها تثبت الحوض,noch zu schwach zum Halten ist
+15,Klinik,watscheln,يمشي متمايل زي البطة,watschele ich noch ein bisschen wie eine Ente
+16,Klinik,wie eine Ente,زي البطة (تشبيه للمشية المتمايلة),watschele ich noch ein bisschen wie eine Ente
+17,Klinik,das Wegkippen des Beckens,ميل الحوض / سقوط الحوض للناحية التانية,Dieses leichte Wegkippen des Beckens
+18,Untersuchung,das Trendelenburg-Zeichen,علامة تريندلينبورغ (ميل الحوض لما تقف على رجل واحدة),das Trendelenburg-Zeichen
+19,Untersuchung,das Becken,الحوض,Dieses leichte Wegkippen des Beckens
+20,Untersuchung,das normale Gehen,المشي العادي,ohne Unterarmgehstützen beim normalen Gehen an
+21,Therapie,die Stütze,سند / عكاز,noch eine Stütze auf der gesunden rechten Seite mit
+22,Therapie,die gesunde Seite,الناحية السليمة,noch eine Stütze auf der gesunden rechten Seite mit
+23,Therapie,die Gegenseite,الناحية المقابلة,eine Stütze auf der Gegenseite
+24,Therapie,die Schonhaltung,وضعية تجنّب الحمل (وضعية غلط بيتعود عليها الجسم),damit sich keine falsche Schonhaltung einbrennt
+25,Therapie,sich einbrennen,يتثبت ويتحوّل لعادة صعبة الفك,damit sich keine falsche Schonhaltung einbrennt
+26,Therapie,gezielt trainieren,تدريب موجّه ومستهدف,hier trainieren wir jetzt gezielt
+27,Therapie,der Hüftstabilisator,مثبت الورك (العضلة اللي بتثبت الحوض),Ihre seitlichen Hüftstabilisatoren
+28,Therapie,stoppen,يوقف,das Watscheln sofort stoppt
+29,Alltag,die Krücke,عكاز,Sobald ich beide Krücken weglasse
+30,Alltag,weglassen,يبطل / يستغنى عن,Sobald ich beide Krücken weglasse
+31,Alltag,die Unterarmgehstütze,عكاز تحت الإبط / عكاز الساعد,ohne Unterarmgehstützen beim normalen Gehen an
+32,Alltag,draußen,برا البيت,nehmen Sie draußen lieber noch eine Stütze
+33,Alltag,sofort,على طول / فوراً,das Watscheln sofort stoppt
+34,Alltag,solange,طالما,Solange Sie noch watscheln

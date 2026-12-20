@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة تحويل العلاج),Auf Ihrer Verordnung steht 'Hüft- und Leistenbeschwerden links'
+2,Rezept,die Hüft- und Leistenbeschwerden,شكوى في الورك والمنطقة الأربية,Hüft- und Leistenbeschwerden links
+3,Klinik,sich verheben,يتشنج من حركة غلط,haben Sie sich verhoben oder kam das schleichend?
+4,Klinik,schleichend,بييجي بالراحة على مدى فترة,Das kam ganz schleichend in den letzten Wochen.
+5,Klinik,die Hüftbeuge,ثنية الورك (أصل الفخذ من قدام),Es zieht einfach nur vorne in der linken Hüftbeuge
+6,Klinik,die Leiste,المنطقة الأربية (أصل الفخذ),Zieht es denn beim Husten in der Leiste oder kribbelt es im Bein?
+7,Klinik,der Leistenbruch,الفتق الأربي,Leistenbruch ist vom Arzt ausgeschlossen
+8,Klinik,kribbeln,نمنمة / تنميل,kribbeln tut auch nichts
+9,Klinik,es ziept / ziepen,بيلسع / شد صغير حاد,"wenn Sie das Bein nach außen drehen, ziept es genau vorne in der Leiste!"
+10,Klinik,die Hüftmuskulatur,عضلات الورك,muss die Hüftmuskulatur ja ununterbrochen das Gleichgewicht ausbalancieren!
+11,Klinik,der tiefe Hüftbeuger,عضلة ثني الورك العميقة,wie fest der tiefe Hüftbeuger sitzt
+12,Klinik,angespannt,مشدود / متشنج,ist Ihre tiefe Hüftmuskulatur dauerhaft angespannt wie ein Seiltänzer
+13,Klinik,der Seiltänzer,لاعب على الحبل في السيرك,"wie ein Seiltänzer, der stundenlang nicht absteigen darf"
+14,Klinik,das Gleichgewicht ausbalancieren,يوازن,die Hüftmuskulatur ja ununterbrochen das Gleichgewicht ausbalancieren
+15,Klinik,ununterbrochen,من غير ما يقف / طول الوقت,ununterbrochen das Gleichgewicht ausbalancieren
+16,Klinik,dauerhaft,بشكل دائم,dauerhaft angespannt wie ein Seiltänzer
+17,Untersuchung,die Liege,سرير الكشف,Legen Sie sich mal bitte hier auf die Liege
+18,Untersuchung,prüfen,يفحص,ich prüfe vorsichtig
+19,Untersuchung,beweglich / die Beweglichkeit,قد إيه بيتحرك / مرونة,"ich prüfe vorsichtig, wie beweglich Ihre linke Hüfte nach innen und außen dreht"
+20,Untersuchung,nach innen und außen drehen,يلف لجوه وبره,wie beweglich Ihre linke Hüfte nach innen und außen dreht
+21,Untersuchung,der Treffer,بالظبط! (التشخيص طلع صح),Treffer!
+22,Therapie,auflockern,يفك / يرخي العضلة,Wir lockern die jetzt gleich auf
+23,Therapie,die breite Trittstufe,درجة عريضة للسلم,eine breite Trittstufe auf die Leitersprosse
+24,Therapie,die Leitersprosse,درجة السلم,"auf die Leitersprosse, damit der Fuß flach stehen kann"
+25,Therapie,die Einhängestufe,درجة معلقة بتتعلق على السلم,So eine breite Einhängestufe für die Leiter habe ich sogar noch im Transporter liegen
+26,Therapie,flach stehen,تقف مسطحة,der Fuß flach stehen kann
+27,Alltag,der Malermeister,معلم دهانات,Ich bin Malermeister
+28,Alltag,die Sprossenleiter,سلم خشب بدرجات,stehe oft stundenlang auf einer schmalen Sprossenleiter
+29,Alltag,stundenlang,لساعات طويلة,stehe oft stundenlang
+30,Alltag,die Decke streichen,يدهن السقف,um Decken und hohe Wände zu streichen
+31,Alltag,die hohe Wand,الحيطة العالية,um Decken und hohe Wände zu streichen
+32,Alltag,die Baustelle,موقع الشغل,auf der Baustelle legen Sie am besten
+33,Alltag,der Transporter,عربية النقل (الفان),im Transporter liegen
+34,Alltag,der Hinweis,الملاحظة / النصيحة,danke für den Hinweis!

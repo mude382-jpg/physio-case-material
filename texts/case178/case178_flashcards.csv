@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Armnervengeflecht,الضفيرة العصبية للذراع (شبكة الأعصاب اللي بتغذي الذراع),im oberen Armnervengeflecht wieder erste Signale ankommen
+2,Diagnostik,die Nervenmessung,قياس الأعصاب / رسم العضلات والأعصاب,Dein Neurologe hat nach der Nervenmessung geschrieben
+3,Klinik,der Bizeps,العضلة ذات الرأسين (البايسبس),spürst du im Bizeps schon ein leichtes Zucken?
+4,Diagnostik,das Zucken,الرجفة / الارتجافة الخفيفة في العضلة,im Bizeps schon ein leichtes Zucken
+5,Klinik,der Unterarm,الساعد,kann ich den Unterarm schon ein paar Zentimeter anziehen
+6,Klinik,die Schwerkraft,الجاذبية / قوة الجذب,Nur gegen die Schwerkraft hochheben klappt vier Monate nach dem Motorradsturz noch gar nicht
+7,Klinik,der Motorradsturz,السقوط من الموتوسيكل,vier Monate nach dem Motorradsturz
+8,Klinik,die Schulter,الكتف,und die Schulter hängt leicht runter
+9,Klinik,runterhängen,مدلدل / نازل لتحت,die Schulter hängt leicht runter
+10,Prognose,die Nervenheilung,شفاء العصب,ist ein riesiges Zeichen für die Nervenheilung
+11,Diagnostik,brennende Nervenschmerzen,ألم عصبي حارق,Hast du denn starke brennende Nervenschmerzen in Ruhe
+12,Diagnostik,durchblutet,الدورة الدموية واصلة,durchblutet ist die Hand super
+13,Klinik,der Strom,الإشارة الكهربية العصبية,es fehlt einfach noch der Strom im Oberarm
+14,Klinik,der Oberarm,العضد (الجزء الأعلى من الذراع),der Strom im Oberarm
+15,Prognose,die Überdehnung,الشد الزيادة على العصب,Weil die Nervenfasern nach der Überdehnung
+16,Prognose,die Nervenfaser,ليفة عصبية,Weil die Nervenfasern nach der Überdehnung
+17,Therapie,die Schwerkraft abnehmen,نشيل حمل الجاذبية عن الذراع,Dann nehmen wir dem Arm heute die Schwerkraft ab!
+18,Therapie,das Rutschbrett,اللوح الزحليقة (لوح أملس للتمرين),Setz dich mal hier an den Tisch mit dem glatten Rutschbrett
+19,Therapie,die glatte Fläche,السطح الأملس,im Liegen auf der glatten Fläche
+20,Therapie,das Beugen,الثني,wir trainieren das Beugen und Strecken im Liegen
+21,Therapie,das Strecken,الفرد / البسط,das Beugen und Strecken im Liegen
+22,Therapie,der schwache Muskel,العضلة الضعيفة,damit der schwache Muskel ohne Gegenwehr arbeiten kann
+23,Therapie,ohne Gegenwehr,من غير مقاومة,damit der schwache Muskel ohne Gegenwehr arbeiten kann
+24,Therapie,die Schulterbandage,دعامة / رباط الكتف,trägst du draußen zur Entlastung weiter deine Schulterbandage
+25,Therapie,die Entlastung,تخفيف الحمل,zur Entlastung weiter deine Schulterbandage
+26,Prognose,nachwachsen,ينمو من جديد,bis in den Muskel nachwachsen müssen
+27,Prognose,Millimeter für Millimeter,مليمتر ورا مليمتر,erst Millimeter für Millimeter
+28,Prognose,die Telefonleitung,سلك التليفون (تشبيه لنمو العصب),wie eine neue Telefonleitung
+29,Alltag,der Tisch,الترابيزة,Setz dich mal hier an den Tisch
+30,Alltag,anziehen,يشد / يسحب ناحية الجسم,kann ich den Unterarm schon ein paar Zentimeter anziehen
+31,Alltag,hochheben,يرفع لفوق,Nur gegen die Schwerkraft hochheben
+32,Diagnostik,klappen,يظبط / ينفع,hochheben klappt vier Monate nach dem Motorradsturz noch gar nicht
+33,Klinik,eiskalt,ساقعة زي التلج,ist die Hand eiskalt?
+34,Alltag,die Hand,الإيد,durchblutet ist die Hand super

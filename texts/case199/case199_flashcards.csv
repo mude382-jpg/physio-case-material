@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Normaldruckhydrozephalus,استسقاء المخ بالضغط الطبيعي (سائل زيادة في بطينات المخ مع ضغط سائل شوكي طبيعي),Fall 199 — Neurologie: Normaldruckhydrozephalus
+2,Klinik,die NPH-Nachsorge,متابعة ما بعد العملية لاستسقاء المخ بالضغط الطبيعي,NPH-Nachsorge nach Shunt-OP
+3,Klinik,der Eingriff,العملية / التدخل الجراحي,ist seit dem Eingriff deutlich besser geworden
+4,Klinik,die Shunt-Operation,عملية تركيب الصمام (شنت) اللي بيصرّف السائل,Vier Wochen nach der Shunt-Operation am Kopf
+5,Klinik,das Gangbild,شكل المشية / نمط المشي,das magnetische Gangbild nach der Druckentlastung
+6,Klinik,magnetisch,مغناطيسي (المشية اللي رجله كأنها لازقة في الأرض),das magnetische Gangbild nach der Druckentlastung
+7,Klinik,die Druckentlastung,تخفيف الضغط عن المخ,nach der Druckentlastung so gut anspricht
+8,Klinik,die Druckphase,فترة الضغط الزايد,nach der langen Druckphase im Kopf
+9,Klinik,am Boden festkleben,يلزق في الأرض ومش عارف يشيل رجله,als würden meine Schuhe am Boden festkleben
+10,Klinik,unsicher,متلخبط / مش واثق في حركته,werde ich noch kurz unsicher
+11,Klinik,ansprechen (auf etwas),يستجيب (للعلاج),nach der Druckentlastung so gut anspricht
+12,Untersuchung,die Kopfschmerzen,الصداع,Haben Sie denn Kopfschmerzen beim Aufstehen
+13,Untersuchung,das Aufstehen,القيام من القعدة أو من السرير,Kopfschmerzen beim Aufstehen
+14,Untersuchung,die Übelkeit,الغثيان,Übelkeit oder neue Probleme
+15,Untersuchung,das Wasserlassen,التبول,neue Probleme beim Wasserlassen bemerkt
+16,Untersuchung,bemerken,يلاحظ,neue Probleme beim Wasserlassen bemerkt
+17,Untersuchung,sich klar anfühlen,حاسس إن دماغه صافية,mein Kopf fühlt sich wieder ganz klar und frei an
+18,Gangbild,das Umdrehen,الالتفاف / اللف,Nur beim schnellen Umdrehen im Wohnzimmer
+19,Gangbild,sich herumdrehen,يلف حول نفسه,auf einem Fuß herumzudrehen
+20,Gangbild,das Drehen auf der Stelle,اللف في نفس المكان,als das Drehen auf der Stelle
+21,Gangbild,der Halbkreis,نص دايرة,"einen großen, ruhigen Halbkreis"
+22,Gangbild,der Schritt,خطوة,mit vier kleinen Schritten
+23,Gangbild,stabil,ثابت / متوازن,sofort viel stabiler an
+24,Gangbild,der Boden,الأرض اللي تحت رجليه وحاسس إنها ثابتة,immer sicheren Boden unter beiden Füßen
+25,Therapie,die freie Fläche,المساحة الفاضية,auf der freien Fläche
+26,Therapie,üben,يتمرن,Dann üben wir heute hier
+27,Therapie,das sichere Umdrehen,الالتفاف الآمن,genau das sichere Umdrehen
+28,Therapie,ruhig,هادي / بهدوء,"einen großen, ruhigen Halbkreis"
+29,Therapie,das Gleichgewichtssystem,نظام التوازن,Ihr Gleichgewichtssystem nach der langen Druckphase
+30,Therapie,der Kompass,البوصلة,wie ein frisch eingestellter Kompass
+31,Alltag,der Flur,الطرقة / الكوريدور,viel flotter durch den Flur laufen
+32,Alltag,flott,أسرع / خفيف في الحركة,viel flotter durch den Flur laufen
+33,Alltag,zuflüstern,يوشوش / يهمس في ودن حد,Ihre Frau hat mir vorhin schon zugeflüstert
+34,Alltag,das Wohnzimmer,الصالة / أوضة القعدة,Nur beim schnellen Umdrehen im Wohnzimmer

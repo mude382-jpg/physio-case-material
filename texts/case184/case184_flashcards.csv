@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Schwindel,الدوار (إحساس إن الدنيا بتلف),hat Ihnen die Fahrt hierher schon Schwindel ausgelöst?
+2,Klinik,die Oszillopsie,اهتزاز الصورة، اللي قدامك بيرقص مع حركة الراس,nennt man Oszillopsie
+3,Klinik,das Verwackeln des Bildes,ترجرج الصورة واهتزازها,Dieses Verwackeln des Bildes bei Kopfbewegung
+4,Klinik,die Kopfbewegung,حركة الراس,Dieses Verwackeln des Bildes bei Kopfbewegung
+5,Klinik,die Doppelbilder,الرؤية المزدوجة (شايف حاجتين),Haben Sie denn aktuell Doppelbilder oder starke Übelkeit in Ruhe?
+6,Klinik,die Übelkeit,الغثيان,Haben Sie denn aktuell Doppelbilder oder starke Übelkeit in Ruhe?
+7,Klinik,flau werden,يحسّ إنه هيلفّ (دوخة خفيفة),am Bildschirm wird mir nach zehn Minuten Lesen flau
+8,Klinik,auf und ab hüpfen,ينطّ فوق وتحت,hüpfen die Straßenschilder vor meinen Augen leicht auf und ab
+9,Klinik,wackeln,يترجرج,"es wackelt nur, wenn ich mich bewege"
+10,Anatomie,der Hirnstamminfarkt,جلطة في جذع الدماغ,nach dem Hirnstamminfarkt
+11,Anatomie,das Gleichgewichtsorgan,عضو التوازن في الودن الداخلية,das Zusammenspiel zwischen Gleichgewichtsorgan und Augenmuskeln
+12,Anatomie,die Augenmuskeln,عضلات العين,das Zusammenspiel zwischen Gleichgewichtsorgan und Augenmuskeln
+13,Anatomie,das Zusammenspiel,التناغم والشغل المشترك,das Zusammenspiel zwischen Gleichgewichtsorgan und Augenmuskeln
+14,Anatomie,das Gleichgewichtssystem,نظام التوازن,Ihr Gleichgewichtssystem arbeitet im Moment wie eine Handykamera ohne Bildstabilisator
+15,Anatomie,sich neu einspielen,يتظبط من جديد,muss sich nach dem Hirnstamminfarkt erst wieder neu einspielen
+16,Anatomie,das Gehirn,المخ,kalibrieren wir die Software im Gehirn wieder neu
+17,Untersuchung,die Blickstabilisation,تثبيت النظر,genau diese Blickstabilisation
+18,Untersuchung,fixieren,يثبت نظره على حاجة,fixieren Sie ihn scharf mit den Augen
+19,Untersuchung,der Buchstaben-Karteikarten-Punkt,كارت صغير عليه حرف، بيتحط كنقطة تثبيت,diesen kleinen Buchstaben-Karteikarten-Punkt
+20,Untersuchung,den Kopf drehen,يلف راسه,drehen Sie den Kopf ganz langsam ein kleines Stück nach links und rechts
+21,Untersuchung,nachhinken,يتأخر عن الحركة,wie die Augen kurz nachhinken müssen
+22,Untersuchung,ein kleines Stück,شوية صغيرة,ein kleines Stück nach links und rechts
+23,Therapie,der Trainingseffekt,مفعول التمرين,Genau das ist unser Trainingseffekt!
+24,Therapie,die Blickübung,تمرين النظر,durch diese kurzen Blickübungen
+25,Therapie,kalibrieren,يعيد المعايرة,kalibrieren wir die Software im Gehirn wieder neu
+26,Therapie,der Bildstabilisator,مثبت الصورة,wie eine Handykamera ohne Bildstabilisator
+27,Therapie,die Handykamera,كاميرا الموبايل,wie eine Handykamera ohne Bildstabilisator
+28,Therapie,dreißig Sekunden,تلاتين ثانية,Wir machen immer nur dreißig Sekunden
+29,Therapie,die Pause,الوقفة,und dann sofort Pause
+30,Alltag,die Fahrt hierher,المشوار لحد العيادة,hat Ihnen die Fahrt hierher schon Schwindel ausgelöst?
+31,Alltag,im Auto geradeaus schauen,يبص لقدام وهو في العربية,wenn ich im Auto geradeaus schaue
+32,Alltag,selbst gehen,يمشي بنفسه,sobald ich selbst gehe
+33,Alltag,die Straßenschilder,يفط الشارع,hüpfen die Straßenschilder vor meinen Augen leicht auf und ab
+34,Alltag,der Bildschirm,الشاشة,am Bildschirm wird mir nach zehn Minuten Lesen flau

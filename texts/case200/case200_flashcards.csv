@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Hilfsmittel,die Orthese,الجهاز التعويضي / الجبيرة اللي بتتلبس على الرجل,Hilfsmittel- & Orthesen-Training (Gärtner)
+2,Hilfsmittel,das Hilfsmittel,المعين / الأداة المساعدة,Hilfsmittel- & Orthesen-Training (Gärtner)
+3,Hilfsmittel,die Fußheberschiene,جبيرة رفع القدم,meine neue leichte Carbon-Fußheberschiene
+4,Hilfsmittel,die Carbonschiene,جبيرة ألياف الكربون,Die Carbonschiene arbeitet jetzt beim Abrollen
+5,Hilfsmittel,das Sanitätshaus,محل الأدوات الطبية اللي بيجهز الجبائر,vom Sanitätshaus geliefert
+6,Hilfsmittel,der feste Schnürschuh,الجزمة الرياضية اللي بتتربط,in Ihren festen Schnürschuh an
+7,Hilfsmittel,die Blattfeder,سوستة ورقية (ياي ورق),wie eine kleine Blattfeder unter dem Fuß
+8,Hilfsmittel,das Schienbein,القصبة (عظمة الساق من قدام),am Schienbein oder am Knöchel
+9,Klinik,die spastische Hemiparese,شلل نصفي تشنجي,Neurologie: Spastische Hemiparese & Fußklonus
+10,Klinik,der Schlaganfall,الجلطة الدماغية,Fußklonus nach Schlaganfall
+11,Klinik,der Fußklonus,ارتجاف (كلونوس) الكاحل,Genau diesen sogenannten Fußklonus fängt die Schiene ab
+12,Klinik,das Zittern,الارتجاف / الرجفة,das Zittern in der Wade bleibt komplett aus
+13,Klinik,die Wade,السمانة (عضلة الساق من ورا),das Zittern in der Wade bleibt komplett aus
+14,Klinik,der Vorfuß,مقدمة القدم,sobald ich mit dem Vorfuß zuerst aufgetreten bin
+15,Klinik,die Ferse,الكعب,weil sie die Ferse sauber zuerst auf den Boden bringt
+16,Klinik,die Neurologie,تخصص الأعصاب,Fall 200 — Neurologie
+17,Klinik,der Aufprall,الصدمة لحظة نزول القدم على الأرض,Sie fängt den Aufprall weich ab
+18,Untersuchung,testen,يجرّب,"heute wollen wir gleich testen, wie ich damit laufe"
+19,Untersuchung,sitzt wie angegossen,مظبوطة على المقاس كأنها متعملة على رجله,"Nein, sitzt wie angegossen!"
+20,Untersuchung,drücken,يضغط,drückt denn irgendwo etwas am Schienbein oder am Knöchel?
+21,Untersuchung,der Knöchel,الكاحل (العظمة البارزة),drückt denn irgendwo etwas am Schienbein oder am Knöchel?
+22,Untersuchung,die Runde,اللفة (لفة مشي للتجربة),Gehen Sie mal bitte eine Runde hier entlang
+23,Therapie,anziehen,يلبس / يشد الحاجة على رجله,ziehen Sie die Schiene direkt mal in Ihren festen Schnürschuh an
+24,Therapie,abfangen,يمسك / يمنع الحاجة تحصل,Genau diesen sogenannten Fußklonus fängt die Schiene ab
+25,Therapie,das Abrollen,لف القدم ودحرجتها على الأرض,Die Carbonschiene arbeitet jetzt beim Abrollen
+26,Therapie,der Schwung,الدفعة / الزخم لقدام,gibt Ihnen beim nächsten Schritt Schwung nach vorne
+27,Therapie,das Auftreten,لحظة وضع القدم على الأرض,beim Auftreten nicht komplett nach hinten
+28,Therapie,das Knie durchdrücken,يدفع الركبة لورا لآخرها,das rechte Knie beim Auftreten nicht komplett nach hinten durchzudrücken
+29,Therapie,die Treppenstufe,درجة السلم,die ersten Treppenstufen
+30,Therapie,der Schritt,الخطوة,beim nächsten Schritt Schwung nach vorne
+31,Alltag,der Gärtner,البستاني,Hilfsmittel- & Orthesen-Training (Gärtner)
+32,Alltag,geliefert werden,تتسلم / توصل (حاجة اتطلبت),Gestern wurde meine neue leichte Carbon-Fußheberschiene vom Sanitätshaus geliefert
+33,Alltag,der Boden,الأرض,weil sie die Ferse sauber zuerst auf den Boden bringt
+34,Alltag,nächste Woche,الأسبوع الجاي,Nächste Woche testen wir damit auch schon die ersten Treppenstufen

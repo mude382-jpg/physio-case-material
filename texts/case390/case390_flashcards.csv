@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,einschlafen (mir schlafen ... ein),بينمل / حاسس بتنميل (الإيد بتنام),schlafen mir an der rechten Hand immer der kleine Finger und der Ringfinger ein
+2,Klinik,der kleine Finger,الإصبع الصغير,der kleine Finger und der Ringfinger
+3,Klinik,der Ringfinger,البنصر (الإصبع اللي جنب الصغير),der kleine Finger und der Ringfinger
+4,Klinik,die Handwurzel,رسغ الإيد (مفصل الإيد),außen an der Handwurzel
+5,Klinik,der Ellennerv,العصب الزندي,läuft der Ellennerv durch einen engen Kanal
+6,Klinik,der Handrücken,ظهر الإيد,Ist der Handrücken denn normal empfindlich?
+7,Klinik,die Handfläche,راحة الإيد (بطن الكف),es kribbelt nur an der Handfläche zum kleinen Finger hin
+8,Klinik,kribbeln,نمش / إحساس بالوخز,es kribbelt nur an der Handfläche
+9,Klinik,völlig normal,طبيعي خالص / تماماً,der Handrücken fühlt sich völlig normal an
+10,Klinik,der Handballen,راحة الكف من تحت / كعب الإيد,wie ein weiches Kissen unter dem Handballen
+11,Klinik,der Ellbogen,الكوع,dass es am Handgelenk und nicht am Ellbogen liegt
+12,Diagnostik,der Neurologe,دكتور الأعصاب,mein Neurologe hat 'Loge-de-Guyon-Syndrom' am Handgelenk festgestellt
+13,Diagnostik,das Loge-de-Guyon-Syndrom,متلازمة لوغ دي غويون (انضغاط العصب الزندي عند الرسغ),mein Neurologe hat 'Loge-de-Guyon-Syndrom' am Handgelenk festgestellt
+14,Diagnostik,das Handgelenk,الرسغ / مفصل الإيد,am Handgelenk festgestellt
+15,Diagnostik,feststellen,يشخّص / يثبت بالتشخيص,hat 'Loge-de-Guyon-Syndrom' am Handgelenk festgestellt
+16,Diagnostik,der enge Kanal,القناة الضيقة,durch einen engen Kanal
+17,Diagnostik,empfindlich,حساس (للإحساس واللمس),normal empfindlich
+18,Diagnostik,bestätigen,يأكد,Das bestätigt den Engpass direkt am Handgelenk
+19,Diagnostik,der Engpass,مكان الضيق / الانضغاط,Das bestätigt den Engpass direkt am Handgelenk
+20,Therapie,die Nervengleitübung,تمرين انزلاق العصب (تحريك العصب بلطف),Wir machen heute sanfte Nervengleitübungen
+21,Therapie,dehnen,يشد / يمطط,dehnen die verspannte Kleinfingerballen-Muskulatur
+22,Therapie,verspannt,مشدود / متشنج,dehnen die verspannte Kleinfingerballen-Muskulatur
+23,Therapie,die Kleinfingerballen-Muskulatur,عضلة قاعدة الإصبع الصغير,dehnen die verspannte Kleinfingerballen-Muskulatur
+24,Therapie,plattdrücken,يضغط / يبطّح العصب,wird der Nerv dort plattgedrückt
+25,Alltag,die Rennradtour,رحلة بالدراجة السباق,Nach längeren Rennradtouren
+26,Alltag,das Radfahren,ركوب الدراجة,wenn man sich beim Radfahren stundenlang
+27,Alltag,der Lenker,المقود,auf den Lenker stützt
+28,Alltag,sich auf den Lenker stützen,يتسند على المقود,auf den Lenker stützt
+29,Alltag,überstreckt,ملوّي لورا (مفرود على الآخر),mit überstrecktem Handgelenk
+30,Alltag,stundenlang,ساعات طويلة,beim Radfahren stundenlang mit überstrecktem Handgelenk
+31,Alltag,die Griffposition wechseln,يغيّر وضعية الإمساك بالمقود,wechseln Sie häufiger die Griffposition
+32,Alltag,der Gel-Handschuh,جوانتي جيل مبطّن,gut gepolsterte Gel-Handschuhe
+33,Alltag,gepolstert,مبطّن,gut gepolsterte Gel-Handschuhe
+34,Alltag,das Kissen,مخدة / وسادة,wie ein weiches Kissen unter dem Handballen

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,OP,die Umstellungsosteotomie,جراحة تعديل محور العظم (بتقطع العظم وتعدّل زاويته),Acht Wochen nach der Umstellungsosteotomie am linken Schienbeinkopf
+2,OP,der Schienbeinkopf,رأس عظمة الساق (الجزء اللي تحت الركبة),am linken Schienbeinkopf
+3,OP,das Schienbein,عظمة الساق (القصبة),Ist das Schienbein unterhalb der Narbe denn noch stark geschwollen
+4,OP,das künstliche Kniegelenk,الركبة الصناعية (استبدال مفصل الركبة),dass ich um ein künstliches Kniegelenk herumgekommen bin
+5,OP,um etwas herumkommen,يفتك من حاجة وحشة (يعديها من غير ما تحصل),"ich bin heilfroh, dass ich um ein künstliches Kniegelenk herumgekommen bin"
+6,OP,die Achsenkorrektur,تصحيح محور الرجل (تعديل الزاوية),Genau das war das Ziel der Achsenkorrektur
+7,OP,die Röntgenkontrolle,متابعة بالأشعة,laut Röntgenkontrolle ist der Knochenspalt ja schon super durchgebaut
+8,OP,der Knochenspalt,الفجوة اللي بين قطعتي العظم بعد القطع,ist der Knochenspalt ja schon super durchgebaut
+9,OP,durchgebaut sein,العظم التحم والفراغ اتقفل,ja schon super durchgebaut
+10,OP,die Vollbelastung,التحميل الكامل (تزن على الرجل كلها),sodass Sie jetzt auf Vollbelastung steigern dürfen
+11,OP,die Narbe,الجرح / الأثر بعد العملية,unterhalb der Narbe
+12,Klinik,das Auftreten,لحظة ما تحط رجلك وتدوس,Beim Auftreten spüre ich jetzt deutlich
+13,Klinik,das Gewicht,الوزن / الحمل,dass das Gewicht viel mehr auf der gesunden Außenseite des Knies läuft
+14,Klinik,die Außenseite,الناحية الخارجية (بره الركبة),auf der gesunden Außenseite des Knies
+15,Klinik,die Innenseite,الناحية الداخلية (جوه الركبة),Wir haben den Druck von der abgenutzten Innenseite
+16,Klinik,abgenutzt,متآكل / مستنفد من كتر الاستعمال,von der abgenutzten Innenseite
+17,Klinik,der Druck,الضغط,den Druck von der abgenutzten Innenseite wie bei einem Lkw
+18,Klinik,umverteilen,يوزّع من جديد على مكان تاني,sauber auf die Mitte und Außenseite umverteilt
+19,Klinik,geschwollen,متورّم,denn noch stark geschwollen oder überwärmt
+20,Klinik,überwärmt,سخن / حرارته عالية,noch stark geschwollen oder überwärmt
+21,Klinik,der Knöchel,الكاحل,nur abends um den Knöchel wird es noch leicht dick
+22,Klinik,leicht dick,منفوخ / متورم شوية,wird es noch leicht dick
+23,Klinik,das Treppenabsteigen,نزول السلالم,das Treppenabsteigen fühlt sich noch unsicher an
+24,Klinik,unsicher,مش ثابت / مش مطمن,fühlt sich noch unsicher an
+25,Klinik,das Knie,الركبة,damit Ihr Knie beim Gehen auf unebenen Waldwegen nicht mehr nach innen oder außen wackelt
+26,Therapie,die Beinachsenstabilität,ثبات محور الرجل,genau die Beinachsenstabilität im Einbeinstand auf der weichen Matte
+27,Therapie,der Einbeinstand,الوقوف على رجل واحدة,im Einbeinstand auf der weichen Matte
+28,Therapie,die weiche Matte,السجادة / الماتة الطرية,auf der weichen Matte
+29,Therapie,wackeln,يتلخلخ / يتمايل,nicht mehr nach innen oder außen wackelt
+30,Therapie,uneben,مش مستوي (فيه نقر وعالي وواطي),beim Gehen auf unebenen Waldwegen
+31,Therapie,der Waldweg,طريق الغابة,auf unebenen Waldwegen
+32,Alltag,heilfroh,مبسوط من قلبه / مطمن جداً,"Ja, ich bin heilfroh"
+33,Alltag,der Lkw mit einseitiger Ladung,عربية نقل محمّلة على جنب واحد (تشبيه لتوزيع الحمل),wie bei einem Lkw mit einseitiger Ladung
+34,Alltag,die Woche (acht Wochen),أسبوع — هنا: تمن أسابيع بعد العملية,Acht Wochen nach der Umstellungsosteotomie

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Rhizarthrose,التهاب المفصل السرجي للإبهام (فُصال عظمي في قاعدة الإبهام),Ihr Handchirurg hat 'Rhizarthrose rechts' aufgeschrieben
+2,Klinik,die Daumensattelgelenks-Arthrose,الاسم الألماني الكامل لنفس المرض: فُصال عظمي في المفصل السرجي للإبهام,Daumensattelgelenks-Arthrose konservativ
+3,Klinik,die Daumenbasis,قاعدة الإبهام,so fies an der Daumenbasis
+4,Klinik,der Daumenballen,اللحمة اللي عند قاعدة الإبهام (الجزء العضلي),tut der Daumenballen besonders beim kräftigen Zudrücken
+5,Klinik,der Handchirurg,دكتور جراحة اليد,Ihr Handchirurg hat
+6,Untersuchung,feuerrot,أحمر زي النار (علامة التهاب نشط),Ist das Gelenk denn aktuell feuerrot
+7,Untersuchung,stark überwärmt,سخن جداً للمس (علامة التهاب),stark überwärmt oder taub
+8,Untersuchung,taub,منمّل / مخدّر,weder rot noch taub
+9,Untersuchung,knirschen,يطقطق / يفرقع (صوت في المفصل),es knirscht nur leicht
+10,Untersuchung,die Belastung,الحمل / الإجهاد وقت الاستخدام,schmerzt bei Belastung
+11,Anatomie,das Sattelgelenk,المفصل السرجي (بين الإبهام والعظمة السرجية),wirkt auf das kleine Sattelgelenk nämlich
+12,Anatomie,der Spitzgriff,القبضة الدقيقة بالإبهام والسبابة (pinch),Beim sogenannten Spitzgriff zwischen Daumen und Zeigefinger
+13,Anatomie,der Zeigefinger,السبابة,zwischen Daumen und Zeigefinger
+14,Anatomie,die Griffkraft,قوة القبض,der eigentlichen Griffkraft
+15,Anatomie,das Zwölffache,اتناشر ضعف,das Zwölffache der eigentlichen Griffkraft
+16,Anatomie,der Gelenkkopf,رأس المفصل (الطرف المستدير من العظمة),damit der Gelenkkopf sauber zentriert bleibt
+17,Anatomie,zentriert bleiben,يفضل متمركز في نص المفصل,sauber zentriert bleibt
+18,Anatomie,der Daumenabspreizer,العضلة اللي بتفرد الإبهام لبره (abductor pollicis),Kräftigungsübungen für den Daumenabspreizer
+19,Anatomie,die Kugel in einer gut geführten Pfanne,كورة في طاسة متظبطة (تشبيه ثبات المفصل),wie eine Kugel in einer gut geführten Pfanne
+20,Therapie,stabilisieren,يثبّت,Dann stabilisieren wir das Gelenk heute
+21,Therapie,die Kräftigungsübung,تمرين تقوية,mit gezielten Kräftigungsübungen
+22,Therapie,die Daumenkappe,كابّة قصيرة على الإبهام (جبيرة صغيرة),bekommen Sie eine kurze Daumenkappe
+23,Therapie,den Druck abfangen,يمسك الضغط ويمنعه يوصل للمفصل,die den Druck abfängt
+24,Therapie,die Handreha,تأهيل اليد (علاج طبيعي/وظيفي لليد),Handreha & Rheumatologie
+25,Therapie,das Schienentraining,التدريب بالجبيرة / الدعامة,Gelenkschutz & Schienentraining
+26,Therapie,die schwere Arbeit,الشغل التقيل,für schwere Arbeiten in der Backstube
+27,Alltag,der Spritzbeutel,كيس التزيين (كيس الكريمة),von Spritzbeuteln oder Schraubgläsern
+28,Alltag,das Schraubglas,برطمان بغطا ملولب,oder Schraubgläsern weh
+29,Alltag,die Backstube,المخبز / ورشة الحلويات,In der Backstube sticht es mittlerweile so fies
+30,Alltag,das Glas Marmelade,برطمان مربى,fast ein Glas Marmelade aus der Hand gerutscht wäre
+31,Alltag,aus der Hand rutschen,يقع من الإيد,aus der Hand gerutscht wäre
+32,Alltag,ausdrücken,يعصر / يضغط عشان الحاجة تطلع,beim Ausdrücken vom Spritzbeutel streikt
+33,Alltag,streiken,يرفض يشتغل / يبوظ,beim Ausdrücken vom Spritzbeutel streikt
+34,Alltag,die Konditorin,صانعة حلويات (شغل مخبز حلويات),Schienentraining (Konditorin)

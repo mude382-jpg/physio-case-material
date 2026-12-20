@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Zwillingsschwangerschaft,الحمل بتوأم,Sechs Monate nach meiner Zwillingsschwangerschaft
+2,Klinik,die Rektusdiastase,انفصال عضلات البطن المستقيمة (فرجة بين العضلتين),bei einer Rektusdiastase ab sofort komplett weg
+3,Klinik,der Drei-Finger-breite Spalt,فرجة بعرض تلات صوابع,einen Drei-Finger-breiten Spalt in der Bauchmitte
+4,Klinik,die Mittellinie,الخط الأوسط للبطن,die weiche Mittellinie nach außen drückt
+5,Klinik,der Bauchinnendruck,ضغط البطن الداخلي,der Bauchinnendruck die weiche Mittellinie
+6,Klinik,der Rückenschmerz,ألم في الظهر,auch Rückenschmerzen oder ein Druckgefühl
+7,Klinik,das Druckgefühl nach unten,إحساس بضغط نازل لتحت,ein Druckgefühl nach unten im Beckenboden
+8,Klinik,der Beckenboden,قاع الحوض,nach unten im Beckenboden?
+9,Befund,die Bauchmitte,منتصف البطن,Spalt in der Bauchmitte
+10,Befund,der untere Rücken,أسفل الظهر,wie der untere Rücken durchhängt
+11,Befund,durchhängen,ينزل ويترهل,der untere Rücken durchhängt
+12,Befund,sich vorwölben,يبرز لبره,wölbt sich der Bauch in der Mitte spitz nach oben
+13,Befund,spitz nach oben,مدبب لفوق,in der Mitte spitz nach oben
+14,Therapie,der tiefste quere Bauchmuskel,أعمق عضلة بطنية مستعرضة,der tiefste quere Bauchmuskel noch nicht als Korsett
+15,Therapie,der tiefe quere Bauchmuskel,العضلة المستعرضة العميقة,dem tiefen queren Bauchmuskel
+16,Therapie,der gerade Bauchmuskel,العضلة البطنية المستقيمة,die beiden geraden Bauchmuskelhälften
+17,Therapie,die Bauchmuskelhälften,نصفي عضلة البطن,geraden Bauchmuskelhälften wie ein Reißverschluss
+18,Therapie,das Korsett,كورسيه (حزام دعم طبيعي),noch nicht als Korsett mitarbeitet
+19,Therapie,mitarbeiten,يشتغل معاك ويساعد,als Korsett mitarbeitet
+20,Therapie,die Ausatmung,الزفير,Verbindung aus Ausatmung
+21,Therapie,die Verbindung,الربط بين التنفس وقاع الحوض والعضلة,"die Verbindung aus Ausatmung, Beckenboden"
+22,Therapie,der Reißverschluss,السوستة,wie ein Reißverschluss an einer Jacke
+23,Therapie,die Jacke,الجاكيت,an einer Jacke wieder sauber zur Mitte
+24,Therapie,zur Mitte zusammenziehen,يلمّ للنص,wieder sauber zur Mitte zusammen
+25,Therapie,trainieren,يتمرّن,Wir trainieren heute die Verbindung
+26,Alltag,die Sit-ups,تمرين السيت أب التقليدي للبطن,wenn ich normale Sit-ups mache
+27,Alltag,die Crunches,الكرانش,Klassische Sit-ups und Crunches lassen wir
+28,Alltag,das Tragen,الشيل,"Ja, beim Tragen der beiden Babyschalen"
+29,Alltag,die Babyschale,قاعدة الطفل (كرسي عربية البيبي),beim Tragen der beiden Babyschalen merke ich
+30,Alltag,der Bauch,البطن,wölbt sich der Bauch
+31,Alltag,der Bauchnabel,السرة,den Bauchnabel sanft nach innen ziehe
+32,Alltag,nach innen ziehen,يشد لجوه,sanft nach innen ziehe
+33,Alltag,ausatmen,يطلّع النفس,Wenn ich ausatme
+34,Alltag,gar nichts mehr,مفيش حاجة خلاص,tatsächlich gar nichts mehr vor!

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Morbus Osgood-Schlatter,مرض أوزجود-شلاتر (التهاب شدفي في بروز عظمة الساق),"„Er meinte, ich habe einen Morbus Osgood-Schlatter.“"
+2,Klinik,die Kniescheibe,صابونة الركبة,„Schmerzen unterhalb der rechten Kniescheibe.“
+3,Klinik,der Knochenhöcker,البروز العظمي,„Es sticht direkt an diesem kleinen Knochenhöcker.“
+4,Klinik,der Knochenansatz,مكان اتصال الوتر بالعظمة,„...an dem noch weichen Knochenansatz am Schienbein.“
+5,Klinik,das Schienbein,عظمة الساق (القصبة),„Dieser Knochenhöcker am Schienbein ist im Wachstum noch eine weiche Wachstumsfuge.“
+6,Klinik,die Wachstumsfuge,صفيحة النمو (فجوة النمو),„Diese Wachstumsfuge ist im Wachstum noch weich.“
+7,Klinik,der Wachstumsschub,طفرة النمو,„Zehn Zentimeter in sechs Monaten sind ein ordentlicher Wachstumsschub!“
+8,Klinik,die Gelenkentzündung,التهاب المفصل,"„Gut, dann liegt keine akute Gelenkentzündung vor.“"
+9,Klinik,der vordere Oberschenkelmuskel,عضلة الفخذ الأمامية,„Der vordere Oberschenkelmuskel zieht wie ein zu kurzes Gummiband.“
+10,Klinik,die Gesäßmuskulatur,عضلات المؤخرة (الأرداف),„...und kräftigen die Gesäßmuskulatur zur Entlastung des Knies.“
+11,Klinik,die Zugspannung,قوة الشد,"„Unser Ziel ist es, diese Zugspannung zu reduzieren.“"
+12,Anamnese,der Kinderorthopäde,دكتور عظام الأطفال,"„Dein Kinderorthopäde hat dich wegen Schmerzen unterhalb der rechten Kniescheibe zu uns geschickt, richtig?“"
+13,Anamnese,im Alltag,في يومه العادي,„Wann tut dir das Knie im Alltag besonders weh?“
+14,Anamnese,springen,ينط,„Beim Springen sticht es wie verrückt.“
+15,Anamnese,sprinten,يجري بأقصى سرعة (سبرنت),„Beim Springen und Sprinten sticht es direkt am Höcker.“
+16,Anamnese,auf das Knie fallen,يقع على ركبته,„...wenn ich aus Versehen auf das Knie falle.“
+17,Anamnese,empfindlich,حساس / بيوجعه بسرعة,„Nur direkt nach dem Training ist der Höcker etwas empfindlich.“
+18,Anamnese,pochen,ينبض / بيخبط من جوه,„Hat es nachts im Bett gepocht?“
+19,Anamnese,dick anschwellen,يتورم ويبقى تخين,„Ist das Kniegelenk jemals dick angeschwollen?“
+20,Anamnese,heiß werden,يسخن,„Ist das Kniegelenk jemals heiß geworden?“
+21,Untersuchung,die Beweglichkeit,مدى الحركة,„Ich schaue mir jetzt die Beweglichkeit deiner Hüfte an.“
+22,Untersuchung,die Hüfte,مفصل الحوض (الفخذ),„...die Beweglichkeit deiner Hüfte und deines Sprunggelenks.“
+23,Untersuchung,das Sprunggelenk,مفصل الكاحل,„Ich prüfe die Beweglichkeit deines Sprunggelenks.“
+24,Untersuchung,die hintere Oberschenkelmuskulatur,عضلات الفخذ الخلفية,„...wie stark deine hintere Oberschenkelmuskulatur gespannt ist.“
+25,Untersuchung,gespannt,مشدود,„...wie stark deine Muskulatur durch das schnelle Wachstum gespannt ist.“
+26,Therapie,behutsam dehnen,يشد بشويش,„Heute dehnen wir behutsam deine Oberschenkelmuskulatur.“
+27,Therapie,kräftigen,يقوي,„...und kräftigen die Gesäßmuskulatur.“
+28,Therapie,die Entlastung,تخفيف الحمل,„...zur Entlastung des Knies.“
+29,Therapie,die Sprung- und Sprintpause,وقفة النط والجري السريع,„Wir machen nur eine kurze Sprung- und Sprintpause.“
+30,Therapie,das Wurftraining im Stand,تمرين الرمي وإنت واقف,„Leichtes Wurftraining im Stand bleibt erlaubt!“
+31,Therapie,ausheilen,يلتئم ويخف تماماً,„...damit die Wachstumsfuge in Ruhe ausheilen kann.“
+32,Sport,der Verein,النادي,„Ich spiele dreimal die Woche im Verein Basketball.“
+33,Sport,komplett aufhören,يبطل خالص,„Muss ich jetzt komplett mit Basketball aufhören?“
+34,Wachstum,in die Länge schießen,يطول بسرعة,„Deine Knochen sind schneller in die Länge geschossen als deine Muskeln mitwachsen konnten.“

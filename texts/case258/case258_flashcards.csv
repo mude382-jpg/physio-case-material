@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Schwindelambulanz,عيادة الدوار,In der Schwindelambulanz wurde jetzt 'PPPD – funktioneller Schwankschwindel' festgestellt
+2,Diagnose,PPPD (persistierender postural-perzeptiver Schwindel),الدوار الوضعي الإدراكي المستمر,PPPD – funktioneller Schwankschwindel
+3,Diagnose,der funktionelle Schwankschwindel,الدوار التأرجحي الوظيفي (من غير سبب عضوي),PPPD – funktioneller Schwankschwindel
+4,Diagnose,festgestellt werden,يتشخّص / يتحدد,wurde jetzt 'PPPD – funktioneller Schwankschwindel' festgestellt
+5,Diagnose,das MRT,الرنين المغناطيسي,MRT und Innenohr sind komplett gesund
+6,Diagnose,das Innenohr,الأذن الداخلية,MRT und Innenohr sind komplett gesund
+7,Diagnose,komplett gesund,سليم تماماً,MRT und Innenohr sind komplett gesund
+8,Klinik,der Schwindel,الدوار,Dass meine eigene Überkontrolle den Schwindel erst auslöst
+9,Klinik,die Schwindelattacke,نوبة دوار,Nach einer früheren Schwindelattacke
+10,Klinik,das Schwanken,إحساس إن الأرض بتتمايل,als würde der Boden unter mir schwanken
+11,Klinik,"sich anfühlen, als ...",بيحس كأن ...,"fühlt es sich an, als würde der Boden unter mir schwanken"
+12,Klinik,die Körperschwankung,هزة صغيرة في الجسم,jede kleine Körperschwankung kontrollieren
+13,Klinik,sich hochschaukeln,يكبر على نفسه ويزيد,schaukelt sich das Gefühl erst hoch
+14,Klinik,der Überwachungsmodus,وضع المراقبة والتحسّب,bleibt das Gehirn oft im Überwachungsmodus hängen
+15,Klinik,die visuellen Eindrücke,المؤثرات البصرية,reagiert auf viele visuelle Eindrücke
+16,Klinik,der sofortige Alarm,إنذار فوري,mit sofortigem Alarm
+17,Erklärung,die Überkontrolle,الإفراط في التحكم,meine eigene Überkontrolle
+18,Erklärung,auslösen,ينشّط / يسبب,den Schwindel erst auslöst
+19,Erklärung,der Nacken,الرقبة,den Nacken steif halten
+20,Erklärung,steif halten,يخليه متيبس,den Nacken steif halten
+21,Erklärung,verkrampfen,يتوتر / يتشنج,auf einem schmalen Steg verkrampft nach unten starrt
+22,Erklärung,der schmale Steg,لوح خشب ضيق,auf einem schmalen Steg
+23,Erklärung,nach unten starren,يبص تحت بتركيز,verkrampft nach unten starrt
+24,Erklärung,locker geradeaus gehen,يمشي لقدام مرتاح,statt locker geradeaus zu gehen
+25,Therapie,das Gleichgewichtsorgan,جهاز الاتزان,dass Ihr Gleichgewichtsorgan top funktioniert
+26,Therapie,top funktionieren,شغال تمام,Ihr Gleichgewichtsorgan top funktioniert
+27,Therapie,die Kopf- und Blickbewegung,حركة الرقبة والنظر,genau diese lockere Kopf- und Blickbewegung
+28,Therapie,die Parcours-Matte,ماتة المسار (ماتة التمرين),auf unserer Parcours-Matte
+29,Therapie,trainieren,يتمرن,Heute trainieren wir genau diese lockere Kopf- und Blickbewegung
+30,Therapie,der beste Beweis,أحسن دليل,Das ist der beste Beweis
+31,Alltag,das Joggen,الجري,Wird es denn beim Joggen oder Radfahren besser?
+32,Alltag,das Radfahren,سواقة العجلة,beim zügigen Radfahren
+33,Alltag,zügig,بسرعة,"Ja, beim zügigen Radfahren"
+34,Alltag,der Supermarkt,السوبرماركت,sobald ich im Supermarkt an langen Regalen vorbeigehe

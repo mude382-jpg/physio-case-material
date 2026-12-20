@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Schulter,الكتف,Mir tut die rechte Schulter oben weh
+2,Klinik,weh tun,يوجع / بيوجع,Mir tut die rechte Schulter oben weh
+3,Klinik,das Schulterdach,سقف الكتف (الأخرم),ein klassisches Impingement unterm Schulterdach
+4,Klinik,das Impingement,انحشار الوتر (اصطدام تحت الأخرم),ein klassisches Impingement unterm Schulterdach
+5,Klinik,subakromial,تحت الأخرمي,Beim subakromialen Impingement
+6,Klinik,das Schultereckgelenk,مفصل الكتف والترقوة (AC),oder kommt das vom Schultereckgelenk
+7,Klinik,das AC-Gelenk,مفصل الترقوة والكتف,Dann steht das AC-Gelenk klar im Vordergrund
+8,Klinik,im Vordergrund stehen,يبقى في المقدمة / هو الأساس,steht das AC-Gelenk klar im Vordergrund
+9,Klinik,der schmerzhafte Bogen,القوس المؤلم (مدى الحركة اللي بيوجع),tritt typischerweise ein schmerzhafter Bogen
+10,Klinik,der Stich,الطعنة / الوخز الحاد,löst den Stich aus
+11,Anatomie,das Schlüsselbein,عظمة الترقوة,mobilisieren wir heute behutsam das Schlüsselbein
+12,Anatomie,das Schlüsselbeinende,طرف عظمة الترقوة,oben auf das Schlüsselbeinende
+13,Anatomie,der Höcker,النتوء / الحدبة,Ein Finger passt exakt auf den kleinen Höcker oben
+14,Anatomie,die Gegenseite,الجهة المقابلة,das waagerechte Herüberführen des Arms zur Gegenseite
+15,Anatomie,die Schulterblattstabilisatoren,عضلات تثبيت لوح الكتف,kräftigen die Schulterblattstabilisatoren
+16,Untersuchung,klinisch eingrenzen,يحدد المشكلة سريرياً,Das lässt sich klinisch sehr gut eingrenzen
+17,Untersuchung,typischerweise,عادةً / في الغالب,tritt typischerweise ein schmerzhafter Bogen
+18,Untersuchung,der Grad,درجة (زاوية),zwischen sechzig und hundertzwanzig Grad
+19,Untersuchung,das Seitwärtsheben,رفع الذراع للجنب,beim Seitwärtsheben auf
+20,Untersuchung,punktgenau zeigen,يشاور بالظبط على المكان,zeigen Patienten mit einem Finger punktgenau oben
+21,Untersuchung,das waagerechte Herüberführen,تمرير الذراع أفقياً للجهة التانية,besonders das waagerechte Herüberführen des Arms
+22,Untersuchung,das Übergreifen,تعدية الإيد للجهة التانية,und das Übergreifen zur Gegenseite sticht
+23,Therapie,mobilisieren,يحرك / يفكك المفصل بحركات,mobilisieren wir heute behutsam das Schlüsselbein
+24,Therapie,behutsam,بلطف / بحرص,mobilisieren wir heute behutsam
+25,Therapie,kräftigen,يقوّي,und kräftigen die Schulterblattstabilisatoren
+26,Therapie,das Entlasten,تخفيف الحمل,wie das Entlasten eines kleinen Scharniers
+27,Therapie,das Scharnier,المفصلة,eines kleinen Scharniers am Dachrand
+28,Therapie,der Dachrand,حرف السقف,eines kleinen Scharniers am Dachrand
+29,Therapie,die Ruhe kehrt ein,الهدوء يرجع,damit dort oben wieder Ruhe einkehrt
+30,Therapie,vor die Brust ziehen,يشد الذراع قدام الصدر,Statt den Arm weit vor die Brust zu ziehen
+31,Alltag,das Streichen,الدهان بالفرشاة / بالرولة,wenn ich beim Streichen weit nach links rübergreife
+32,Alltag,rübergreifen,يمد إيده للجهة التانية,beim Streichen weit nach links rübergreife
+33,Alltag,die Dehnübung,تمرين الإطالة / الشد,warum manche Dehnübungen vor der Brust
+34,Alltag,gutgetan,عمل خير / ريح (من gut tun),gar nicht gutgetan haben

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das femoroazetabuläre Impingement,اصطدام الفخذ بالحوض (FAI),Femoroazetabuläres Impingement Cam-Typ rechts
+2,Klinik,der Cam-Typ,نوع كام (تسمّك عظمي في رقبة الفخذ),Femoroazetabuläres Impingement Cam-Typ rechts
+3,Klinik,die Leiste,المنطقة الأربية (الغين),klemmt es fies vorne tief in der Leiste
+4,Klinik,es klemmt,بيزنق / بيمسك,klemmt es fies vorne tief in der Leiste
+5,Klinik,fies,وحش / شديد,klemmt es fies vorne
+6,Klinik,kribbeln,تنميل,Kribbelt es denn manchmal ins Bein?
+7,Klinik,das mechanische Blockieren,القفل الميكانيكي,es ist wirklich nur dieses mechanische Blockieren beim tiefen Anwinkeln
+8,Klinik,das tiefe Anwinkeln,ثني المفصل لآخره,nur dieses mechanische Blockieren beim tiefen Anwinkeln
+9,Anatomie,der Oberschenkelhals,رقبة عظمة الفخذ,hat der Übergang am Oberschenkelhals eine kleine knöcherne Verdickung
+10,Anatomie,der Übergang,منطقة الانتقال (بين الرأس والرقبة),hat der Übergang am Oberschenkelhals eine kleine knöcherne Verdickung
+11,Anatomie,die knöcherne Verdickung,تسمّك عظمي,am Oberschenkelhals eine kleine knöcherne Verdickung
+12,Anatomie,die Hüftpfanne,تجويف الورك (الحُق),an den Rand der Hüftpfanne anstößt
+13,Anatomie,der Hüftkopf,رأس عظمة الفخذ,mobilisieren wir heute den Hüftkopf mit einem breiten Gurt
+14,Anatomie,das Becken,الحوض,damit das Becken beim Beugen nicht so stark nach vorne kippt
+15,Anatomie,die Gesäßmuskeln,عضلات المؤخرة,kräftigen deine Gesäß- und tiefen Rumpfmuskeln
+16,Anatomie,nach vorne kippen,يميل لقدام,damit das Becken beim Beugen nicht so stark nach vorne kippt
+17,Untersuchung,die Innendrehung,الدوران للداخل,die bei tiefer Beugung und Innendrehung an den Rand der Hüftpfanne anstößt
+18,Untersuchung,die tiefe Beugung,الثني العميق,die bei tiefer Beugung und Innendrehung
+19,Untersuchung,anstoßen,يصطدم,an den Rand der Hüftpfanne anstößt
+20,Therapie,die Kapselmobilisation,تحريك محفظة الورك (موبايلايزيشن),Hüftbeugeschmerz & Kapselmobilisation
+21,Therapie,mobilisieren,يحرّك / يعمل موبايلايزيشن,Stattdessen mobilisieren wir heute den Hüftkopf
+22,Therapie,der breite Gurt,الحزام العريض,mit einem breiten Gurt sanft nach hinten unten
+23,Therapie,sanft nach hinten unten,بلطف لورا وتحت,mit einem breiten Gurt sanft nach hinten unten aus der Enge heraus
+24,Therapie,die Enge,الضيق (مكان الزنقة),sanft nach hinten unten aus der Enge heraus
+25,Therapie,kräftigen,يقوّي,und kräftigen deine Gesäß- und tiefen Rumpfmuskeln
+26,Therapie,die tiefen Rumpfmuskeln,عضلات الجذع العميقة,kräftigen deine Gesäß- und tiefen Rumpfmuskeln
+27,Therapie,quetschen,يعصر / يزنق,Dann quetschen wir diese tiefe Beugung beim Dehnen ab sofort nicht mehr gewaltsam rein
+28,Therapie,gewaltsam,بالعافية / بالقوة,nicht mehr gewaltsam rein
+29,Therapie,die Dehnübung,تمرين التمدد,dass meine bisherigen tiefen Dehnübungen in der Leiste alles nur noch schlimmer gemacht haben
+30,Alltag,in die Hocke gehen,ينزل في القرفصاء,sobald ich tief in die Hocke gehe
+31,Alltag,in ein tiefes Auto einsteigen,يركب عربية واطية,oder in mein tiefes Auto einsteige
+32,Alltag,das MRT,الرنين المغناطيسي,Im MRT kam jetzt
+33,Alltag,der Eishockeyspieler,لاعب هوكي الجليد,Eishockeyspieler / Student
+34,Alltag,schlimmer machen,يوحّش,alles nur noch schlimmer gemacht haben

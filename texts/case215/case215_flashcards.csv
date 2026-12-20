@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Stammzelltransplantation,زراعة الخلايا الجذعية,Vier Monate nach meiner Stammzelltransplantation sind meine Blutwerte endlich wieder stabil
+2,Klinik,die Blutwerte,تحاليل الدم,sind meine Blutwerte endlich wieder stabil
+3,Klinik,die Bettlägerigkeit,ملازمة الفراش لفترة طويلة,ich fühle mich körperlich noch wie nach einer langen Bettlägerigkeit
+4,Klinik,die Tumor-Fatigue,إرهاق الورم (الإرهاق المزمن بعد علاج الأورام),Nach so einer intensiven Therapie ist diese sogenannte Tumor-Fatigue völlig normal
+5,Klinik,die intensive Therapie,العلاج المكثف,Nach so einer intensiven Therapie ist diese sogenannte Tumor-Fatigue völlig normal
+6,Klinik,fix und fertig sein,يبقى مهدود خالص,schon ein Stockwerk Treppen macht mich fix und fertig
+7,Klinik,das Stockwerk,الدور / الطابق,schon ein Stockwerk Treppen macht mich fix und fertig
+8,Klinik,die Treppen,السلالم,schon ein Stockwerk Treppen macht mich fix und fertig
+9,Sicherheit,das Fieber,السخونية,"Haben Sie denn heute Fieber, Schwindel oder Infektzeichen?"
+10,Sicherheit,der Schwindel,الدوخة,"Haben Sie denn heute Fieber, Schwindel oder Infektzeichen?"
+11,Sicherheit,die Infektzeichen,علامات الالتهاب / العدوى,"Haben Sie denn heute Fieber, Schwindel oder Infektzeichen?"
+12,Sicherheit,der Infekt,الالتهاب / العدوى,"Nein, Infekte hab ich keine"
+13,Sicherheit,der Onkologe,دكتور الأورام,mein Onkologe hat mir ausdrücklich grünes Licht für dosiertes Kraft- und Ausdauertraining gegeben
+14,Sicherheit,grünes Licht geben,يدّي الضوء الأخضر,mein Onkologe hat mir ausdrücklich grünes Licht für dosiertes Kraft- und Ausdauertraining gegeben
+15,Sicherheit,dosiert,بجرعات محسوبة / بالتدريج,mein Onkologe hat mir ausdrücklich grünes Licht für dosiertes Kraft- und Ausdauertraining gegeben
+16,Therapie,das Kraft- und Ausdauertraining,تدريب القوة والتحمّل,mein Onkologe hat mir ausdrücklich grünes Licht für dosiertes Kraft- und Ausdauertraining gegeben
+17,Therapie,die gezielte Bewegung,الحركة المستهدفة (المقصودة),gezielte Bewegung ist tatsächlich das beste Mittel dagegen
+18,Therapie,das beste Mittel,أحسن وسيلة / أحسن علاج,gezielte Bewegung ist tatsächlich das beste Mittel dagegen
+19,Therapie,die Kraftübung,تمرين القوة,Dann starten wir heute ganz locker mit zehn Minuten auf dem Sitzergometer und drei einfachen Kraftübungen für Beine und Rücken
+20,Therapie,die Beine,الرجلين,drei einfachen Kraftübungen für Beine und Rücken
+21,Therapie,der Rücken,الضهر,drei einfachen Kraftübungen für Beine und Rücken
+22,Therapie,sich komplett abschießen,يدمّر نفسه بالكامل (يجهد نفسه لآخر حد),"endlich wieder etwas für den eigenen Körper zu tun, ohne mich komplett abzuschießen"
+23,Gerät,das Sitzergometer,دراجة العجلة اللي بقعدة (سيرجومتر),zehn Minuten auf dem Sitzergometer
+24,Gerät,zehn Minuten,عشر دقايق,Dann starten wir heute ganz locker mit zehn Minuten auf dem Sitzergometer
+25,Gerät,der Energiesparmodus,وضع توفير الطاقة,Ihr Körper ist nach der Therapie wie ein Smartphone im Energiesparmodus
+26,Skala,die Skala von eins bis zehn,مقياس من واحد لعشرة,auf einer Skala von eins bis zehn
+27,Skala,die lockere fünf,الخمسة المريحة على المقياس,auf einer Skala von eins bis zehn bleiben wir heute bewusst bei einer lockeren fünf
+28,Skala,bewusst,عن قصد,bleiben wir heute bewusst bei einer lockeren fünf
+29,Skala,der Bewegungsimpuls,دفعة حركة,"wenn wir ihn regelmäßig mit kurzen, angenehmen Bewegungsimpulsen füttern"
+30,Alltag,der eigene Körper,جسمه هو,endlich wieder etwas für den eigenen Körper zu tun
+31,Alltag,die Leistung,الأداء / القدرة,fährt er seine Leistung Woche für Woche wieder hoch
+32,Alltag,Woche für Woche,أسبوع ورا أسبوع,fährt er seine Leistung Woche für Woche wieder hoch
+33,Alltag,füttern,يغذّي,"wenn wir ihn regelmäßig mit kurzen, angenehmen Bewegungsimpulsen füttern"
+34,Alltag,hochfahren,يرفع الأداء تدريجيًا,fährt er seine Leistung Woche für Woche wieder hoch

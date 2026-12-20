@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Krankengymnastik mit.
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Unser Theaterarzt hat mir sechsmal Krankengymnastik verschrieben.
+3,Rezept,der Theaterarzt,دكتور الفرقة (طبيب المسرح),Unser Theaterarzt hat mir sechsmal Krankengymnastik verschrieben.
+4,Rezept,das MRT,الرنين المغناطيسي,Das MRT war zum Glück unauffällig.
+5,Rezept,unauffällig,سليم / مفيش عليه ملاحظات,Das MRT war zum Glück unauffällig.
+6,Klinik,das Schienbein,عظمة القصبة (وشاح الرجل),Sie bringen eine Verordnung für das rechte Schienbein mit.
+7,Klinik,die Schienbeinkante,حافة القصبة,Ich habe ein dumpfes Ziehen an der inneren Schienbeinkante.
+8,Klinik,das Schienbeinkantensyndrom,متلازمة حافة القصبة (الشين سبلينتس),Das bestätigt das klassische Schienbeinkantensyndrom.
+9,Klinik,das dumpfe Ziehen,شد باهت مكتوم,Seit drei Wochen habe ich ein dumpfes Ziehen an der inneren Schienbeinkante.
+10,Klinik,der Ermüdungsbruch,شرخ الإجهاد (كسر من الإرهاق),Ein Ermüdungsbruch wurde sicher ärztlich ausgeschlossen.
+11,Klinik,die Premiere,العرض الأول (البريميير),Vor der neuen Premiere haben wir das Sprungtraining stark gesteigert.
+12,Klinik,das Sprungtraining,تدريب النط / القفز,Vor der Premiere haben wir das Sprungtraining stark gesteigert.
+13,Klinik,der Bühnenboden,أرضية المسرح,Wir haben das Sprungtraining auf dem harten Bühnenboden gesteigert.
+14,Klinik,die Probe,البروفة,Zu Beginn der Probe wärmt es sich noch frei.
+15,Klinik,sich frei wärmen,يسخن ويروح (الألم),Zu Beginn der Probe wärmt es sich noch frei.
+16,Klinik,pochen,يطنّ / ينبض بالألم,Danach pocht die Innenseite des Unterschenkels heftig.
+17,Klinik,der Unterschenkel,الساق (من الركبة لتحت),Danach pocht die Innenseite des Unterschenkels heftig.
+18,Klinik,flächig,منتشر على مساحة,Es ist eher ein flächiger Zug über zehn Zentimeter.
+19,Klinik,der messerscharfe Schmerz,ألم حاد زي السكينة,Spüren Sie einen messerscharfen Schmerz an einem winzigen Punkt?
+20,Klinik,die Ruheschmerzen,ألم وقت الراحة (بالليل),Haben Sie nächtliche Ruheschmerzen?
+21,Klinik,die Sprungbelastung,حمل النط على الجسم,Die plötzliche Steigerung der Sprungbelastung ist der klassische Auslöser.
+22,Untersuchung,die Fußstellung,وضع القدم,Ich schaue mir Ihre Fußstellung beim Landen an.
+23,Untersuchung,die tiefe Wadenmuskulatur,عضلات السمانة العميقة,Ich prüfe die Kraft Ihrer tiefen Wadenmuskulatur.
+24,Untersuchung,der Muskelansatz,أصل العضلة (مكان ارتباطها بالعضم),Ich taste den Muskelansatz entlang des Schienbeins ab.
+25,Untersuchung,abtasten,يتحسس بالفحص,Ich taste den Muskelansatz entlang des Schienbeins vorsichtig ab.
+26,Untersuchung,das Fußgewölbe,قوس القدم,Der tiefe Schienbeinmuskel fängt Ihr Fußgewölbe beim Landen ab.
+27,Therapie,der tiefe Schienbeinmuskel,العضلة العميقة للقصبة (الظنبوبية الخلفية),Der tiefe Schienbeinmuskel ist überlastet.
+28,Therapie,die Knochenhaut,غشاء العضم (السِّمحاق),Er zieht dauerhaft an der Knochenhaut.
+29,Therapie,die Faszientechnik,تقنية فاشيا (تحرير الأنسجة الضامة),Wir lockern die tiefe Wadenmuskulatur mit sanften Faszientechniken.
+30,Therapie,die Kraftausdauer,تحمّل القوة,Wir steigern die Kraftausdauer für weiche Landungen.
+31,Therapie,die Fußgewölbekontrolle,التحكم في قوس القدم,Wir trainieren die kontrollierte Fußgewölbekontrolle.
+32,Therapie,gedämpfte Schuhe,جزمة مبطنة (ممتصة للصدمات),Nutzen Sie für das Bodentraining gut gedämpfte Schuhe.
+33,Alltag,der Ballettmeister,أستاذ الباليه (المدرب),Ich spreche gleich mit unserem Ballettmeister über die Sprungpausen.
+34,Alltag,die Sprungpause,راحة من النط,Ich spreche mit unserem Ballettmeister über die Sprungpausen.

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,beim Bücken,وقت ما ينحني (يبوّس لتحت),beim Bücken nach einer Kiste
+2,Anamnese,die Kiste,الكرتونة / الصندوق,nach einer Kiste voll das Kreuz reingefahren
+3,Anamnese,das Kreuz,وسط الضهر (أسفل الضهر),voll das Kreuz reingefahren
+4,Anamnese,es ist mir ins Kreuz reingefahren,أخد شد مفاجئ في وسطه,Mir ist heute Morgen beim Bücken nach einer Kiste voll das Kreuz reingefahren
+5,Klinik,der Hexenschuss,الشد الحاد في أسفل الضهر (لومباجو),bei einem akuten Hexenschuss
+6,Klinik,akut,حاد (جاي دلوقتي مش مزمن),bei einem akuten Hexenschuss steht Ihre Rückenmuskulatur
+7,Klinik,die Rückenmuskulatur,عضلات الضهر,Ihre Rückenmuskulatur gerade unter Vollalarm
+8,Klinik,unter Vollalarm stehen,في حالة إنذار كامل (متشنجة تمامًا),steht Ihre Rückenmuskulatur gerade unter Vollalarm
+9,Klinik,der Muskel,العضلة,macht der Muskel aus Schutz noch fester zu
+10,Klinik,aus Schutz,من باب الحماية (رد فعل دفاعي),macht der Muskel aus Schutz noch fester zu
+11,Klinik,ins Bein ausstrahlen,بينزل في الرجل (ألم ممتد),Strahlt der Schmerz denn ins Bein aus
+12,Klinik,kribbeln,يحصل نمنمة / تنميل,oder kribbelt der Fuß
+13,Klinik,der Nerv,العصب,kein Nerv gereizt
+14,Klinik,das Kreuzbein,عظمة العجز (أسفل العمود الفقري),quer über dem Kreuzbein
+15,Klinik,klemmen,يشبك / يزنق,es klemmt einfach nur fies
+16,Klinik,fies,بشع / جامد قوي,es klemmt einfach nur fies
+17,Therapie,einrenken,يطقطق / يرجّع الفقرة بمناورة,können Sie mich bitte einfach einmal kräftig einrenken
+18,Therapie,es knackt,بيطلع طقطقة,damit es knackt
+19,Therapie,ruckartig,بحركة مفاجئة وعنيفة,Wenn ich da jetzt ruckartig reinrucke
+20,Therapie,reinrucken,يدفع بقوة جوّه (على الفقرات),Wenn ich da jetzt ruckartig reinrucke
+21,Therapie,die Gewalt,العنف / القوة,Statt Gewalt nehmen wir jetzt die Spannung
+22,Therapie,sanft,لطيف / هادي,mit sanfter Stufenlagerung
+23,Therapie,die Stufenlagerung,وضعية رفع الرجلين بالتدريج,sanfter Stufenlagerung und rhythmischem Schaukeln
+24,Therapie,die Spannung herausnehmen,يفك الشد / يطلع التوتر,nehmen wir jetzt die Spannung mit sanfter Stufenlagerung
+25,Therapie,rhythmisches Schaukeln,هز / تمايل بإيقاع,und rhythmischem Schaukeln heraus
+26,Therapie,lockern,يفك / يرخي,den man erst ruhig lockert
+27,Therapie,zerren,يشد بعنف,statt ruckartig daran zu zerren
+28,Therapie,der verhedderte Sicherheitsgurt,حزام الأمان المتلخبط,wie bei einem verhedderten Sicherheitsgurt
+29,Kommunikation,"verstehen, dass",يتفهم إن,"Ich verstehe, dass Sie das sofort loswerden wollen"
+30,Kommunikation,etwas loswerden wollen,عايز يخلص من الحاجة بسرعة,dass Sie das sofort loswerden wollen
+31,Kommunikation,vernünftig klingen,بيبان منطقي,"Okay, klingt vernünftig"
+32,Kommunikation,die Hauptsache,المهم,"Hauptsache, ich komme hier gleich wieder aufrecht raus"
+33,Alltag,wieder gerade stehen,يقف مفرود تاني,ich wieder gerade stehen kann
+34,Alltag,der Marktleiter,مدير سوبر ماركت,Marktleiter

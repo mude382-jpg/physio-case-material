@@ -1,0 +1,34 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,der Dringlichkeitsvermerk,ملاحظة الاستعجال على الروشتة,Super dass du dich wegen des Dringlichkeitsvermerks auf deinem Rezept so schnell gemeldet hast.
+2,Rezept,die Verordnung,الروشتة / أمر العلاج,Hier ist die Verordnung über sechsmal Krankengymnastik.
+3,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Hier ist die Verordnung über sechsmal Krankengymnastik.
+4,Rezept,der Hausarzt,دكتور الأسرة,Mein Hausarzt meinte ich muss innerhalb von 14 Tagen anfangen.
+5,Rezept,innerhalb von 14 Tagen,في خلال ١٤ يوم,Ich muss innerhalb von 14 Tagen anfangen.
+6,Rezept,die Schiene,الشريحة / الجبيرة,Seit drei Tagen bin ich die Schiene los.
+7,Rezept,die Orthese,الدعامة الطبية,Im Krankenhaus bekam ich eine Orthese.
+8,Klinik,umknicken,يتلوى / يلتوي,Vor fünf Wochen bin ich im Fußballtraining umgeknickt.
+9,Klinik,das Band,الرباط,Das Band selbst ist stabil verheilt und kaum noch geschwollen.
+10,Klinik,der Bruch,كسر,Im Krankenhaus wurde ein Bruch ausgeschlossen.
+11,Klinik,ausschließen,ينفي / يستبعد,Im Krankenhaus wurde ein Bruch ausgeschlossen.
+12,Klinik,der Knöchel,الكاحل,Beim Treppenabsteigen fühlt sich der Knöchel total wackelig an.
+13,Klinik,wackelig,مش ثابت / بيتلخلخ,Der Knöchel fühlt sich total wackelig an.
+14,Klinik,der Ruheschmerz,وجع وقت الراحة,Hast du aktuell noch Ruhe- oder Nachtschmerzen?
+15,Klinik,überwärmt,سخن زيادة عن اللزوم,Ist der Fuß stark überwärmt?
+16,Klinik,unebener Boden,أرض مش مستوية,Nur dieses unsichere Gefühl bei unebenem Boden.
+17,Klinik,geschwollen,وارم / منفخ,Das Band ist kaum noch geschwollen.
+18,Klinik,eingerostet,صدّي / فقد سلاسة حركته,Die kleinen Sensoren im Gelenk sind etwas eingerostet.
+19,Untersuchung,abtasten,يتحسس / يلمس للفحص,Dann taste ich jetzt den Außenknöchel ab.
+20,Untersuchung,der Schubladentest,اختبار الدرج لثبات الرباط,Ich prüfe die Stabilität des Bandes mit einem vorsichtigen Schubladentest.
+21,Untersuchung,die Stabilität,الثبات,Ich prüfe die Stabilität des Bandes.
+22,Untersuchung,der Einbeinstand,الوقوف على رجل واحدة,Ich schaue mir deinen Einbeinstand an.
+23,Untersuchung,der Seitenvergleich,المقارنة بين الرجلين,Ich schaue mir deinen Einbeinstand im Seitenvergleich an.
+24,Therapie,die Gleichgewichtsübungen,تمارين التوازن,Wir starten heute mit Gleichgewichtsübungen auf einer weichen Matte.
+25,Therapie,die weiche Matte,الماتة الطرية,Wir starten mit Gleichgewichtsübungen auf einer weichen Matte.
+26,Therapie,schmerzfrei,من غير وجع,Du musst schmerzfrei auf einem Bein springen können.
+27,Therapie,landen,ينزل / يهبط بأمان,Du musst sicher landen können.
+28,Therapie,die Reaktionszeit,زمن رد الفعل,Unser Ziel ist es diese Reaktionszeit wieder auf Top-Niveau zu bringen.
+29,Therapie,ins Mannschaftstraining einsteigen,يرجع لتمرين الفريق,Ich will nächsten Monat wieder ins Mannschaftstraining einsteigen.
+30,Alltag,der Fußballplatz,ملعب الكورة,Auf den Fußballplatz geht es erst zurück wenn du sicher landen kannst.
+31,Alltag,brennen auf etwas,مشتاق جدًا لحاجة,Ich merke du brennst darauf wieder auf den Platz zu kommen.
+32,Alltag,die ehrliche Einschätzung,التقييم الصريح,Danke für die ehrliche Einschätzung.
+33,Alltag,die Treppe absteigen,ينزل السلم,Beim Treppenabsteigen fühlt sich der Knöchel wackelig an.

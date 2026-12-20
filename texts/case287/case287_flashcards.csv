@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Beschwerden,die Brustwirbelsäule,العمود الفقري الصدري (الفقرات اللي بين الكتفين),nach unserer ersten Behandlung an der Brustwirbelsäule
+2,Beschwerden,der Muskelkater,شد عضلي بعد مجهود (ألم العضل اللي بييجي بعد يوم),einen fiesen Muskelkater zwischen den Schulterblättern
+3,Beschwerden,das Schulterblatt,لوح الكتف,zwischen den Schulterblättern
+4,Beschwerden,der Druck,الإحساس بالشد والضغط,hat sich der Druck danach wieder gelegt?
+5,Beschwerden,der Oberkörper,النص العلوي من الجسم,ich konnte den Oberkörper tatsächlich freier drehen als vorher
+6,Beschwerden,frei drehen,يلف براحته,ich konnte den Oberkörper tatsächlich freier drehen als vorher
+7,Beschwerden,den Termin absagen,يلغي الميعاد,wollte ich den Termin heute fast absagen
+8,Beschwerden,eingerostet,متيبس من قلة الحركة (مصدّي),"wenn Gelenke gelöst wurden, die monatelang eingerostet waren"
+9,Reaktion,die Erstreaktion,رد الفعل الأولي بعد أول جلسة,ist eine klassische Erstreaktion
+10,Reaktion,klassisch,كلاسيكي / معروف ومتوقع,eine klassische Erstreaktion
+11,Reaktion,das Gelenk,المفصل,wenn Gelenke gelöst wurden
+12,Reaktion,ein Gelenk lösen,يفك المفصل ويحرره,"wenn Gelenke gelöst wurden, die monatelang eingerostet waren"
+13,Reaktion,monatelang,لشهور طويلة,die monatelang eingerostet waren
+14,Reaktion,der Tag danach,اليوم اللي بعد الجلسة,Dieser Muskelkater am Tag danach
+15,Reaktion,die Richtung stimmt,الاتجاه صح / إحنا ماشيين صح,"Das zeigt, dass die Richtung stimmt"
+16,Therapie,die Dosis,الجرعة (شدة العلاج),unsere Dosis beim ersten Mal einen Tick zu kräftig war
+17,Therapie,einen Tick zu kräftig,زيادة شوية عن اللازم,unsere Dosis beim ersten Mal einen Tick zu kräftig war
+18,Therapie,einen Gang zurück schalten,يهدّي وينزل مستوى الشدة درجة,heute schalten wir einen Gang zurück
+19,Therapie,sanft arbeiten,يشتغل بلطف وبشدة أقل,arbeiten viel sanfter
+20,Therapie,die Stärke anpassen,يعدّل الشدة,Dass wir die Stärke einfach anpassen können
+21,Therapie,das Gewebe,الأنسجة,Ihr Gewebe reagiert wie ein ungeübter Läufer
+22,Therapie,der ungeübte Läufer,اللي مش متعوّد على الجري,wie ein ungeübter Läufer nach dem ersten Training
+23,Therapie,die manuelle Therapie,العلاج اليدوي,Erstverschlimmerung nach Manueller Therapie
+24,Therapie,die Erstverschlimmerung,تفاقم الأعراض في أول العلاج,Erstverschlimmerung nach Manueller Therapie
+25,Therapie,der Therapieplan,خطة العلاج,Patientin bricht Therapieplan ab
+26,Kommunikation,ehrlich gesagt,بصراحة,Ehrlich gesagt wollte ich den Termin heute fast absagen
+27,Kommunikation,es direkt sagen,يقولها على طول وبصراحة,"Wie gut, dass Sie trotzdem gekommen sind und es mir direkt sagen!"
+28,Kommunikation,trotzdem gekommen,جيت برضه,dass Sie trotzdem gekommen sind
+29,Kommunikation,sich beruhigen,يهدى ويطمن,beruhigt mich total
+30,Kommunikation,weiter machen,يكمّل,dann machen wir weiter
+31,Alltag,am nächsten Tag,تاني يوم,hatte ich am nächsten Tag einen fiesen Muskelkater
+32,Alltag,nach zwei Tagen,بعد يومين,nach zwei Tagen war es weg
+33,Alltag,morgen,بكرة,damit Sie morgen ohne Muskelkater aufwachen
+34,Alltag,aufwachen,يصحى من النوم,damit Sie morgen ohne Muskelkater aufwachen

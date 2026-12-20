@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anatomie,die Achillessehne,وتر أخيل (الوتر اللي ورا الكعب),direkt vor der Achillessehne entfernt
+2,Anatomie,das Fersenbein,عظمة الكعب,Operation am linken Fersenbein
+3,Anatomie,der Schleimbeutel,الكيس المائي (الجراب) اللي بيقلل الاحتكاك بين الوتر والعضم,ein chronisch entzündeter Schleimbeutel
+4,Anatomie,die Wade,السمانة (عضلة الساق من ورا),und teste vorsichtig die Kraft Ihrer Wade
+5,Anatomie,der Knöchel,الكاحل (العضم البارز جنب القدم),der Bereich um den Knöchel
+6,Anatomie,das Sprunggelenk,مفصل الكاحل,die Beweglichkeit Ihres Sprunggelenks nach oben
+7,Klinik,chronisch entzündet,ملتهب بشكل مزمن (مش مرة واحدة وخلصت),mir wurde ein chronisch entzündeter Schleimbeutel
+8,Klinik,entfernen,يشيل / يستأصل بالعملية,direkt vor der Achillessehne entfernt
+9,Klinik,die Narbe,أثر الجرح / الجرح نفسه,die Narbe neben der Sehne ist trocken und reizfrei
+10,Klinik,die Wunde,الجرح,"Schön, dass die Wunde gut verheilt ist!"
+11,Klinik,verheilt,التئم / خف,die Wunde gut verheilt ist
+12,Klinik,geschwollen,وارم,Ist die Ferse aktuell stark geschwollen
+13,Klinik,feuerrot,محمر لون النار (علامة التهاب),feuerrot oder überwärmt
+14,Klinik,überwärmt,سخن زيادة عن الطبيعي,"stark geschwollen, feuerrot oder überwärmt"
+15,Klinik,reizfrei,مش متهيج / هادي,trocken und reizfrei
+16,Klinik,steif,متيبس,morgens ist die Ferse hinten noch steif
+17,Klinik,das Narbengewebe,نسيج الجرح (اللي بيتكوّن مع الالتئام),etwas festes Narbengewebe gebildet
+18,Klinik,der Klebestreifen,شريط لزق (وصف الإحساس بالشد تحت الجلد),wie ein kleiner Klebestreifen
+19,Untersuchung,die Beweglichkeit,مدى الحركة,die Beweglichkeit und Kraft im Fuß wieder aufbauen
+20,Untersuchung,die Kraft,القوة,die Kraft Ihrer Wade
+21,Untersuchung,die Verschieblichkeit,قابلية الحركة والانزلاق تحت الجلد,die Verschieblichkeit der Narbe
+22,Untersuchung,vorsichtig testen,يختبر بحرص,teste vorsichtig die Kraft Ihrer Wade
+23,Therapie,mobilisieren,يحرك / يفك (النسيج اللازق),Wir mobilisieren heute sanft die Narbenregion
+24,Therapie,sanft,هادي / بلطف,sanft die Narbenregion
+25,Therapie,die Kräftigungsübung,تمرين تقوية,leichten Kräftigungs- und Gleichgewichtsübungen
+26,Therapie,die Gleichgewichtsübung,تمرين توازن,Gleichgewichtsübungen im Stand
+27,Therapie,geschmeidig,طري / مرن,dieses Gewebe geschmeidig zu machen
+28,Therapie,eincremen,يدهن كريم,Cremen Sie die Narbe abends behutsam ein
+29,Therapie,hochlegen,يرفع الرجل (لتقليل الورم),legen Sie das Bein nach längeren Spaziergängen kurz hoch
+30,Alltag,der Gärtner,الجنينة (اللي بيشتغل في الجنينة),Ich arbeite als Gärtner in einer Parkanlage
+31,Alltag,die Wiese,النجيلة,laufe viel über Wiesen und Kieswege
+32,Alltag,der Kiesweg,طريق الحصى,über Wiesen und Kieswege
+33,Alltag,uneben,مش مستوي (أرض فيها مطبات),für unebene Parkwege zu trainieren
+34,Alltag,bergauf gehen,يطلع طلعة,beim Bergaufgehen zieht es an der Narbe

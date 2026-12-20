@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Krankengymnastik,العلاج الطبيعي بالحركة والتمارين,"Ja genau, mein Chirurg hat ein Netz zur Verstärkung eingesetzt und mir jetzt sechsmal Krankengymnastik verordnet, damit ich meine Bauchmuskulatur wieder sicher aufbauen kann."
+2,Rezept,das Netz (zur Verstärkung),الشبكة اللي بتتحط لتقوية جدار البطن,"Aber sobald ich mich bücke, um Medikamentenkisten aus den unteren Schubladen zu holen, zieht es an der Narbe, und ich habe Angst, dass das Netz sich wieder lockert."
+3,Rezept,die Operation (OP),العملية,Sie kommen acht Wochen nach einer Operation eines Narbenbruchs an der Bauchdecke zu uns?
+4,Rezept,der Narbenbruch,فتق في مكان الجرح (فتق ما بعد العملية),Sie kommen acht Wochen nach einer Operation eines Narbenbruchs an der Bauchdecke zu uns?
+5,Rezept,die Bauchdecken-OP,عملية في جدار البطن,Diese Vorsicht ist nach einer Bauchdecken-OP ganz verständlich.
+6,Klinik,die Bauchdecke,جدار البطن,"Weil Sie die Bauchdecke aus Schutz geschont haben, übernimmt jetzt der untere Rücken die ganze Haltearbeit – fast so, als hätte man bei einem Gürtel das vordere Teil weggelassen, sodass er nicht mehr rundherum stützt."
+7,Klinik,die Narbe,الجرح (أثر العملية),"Nein, die Narbe ist glatt und trocken verheilt, und beim Husten bleibt alles völlig flach."
+8,Klinik,die Vorwölbung,بروز / انتفاخة بارزة,"Ist die Narbe aktuell stark gerötet, überwärmt, nässt sie oder spüren Sie eine neue Vorwölbung beim Husten?"
+9,Klinik,sich lockern,يترخى / يبقى مش ثابت,"Aber sobald ich mich bücke, um Medikamentenkisten aus den unteren Schubladen zu holen, zieht es an der Narbe, und ich habe Angst, dass das Netz sich wieder lockert."
+10,Klinik,der untere Rücken,أسفل الضهر,"Kein Wunder, dass mir abends auch der untere Rücken etwas wehtut!"
+11,Klinik,wehtun,يوجع,"Kein Wunder, dass mir abends auch der untere Rücken etwas wehtut!"
+12,Klinik,die Bauchmuskulatur,عضلات البطن,"Ja genau, mein Chirurg hat ein Netz zur Verstärkung eingesetzt und mir jetzt sechsmal Krankengymnastik verordnet, damit ich meine Bauchmuskulatur wieder sicher aufbauen kann."
+13,Warnzeichen,gerötet,محمر,"Ist die Narbe aktuell stark gerötet, überwärmt, nässt sie oder spüren Sie eine neue Vorwölbung beim Husten?"
+14,Warnzeichen,überwärmt,سخن زيادة عن الطبيعي,"Ist die Narbe aktuell stark gerötet, überwärmt, nässt sie oder spüren Sie eine neue Vorwölbung beim Husten?"
+15,Warnzeichen,nässen,بينزل منه سوائل,"Ist die Narbe aktuell stark gerötet, überwärmt, nässt sie oder spüren Sie eine neue Vorwölbung beim Husten?"
+16,Warnzeichen,völlig flach bleiben,يفضل مفرطح زي ما هو,"Nein, die Narbe ist glatt und trocken verheilt, und beim Husten bleibt alles völlig flach."
+17,Untersuchung,die Naht,الخياطة,"Gut, dann ist die Naht stabil."
+18,Untersuchung,die Verschieblichkeit,قدرة الجرح إنه يتزحزح,"Ich schaue mir jetzt die Verschieblichkeit der Narbe im Liegen an und prüfe, wie gut Ihre tiefen Bauchmuskeln bei der Atmung mitarbeiten."
+19,Untersuchung,im Liegen,وإنت نايم على ضهرك,"Wir üben heute die sanfte Aktivierung der tiefen Bauchspannung beim Ausatmen im Liegen und zeigen Ihnen, wie Sie in der Apotheke aus den Knien heraus in die unteren Schubladen greifen."
+20,Untersuchung,die tiefen Bauchmuskeln,عضلات البطن العميقة,"Ich schaue mir jetzt die Verschieblichkeit der Narbe im Liegen an und prüfe, wie gut Ihre tiefen Bauchmuskeln bei der Atmung mitarbeiten."
+21,Untersuchung,bei der Atmung mitarbeiten,يشارك في التنفس,"Ich schaue mir jetzt die Verschieblichkeit der Narbe im Liegen an und prüfe, wie gut Ihre tiefen Bauchmuskeln bei der Atmung mitarbeiten."
+22,Erklärung,schonen,يريّح / يحافظ على,"Weil Sie die Bauchdecke aus Schutz geschont haben, übernimmt jetzt der untere Rücken die ganze Haltearbeit – fast so, als hätte man bei einem Gürtel das vordere Teil weggelassen, sodass er nicht mehr rundherum stützt."
+23,Erklärung,die Haltearbeit,شغل التثبيت والحمل,"Weil Sie die Bauchdecke aus Schutz geschont haben, übernimmt jetzt der untere Rücken die ganze Haltearbeit – fast so, als hätte man bei einem Gürtel das vordere Teil weggelassen, sodass er nicht mehr rundherum stützt."
+24,Erklärung,der Gürtel,الحزام,"Weil Sie die Bauchdecke aus Schutz geschont haben, übernimmt jetzt der untere Rücken die ganze Haltearbeit – fast so, als hätte man bei einem Gürtel das vordere Teil weggelassen, sodass er nicht mehr rundherum stützt."
+25,Erklärung,rundherum stützen,يسند من كل ناحية,"Weil Sie die Bauchdecke aus Schutz geschont haben, übernimmt jetzt der untere Rücken die ganze Haltearbeit – fast so, als hätte man bei einem Gürtel das vordere Teil weggelassen, sodass er nicht mehr rundherum stützt."
+26,Erklärung,mit ins Boot holen,يرجّعه يشارك معانا (تعبير مجازي),"Unser Ziel ist es, den tiefen Bauchmuskel wieder sanft mit ins Boot zu holen."
+27,Therapie,die tiefe Bauchspannung,شد البطن العميق,"Wir üben heute die sanfte Aktivierung der tiefen Bauchspannung beim Ausatmen im Liegen und zeigen Ihnen, wie Sie in der Apotheke aus den Knien heraus in die unteren Schubladen greifen."
+28,Therapie,beim Ausatmen,وقت الزفير,"Wir üben heute die sanfte Aktivierung der tiefen Bauchspannung beim Ausatmen im Liegen und zeigen Ihnen, wie Sie in der Apotheke aus den Knien heraus in die unteren Schubladen greifen."
+29,Therapie,die Aktivierung,التنشيط,"Wir üben heute die sanfte Aktivierung der tiefen Bauchspannung beim Ausatmen im Liegen und zeigen Ihnen, wie Sie in der Apotheke aus den Knien heraus in die unteren Schubladen greifen."
+30,Therapie,aus den Knien heraus greifen,تنزل من ركبتك عشان توصّل لحاجة تحت,"Wir üben heute die sanfte Aktivierung der tiefen Bauchspannung beim Ausatmen im Liegen und zeigen Ihnen, wie Sie in der Apotheke aus den Knien heraus in die unteren Schubladen greifen."
+31,Therapie,schweres Heben über zehn Kilo,رفع الأثقال اللي أكتر من عشرة كيلو,Schweres Heben über zehn Kilo vermeiden Sie noch weitere vier Wochen.
+32,Alltag,die Apotheke,الصيدلية,Wie fühlen Sie sich aktuell bei Ihren täglichen Aufgaben in der Apotheke oder zu Hause?
+33,Alltag,der Verkaufstisch,كاونتر البيع,Beim Stehen hinter dem Verkaufstisch geht es schon ganz gut.
+34,Alltag,die unteren Schubladen,الأدراج اللي تحت,"Aber sobald ich mich bücke, um Medikamentenkisten aus den unteren Schubladen zu holen, zieht es an der Narbe, und ich habe Angst, dass das Netz sich wieder lockert."

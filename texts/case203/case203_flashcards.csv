@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Asthma bronchiale,الربو الشعبي,Asthma bronchiale mit dysfunktionaler Atmung
+2,Klinik,das Asthma,الأزمة / الربو,mein Asthma sei mit dem Spray eigentlich super eingestellt
+3,Klinik,das Spray,البخاخة,mein Asthma sei mit dem Spray eigentlich super eingestellt
+4,Klinik,eingestellt sein,متظبط بالعلاج,mein Asthma sei mit dem Spray eigentlich super eingestellt
+5,Klinik,der Lungenfacharzt,دكتور الرئة (أخصائي الصدر),Mein Lungenfacharzt meinte
+6,Klinik,die dysfunktionale Atmung,التنفس غير الوظيفي,Atemtherapie: Asthma bronchiale mit dysfunktionaler Atmung
+7,Klinik,die Hyperventilationsneigung,الميل للفرط التنفسي,mit dysfunktionaler Atmung / Hyperventilationsneigung
+8,Klinik,die Atemtherapie,علاج التنفس,Atemtherapie: Asthma bronchiale
+9,Symptom,das Klassenzimmer,الفصل (فصل المدرسة),sobald es im Klassenzimmer laut wird
+10,Symptom,keine Luft mehr kriegen,مابقدرش أتنفس خلاص,kriege ich plötzlich keine Luft mehr
+11,Symptom,kribbeln,يحصل كريب / تنميل,meine Finger kribbeln
+12,Symptom,das Kribbeln,الكريب / التنميل,Dieses Kribbeln in den Fingern plus das Gefühl
+13,Symptom,das Gefühl,الإحساس,"das Gefühl, nicht richtig durchatmen zu können"
+14,Symptom,durchatmen,يتنفس بعمق ويكمّل نفسه,nicht richtig durchatmen zu können
+15,Symptom,der Stress,التوتر,dass Sie unter Stress unbemerkt zu schnell und zu flach oben in die Brust atmen
+16,Symptom,die Brust,الصدر (من فوق),oben in die Brust atmen
+17,Symptom,die Schultern,الكتاف,sinken die Schultern sofort runter
+18,Symptom,nachlassen,يخف,das Kribbeln in den Händen lässt nach
+19,Symptom,die Hände,الإيدين,das Kribbeln in den Händen lässt nach
+20,Erklärung,das Zeichen,العلامة,ist ein klassisches Zeichen dafür
+21,Erklärung,unbemerkt,من غير ما تحس,dass Sie unter Stress unbemerkt zu schnell
+22,Erklärung,zu flach atmen,يتنفس بضحل,zu schnell und zu flach oben in die Brust atmen
+23,Erklärung,der Sauerstoff,الأكسجين,ich bekäme zu wenig Sauerstoff
+24,Erklärung,nach Luft schnappen,يشهق ورا نفسه,müsste deshalb noch tiefer und schneller nach Luft schnappen
+25,Erklärung,der Trugschluss,الفهم الغلط,Genau das ist der Trugschluss
+26,Erklärung,randvoll,مليان لآخره,Ihre Lunge ist schon randvoll mit Luft
+27,Erklärung,leeren,يتفضّى,sie wird nur nicht mehr richtig geleert
+28,Erklärung,der Luftballon,البالونة,Weil Ihre Lunge bei Stress wie ein Luftballon ist
+29,Therapie,die Lippenbremse,الزفير من بين الشفايف (ليبنبريمز),Probieren Sie jetzt mal im Sitzen die Lippenbremse aus
+30,Therapie,durch die Nase einatmen,شهيق من المناخير,ganz ruhig durch die Nase einatmen
+31,Therapie,auspusten,يزفر براحة,"lange, entspannt gegen die locker geschlossenen Lippen auspusten"
+32,Therapie,die locker geschlossenen Lippen,الشفايف المقفولة بشكل مرتخي,gegen die locker geschlossenen Lippen auspusten
+33,Therapie,die Luft rauslassen,يسيب الهوا يخرج,aus dem man immer nur ein kleines bisschen Luft rauslässt
+34,Alltag,die Lehrerin,مدرسة,Hyperventilationsneigung (Lehrerin)

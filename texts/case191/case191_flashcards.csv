@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Schlaganfall,الجلطة الدماغية,durch die Lähmung nach dem Schlaganfall
+2,Klinik,die Lähmung,الشلل (فقدان القدرة على الحركة),durch die Lähmung nach dem Schlaganfall hängt der Oberarmkopf etwas tief
+3,Klinik,die Schultersubluxation,ارتخاء في مفصل الكتف (خلع جزئي),das nennt man Schultersubluxation
+4,Klinik,der Oberarmkopf,رأس عظمة العضد,hängt der Oberarmkopf etwas tief in der Pfanne
+5,Klinik,die Pfanne,تجويف المفصل,hängt der Oberarmkopf etwas tief in der Pfanne
+6,Klinik,die Schultermuskeln,عضلات الكتف,Weil die Schultermuskeln im Moment wie ausgeschaltete Aufzugseile sind
+7,Klinik,die Schulterblattmuskulatur,عضلات لوح الكتف,Wir aktivieren jetzt behutsam die Schulterblattmuskulatur im Sitz
+8,Klinik,die Gelenkkapsel,كبسولة المفصل,sodass das Eigengewicht des Arms an der Gelenkkapsel zieht
+9,Klinik,das Eigengewicht,وزن الطرف نفسه,das Eigengewicht des Arms an der Gelenkkapsel zieht
+10,Klinik,die Reha,التأهيل (العلاج بعد المستشفى),seit der Entlassung aus der Reha
+11,Klinik,die Nachsorge,المتابعة بعد العلاج,Schlaganfall-Nachsorge mit schmerzhafter spastischer Schultersubluxation
+12,Klinik,spastisch,تشنجي,mit schmerzhafter spastischer Schultersubluxation
+13,Symptom,der Schmerz,الألم,ist der Schmerz sofort weg
+14,Symptom,der Zug,الشد,"merken Sie, wie der Zug oben sofort nachlässt"
+15,Symptom,es zieht,بيشد / فيه شد,beim Aufstehen immer so zieht
+16,Symptom,wehtun,يوجع,Tut es denn nachts beim Liegen weh?
+17,Symptom,das Schulterdach,سقف الكتف,zieht es ordentlich oben am Schulterdach
+18,Symptom,der linke Arm,الدراع الشمال,der linke Arm nach vorne fällt
+19,Symptom,nachlassen,يخف / يهدى,wie der Zug oben sofort nachlässt
+20,Untersuchung,zeigen,يورّي,Zeigen Sie mal her
+21,Untersuchung,die gesunde Seite,الناحية السليمة,auf der gesunden rechten Seite liege
+22,Untersuchung,sich setzen,يقعد,Setzen Sie sich mal ganz bequem hier an den Tisch
+23,Untersuchung,der Ellbogen,الكوع,sobald der Ellbogen gestützt ist
+24,Therapie,stützen,يسند,"sobald der Ellbogen gestützt ist, ist der Schmerz sofort weg"
+25,Therapie,aktivieren,ينشّط,Wir aktivieren jetzt behutsam
+26,Therapie,behutsam,بالراحة / بلطف,Wir aktivieren jetzt behutsam die Schulterblattmuskulatur
+27,Therapie,im Sitz,في وضع القعاد,die Schulterblattmuskulatur im Sitz
+28,Therapie,das Aufzugseil,سلك الأسانسير (تشبيه),wie ausgeschaltete Aufzugseile sind
+29,Lagerung,das Kissen,المخدة,legen Sie den linken Unterarm auf dieses dicke Kissen vor sich
+30,Lagerung,das feste Kissen,المخدة الثابتة,legen Sie sich immer ein festes Kissen unter den linken Arm
+31,Lagerung,beim Schlafen,وقت النوم,beim Schlafen auf der rechten Seite
+32,Alltag,aufstehen,يقوم من مكانه,weil meine linke Schulter seit der Entlassung aus der Reha beim Aufstehen immer so zieht
+33,Alltag,herfahren,يوصّلها بالعربية,Mein Mann hat mich heute extra hergefahren
+34,Alltag,erklären,يشرح,hat mir in der Klinik niemand so deutlich erklärt

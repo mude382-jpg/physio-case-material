@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Umknicktrauma,إصابة الالتواء المفاجئ للكاحل,Mein Umknicktrauma am rechten Sprunggelenk ist zwar längst verheilt und stabil
+2,Anatomie,das Sprunggelenk,مفصل الكاحل,am rechten Sprunggelenk
+3,Klinik,verheilt,خفّ واتشفي,längst verheilt und stabil
+4,Klinik,stabil,ثابت ومستقر,längst verheilt und stabil
+5,Untersuchung,in die Knie gehen,ينزل في قعدة (يثني ركبه),wenn ich in die Knie gehe
+6,Klinik,klemmen,يزنق / يحشر,klemmt es vorne in der Beuge
+7,Klinik,die Beuge,ثنية الكاحل (منطقة الانثناء),klemmt es vorne in der Beuge
+8,Klinik,der Keil,وتد صغير بيزنق,als würde ein kleiner Keil blockieren
+9,Klinik,blockieren,يقفل / يعمل عائق,als würde ein kleiner Keil blockieren
+10,Untersuchung,der Stellungsfehler,خلل في وضع العظمة (وضعها مش مظبوط),ein klassischer Stellungsfehler des Sprungbeins
+11,Anatomie,das Sprungbein,عظمة الكاحل (التالوس),das Sprungbein gleitet beim Beugen nicht sauber nach hinten
+12,Klinik,die Distorsion,التواء,nach einer Distorsion
+13,Klinik,gleiten,ينزلق / يتحرك انزلاقي,das Sprungbein gleitet beim Beugen nicht sauber nach hinten
+14,Anatomie,das Schienbein,عظمة الساق (الظنبوب),unter das Schienbein
+15,Therapie,die Mobilisation with Movement (MWM),التحريك مع الحركة,'Mobilisation with Movement' nach Mulligan
+16,Therapie,nach Mulligan,على طريقة موليغان,'Mobilisation with Movement' nach Mulligan
+17,Therapie,lösen,يفك / يحل المشكلة,Das lösen wir jetzt mit einer
+18,Therapie,drücken,يضغط,drückst du während ich mich bewege
+19,Therapie,der Mobilisationsgurt,الحزام اللي بيتلف حوالين المفصل للتحريك,Ich lege diesen breiten Mobilisationsgurt
+20,Therapie,breit,عريض,diesen breiten Mobilisationsgurt
+21,Anatomie,das Becken,الحوض,um mein Becken und dein Schienbein
+22,Therapie,sanft,بلطف / بهدوء,schiebe das Schienbein sanft nach vorne
+23,Anatomie,der Daumen,الإبهام,während mein Daumen das Sprungbein nach hinten hält
+24,Anatomie,die Fußspitze,مقدمة القدم (ناحية صوابع الرجل),über die Fußspitze vor
+25,Untersuchung,schmerzfrei,من غير ألم,"Komplett schmerzfrei, oder?"
+26,Therapie,halten,يمسك / يثبّت,solange du mit dem Gurt hältst
+27,Anatomie,der Gelenkpartner,سطح المفصل اللي بيشتغل مع التاني,die Gelenkpartner wieder sauber in ihre Spur führen
+28,Therapie,die Spur,المسار,in ihre Spur führen
+29,Therapie,anheben,يرفع شوية,"wie eine Tür, die kurz angehoben wird"
+30,Therapie,schleifen,يحتك / يجر على الأرض,damit sie nicht mehr am Boden schleift
+31,Therapie,die Wiederholung,تكرار,Nach zehn Wiederholungen
+32,Therapie,speichern,يخزّن / يسجّل,speichert dein Gelenk diese freie Bahn ab
+33,Alltag,die freie Bahn,المسار الحر,diese freie Bahn
+34,Alltag,der Boden,الأرض,am Boden schleift

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen eine Verordnung über Manuelle Lymphdrainage für beide Beine mit?
+2,Rezept,die Manuelle Lymphdrainage (MLD),التصريف اللمفاوي اليدوي,Sie bringen eine Verordnung über Manuelle Lymphdrainage mit?
+3,Rezept,die komplexe physikalische Entstauungstherapie (KPE),العلاج الطبيعي المركّب لإزالة الاحتباس,Mein Phlebologe hat mir komplexe physikalische Entstauungstherapie verordnet.
+4,Rezept,der Phlebologe,دكتور الأوعية,Mein Phlebologe hat mir eine Verordnung gegeben.
+5,Rezept,die Kompressionsstrümpfe,الجوارب الضاغطة,Meine Beine schmerzen und schwellen trotz Kompressionsstrümpfen abends an.
+6,Klinik,das Lipo-Lymphödem,وذمة شحمية-لمفاوية (شحم زايد ضغط على اللمف),Die Diagnose ist ein Lipo-Lymphödem Stadium II.
+7,Klinik,die Schwellung,التورّم,Meine Beine schwellen abends extrem an.
+8,Klinik,der Unterschenkel,السمانة (الرجل تحت الركبة),Schon ab dem frühen Nachmittag fühlen sich meine Unterschenkel prall und druckempfindlich an.
+9,Klinik,prall,مشدود / منفوخ,Meine Unterschenkel fühlen sich prall an.
+10,Klinik,druckempfindlich,بيوجع لما يتلمس,Meine Unterschenkel fühlen sich druckempfindlich an.
+11,Klinik,die Druckempfindlichkeit,الحساسية للألم عند اللمس,Diese Druckempfindlichkeit ist sehr typisch.
+12,Klinik,die Rötung,الاحمرار,Haben Sie eine plötzliche einseitige Rötung bemerkt?
+13,Klinik,die Überwärmung,سخونة الجلد,Haben Sie eine Überwärmung der Haut bemerkt?
+14,Klinik,die Wundrose (Erysipel),الحمرة (التهاب بكتيري في الجلد),Damit schließen wir eine akute Thrombose oder Wundrose aus.
+15,Klinik,die Thrombose,الجلطة,Damit schließen wir eine akute Thrombose aus.
+16,Klinik,die Atemnot,ضيق النفس,Haben Sie Fieber oder Atemnot bemerkt?
+17,Untersuchung,der Beinumfang,محيط الرجل,Ich messe jetzt an festgelegten Punkten Ihren Beinumfang.
+18,Untersuchung,die Gewebespannung,شد الأنسجة,Ich prüfe behutsam die Gewebespannung an Knöcheln und Waden.
+19,Untersuchung,der Knöchel,الكعب,Im Bereich der Knöchel hat sich Gewebeflüssigkeit eingelagert.
+20,Untersuchung,die Wade,السمانة (عضلة الساق من ورا),Durch das lange Stehen fehlt die natürliche Muskelpumpe der Waden.
+21,Untersuchung,sich einlagern,يتجمّع / يترسّب في الأنسجة,Im Bereich der Knöchel und Schienbeine hat sich deutlich Gewebeflüssigkeit eingelagert.
+22,Therapie,die Muskelpumpe,مضخة العضلة,"Wippen Sie auf den Zehenspitzen, um die Wadenpumpe zu aktivieren."
+23,Therapie,entstauend,بيزيل الاحتباس,"Wir beginnen heute mit einer sanften, entstauenden Lymphdrainage."
+24,Therapie,die Kurzzugbandage,أربطة قصيرة الشد,Anschließend legen wir spezielle Kurzzugbandagen an.
+25,Therapie,eine Bandage anlegen,يلفّ الرباط,"Wir legen spezielle Kurzzugbandagen an, damit das Ergebnis hält."
+26,Therapie,die Kompression einstellen,يظبّط الضغط,"Unser Ziel ist es, Ihre Kompression optimal einzustellen."
+27,Therapie,den Abfluss anregen,ينشّط الصرف,"Unser Ziel ist es, den Abfluss anzuregen."
+28,Therapie,auf den Zehenspitzen wippen,يرفع وينزل على أطراف صوابع رجله,Wippen Sie im Salon zwischendurch immer wieder auf den Zehenspitzen.
+29,Alltag,der Ladenschluss,قفل المحل,"Schön, dass Sie nach Ladenschluss noch zu uns gekommen sind."
+30,Alltag,am Stück,ورا بعض / متواصل,Ich stehe oft zehn Stunden am Stück am Waschbecken und Schneidestuhl.
+31,Alltag,das Waschbecken,حوض غسيل الشعر,Ich stehe oft zehn Stunden am Stück am Waschbecken.
+32,Alltag,der Schneidestuhl,كرسي القص,Ich stehe oft am Waschbecken und Schneidestuhl.
+33,Alltag,die Arbeitsschuhe,جزمة الشغل,Abends passen mir meine bequemen Arbeitsschuhe kaum noch.
+34,Alltag,die Friseurmeisterin,مصففة شعر ماستر (صاحبة صنعة),Ich bin Friseurmeisterin und stehe oft zehn Stunden am Stück.

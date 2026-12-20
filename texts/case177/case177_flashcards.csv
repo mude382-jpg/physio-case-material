@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Langfristverordnung,روشتة طويلة المدى (بتتجدد),Meine Neurologin hat mir wieder eine Langfristverordnung mitgegeben
+2,Rezept,die Neurologin,دكتورة الأعصاب,Meine Neurologin hat mir wieder eine Langfristverordnung mitgegeben
+3,Rezept,die Gelenke locker halten,يخلي المفاصل مرنة,wir sollen meine Gelenke locker halten
+4,Rezept,die Atmung unterstützen,يدعم التنفس,die Atmung unterstützen
+5,Rezept,die Muskeln überlasten,يحمل على العضلات أكتر من طاقتها,ohne die Muskeln zu überlasten
+6,Klinik,die ALS (Amyotrophe Lateralsklerose),التصلب الجانبي الضموري,Genau das ist bei ALS unser wichtigster Grundsatz
+7,Klinik,das Greifen,القبض / المسك,Das Greifen mit der rechten Hand wird etwas mühsamer
+8,Klinik,mühsam,متعب / بياخد مجهود,wird etwas mühsamer
+9,Klinik,die rechte Hand,الإيد اليمين,Das Greifen mit der rechten Hand
+10,Klinik,auf dem Rücken liegen,ينام على ضهره,beim Liegen auf dem Rücken
+11,Klinik,das Durchatmen,التنفس العميق,dass das tiefere Durchatmen mehr Kraft kostet
+12,Klinik,die Kraft kosten,ياخد مجهود / يستهلك قوة,dass das tiefere Durchatmen mehr Kraft kostet
+13,Klinik,die Luftnot,ضيقة النفس,nachts Luftnot beim flachen Liegen
+14,Klinik,flach liegen,ينام مستوي,nachts Luftnot beim flachen Liegen
+15,Klinik,dumpfe Kopfschmerzen,صداع تقيل مكتوم,morgens oft dumpfe Kopfschmerzen
+16,Klinik,das Kopfteil,رأس السرير,Wenn ich das Kopfteil vom Bett etwas höher stelle
+17,Klinik,das schwere Gefühl,الإحساس بالثقل,nimmt sofort dieses schwere Gefühl aus den Schultern
+18,Untersuchung,die Liege,تخت العلاج,Legen Sie sich mal ganz bequem hier auf die Liege
+19,Untersuchung,sanft durchbewegen,يحرك بلطف,"ich bewege Ihre Schultern, Hände und Beine jetzt sanft durch"
+20,Untersuchung,die Sehne,الوتر,damit keine Sehne verkürzt
+21,Untersuchung,sich verkürzen,يقصر,damit keine Sehne verkürzt
+22,Therapie,der Grundsatz,المبدأ الأساسي,unser wichtigster Grundsatz
+23,Therapie,erhalten und entlasten,نحافظ ونخفف الحمل,erhalten und entlasten
+24,Therapie,auspowern,يستنزف الطاقة,niemals auspowern
+25,Therapie,goldrichtig,صح مية في المية,Das Hochstellen des Kopfteils ist goldrichtig
+26,Therapie,der Atemzug,النفس,ruhige Atemzüge in die Flanken
+27,Therapie,die Flanken,الجانبين (الأضلاع),ruhige Atemzüge in die Flanken
+28,Therapie,das passive Durchbewegen,التحريك السلبي,Dieses passive Durchbewegen nimmt sofort
+29,Therapie,das Energie-Budget,ميزانية الطاقة,nur ein begrenztes Energie-Budget
+30,Therapie,das Sparbuch,دفتر التوفير,wie ein Sparbuch
+31,Alltag,im Alltag zurechtkommen,يتدبر أموره في يومه,Wie sind Sie denn diese Woche im Alltag zurechtgekommen
+32,Alltag,die Alltagsbewegung,الحركة اليومية,damit jede Alltagsbewegung so wenig Kraft wie möglich verbraucht
+33,Alltag,verbrauchen,يستهلك,so wenig Kraft wie möglich verbraucht
+34,Alltag,ruhig durchschlafen,ينام طول الليل بهدوء,schlafe ich ruhig durch

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتب فيها),eine Verordnung über Krankengymnastik für den rechten Vorfuß
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Krankengymnastik für den rechten Vorfuß
+3,Rezept,der Vorfuß,مقدمة القدم (الجزء اللي قدام من القدم),für den rechten Vorfuß
+4,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat im Röntgenbild eine beginnende Einsteifung
+5,Rezept,das Röntgenbild,أشعة إكس,mein Orthopäde hat im Röntgenbild
+6,Klinik,der Hallux rigidus,تيبس إصبع القدم الكبير,einen Hallux rigidus
+7,Klinik,das Großzehengrundgelenk,مفصل إصبع القدم الكبير (قاعدته),des rechten Großzehengrundgelenks
+8,Klinik,die Einsteifung,التيبس / قفل المفصل,beginnende Einsteifung des rechten Großzehengrundgelenks
+9,Klinik,beginnend,في بدايته / لسه بيبدأ,eine beginnende Einsteifung
+10,Klinik,die Beweglichkeit,المرونة / مدى الحركة,um die Beweglichkeit lange zu erhalten.
+11,Klinik,der Alltag,الحياة اليومية,Wann spüren Sie das Gelenk im Alltag am stärksten?
+12,Klinik,der Fahrkartenkontrolleur,كمسري تذاكر,Ich arbeite als Fahrkartenkontrolleur in S-Bahnen und Bussen
+13,Klinik,auf den Beinen sein,يبقى واقف على رجليه طول اليوم,und bin den ganzen Tag auf den Beinen.
+14,Klinik,abrollen,يلف على القدم وهو ماشي (حركة اللف),beim zügigen Gehen über den großen Zeh abrolle
+15,Klinik,der große Zeh,إصبع القدم الكبير,über den großen Zeh
+16,Klinik,die Stufe,درجة السلم,"oder eine Stufe hochsteige,"
+17,Klinik,das Stechen,وخزة / وخز,Dieses Stechen beim Abrollen nach oben ist ganz typisch.
+18,Klinik,der Gichtanfall,نوبة النقرس,wie bei einem akuten Gichtanfall?
+19,Untersuchung,feuerrot,أحمر نار,"Ist das Gelenk aktuell feuerrot,"
+20,Untersuchung,überwärmt,سخن زيادة,"feuerrot, stark überwärmt"
+21,Untersuchung,die Entzündung,الالتهاب,"Gut, dann liegt keine akute Entzündung vor."
+22,Untersuchung,behutsam,بحِرص / بهدوء,Ich prüfe jetzt behutsam die Beweglichkeit
+23,Untersuchung,die Fußsohlenmuskulatur,عضلات باطن القدم,schaue mir die Fußsohlenmuskulatur an
+24,Untersuchung,das Abrollverhalten,طريقة لف القدم وإحنا ماشيين,beobachte Ihr Abrollverhalten im Stand.
+25,Untersuchung,der Gelenkspalt,المسافة بين عضم المفصل,"Der Gelenkspalt im Großzehengrundgelenk ist etwas enger geworden,"
+26,Untersuchung,anstoßen,يخبط في حاجة,sodass die Knochen beim Hochbiegen des Zehs oben leicht anstoßen
+27,Therapie,die Mobilisation,تحريك المفصل,und mir gezielte Mobilisation verschrieben.
+28,Therapie,die Traktion,شد خفيف للمفصل,Großzehengrundgelenk mit sanfter Traktion
+29,Therapie,die Fußsohlenfaszie,لفة باطن القدم (الفاشيا),und lockern die Fußsohlenfaszie.
+30,Therapie,lockern,يرخي,lockern die Fußsohlenfaszie.
+31,Therapie,die Fußmuskulatur,عضلات القدم,und die Fußmuskulatur zu stärken.
+32,Schuhwerk,die Sohle,نعل الجزمة,"Schuhe mit einer etwas steiferen, leicht abgerundeten Sohle,"
+33,Schuhwerk,abgerundet,متدوّر,"leicht abgerundeten Sohle,"
+34,Schuhwerk,entlasten,يريّح / يخفف الحمل,"Sohle, damit das Gelenk beim Abrollen entlastet wird."

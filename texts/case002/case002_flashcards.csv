@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / ورقة العلاج,Darf ich einmal einen Blick auf Ihre Verordnung werfen?
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,Mein Orthopäde hat mir sechsmal Manuelle Therapie aufgeschrieben.
+3,Rezept,sechsmal,ست مرات / ست جلسات,Mein Orthopäde hat mir sechsmal Manuelle Therapie aufgeschrieben.
+4,Rezept,aufschreiben,يكتب روشتة / يوصف علاج,Mein Orthopäde hat mir sechsmal Manuelle Therapie aufgeschrieben.
+5,Rezept,die Angaben,البيانات المكتوبة في الروشتة,Die Angaben sind vollständig und gültig.
+6,Rezept,gültig,ساري / صالح,Die Angaben sind vollständig und gültig.
+7,Klinik,das Impingement-Syndrom,متلازمة الانحجاز في الكتف,Mein Orthopäde hat mir sechsmal Manuelle Therapie wegen eines Impingement-Syndroms aufgeschrieben.
+8,Klinik,die Schulterschmerzen,وجع الكتف,Seit wann plagen Sie diese Schulterschmerzen?
+9,Klinik,plagen,يعذّب / يضايق على طول,Seit wann plagen Sie diese Schulterschmerzen?
+10,Klinik,der schmerzhafte Bogen,القوس المؤلم وقت رفع الإيد,Man erkennt deutlich einen schmerzhaften Bogen zwischen 70 und 120 Grad.
+11,Klinik,verkürzt,متقصر / مشدود وقصير,Ihre Brustmuskulatur ist stark verkürzt.
+12,Klinik,die Brustmuskulatur,عضلات الصدر,Ihre Brustmuskulatur ist stark verkürzt.
+13,Klinik,die Sehne,الوتر,Durch die Muskelspannung wird der Raum zu eng und die Sehne reibt.
+14,Klinik,das Kribbeln,تنميل / نمنمة,In den Fingern kribbelt auch nichts.
+15,Klinik,gerädert sein,يبقى مهدود ومكسر من التعب,Tagsüber bin ich völlig gerädert.
+16,Untersuchung,die Beweglichkeit,مرونة الحركة / مدى الحركة,Ich möchte mir die aktive und passive Beweglichkeit Ihrer Schulter ansehen.
+17,Untersuchung,die Rotatorenmanschette,الكفة المدورة (عضلات وأوتار الكتف),Ich teste die Kraft der Rotatorenmanschette gegen meinen leichten Widerstand.
+18,Untersuchung,der Widerstand,المقاومة,Ich teste die Kraft gegen meinen leichten Widerstand.
+19,Untersuchung,abtasten,يتحسس بيده أثناء الفحص,Darf ich Ihre Schulter und das Schulterblatt dabei abtasten?
+20,Untersuchung,das Schulterblatt,لوح الكتف,Darf ich Ihre Schulter und das Schulterblatt dabei abtasten?
+21,Untersuchung,das Gelenk,المفصل,Stellen Sie sich das Gelenk wie ein Dach vor.
+22,Therapie,dehnen,يمدد / يشد العضلة,Heute dehne ich zuerst Ihre Brustmuskulatur.
+23,Therapie,mobilisieren,يحرك المفصل بلطف,Ich mobilisiere das Gelenk sanft.
+24,Therapie,sanft,بلطف / بهدوء,Ich mobilisiere das Gelenk sanft.
+25,Therapie,Platz schaffen,يوسّع المساحة,"Unser Ziel ist es, wieder Platz zu schaffen."
+26,Therapie,durchschlafen,ينام الليل كله من غير ما يصحى,Damit Sie nachts durchschlafen und schmerzfrei arbeiten können.
+27,Therapie,reiben,يحتك / يفرك,Die Sehne reibt.
+28,Alltag,die Grundschullehrerin,مدرسة ابتدائي,Ich bin Grundschullehrerin.
+29,Alltag,die Tafel,السبورة,"Jedes Mal, wenn ich hoch an die Tafel schreibe, sticht es heftig."
+30,Alltag,auf Brusthöhe,على مستوى الصدر,Schreiben Sie in der Schule vorerst nur auf Brusthöhe an die Tafel.
+31,Alltag,das Kissen,المخدة,Legen Sie sich nachts ein kleines Kissen unter den rechten Unterarm.
+32,Alltag,der Unterarm,الساعد,Legen Sie sich nachts ein kleines Kissen unter den rechten Unterarm.
+33,Alltag,auf die Seite rollen,يتقلب على جنبه,"Ich wache ständig auf, wenn ich aus Versehen auf die rechte Seite rolle."
+34,Alltag,einleuchtend,مقنع ومنطقي,Das klingt sehr einleuchtend.

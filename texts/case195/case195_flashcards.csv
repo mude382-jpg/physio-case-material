@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Syringomyelie,التكهف النخاعي — تجويف فيه سائل جوّه النخاع الشوكي,bei meiner Syringomyelie dringend Physiotherapie empfohlen
+2,Klinik,die dissoziierte Empfindungsstörung,اضطراب إحساس منفصل: الألم والحرارة بيضيعوا واللمس لسه شغال,dissoziierter Empfindungsstörung
+3,Klinik,das Temperaturempfinden,الإحساس بالحرارة,für Schmerz- und Temperaturempfinden in den Händen
+4,Klinik,die Berührung,اللمس,während Berührung meist noch normal gespürt wird
+5,Klinik,die Kraft in den Fingern,قوة الصوابع,Hat sich die Kraft in den Fingern denn zuletzt verändert?
+6,Klinik,das Tongefäß,إناء طيني صغير,Kleine Tongefäße zu formen
+7,Klinik,mühsam,متعب / بياخد مجهود,wird etwas mühsamer
+8,Klinik,das Schulterblatt,لوح الكتف,zwischen den Schulterblättern habe ich oft ein dumpfes Ziehen
+9,Klinik,das Ziehen,شد / سحب,ein dumpfes Ziehen
+10,Befund,das klassische Zeichen,العلامة الكلاسيكية,ist ein klassisches Zeichen
+11,Befund,die typische Störung,الاضطراب النموذجي,diese typische Störung für Schmerz- und Temperaturempfinden
+12,Arzt,der Neurochirurg,جراح الأعصاب,Mein Neurochirurg hat mir bei meiner Syringomyelie
+13,Arzt,die Physiotherapie,العلاج الطبيعي,dringend Physiotherapie empfohlen
+14,Arzt,dringend empfehlen,ينصح بشكل ملحّ وعاجل,empfohlen – vor allem
+15,Sicherheit,der Pressdruck,ضغط الدفع (الكبس على البطن والصدر),starken Pressdruck im Bauch- und Brustraum
+16,Sicherheit,der Bauch- und Brustraum,البطن والصدر,im Bauch- und Brustraum
+17,Sicherheit,das schwere Heben,شيل الأحمال التقيلة,also schweres Heben oder Luftanhalten
+18,Sicherheit,das Luftanhalten,حبس النفس,schweres Heben oder Luftanhalten
+19,Sicherheit,vermeiden,يتجنّب,"konsequent vermeiden, damit der Druck"
+20,Sicherheit,der Rückenmarkskanal,قناة النخاع الشوكي,damit der Druck im Rückenmarkskanal nicht ansteigt
+21,Sicherheit,ansteigen,يزيد / يرتفع,nicht ansteigt. Einverstanden?
+22,Sicherheit,einverstanden,موافق؟,Einverstanden?
+23,Therapie,aufrecht sitzen,يقعد مستوي وضهره مفرود,Setzen Sie sich mal bitte ganz aufrecht hier hin
+24,Therapie,die Fingerkoordination,تناسق حركة الصوابع الدقيق,die feine Fingerkoordination
+25,Therapie,die Aufrichtung,فرد / تقويم (الضهر),die Aufrichtung Ihrer Brustwirbelsäule
+26,Therapie,die Ausatmung,الزفير,mit ruhiger Ausatmung
+27,Therapie,das Ventil,صمام,"wie ein Ventil, das jeden Überdruck sofort entweichen lässt"
+28,Therapie,der Überdruck,الضغط الزايد,jeden Überdruck sofort entweichen lässt
+29,Alltag,die Werkstatt,الورشة,neulich in der Werkstatt gar nicht gemerkt
+30,Alltag,die Teekanne,براد الشاي,wie heiß die Teekanne war
+31,Alltag,die Thermohandschuhe,جوانتي حراري,konsequent gute Thermohandschuhe
+32,Alltag,die Pflicht,إلزامي / واجب,sind ab morgen Pflicht
+33,Alltag,der Tipp,نصيحة,vielen Dank für die wichtigen Tipps
+34,Alltag,hinweisen,ينبّه / يلفت النظر,darauf hat mich bisher noch niemand hingewiesen

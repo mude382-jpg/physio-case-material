@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (الورقة اللي الدكتور بيكتب فيها العلاج),Sie kommen mit einer dringenden Verordnung wegen eines akuten Schiefhalses zu uns?
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,sechsmal Manuelle Therapie mit Wärmepackung
+3,Rezept,die Wärmepackung,كمّادة دافية,eine wohltuende Wärmepackung
+4,Rezept,der Hausarzt,دكتور الأسرة,mein Hausarzt hat mir sechsmal Manuelle Therapie mit Wärmepackung aufgeschrieben
+5,Rezept,der Schiefhals,الشدّة اللي بتلفّ الرقبة (الرقبة المايلة),wegen eines akuten Schiefhalses
+6,Rezept,akut,حاد / بيبدأ فجأة,wegen eines akuten Schiefhalses
+7,Klinik,die Zugluft,هوا بارد نازل / تيار هوا,Durch die Zugluft und die schiefe Kopfhaltung im Schlaf
+8,Klinik,der Langstreckenflug,رحلة طيران طويلة,seit einem Langstreckenflug vor drei Tagen
+9,Klinik,die Klimaanlage,التكييف,kalter Klimaanlage
+10,Klinik,die Halsseite,ناحية الرقبة,sticht es heftig an der linken Halsseite
+11,Klinik,das Schulterblatt,لوح الكتف,bis ins Schulterblatt
+12,Klinik,die Schutzreaktion,رد فعل دفاعي (حماية),ist eine klassische Schutzreaktion
+13,Klinik,das Taubheitsgefühl,إحساس بالتنميل,ein Taubheitsgefühl in den Fingern bemerkt
+14,Klinik,das Kribbeln,نمنمة / وخز,weder Fieber noch Kribbeln in den Fingern
+15,Klinik,die Nackensteifigkeit,تيبّس في الرقبة,starke Kopfschmerzen mit Nackensteifigkeit nach vorne
+16,Klinik,die Kopfhaltung,وضعية الراس (زاوية ميلها),die schiefe Kopfhaltung im Schlaf
+17,Untersuchung,die Halsmuskulatur,عضلات الرقبة,die seitliche Halsmuskulatur behutsam ab
+18,Untersuchung,abtasten,يتحسّس بالفحص,und taste die seitliche Halsmuskulatur behutsam ab
+19,Untersuchung,die Halswirbelsäule,فقرات الرقبة,um die Halswirbelsäule zu schützen
+20,Untersuchung,neigen,يميل,wie weit sich der Kopf ohne Schmerz neigen lässt
+21,Untersuchung,eine ernste Ursache ausschließen,يستبعد سبب خطير,damit schließen wir eine ernste Ursache aus
+22,Therapie,die Sicherung im Stromkasten,الفيوز في علبة الكهرباء,wie eine Sicherung im Stromkasten sofort abgeschaltet
+23,Therapie,abschalten,يفصل / يقفل,sofort abgeschaltet und zugemacht
+24,Therapie,die Verkrampfung,التشنّج / الشدّ,lösen danach die Verkrampfung
+25,Therapie,die Haltetechnik,تمرين ثبات (وضعية بتتثبت شوية),"mit ganz sanften, schmerzfreien Haltetechniken"
+26,Therapie,wieder einschalten,يرجّع يشغّله تاني,diese Sicherung mit Wärme und sanfter Bewegung wieder einzuschalten
+27,Therapie,die sanfte Bewegung,الحركة الهادية,mit Wärme und sanfter Bewegung
+28,Therapie,ruckartig,بحركة مفاجئة / بهزّة,drehen Sie den Kopf nicht ruckartig in den Schmerz
+29,Therapie,schmerzfrei,من غير ألم,"mit ganz sanften, schmerzfreien Haltetechniken"
+30,Alltag,der Schal,الطرحة / الكوفية,Tragen Sie draußen einen lockeren Schal gegen Zugluft
+31,Alltag,der Oberkörper,الجزء العلوي من الجسم,sodass ich den ganzen Oberkörper mitdrehen muss
+32,Alltag,am Laptop sitzen,يقعد على اللابتوب,Ich arbeite als Journalistin und sitze viel am Laptop
+33,Alltag,der Journalist / die Journalistin,صحفي / صحفية,Ich arbeite als Journalistin
+34,Alltag,die feste Stelle,النقطة الثابتة (مكان الألم اللي مش بيتحرك),es ist wirklich nur diese eine feste Stelle links am Hals

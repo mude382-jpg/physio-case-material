@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة,Auf Ihrem Rezept steht 'Tendovaginitis stenosans de Quervain rechts'
+2,Rezept,die Tendovaginitis stenosans de Quervain,التهاب غمد الوتر الضيق (دي كيرفان),'Tendovaginitis stenosans de Quervain rechts'
+3,Rezept,die Sehnenscheidenentzündung,التهاب غمد الوتر,Sehnenscheidenentzündung am Daumenstrecker postpartal
+4,Klinik,der Mutter-Daumen,إبهام الأم (الاسم الدارج لالتهاب وتر الإبهام عند الأمهات),Dieser sogenannte 'Mutter-Daumen'
+5,Klinik,die Daumenseite,ناحية الإبهام,sticht es genau an der Daumenseite vom Handgelenk
+6,Klinik,das Handgelenk,رسغ اليد / مفصل الكف,an der Daumenseite vom Handgelenk
+7,Klinik,stechen,يوخز / ألم ناخز,sticht es genau an der Daumenseite vom Handgelenk
+8,Klinik,die Sehne,الوتر,mittlerweile brennt die Sehne so sehr
+9,Klinik,brennen,يحرق / حرقان,mittlerweile brennt die Sehne so sehr
+10,Klinik,die Daumensehnen,أوتار الإبهام,Weil die zwei Daumensehnen dort durch ein enges Sehnenfach laufen
+11,Klinik,das Sehnenfach,بيت الوتر / غمد الوتر,durch ein enges Sehnenfach laufen
+12,Klinik,die Öse,العروة / الحلقة الضيقة,wie ein Seil durch eine schmale Öse
+13,Klinik,scheuern,يحتك / يتحكّك,das durch die Abspreizbewegung dauerhaft scheuert
+14,Klinik,die Abspreizbewegung,حركة فرد الإبهام وبعده عن اليد,das durch die Abspreizbewegung dauerhaft scheuert
+15,Klinik,L-förmig,على شكل حرف L,von dieser L-förmigen Greifhaltung
+16,Klinik,die Greifhaltung,وضعية المسك / القبض,dieser L-förmigen Greifhaltung unter den Baby-Achseln
+17,Untersuchung,feuerrot,أحمر ناري,Ist die Stelle denn feuerrot
+18,Untersuchung,überwärmt,سخن زيادة / سخونته عالية,"feuerrot, überwärmt oder kribbeln die Fingerspitzen"
+19,Untersuchung,kribbeln,نمنمة / تنميل,oder kribbeln die Fingerspitzen
+20,Untersuchung,die Fingerspitzen,أطراف الصوابع,kribbeln die Fingerspitzen
+21,Untersuchung,druckempfindlich,بيوجع من اللمس,"eine kleine, druckempfindliche Schwellung"
+22,Untersuchung,die Schwellung,ورم / تورم,"nur direkt am Knöchelchen ist eine kleine, druckempfindliche Schwellung"
+23,Therapie,das entlastende Tape,التاب اللي بيريح الوتر,Ich klebe Ihnen gleich ein entlastendes Tape
+24,Therapie,ankleben,يلزق,Ich klebe Ihnen gleich ein entlastendes Tape
+25,Therapie,der angelegte Daumen,الإبهام مضموم لجنب اليد,Ihr Baby heben Sie ab sofort mit angelegtem Daumen
+26,Therapie,die flachen Unterarme,الساعدين مفرودين,über die flachen Unterarme und Handflächen hoch
+27,Therapie,die Handflächen,راحة اليد,über die flachen Unterarme und Handflächen hoch
+28,Therapie,abgespreizt,مفرود لبعيد (الإبهام),hebe ich ihn immer mit weit abgespreiztem Daumen unter den Achseln hoch
+29,Alltag,sieben Kilo,سبع كيلو,Seit mein Kleiner sieben Kilo wiegt
+30,Alltag,unter den Achseln,من تحت الإبط,mit weit abgespreiztem Daumen unter den Achseln hoch
+31,Alltag,die Teekanne,براد الشاي,dass ich kaum noch eine Teekanne halten kann
+32,Alltag,kaum noch,بالعافية / خلاص مش قادرة,dass ich kaum noch eine Teekanne halten kann
+33,Alltag,das Knöchelchen,العظمة الصغيرة (نتوء عظمة الكعبرة),nur direkt am Knöchelchen
+34,Alltag,von allein,لوحدي من غير ما حد يقولي,darauf wäre ich von allein nie gekommen

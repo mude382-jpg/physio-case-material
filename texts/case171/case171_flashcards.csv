@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die spastische Hemiplegie,الشلل النصفي التشنجي (شلل نصفي مع تشنج في نفس الناحية),Spastische Hemiplegie links nach ischämischem Schlaganfall
+2,Klinik,der Schlaganfall,الجلطة الدماغية,Ihr Gehirn hat nach dem Schlaganfall gerade auf Notprogramm geschaltet
+3,Klinik,der Apoplex,الجلطة الدماغية (مصطلح طبي تاني لنفس الحالة),ischämischem Schlaganfall / Apoplex
+4,Klinik,die Grundspannung,التوتر العضلي الأساسي (اللي الجسم بيفضل عليه),Diese erhöhte Grundspannung nach dem Aufwachen
+5,Klinik,die Steifigkeit,التيبس,es ist wirklich nur diese Steifigkeit auf der linken Seite
+6,Klinik,angewinkelt,متطبق / مثني ومشدود,mein linker Arm immer noch total fest angewinkelt
+7,Klinik,die Fußspitze,مقدمة القدم,meine linke Fußspitze hängt beim Aufstehen nach unten
+8,Klinik,die Beugemuskeln,عضلات الثني,zieht die Beugemuskeln fest wie eine angezogene Handbremse
+9,Klinik,das Notprogramm,وضع الطوارئ اللي المخ بيدخل فيه,auf Notprogramm geschaltet
+10,Klinik,die angezogene Handbremse,فرامل اليد المشدودة (تعبير مجازي عن التشنج),wie eine angezogene Handbremse
+11,Anamnese,der Schwindel,الدوخة,"neuen Schwindel, Sehstörungen oder starke Kopfschmerzen"
+12,Anamnese,die Sehstörung,اضطراب في الرؤية,"Schwindel, Sehstörungen oder starke Kopfschmerzen"
+13,Anamnese,die Kopfschmerzen,الصداع,oder starke Kopfschmerzen
+14,Anamnese,der Blutdruck,ضغط الدم,mein Blutdruck ist prima eingestellt
+15,Anamnese,gut eingestellt,متظبط كويس (عن الضغط أو الدوا),mein Blutdruck ist prima eingestellt
+16,Anamnese,der Fahrdienst,عربية التوصيل / خدمة النقل,wieder mit dem Fahrdienst da sind
+17,Anamnese,das Umsetzen,النقل من مكان لمكان (من الكرسي للسرير),wie hat das Umsetzen vom Rollstuhl ins Bett diese Woche geklappt
+18,Alltag,der Rollstuhl,الكرسي المتحرك,vom Rollstuhl ins Bett
+19,Alltag,morgens,الصبح,aber morgens ist mein linker Arm
+20,Alltag,das Aufstehen,القيام من القعدة أو السرير,hängt beim Aufstehen nach unten
+21,Untersuchung,die Behandlungsliege,كنبة / سرير الكشف,an die Kante der Behandlungsliege
+22,Untersuchung,die Kante,الحرف / الطرف,ganz aufrecht an die Kante der Behandlungsliege
+23,Untersuchung,aufrecht,مستقيم / قاعد عدل,Setzen Sie sich mal bitte ganz aufrecht
+24,Untersuchung,beide Füße fest auf dem Boden,الرجلين ثابتين على الأرض,beide Füße fest auf dem Boden
+25,Untersuchung,strecken,يمد (يفرد المفصل),Wenn Sie den Arm langsam strecken
+26,Untersuchung,lockerer werden,يرخي / يبقى مرتخي,wie die Finger lockerer werden
+27,Therapie,behutsam,برفق / بحرص,ich führe Ihren linken Arm gleich ganz behutsam
+28,Therapie,führen,يوجّه الحركة بإيده,ich führe Ihren linken Arm
+29,Therapie,die Spannung lösen,يفك التوتر,um die Spannung in Schulter und Hand zu lösen
+30,Therapie,die geführte Bewegung,الحركة الموجهة,"Durch ruhige, geführte Bewegungen"
+31,Therapie,das Bobath-Konzept,مفهوم بوباث في العلاج العصبي,geführte Bewegungen nach dem Bobath-Konzept
+32,Therapie,die Nervenbahn,مسار العصب,zeigen wir den Nervenbahnen jetzt Schritt für Schritt
+33,Therapie,loslassen,يسيب / يرخي,dass sie wieder loslassen dürfen
+34,Therapie,Schritt für Schritt,خطوة بخطوة,jetzt Schritt für Schritt

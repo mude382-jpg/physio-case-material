@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Beugesehnen-Naht,خياطة أوتار الثني (خياطة الوتر المقطوع),Sechs Wochen nach der Beugesehnen-Naht am rechten Zeige- und Mittelfinger
+2,Diagnose,der Zeige- und Mittelfinger,السبابة والوسطى,am rechten Zeige- und Mittelfinger
+3,Diagnose,die Kleinert-Schiene,شينة كلاينرت (دعامة بأسلاك مطاطية بتحني الصوابع),heute dürfen wir die Kleinert-Schiene zum ersten Mal für gezielte aktive Bewegungsübungen abnehmen
+4,Diagnose,die Schiene abnehmen,يشيل الشينة/الدعامة,zum ersten Mal für gezielte aktive Bewegungsübungen abnehmen
+5,Diagnose,die aktive Bewegungsübung,تمرين حركة نشط (المريض بيعمل الحركة بنفسه),für gezielte aktive Bewegungsübungen
+6,Diagnose,gezielt,موجّه / محدد ومقصود,für gezielte aktive Bewegungsübungen abnehmen
+7,Diagnose,sechs Wochen nach der Operation,ست أسابيع بعد العملية,Nach sechs Wochen hält die Sehnennaht
+8,Klinik,die Gummizüge,الأستيك (الكاوتش) اللي بيشد الصوابع في الشينة,die Finger ohne die Gummizüge zu bewegen
+9,Klinik,Respekt haben vor (+ Dativ),يهاب / يتعامل بحذر وخوف من حاجة,Ehrlich gesagt hab ich ganz schön Respekt davor
+10,Klinik,die Naht,الخياطة / الغُرزة,"nicht, dass die frische Naht noch reißt"
+11,Klinik,reißen,يتقطع / ينفك,die frische Naht noch reißt
+12,Klinik,die Schwellung,الورم / التورم,die Schwellung ist super zurückgegangen
+13,Klinik,geschwollen,وارم / منفوخ,noch stark geschwollen oder überwärmt
+14,Klinik,überwärmt,سخن زيادة (علامة التهاب),Ist die Hand denn aktuell noch stark geschwollen oder überwärmt?
+15,Befund,zurückgehen (ist zurückgegangen),خفّ / نزل,die Schwellung ist super zurückgegangen
+16,Befund,die Narbe,الأثر / الجرح بعد ما بيطيب,die Narbe in der Hohlhand ist trocken
+17,Befund,die Hohlhand,راحة اليد (بطن الكف),die Narbe in der Hohlhand
+18,Befund,trocken,ناشف,die Narbe in der Hohlhand ist trocken
+19,Befund,der Unterarm,الساعد (من الكوع للرسغ),Dann legen Sie den Unterarm ganz entspannt hier aufs Kissen
+20,Befund,entspannt,مرتاح / مسترخي,legen Sie den Unterarm ganz entspannt
+21,Therapie,die Sehnennaht,خياطة الوتر نفسها,"Nach sechs Wochen hält die Sehnennaht lockeres, unbelastetes Bewegen super aus"
+22,Therapie,aushalten (hält … aus),يتحمّل,"hält die Sehnennaht lockeres, unbelastetes Bewegen super aus"
+23,Therapie,unbelastet,من غير حمل / من غير شد على الوتر,"lockeres, unbelastetes Bewegen"
+24,Therapie,gleiten lassen,تسيبه يزحلق / يتحرك بسلاسة,Wenn wir sie jetzt nicht vorsichtig gleiten lassen
+25,Therapie,verkleben,يلزق / يلتصق (التصاقات),verklebt sie in der engen Sehnenscheide
+26,Therapie,die Sehnenscheide,غلاف الوتر,in der engen Sehnenscheide
+27,Therapie,der Seilzug,سلك / حبل بيتشد,wie ein eingerosteter Seilzug
+28,Therapie,eingerostet,صَدِي / مِلزّق من قلة الحركة,wie ein eingerosteter Seilzug
+29,Reha,die Sehnengleitübung,تمرين زحلقة الوتر,die sogenannten Sehnengleitübungen mit halber Faust
+30,Reha,die halbe Faust,نص قبضة (الصوابع مقفولة نص قفلة),Sehnengleitübungen mit halber Faust
+31,Reha,der Widerstand,المقاومة,komplett ohne Widerstand
+32,Reha,zur Sicherheit,للاحتياط / عشان الأمان,tragen Sie die Schiene draußen zur Sicherheit noch weiter
+33,Reha,draußen tragen,يلبسها وهو برّه البيت,für die nächsten zwei Wochen tragen Sie die Schiene draußen zur Sicherheit noch weiter
+34,Reha,kräftig zugreifen,يقبض بقوة,Solange ich noch nicht kräftig zugreifen muss

@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج),Hier ist die Verordnung vom Unfallchirurgen.
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Du bringst uns heute ein Rezept über Krankengymnastik mit?
+3,Rezept,der Unfallchirurg,دكتور جراحة الإصابات,Die Verordnung kommt vom Unfallchirurgen.
+4,Rezept,die Knie-Arthroskopie,منظار الركبة,Du bringst ein Rezept nach einer Knie-Arthroskopie mit?
+5,Rezept,die Gelenkspiegelung,منظار المفصل,Wie läuft es drei Wochen nach der Gelenkspiegelung im Alltag?
+6,Klinik,der Innenmeniskus,الغضروف الهلالي الداخلي,Vor drei Wochen wurde ein eingerissenes Stück vom Innenmeniskus geglättet.
+7,Klinik,der Meniskus,الغضروف الهلالي,Der Meniskus wirkt im Knie wie ein kleiner Stoßdämpfer.
+8,Klinik,eingerissen,مقطوع / متشقق,Ein eingerissenes Stück vom Innenmeniskus wurde geglättet.
+9,Klinik,glätten,يسوّي حواف الغضروف بالمنظار,Vor drei Wochen wurde mir ein eingerissenes Stück geglättet.
+10,Klinik,der Stoßdämpfer,ماصّ الصدمات,Der Meniskus wirkt im Knie wie ein kleiner Stoßdämpfer.
+11,Klinik,der Gelenkspalt,شق المفصل,Ich prüfe den Gelenkspalt auf Druckschmerz.
+12,Klinik,der Druckschmerz,ألم عند الضغط,Ich prüfe den Gelenkspalt auf Druckschmerz.
+13,Klinik,blockieren,يقفل / يتعوق في الحركة,Blockiert es plötzlich beim Strecken?
+14,Klinik,geschwollen,متورّم,Nur abends ist es manchmal noch ein ganz kleines bisschen geschwollen.
+15,Klinik,zwicken,يعمل وخز / نغزة,"Sobald ich in die Hocke gehe, zwickt es innen im Knie."
+16,Klinik,reizfrei,هادي من غير التهاب,Die kleinen Narben sind reizfrei.
+17,Untersuchung,die Einstichstelle,فتحة المنظار / مكان الخزعة,Ich schaue mir jetzt die kleinen Einstichstellen an.
+18,Untersuchung,die Narbe,الجرح / الأثر,Die kleinen Narben sind reizfrei.
+19,Untersuchung,der vordere Oberschenkelmuskel,العضلة الأمامية للفخذ,Wie gut stabilisiert dein vorderer Oberschenkelmuskel das Knie im Stand?
+20,Untersuchung,die Oberschenkelmuskulatur,عضلات الفخذ,Die innere Oberschenkelmuskulatur hat sichtbar an Spannung verloren.
+21,Untersuchung,stabilisieren,يثبّت,Dein vorderer Oberschenkelmuskel stabilisiert das Knie im Stand.
+22,Therapie,die Schonzeit,فترة التخفيف عن العضو,Durch die Schonzeit hat die Muskulatur an Spannung verloren.
+23,Therapie,der muskuläre Schutzschild,الدرع العضلي الواقي,"Unser Ziel ist es, diesen muskulären Schutzschild wieder voll aufzubauen."
+24,Therapie,die Mini-Kniebeuge,القرفصاء الصغيرة,Wir starten heute mit kontrollierten Mini-Kniebeugen.
+25,Therapie,das Balance-Pad,وسادة التوازن,Wir trainieren die Koordination auf dem Balance-Pad.
+26,Therapie,die Koordination,التوازن والتنسيق الحركي,Wir trainieren die Koordination auf dem Balance-Pad.
+27,Therapie,die Drehbewegung,الحركة اللفّ,"Sobald ich aus der Drehbewegung aufstehe, zwickt es innen im Knie."
+28,Therapie,die Hocke,القرفصاء,"Sobald ich in die Hocke gehe, zwickt es innen im Knie."
+29,Therapie,unter Last,مع حمل / تحت مقاومة,Drehbewegungen unter Last lassen wir auf der Baustelle noch weg.
+30,Beruf,der Dachdecker,عامل الأسقف,"Ich bin Dachdecker, und sobald ich in die Hocke gehe, zwickt es."
+31,Beruf,das Gerüst,السقالة,"Solange das nicht absolut sicher ist, kann ich unmöglich aufs Gerüst steigen."
+32,Beruf,die Baustelle,موقع الشغل,Tiefe Hockpositionen lassen wir auf der Baustelle noch mindestens drei Wochen weg.
+33,Beruf,hundertprozentig sitzen,يبقى مظبوط مية في المية,Auf dem Dach muss jeder Schritt hundertprozentig sitzen.
+34,Alltag,die Krücke,العكاز,Auf gerader Straße brauche ich keine Krücken mehr.
+35,Alltag,kein Risiko eingehen,مش بنجازف,Da gehen wir kein Risiko ein.

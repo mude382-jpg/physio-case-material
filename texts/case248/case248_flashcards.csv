@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Sturzangst,خوف شديد من الوقوع,aus Angst vor einem Sturz macht man sich dann noch steifer
+2,Klinik,der Sturz,الوقعة / السقوط,aus Angst vor einem Sturz
+3,Klinik,die Dekonditionierung,ضعف اللياقة والقدرة بعد الرقود,Ausgeprägte Sturzangst & Schwindel nach längerem Krankenhausaufenthalt / Dekonditionierung
+4,Klinik,die Lungenentzündung,الالتهاب الرئوي,nach einer Lungenentzündung aus dem Krankenhaus entlassen wurde
+5,Klinik,das Krankenhaus,المستشفى,Nach zwei Wochen Bettruhe im Krankenhaus
+6,Klinik,die Bettruhe,الرقود في السرير,Nach zwei Wochen Bettruhe im Krankenhaus verliert der Körper
+7,Klinik,das Gleichgewichtsgefühl,الإحساس بالتوازن,verliert der Körper leider ganz schnell sein gewohntes Gleichgewichtsgefühl
+8,Klinik,auf den Beinen unsicher sein,مش ثابت على رجليه,fühle ich mich auf den Beinen so unsicher
+9,Anamnese,der Blutdruck,ضغط الدم,mein Blutdruck ist stabil
+10,Anamnese,schwarz vor Augen werden,الدنيا تسود قدام عينيه,"Wird Ihnen denn schwarz vor Augen, wenn Sie aufstehen?"
+11,Anamnese,das wackelige Gefühl in den Knien,إحساس إن الركب بترجرج,es ist eher so ein wackeliges Gefühl in den Knien
+12,Anamnese,der Halt,السند / الثبات,"die Angst, keinen Halt zu finden"
+13,Anamnese,sich an den Möbeln entlangtasten,يتلمس الأثاث وهو ماشي,dass ich zu Hause ständig an den Möbeln entlangtaste
+14,Anamnese,aus dem Krankenhaus entlassen werden,يخرج من المستشفى,vor drei Wochen nach einer Lungenentzündung aus dem Krankenhaus entlassen wurde
+15,Untersuchung,aufstehen,يقوم من القعدة,"Wird Ihnen denn schwarz vor Augen, wenn Sie aufstehen?"
+16,Untersuchung,das Gewicht verlagern,ينقل الوزن من رجل للتانية,während Sie das Gewicht von links nach rechts verlagern
+17,Untersuchung,steif werden,يتخشب,macht man sich dann noch steifer
+18,Therapie,der Gehbarren,المتوازي (الجهاز اللي بيتمسك بيه),zwischen unsere stabilen Gehbarren
+19,Therapie,der Holm,عارضة المتوازي,nur noch mit einem einzigen Finger auf dem Holm zu tippen
+20,Therapie,mit einem einzigen Finger tippen,يلمس بإصبع واحد بس,nur noch mit einem einzigen Finger auf dem Holm zu tippen
+21,Therapie,sich festhalten,يتمسك / يتشبث,da können Sie sich jederzeit festhalten
+22,Therapie,das Gleichgewicht,التوازن,Ihr Gleichgewicht ist wie Fahrradfahren
+23,Therapie,das Fahrradfahren,ركوب العجلة,Ihr Gleichgewicht ist wie Fahrradfahren
+24,Therapie,eingerostet sein,يكون صدّى من قلة الاستخدام,es war nur kurz eingerostet
+25,Therapie,umkippen,يقع,dass ich eigentlich gar nicht umkippe
+26,Therapie,sich trauen,يجرؤ / يثق في نفسه,traue ich mich das sofort
+27,Therapie,der sichere Schritt,الخطوة الواثقة,kommt mit jedem sicheren Schritt wieder zurück
+28,Therapie,abspeichern,يخزن في دماغه,Genau das soll Ihr Kopf wieder abspeichern
+29,Alltag,der Rollator,المشاية,einen gut eingestellten Rollator
+30,Alltag,gut eingestellt,مظبوط على مقاسه,einen gut eingestellten Rollator
+31,Alltag,draußen,بره البيت,Und draußen nutzen Sie vorerst
+32,Alltag,vorerst,في الأول / مؤقتاً,nutzen Sie vorerst einen gut eingestellten Rollator
+33,Alltag,die Möbel,الأثاث,statt sich an wackeligen Möbeln festzuhalten
+34,Alltag,wackelig,مترجرج / مش ثابت,an wackeligen Möbeln

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Überlastung,الحمل الزائد / الإجهاد من كتر الاستخدام,Mein Arzt hat 'Überlastung der Daumenballenmuskulatur' aufgeschrieben
+2,Klinik,die Daumenballenmuskulatur,عضلة كرة الإبهام,Überlastung der Daumenballenmuskulatur
+3,Klinik,der Daumenballen,كرة الإبهام (اللحمة اللي تحت الإبهام),Hier dick unten am Daumenballen
+4,Klinik,die Handgelenkskante,حرف الرسغ,und an der Handgelenkskante
+5,Klinik,verkrampfen,يتشنّج / يقبض على نفسه,verkrampft mir die Hand manchmal
+6,Klinik,sich melden,(الألم) بيبان / بيشتكي في حتة معينة,Wo genau meldet sich der Schmerz denn am ehesten?
+7,Klinik,steinhart,جامد زي الحجر,er fühlt sich einfach nur steinhart und übermüdet an
+8,Klinik,übermüdet,مُرهق زيادة / تعبان جدًا,er fühlt sich einfach nur steinhart und übermüdet an
+9,Klinik,kribbeln,تنميل / نمنمة,Kribbeln denn nachts die Fingerspitzen
+10,Klinik,die Fingerspitze,بنان الإصبع,Kribbeln denn nachts die Fingerspitzen
+11,Klinik,feuerrot,أحمر زي النار,oder ist der Daumenballen feuerrot und heiß?
+12,Klinik,weder ... noch,لا ... ولا,"Nee, weder rot noch kribbelig"
+13,Beruf & Alltag,der Pudel,البودل (نوع كلاب),sechs wuschelige Pudel mit der Schere schneidet
+14,Beruf & Alltag,wuschelig,مكشكش الشعر / شعره كتير,sechs wuschelige Pudel mit der Schere schneidet
+15,Beruf & Alltag,die Schere,المقص,mit der Schere schneidet
+16,Beruf & Alltag,schneiden,يقص,mit der Schere schneidet
+17,Beruf & Alltag,die Scherenbewegung,حركة المقص,tausende Scherenbewegungen
+18,Beruf & Alltag,tausende,آلاف,tausende Scherenbewegungen
+19,Beruf & Alltag,gegen Nachmittag,قرب العصر / بعد الضهر,Gegen Nachmittag verkrampft mir die Hand
+20,Beruf & Alltag,ablegen,يسيب / يحط الحاجة من إيده,dass ich die Schere kurz ablegen
+21,Beruf & Alltag,ausschütteln,ينفض / يرجّ إيده,und ausschütteln muss
+22,Beruf & Alltag,der Salon,الصالون,für den Salon besorgen Sie sich
+23,Beruf & Alltag,der Katalog,الكتالوج,hab ich schon mal im Katalog gesehen
+24,Untersuchung,abdrücken,يضغط بالصوابع على حتة معينة,ich drücke vorsichtig den Daumenballen ab
+25,Untersuchung,vorsichtig,بحذر / بحرص,ich drücke vorsichtig den Daumenballen ab
+26,Untersuchung,die Innenfläche,باطن الإيد,mit der Innenfläche nach oben
+27,Untersuchung,das Kissen,المخدة / الوسادة,hier aufs Kissen
+28,Untersuchung,locker,مرتاح / مرخي,ganz locker mit der Innenfläche nach oben
+29,Therapie & Ergonomie,die Federkraft,قوة السوستة (الزنبرك) في المقص,ständig gegen die Federkraft an
+30,Therapie & Ergonomie,das Dauer-Hanteltraining,تمرين دمبل متواصل من غير راحة,wie ein Muskel beim Dauer-Hanteltraining ohne Pause
+31,Therapie & Ergonomie,abgewinkelt,متقوّس / بزاوية,eine Schere mit abgewinkeltem Daumenring
+32,Therapie & Ergonomie,der Daumenring,حلقة الإبهام في المقص,eine Schere mit abgewinkeltem Daumenring
+33,Therapie & Ergonomie,entspannt,مرتاح / مفكوك,damit der Daumen entspannt in seiner natürlichen Position bleibt
+34,Therapie & Ergonomie,bestellen,يطلب / يوردر,die bestell ich heute Abend sofort

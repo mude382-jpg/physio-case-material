@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,bemerken,ياخد باله / يلاحظ,hast du mich direkt bemerkt?
+2,Anamnese,ehrlich gesagt,بصراحة,"Ehrlich gesagt erst, als Sie gesprochen haben."
+3,Anamnese,typisch,نموذجي / متوقع في الحالة دي,nach einer Verletzung der rechten Hirnhälfte ganz typisch
+4,Anamnese,die halbe Stunde,نص ساعة,nach einer halben Stunde Training
+5,Anamnese,komisch,غريب,"Komisch, wenn ich den linken Arm direkt vor mir auf dem Tisch sehe"
+6,Klinik,das Schädel-Hirn-Trauma (SHT),إصابة الدماغ الرضّية,Nach dem Fahrradunfall und dem Schädel-Hirn-Trauma
+7,Klinik,der Fahrradunfall,حادث العجلة / الدراجة,Nach dem Fahrradunfall und dem Schädel-Hirn-Trauma vergesse ich meine linke Seite im Alltag noch oft
+8,Klinik,das Neglect-Phänomen,ظاهرة الإهمال النصفي,Dieses sogenannte Neglect-Phänomen ist nach einer Verletzung der rechten Hirnhälfte ganz typisch.
+9,Klinik,die rechte Hirnhälfte,النص اليمين من المخ,nach einer Verletzung der rechten Hirnhälfte
+10,Klinik,die Verletzung,الإصابة,nach einer Verletzung der rechten Hirnhälfte ganz typisch
+11,Klinik,die linke Seite,الناحية الشمال,vergesse ich meine linke Seite im Alltag noch oft
+12,Klinik,die Kopfschmerzen,الصداع,hast du starke Kopfschmerzen?
+13,Klinik,schwindelig,دوخة / دوّار,Wird dir denn beim Gehen noch schwindelig
+14,Klinik,beim Gehen,أثناء المشي,Wird dir denn beim Gehen noch schwindelig
+15,Klinik,im Kopf müde werden,يتعب ذهنيًا,ich werde nur nach einer halben Stunde Training im Kopf schnell müde
+16,Klinik,das linke Bein,الرجل الشمال,mein linkes Bein schleift beim Treppensteigen noch leicht nach.
+17,Klinik,das Treppensteigen,طلوع / نزول السلم,beim Treppensteigen noch leicht nach
+18,Therapie,der Spiegel,المراية,wir stellen den Spiegel links neben dich
+19,Therapie,ins Blickfeld holen,يجيبه قدام عينه,dein linkes Bein und deinen Arm aktiv ins Blickfeld holen
+20,Therapie,das Blickfeld,مجال النظر,deinen Arm aktiv ins Blickfeld holen
+21,Therapie,in den Mittelpunkt legen,يحطه في نص التركيز,Dann legen wir deine linke Seite heute ganz bewusst in den Mittelpunkt!
+22,Therapie,bewusst,بالعمد / بوعي,heute ganz bewusst in den Mittelpunkt
+23,Therapie,der Blick,النظر,erst wenn wir den Blick und die Berührung gezielt dorthin lenken
+24,Therapie,die Berührung,اللمس,den Blick und die Berührung gezielt dorthin lenken
+25,Therapie,sich lebendiger anfühlen,يحس إنه فيه روح أكتر,fühlt er sich viel lebendiger an.
+26,Therapie,der linke Arm,الدراع الشمال,wenn ich den linken Arm direkt vor mir auf dem Tisch sehe
+27,Therapie,das Gehirn,المخ,Weil dein Gehirn die linke Raumhälfte gerade wie einen ausgeschalteten Bildschirm behandelt
+28,Alltag,zu Hause,في البيت,Zu Hause stellst du deine Kaffeetasse ab sofort immer links neben den Teller.
+29,Alltag,die Kaffeetasse,كوباية القهوة,Zu Hause stellst du deine Kaffeetasse ab sofort immer links neben den Teller.
+30,Alltag,ab sofort,من دلوقتي,ab sofort immer links neben den Teller
+31,Alltag,links neben den Teller,على شمال الطبق,immer links neben den Teller
+32,Alltag,der Teller,الطبق,links neben den Teller
+33,Alltag,der Tisch,الترابيزة,direkt vor mir auf dem Tisch sehe
+34,Alltag,im Alltag,في الحياة اليومية,vergesse ich meine linke Seite im Alltag noch oft

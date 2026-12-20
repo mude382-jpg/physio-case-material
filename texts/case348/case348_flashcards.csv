@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Arthrose,الخشونة (تآكل الغضروف في المفصل),Im Röntgen wurde jetzt eine Arthrose im linken Kreuz-Darmbein-Gelenk festgestellt
+2,Klinik,das Röntgen,الأشعة السينية,Im Röntgen wurde jetzt eine Arthrose im linken Kreuz-Darmbein-Gelenk festgestellt
+3,Klinik,das Kreuz-Darmbein-Gelenk,المفصل العجزي الحرقفي (بين العجز والحوض),eine Arthrose im linken Kreuz-Darmbein-Gelenk festgestellt
+4,Klinik,festgestellt,اتشخص / اتأكد بالفحص,wurde jetzt eine Arthrose im linken Kreuz-Darmbein-Gelenk festgestellt
+5,Klinik,das Kreuzbein,العظم العجزي,Weil das Gelenk zwischen Kreuzbein und Becken durch den Verschleiß etwas gereizt ist
+6,Klinik,das Becken,الحوض,zwischen Kreuzbein und Becken durch den Verschleiß
+7,Klinik,der Verschleiß,التآكل,durch den Verschleiß etwas gereizt ist
+8,Klinik,gereizt,متهيّج,durch den Verschleiß etwas gereizt ist
+9,Klinik,die Pobacke,الطرف (الفلقة),tut es genau über der linken Pobacke weh
+10,Klinik,die Schutzfunktion,وظيفة الحماية,verkrampft die tiefe Gesäßmuskulatur drumherum aus reiner Schutzfunktion
+11,Klinik,die tiefe Gesäßmuskulatur,عضلات المؤخرة العميقة,verkrampft die tiefe Gesäßmuskulatur drumherum
+12,Klinik,verkrampfen,يتشنّج,verkrampft die tiefe Gesäßmuskulatur drumherum
+13,Anamnese,der Anlaufschmerz,ألم أول الحركة بعد الراحة,Haben Sie denn morgens Anlaufschmerzen?
+14,Anamnese,steif,متيبس,die ersten zehn Minuten nach dem Aufstehen ist es steif
+15,Anamnese,nach dem Aufstehen,بعد ما تقوم من السرير,die ersten zehn Minuten nach dem Aufstehen
+16,Anamnese,sich frei laufen,يفك مع الحركة,danach läuft es sich erst mal frei
+17,Anamnese,ins Bein ziehen,الشد النازل في الرجل,bis ins Bein zieht aber nichts
+18,Therapie,lösen,يفك (يفك التشنج),Dann lösen wir heute die verkrampfte Gesäßmuskulatur
+19,Therapie,die Wärme,الدفء,mit angenehmer Wärme
+20,Therapie,angenehm,مريح,mit angenehmer Wärme und sanfter Dehnung
+21,Therapie,die Dehnung,الإطالة,mit angenehmer Wärme und sanfter Dehnung
+22,Therapie,sanft,لطيف / خفيف,sanfter Dehnung
+23,Therapie,stabilisieren,يثبّت,stabilisieren den Beckenring mit gezielten Rumpfübungen
+24,Therapie,der Beckenring,حلقة الحوض,stabilisieren den Beckenring
+25,Therapie,die Rumpfübung,تمرين الجذع,mit gezielten Rumpfübungen
+26,Therapie,gezielt,موجّه / محدد,mit gezielten Rumpfübungen
+27,Therapie,entlasten,يخفف الحمل,wie das Entlasten eines schmalen Türrahmens
+28,Therapie,der Türrahmen,إطار الباب,eines schmalen Türrahmens durch zusätzliche Stützbalken
+29,Therapie,der Stützbalken,دعامة (كمرة دعم),durch zusätzliche Stützbalken
+30,Alltag,das Stehen,الوقوف,abends nach dem Stehen im Laden
+31,Alltag,der Laden,المحل,abends nach dem Stehen im Laden
+32,Alltag,der untere Rücken,أسفل الظهر,Die Wärme im unteren Rücken nimmt schon nach ein paar Minuten dieses tiefe Ziehen weg
+33,Alltag,das tiefe Ziehen,الشد العميق,dieses tiefe Ziehen weg
+34,Alltag,wegnehmen,يشيل / يزيل,nimmt schon nach ein paar Minuten dieses tiefe Ziehen weg

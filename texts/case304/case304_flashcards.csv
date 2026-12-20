@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,der Orthopäde,دكتور العظام,Mein Orthopäde hat im Ultraschall eine Schleimbeutelentzündung unterm rechten Schulterdach gesehen
+2,Anamnese,der Ultraschall,السونار (الموجات فوق الصوتية),hat im Ultraschall eine Schleimbeutelentzündung unterm rechten Schulterdach gesehen
+3,Anamnese,die Schleimbeutelentzündung,التهاب الكيس الزلالي (الجراب),eine Schleimbeutelentzündung unterm rechten Schulterdach
+4,Anamnese,das Schulterdach,سقف الكتف (القوس الأخرمي),unterm rechten Schulterdach
+5,Anamnese,die Deckenlampe,لمبة سقف,drei Tage lang Deckenlampen montiert habe
+6,Anamnese,montieren,يركّب,Deckenlampen montiert habe
+7,Anamnese,letzte Woche,الأسبوع اللي فات,nachdem ich letzte Woche drei Tage lang Deckenlampen montiert habe
+8,Anamnese,drei Tage lang,تلات أيام على التوالي,letzte Woche drei Tage lang
+9,Anamnese,die Bewegung,الحركة,jede Bewegung zur Seite sticht
+10,Klinik,stechen,يخزّق (وخزة حادة),jede Bewegung zur Seite sticht
+11,Klinik,zur Seite,للجنب,Bewegung zur Seite sticht
+12,Klinik,der Schleimbeutel,الكيس الزلالي (الجراب),Ein gereizter Schleimbeutel braucht unter dem Schulterdach
+13,Klinik,gereizt,متهيّج,Ein gereizter Schleimbeutel
+14,Klinik,abschwellen,ينزل الورم / يخف الورم,Platz zum Abschwellen
+15,Klinik,feuerrot,حمرا نار,Ist die Schulter denn außen feuerrot
+16,Klinik,überwärmt,سخنة زيادة,überwärmt oder haben Sie Fieber
+17,Klinik,das Fieber,الحرارة,oder haben Sie Fieber
+18,Klinik,der Einklemmungsschmerz,ألم الانحشار,es ist einfach ein fieser Einklemmungsschmerz
+19,Klinik,der Arm,الدراع,sobald ich den Arm hebe
+20,Therapie,quetschen,يعصّر / يضغط,Dann quetschen wir den geschwollenen Schleimbeutel
+21,Therapie,geschwollen,متورم,den geschwollenen Schleimbeutel heute
+22,Therapie,der Oberarmkopf,رأس عظمة العضد,Ich ziehe Ihren Oberarmkopf in bequemer Rückenlage
+23,Therapie,die Rückenlage,وضع الاستلقاء على الضهر,in bequemer Rückenlage ganz sanft
+24,Therapie,die Enge,الضيق,aus der Enge heraus
+25,Therapie,entlasten,يفكّ الحمل / يخفف الضغط,wie beim Entlasten eines eingeklemmten Kissens
+26,Therapie,das Kissen,المخدة,eines eingeklemmten Kissens zwischen zwei Brettern
+27,Therapie,das Brett,اللوح,zwischen zwei Brettern
+28,Therapie,die Pendelübung,تمرين البندول,lockere Pendelübungen für zu Hause
+29,Alltag,zu Hause,في البيت,Pendelübungen für zu Hause
+30,Alltag,der Zug,الشد,dieser sanfte Zug nach unten
+31,Alltag,sanft,هادي / لطيف,ganz sanft nach unten
+32,Alltag,das Druckgefühl,إحساس الضغط,dieses stechende Druckgefühl weg
+33,Alltag,stechend,خزّاق / زي الخزق,dieses stechende Druckgefühl
+34,Alltag,sofort,على طول,nimmt sofort dieses stechende Druckgefühl weg

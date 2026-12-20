@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / أمر العلاج,Ihr HNO-Arzt hat Ihnen eine Verordnung für Vestibulartherapie bei Lagerungsschwindel ausgestellt?
+2,Rezept,die Vestibulartherapie,العلاج الدهليزي (علاج وتمارين لدوار الودن الداخلية),eine Verordnung für Vestibulartherapie bei Lagerungsschwindel
+3,Rezept,der HNO-Arzt,دكتور الأنف والأذن,Ihr HNO-Arzt hat Ihnen eine Verordnung für Vestibulartherapie bei Lagerungsschwindel ausgestellt?
+4,Rezept,der Lagerungsschwindel,الدوار الموضعي (بييجي مع تغيير وضع الراس),das bestätigt den gutartigen Lagerungsschwindel im rechten hinteren Bogengang
+5,Klinik,der Drehschwindel,الدوار اللفيفي (الدنيا بتلف حواليك),So ein Drehschwindel kann einem ordentlich Angst machen
+6,Klinik,die Schwindelattacke,نوبة الدوار,Wie lange dauert so eine Schwindelattacke ungefähr?
+7,Klinik,sich auf die Seite drehen,يتقلب على جنبه,"Jedes Mal, wenn ich mich im Bett auf die rechte Seite drehe"
+8,Klinik,den Kopf in den Nacken legen,يرفع راسه لورا,oder in der Küche den Kopf in den Nacken lege
+9,Klinik,flau im Magen,معدته لفت / إحساس بالغثيان,danach ist mir aber noch eine Weile flau im Magen
+10,Klinik,sich bücken,ينحني,"Im Restaurant traue ich mich kaum noch, mich schnell nach einem Topf zu bücken."
+11,Klinik,der Lagewechsel,تغيير وضع الجسم,Diese kurze Dauer bei Lagewechsel ist ganz typisch.
+12,Klinik,die Hörminderung,نقص السمع,"Treten dabei auch Hörminderung, Ohrgeräusche, Doppelbilder oder Sprachstörungen auf?"
+13,Klinik,die Ohrgeräusche,طنين / وشوشة في الودن,"Hörminderung, Ohrgeräusche, Doppelbilder oder Sprachstörungen"
+14,Klinik,die Doppelbilder,شفشفة / رؤية مزدوجة,Doppelbilder oder Sprachstörungen
+15,Klinik,die Sprachstörungen,مشاكل في الكلام,Doppelbilder oder Sprachstörungen
+16,Untersuchung,die Liege,الكوشة / السرير بتاع الفحص,Ich führe jetzt auf der Liege einen kurzen Lagerungstest durch
+17,Untersuchung,der Lagerungstest,اختبار الوضع,Ich führe jetzt auf der Liege einen kurzen Lagerungstest durch
+18,Untersuchung,zügig,بسرعة / من غير تردد,Sie zügig auf die rechte Seite lege
+19,Untersuchung,die Augenbewegungen,حركة العين,um die feinen Augenbewegungen zu beobachten
+20,Untersuchung,schwindelig,دايخ,"Es wird dabei kurz schwindelig, aber ich halte Sie sicher fest."
+21,Untersuchung,festhalten,يمسك كويس وميسيبش,aber ich halte Sie sicher fest
+22,Untersuchung,einverstanden,موافق,Einverstanden?
+23,Befund,der Augenzuckreflex,رفة العين (الرأرأة / Nystagmus),Man hat den typischen kurzen Augenzuckreflex gesehen
+24,Befund,der Bogengang,القناة الهلالية في الودن الداخلية,im rechten hinteren Bogengang
+25,Befund,das Innenohr,الودن الداخلية,Im Innenohr haben sich winzige Kalziumkristalle gelöst
+26,Befund,die Kalziumkristalle,حبيبات الكالسيوم (الأوتوكونيا),Im Innenohr haben sich winzige Kalziumkristalle gelöst
+27,Befund,sich lösen,ينفصل / يتفكك من مكانه,Im Innenohr haben sich winzige Kalziumkristalle gelöst
+28,Befund,die Wasserwaage,ميزان المية,wie kleine Murmeln durch eine empfindliche Wasserwaage
+29,Therapie,das Befreiungsmanöver,منورة التحرير,mit einem gezielten Befreiungsmanöver wieder an ihren Platz zurückzuführen
+30,Therapie,das Epley-Manöver,منورة إبلي,Ich führe jetzt direkt zweimal das sogenannte Epley-Manöver mit Ihnen durch
+31,Therapie,der Schritt,الخطوة,bei dem wir den Kopf in vier ruhigen Schritten drehen
+32,Alltag,erhöhter Oberkörper,النص العلوي من الجسم مرفوع,Schlafen Sie heute Nacht bitte mit leicht erhöhtem Oberkörper
+33,Alltag,ruckartig,بحركة خاطفة,vermeiden Sie ruckartiges Bücken
+34,Alltag,die Kontrolle,المراجعة / المتابعة,Bis übermorgen zur Kontrolle!

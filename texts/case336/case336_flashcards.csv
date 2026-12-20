@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Pectoralis-major-Sehne,وتر العضلة الصدرية الكبرى,Refixation meiner rechten Pectoralis-major-Sehne
+2,Klinik,die Refixation,إعادة تثبيت الوتر في مكانه,Sechs Wochen nach der Refixation meiner rechten Pectoralis-major-Sehne
+3,Klinik,die Armschlinge,حاملة الذراع (الشلنجة),darf ich die Armschlinge jetzt tagsüber ablegen
+4,Klinik,die Schlinge,الشلنجة,"Dass die Schlinge ab ist, ist super"
+5,Klinik,die genähte Brustsehne,وتر الصدر المخيط,vollen Zug auf die genähte Brustsehne bringt
+6,Klinik,die Narbe,الندبة,Die Narbe ist super verheilt
+7,Klinik,die Achsel,منطقة الإبط,Wie fühlt sich die Narbe vorne an der Achsel an?
+8,Klinik,verheilt,ملتئم / خِفّ (الجرح),Die Narbe ist super verheilt
+9,Untersuchung,der Oberarmknochen,عظمة العضد,Deine Sehne ist am Oberarmknochen verankert
+10,Untersuchung,verankert,متثبّت / مرسى,Deine Sehne ist am Oberarmknochen verankert
+11,Untersuchung,die Öse,الحلقة المعدنية اللي بيتعلّق فيها الحبل,an einer frisch geschweißten Öse
+12,Untersuchung,die Schweißnaht,اللحام,die Schweißnaht muss erst komplett aushärten
+13,Untersuchung,aushärten,ينشف ويتصلّب,die Schweißnaht muss erst komplett aushärten
+14,Untersuchung,sich ausbreiten,يفرد دراعه على الجنب,wenn ich den Arm zur Seite ausbreite
+15,Therapie,das Abschleppseil,حبل سحب (ونش),wie ein starkes Abschleppseil
+16,Therapie,Zug draufgeben,يحمّل عليه شد,bevor wir Zug draufgeben
+17,Therapie,der volle Zug,الشد الكامل,weil genau das vollen Zug auf die genähte Brustsehne bringt
+18,Therapie,die Schulterblattführung,توجيه لوح الكتف,Heute starten wir mit sanfter Schulterblattführung
+19,Therapie,sanft,خفيف / لطيف,sanfter Schulterblattführung
+20,Therapie,isoliert,معزول,isoliertem Bein- und Rumpftraining
+21,Therapie,komplett weg,ممنوع خالص / بنشيله تمامًا,lassen wir noch mindestens acht Wochen komplett weg
+22,Training,das Bankdrücken,تمرين الضغط بالبار (بنش برس),mit leichtem Bankdrücken anfangen
+23,Training,das Studio,الجيم (صالة التمرين),wann darf ich im Studio wieder
+24,Training,schweres Drücken,الضغط التقيل,schweres Drücken vor dem Körper
+25,Training,das Abspreizen,فتح الدراع للجنب,weites Abspreizen nach hinten außen
+26,Training,mindestens acht Wochen,٨ أسابيع على الأقل,noch mindestens acht Wochen
+27,Training,das Bein- und Rumpftraining,تمرين الرجل والجذع,isoliertem Bein- und Rumpftraining
+28,Training,der Rumpf,الجذع (وسط الجسم),dann trainiere ich erst mal Beine und Rumpf
+29,Alltag,tagsüber,في النهار,darf ich die Armschlinge jetzt tagsüber ablegen
+30,Alltag,ablegen,يقلع / يحط حاجة من عليه,darf ich die Armschlinge jetzt tagsüber ablegen
+31,Alltag,in Ruhe lassen,يسيب حاجة في حالها,lass die Brust noch in Ruhe
+32,Alltag,erst mal,في الأول / مبدئيًا,dann trainiere ich erst mal Beine und Rumpf
+33,Alltag,der Körper,الجسم,schweres Drücken vor dem Körper
+34,Alltag,es zieht,فيه شد / شد خفيف,es zieht nur leicht

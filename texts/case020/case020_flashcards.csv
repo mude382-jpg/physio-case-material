@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,التحويل / الروشتة اللي بيكتبها الدكتور,Sie bringen eine Verordnung über Atemtherapie von Ihrem Lungenfacharzt mit?
+2,Rezept,die Atemtherapie,العلاج التنفسي,Sie bringen eine Verordnung über Atemtherapie mit?
+3,Rezept,der Lungenfacharzt,دكتور الصدر (تخصص أمراض الرئة),Die Verordnung ist von Ihrem Lungenfacharzt.
+4,Rezept,das Rezept,الروشتة,Hier ist das Rezept.
+5,Anamnese,die Puste ausgehen,النفس يتقطع ويقف,Bei welcher Belastung im Alltag geht Ihnen aktuell am schnellsten die Puste aus?
+6,Anamnese,die Belastung,المجهود,Bei welcher Belastung im Alltag geht Ihnen die Puste aus?
+7,Anamnese,der Schweißer,عامل اللحام,Ich habe früher Jahrzehnte als Schweißer gearbeitet.
+8,Klinik,die COPD,الانسداد الرئوي المزمن (COPD),Ich habe jetzt eine COPD.
+9,Klinik,das Einkaufen,التسوق,Schon beim Einkaufen bekomme ich Beklemmungen.
+10,Klinik,die Stufe,درجة السلم,"Schon wenn ich die zwei Stufen vor unserer Haustür hochgehe, bekomme ich Beklemmungen."
+11,Klinik,die Beklemmung,كتمة وضيق في الصدر,Schon beim Einkaufen bekomme ich Beklemmungen.
+12,Klinik,nach Luft schnappen,يلهث ورا الهوا,"Ich fange an, hastig nach Luft zu schnappen."
+13,Klinik,die Luftnot,ضيق النفس,Diese Luftnot löst natürlich schnell Unruhe aus.
+14,Klinik,die Unruhe,القلق وعدم الراحة,Diese Luftnot löst natürlich schnell Unruhe aus.
+15,Klinik,der Auswurf,البلغم,Haben Sie in den letzten Tagen plötzlich deutlich mehr Auswurf bemerkt?
+16,Klinik,das Fieber,السخونة / الحمى,"Nein, kein Fieber und auch keine dicken Beine."
+17,Klinik,geschwollene Knöchel,كعب الرجل لما بيورم,Haben Sie geschwollene Knöchel bemerkt?
+18,Klinik,die Kurzatmigkeit,ضيق النفس المزمن,Es ist einfach die chronische Kurzatmigkeit.
+19,Klinik,stabil,مستقر,Dann ist Ihre Erkrankung aktuell stabil.
+20,Untersuchung,die Atembewegung,حركة التنفس,Ich beobachte jetzt im Sitzen Ihre Atembewegung am Brustkorb.
+21,Untersuchung,der Brustkorb,القفص الصدري,Ich beobachte Ihre Atembewegung am Brustkorb und den Schultern.
+22,Untersuchung,die Schulter,الكتف,Bei Anstrengung ziehen Sie die Schultern hoch.
+23,Untersuchung,die Sauerstoffsättigung,نسبة تشبع الأكسجين في الدم,Ich messe kurz Ihre Sauerstoffsättigung am Finger.
+24,Untersuchung,flach atmen,يتنفس سطحي,Bei Anstrengung atmen Sie sehr flach.
+25,Untersuchung,die Lungenbläschen,الحويصلات الهوائية,Die verbrauchte Luft bleibt in den kleinen Lungenbläschen stecken.
+26,Untersuchung,die Ausatmung,الزفير,"Unser Ziel ist es, Ihre Ausatmung zu verlängern."
+27,Untersuchung,die Atemhilfsmuskulatur,عضلات التنفس المساعدة,"Unser Ziel ist es, Ihre Atemhilfsmuskulatur zu entlasten."
+28,Atemtechnik,die Lippenbremse,زفير الشفايف (الزفير من بين الشفايف المضمومة),Genau deshalb üben wir heute die dosierte Lippenbremse.
+29,Atemtechnik,dosiert,محسوب / بمقدار محدد,Wir üben heute die dosierte Lippenbremse.
+30,Atemtechnik,die atemerleichternde Körperhaltung,وضعية بتسهّل التنفس,Wir üben atemerleichternde Körperhaltungen wie den Kutschersitz.
+31,Atemtechnik,der Kutschersitz,وضعية الحوذي (قعدة متنية لقدام),Wir üben atemerleichternde Körperhaltungen wie den Kutschersitz.
+32,Therapie,verlängern,يطوّل,"Unser Ziel ist es, Ihre Ausatmung zu verlängern."
+33,Alltag,anwenden,يطبّق / يستخدم,Wenden Sie die Lippenbremse beim Gehen an.
+34,Alltag,ausprobieren,يجرّب,Das probiere ich auf dem Rückweg zum Auto direkt aus.

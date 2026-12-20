@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,der Durchgangsarzt,دكتور الحوادث اللي بيحوّل على تأمين العمل (Durchgangsarzt),Sie wurden uns von Ihrem Durchgangsarzt überwiesen.
+2,Rezept,die Verordnung,الروشتة / ورقة التحويل,"Sie wurden uns von Ihrem Durchgangsarzt überwiesen, sehe ich auf der Verordnung?"
+3,Rezept,die Berufsgenossenschaft,تأمين إصابات العمل (Berufsgenossenschaft),Das lief über die Berufsgenossenschaft.
+4,Rezept,der Arbeitsweg,طريق الشغل,Mir ist auf dem Arbeitsweg jemand hinten aufgefahren.
+5,Klinik,der Auffahrunfall,حادثة خبط من ورا,So ein Auffahrunfall sitzt einem erst einmal in den Knochen.
+6,Klinik,der Knochenbruch,كسر في العضم,Knochenbrüche wurden im Krankenhaus sicher ausgeschlossen.
+7,Klinik,die Beschwerden,الأعراض / الشكوى,Wie äußern sich Ihre Beschwerden heute?
+8,Klinik,schwindelig,دوخة / دايب,"Nein, weder schwindelig noch übel."
+9,Klinik,übel,غثيان / النفس تعبانة,"Nein, weder schwindelig noch übel."
+10,Klinik,die Doppelbilder,شوف الحاجة مزدوجة,Treten bei Kopfbewegungen auch Doppelbilder auf?
+11,Klinik,das Kribbeln,تنميل / نمنمة في الإيد,Treten bei Kopfbewegungen ein Kribbeln in den Händen auf?
+12,Klinik,die Muskel- und Bänderzerrung,شدّ في العضل والأربطة,Das ist ein wichtiges Zeichen für eine reine Muskel- und Bänderzerrung.
+13,Klinik,der Halsansatz,أصل الرقبة (تحت الدماغ على طول),Es zieht nur dumpf vom Halsansatz bis zwischen die Schulterblätter.
+14,Klinik,das Schulterblatt,لوح الكتف,Es zieht dumpf bis zwischen die Schulterblätter.
+15,Klinik,dumpf ziehen,شد بليد مش حاد,Es zieht nur dumpf vom Halsansatz bis zwischen die Schulterblätter.
+16,Klinik,blockiert,قافل / متجمّد,Der Nacken ist komplett blockiert.
+17,Klinik,einbetoniert,زي ما يكون متصبّ إسمنت,Seit dem Unfall ist mein ganzer Hals wie einbetoniert.
+18,Untersuchung,abtasten,يتحسّس بالفحص,Ich taste die seitliche Halsmuskulatur vorsichtig ab.
+19,Untersuchung,die seitliche Halsmuskulatur,عضلات الرقبة من الجنب,Ich taste die seitliche Halsmuskulatur vorsichtig ab.
+20,Untersuchung,den Kopf neigen,يميّل الراس,"Ich schaue mir an, wie weit Sie den Kopf neigen können."
+21,Untersuchung,behutsam,بهدوء وحذر,Bitte gehen Sie ganz behutsam vor.
+22,Untersuchung,schreckhaft,بتتخض بسرعة,Ich bin noch etwas schreckhaft.
+23,Therapie,die tiefe Nackenmuskulatur,عضلات الرقبة العميقة,Ihre tiefe Nackenmuskulatur hat beim Aufprall dichtgemacht.
+24,Therapie,der Aufprall,الخبطة / الاصطدام,Ihre tiefe Nackenmuskulatur hat beim Aufprall blitzschnell dichtgemacht.
+25,Therapie,die Wirbelsäule,العمود الفقري,Um die Wirbelsäule wie ein Sicherheitsgurt zu schützen.
+26,Therapie,der Schutzreflex,رد الفعل الوقائي,"Unser Ziel ist es, diesem Schutzreflex zu signalisieren, dass die Gefahr vorbei ist."
+27,Therapie,die Wärmeanwendung,حرارة علاجية / كمادات دافية,Ich entspanne die Muskulatur mit sanfter Wärmeanwendung.
+28,Therapie,die Mikrobewegung,حركة صغيرة جداً,"Ich arbeite mit feinen, geführten Mikrobewegungen im Liegen."
+29,Therapie,das Reißen und Knacken,الشدّ والطقطقة,Wir arbeiten heute ohne jedes Reißen oder Knacken.
+30,Therapie,das Kirschkernkissen,كيس نوى الكرز الدافي,Gönnen Sie sich abends ein warmes Kirschkernkissen.
+31,Alltag,der Schulterblick,لفّة الرقبة عشان تشوف الجنب,Als Stadtbusfahrerin muss ich ständig den Schulterblick machen.
+32,Alltag,der Oberkörper,الجزء العلوي من الجسم,Ich drehe mich immer mit dem ganzen Oberkörper um.
+33,Alltag,ruckartige Bewegungen,حركات مفاجئة,Vermeiden Sie zu Hause ruckartige Bewegungen.
+34,Alltag,das Cockpit,كابينة السواقة,Damit Sie bald wieder sicher im Cockpit sitzen.

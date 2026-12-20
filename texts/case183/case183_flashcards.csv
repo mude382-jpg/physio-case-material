@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Brown-Séquard-Syndrom,متلازمة براون-سيكار (شلل نصفي في ناحية وفقدان حس الحرارة في الناحية التانية),Brown-Séquard-Syndrom
+2,Klinik,inkomplett,غير مكتمل (الحبل الشوكي متأثر جزئيًا),inkomplettes Brown-Séquard-Syndrom
+3,Klinik,der Entlassungsbericht,تقرير الخروج من التأهيل,Im Entlassungsbericht aus der Reha steht
+4,Klinik,die Reha,التأهيل,aus der Reha
+5,Klinik,die Nervenbahn,مسار عصبي,die Nervenbahnen für Kraft und Temperatur im Rückenmark
+6,Klinik,das Rückenmark,النخاع الشوكي,im Rückenmark auf unterschiedlichen Seiten kreuzen
+7,Klinik,sich kreuzen,يتقاطع (المسار يعدي للناحية التانية),auf unterschiedlichen Seiten kreuzen
+8,Klinik,die Temperatur,درجة الحرارة,für Kraft und Temperatur
+9,Klinik,das Tiefengefühl,إحساس العمق (الإحساس بوضع العضو من غير ما تبص عليه),das Tiefengefühl im rechten Bein
+10,Klinik,die Rückenschmerzen,وجع الضهر,neue Rückenschmerzen oder Probleme mit Blase und Darm
+11,Untersuchung,das Gehen,المشي,Wie klappt denn das Gehen aktuell?
+12,Untersuchung,die Gehstütze,عكازة (وسيلة مساعدة للمشي),Mit einer Gehstütze links
+13,Untersuchung,das Treppensteigen,طلوع السلالم,beim Treppensteigen noch schwer
+14,Untersuchung,sich heben,يتشال / يرتفع,das rechte Bein hebt sich beim Treppensteigen
+15,Untersuchung,abgestützt,مسنود / متسند,während Sie sicher abgestützt sind
+16,Untersuchung,der Spiegel,المراية,Wenn ich das rechte Bein im Spiegel sehe
+17,Untersuchung,die Steuerung,التحكم في الحركة,fällt mir die Steuerung direkt leichter
+18,Untersuchung,die Barren,المتوازيين (جهاز المشي بين قضيبين),hier zwischen die Barren
+19,Therapie,das PNF-Muster,نمط PNF (تسهيل عصبي عضلي حسّي),mit PNF-Mustern
+20,Therapie,gezielt trainieren,يتدرب بشكل مستهدف,wir trainieren heute gezielt die Kraft
+21,Therapie,der Durchgang,دورة / لفة تمرين,Noch zwei Durchgänge
+22,Therapie,die Pause,راحة,dann machen wir eine kurze Pause
+23,Therapie,der Lotse,المرشد اللي بيوجّه المركب,"wie ein Lotse, der ein Schiff sicher in den Hafen winkt"
+24,Therapie,das Schiff,المركب,ein Schiff sicher in den Hafen winkt
+25,Therapie,der Hafen,الميناء,sicher in den Hafen winkt
+26,Therapie,die Rückmeldung,التغذية الراجعة (المعلومات اللي بترجع للمخ),die Rückmeldung liefern
+27,Alltag,schwach,ضعيف,mein rechtes Bein schwach ist
+28,Alltag,das rechte Bein,الرجل اليمين,dass mein rechtes Bein schwach ist
+29,Alltag,die Verbrennung,الحرق,um Verbrennungen zu vermeiden
+30,Alltag,lebenswichtig,مهم جدًا لدرجة إنه بيتعلق بالحياة,ist lebenswichtig
+31,Alltag,vortesten,يختبر الأول قبل ما يستخدم,Dass Sie beim Duschen mit der Hand vortesten
+32,Alltag,das heiße Wasser,المياه السخنة,wie heiß das Wasser ist
+33,Alltag,die Blase,المثانة,Probleme mit Blase und Darm
+34,Alltag,der Darm,الأمعاء,mit Blase und Darm

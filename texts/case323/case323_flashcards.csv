@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Fußorthopädie,تخصص تقويم وجراحة القدم,Fußorthopädie: Tibialis-posterior-Tendinopathie
+2,Diagnose,die Tibialis-posterior-Tendinopathie,التهاب وتر الظنبوب الخلفي (الوتر اللي بيرفع قوس القدم),Tibialis-posterior-Tendinopathie / Erworbener Knick-Senkfuß
+3,Diagnose,der erworbene Knick-Senkfuß,تفلطح القدم المكتسب (القدم المسطحة مع ميل الكعب لجوه),Erworbener Knick-Senkfuß - Fußgewölbe-Aktivierung
+4,Diagnose,die Sehnenreizung,تهيّج الوتر,Tibialis-posterior-Sehnenreizung links
+5,Diagnose,der Orthopäde,دكتور العظام,Mein Orthopäde hat 'Tibialis-posterior-Sehnenreizung links' festgestellt
+6,Diagnose,die Fußgewölbe-Aktivierung,تنشيط قوس القدم,Fußgewölbe-Aktivierung (Verkäuferin im Einzelhandel)
+7,Klinik,der Innenknöchel,الكعب من الداخل (العظم الناتئ جوه),hinter meinem Innenknöchel zieht es abends im Laden so fies
+8,Klinik,das Fußgewölbe,قوس القدم,als würde mein Fußgewölbe komplett nach innen durchsacken
+9,Klinik,das innere Fußgewölbe,قوس القدم الداخلي,der wichtigste Aufzug für Ihr inneres Fußgewölbe
+10,Klinik,nach innen durchsacken,يهبط ويتفلطح لجوه خالص,als würde mein Fußgewölbe komplett nach innen durchsacken
+11,Klinik,nach innen einsinken,ينزل لجوه,sinkt der Fuß beim Stehen nach innen ein
+12,Klinik,überlastet sein,يبقى متحمّل أكتر من طاقته,wenn sie überlastet ist
+13,Klinik,es zieht,فيه شد / وجع ساحب,es zieht sofort hinter dem Innenknöchel
+14,Klinik,der Aufzug,الرافع (اللي بيشد القوس لفوق),Genau diese Sehne ist der wichtigste Aufzug
+15,Klinik,die Sehne,الوتر,Dann entlasten wir die Sehne erst mal
+16,Untersuchung,einbeinig,على رجل واحدة,noch schmerzfrei einbeinig auf die linke Zehenspitze stellen
+17,Untersuchung,die Zehenspitze,مقدمة القدم / طرف الصوابع,auf die linke Zehenspitze stellen
+18,Untersuchung,schmerzfrei,من غير ألم,Können Sie sich denn noch schmerzfrei
+19,Untersuchung,wackeln,يتلخلخ ويتمايل,links alleine wackele ich
+20,Untersuchung,sich aufrichten,يستقيم,richtet sich der Innenknöchel sofort sichtbar auf
+21,Therapie,die Einlage,الفرشة الطبية (الإنجو),mit Ihren neuen stützenden Einlagen
+22,Therapie,stützend,داعم,neuen stützenden Einlagen
+23,Therapie,entlasten,يريّح / يشيل الحمل,Dann entlasten wir die Sehne erst mal
+24,Therapie,der kurze Fuß nach Janda,تمرين القدم القصيرة بتاع ياندا,kurzen Fuß nach Janda
+25,Therapie,der Großzehenballen,بطن الإصبع الكبير,Sie ziehen den Großzehenballen sanft Richtung Ferse
+26,Therapie,die Ferse,الكعب,sanft Richtung Ferse
+27,Therapie,die Zehen einkrallen,يكوّري الصوابع (يعقّدها),ohne die Zehen einzukrallen
+28,Therapie,der Brückenbogen,قوس الكوبري (صورة للقوس),wie beim Spannen eines Brückenbogens von unten
+29,Therapie,spannen,يشدّ / يوتر,wie beim Spannen eines Brückenbogens
+30,Therapie,ranziehen,يسحب لجوه,Wenn ich den Ballen so ranziehe
+31,Alltag,die Verkäuferin im Einzelhandel,بائعة في متجر تجزئة,Verkäuferin im Einzelhandel
+32,Alltag,der Laden,المحل,abends im Laden
+33,Alltag,abends,بالليل,zieht es abends im Laden
+34,Alltag,das Stehen,الوقوف,sinkt der Fuß beim Stehen nach innen ein

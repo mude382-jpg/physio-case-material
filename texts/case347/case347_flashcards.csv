@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die krankengymnastische Gerätetherapie (KGG),علاج طبيعي بالحركة على الأجهزة (تقوية),mein sechster Termin für krankengymnastische Gerätetherapie
+2,Rezept,der Termin,الجلسة / الميعاد,Heute ist ja schon mein sechster Termin
+3,Rezept,der sechste Termin,الجلسة السادسة,mein sechster Termin für krankengymnastische Gerätetherapie
+4,Rezept,das Rezept,الروشتة,mein Orthopäde hat auf dem Rezept
+5,Rezept,ankreuzen,يعلّم على / يحط علامة,hat auf dem Rezept 'Therapiebericht anfordern' angekreuzt
+6,Rezept,der Therapiebericht,تقرير العلاج,Therapiebericht anfordern
+7,Rezept,anfordern,يطلب (حاجة رسمية),Therapiebericht anfordern
+8,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat auf dem Rezept
+9,Rezept,die Folgeverordnung,روشتة متابعة (روشتة تانية بعد الأولى),empfehlen wir noch eine Folgeverordnung über sechs Einheiten
+10,Rezept,die Einheit,جلسة / وحدة علاج,eine Folgeverordnung über sechs Einheiten
+11,Befund,zusammenfassen,يلخص,Da fassen wir objektiv zusammen
+12,Befund,objektiv,موضوعي (بالأرقام مش بالإحساس),Da fassen wir objektiv zusammen
+13,Befund,erreichen,يوصل لـ / يحقق,was wir gemeinsam erreicht haben
+14,Befund,die Rumpfkraft,قوة عضلات الجذع (الوسط),Ihre Rumpfkraft hat sich um vierzig Prozent gesteigert
+15,Befund,sich steigern,يزيد,hat sich um vierzig Prozent gesteigert
+16,Befund,vierzig Prozent,أربعين في المية,um vierzig Prozent gesteigert
+17,Befund,der Schmerz beim Bücken,ألم وقت الانحناء,der Schmerz beim Bücken ist von sieben auf zwei gesunken
+18,Befund,sinken,ينزل / يقل,ist von sieben auf zwei gesunken
+19,Befund,von sieben auf zwei,من سبعة لاتنين,von sieben auf zwei gesunken
+20,Befund,das Überkopfarbeiten,الشغل فوق الرأس,für das Überkopfarbeiten auf der Leiter
+21,Befund,die Leiter,السلم,für das Überkopfarbeiten auf der Leiter
+22,Befund,empfehlen,ينصح,empfehlen wir noch eine Folgeverordnung
+23,Therapie,der Bericht,التقرير,Genau dafür ist der Bericht da
+24,Therapie,das Zwischenzeugnis,شهادة نص الطريق (تقرير مرحلي),wie ein Zwischenzeugnis
+25,Therapie,sinnvoll,منطقي / ليه معنى,warum eine Fortsetzung sinnvoll ist
+26,Therapie,die Fortsetzung,الاستمرار,warum eine Fortsetzung sinnvoll ist
+27,Therapie,das Gerät (die Geräte),الجهاز (الأجهزة),dass das Training an den Geräten wirklich was gebracht hat
+28,Therapie,das Training,التمرين,dass das Training an den Geräten wirklich was gebracht hat
+29,Therapie,etwas bringen,يجيب نتيجة / يفيد,wirklich was gebracht hat
+30,Therapie,der Umschlag,الظرف,Den Umschlag gebe ich Ihnen direkt nach dem Training
+31,Alltag,der Arzttermin,ميعاد الدكتور,für Ihren Arzttermin morgen
+32,Alltag,morgen,بكرة,für Ihren Arzttermin morgen
+33,Alltag,schwarz auf weiß,مكتوب بالأبيض والأسود,dann sieht der Arzt schwarz auf weiß
+34,Alltag,der Arzt,الدكتور,dann sieht der Arzt schwarz auf weiß

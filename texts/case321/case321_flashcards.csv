@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Sportarzt,دكتور الرياضة,Mein Sportarzt hat 'Morbus Osgood-Schlatter rechts' aufgeschrieben
+2,Klinik,aufschreiben,يكتب / يسجل في الورق,Mein Sportarzt hat 'Morbus Osgood-Schlatter rechts' aufgeschrieben
+3,Klinik,Morbus Osgood-Schlatter,مرض أوزجود-شلاتر,Mein Sportarzt hat 'Morbus Osgood-Schlatter rechts' aufgeschrieben
+4,Klinik,die Kniescheibe,صابونة الركبة,direkt unter meiner rechten Kniescheibe ist so ein kleiner Knubbel gewachsen
+5,Klinik,der Knubbel,النتوء / العقدة الصغيرة,direkt unter meiner rechten Kniescheibe ist so ein kleiner Knubbel gewachsen
+6,Klinik,das Schießen,التسديد (ضرب الكورة),beim Schießen oder Hinknien tut es voll weh
+7,Klinik,das Hinknien,الجلوس على الركبتين,beim Schießen oder Hinknien tut es voll weh
+8,Klinik,wehtun (tut weh),يوجع,beim Schießen oder Hinknien tut es voll weh
+9,Klinik,der Schmerz,الألم,solange der Schmerz beim Spielen unter drei von zehn Punkten bleibt
+10,Klinik,der Punkt (von zehn Punkten),درجة من عشرة,solange der Schmerz beim Spielen unter drei von zehn Punkten bleibt
+11,Klinik,stärker werden,يزيد / يبقى أقوى,am nächsten Tag nicht stärker wird
+12,Klinik,aufhören,يبطل / يوقف,Muss ich jetzt komplett mit Fußball aufhören?
+13,Anatomie,der Wachstumsschub,طفرة النمو,Beim Wachstumsschub wächst der Knochen nämlich schneller als der vordere Oberschenkelmuskel mitkommt
+14,Anatomie,der Knochen,العضم,Beim Wachstumsschub wächst der Knochen nämlich schneller als der vordere Oberschenkelmuskel mitkommt
+15,Anatomie,der Oberschenkelmuskel,عضلة الفخذ,Beim Wachstumsschub wächst der Knochen nämlich schneller als der vordere Oberschenkelmuskel mitkommt
+16,Anatomie,der vordere Oberschenkelmuskel,العضلة الأمامية للفخذ,Beim Wachstumsschub wächst der Knochen nämlich schneller als der vordere Oberschenkelmuskel mitkommt
+17,Anatomie,die Patellasehne,وتر الصابونة,dann zerrt die Patellasehne an der noch weichen Wachstumsfuge wie an einem zu straffen Zelthering
+18,Anatomie,die Wachstumsfuge,فتحة النمو (غضروف النمو),dann zerrt die Patellasehne an der noch weichen Wachstumsfuge wie an einem zu straffen Zelthering
+19,Anatomie,zerren an,يشد في,dann zerrt die Patellasehne an der noch weichen Wachstumsfuge wie an einem zu straffen Zelthering
+20,Anatomie,der Zelthering,شداد / حبل الخيمة,dann zerrt die Patellasehne an der noch weichen Wachstumsfuge wie an einem zu straffen Zelthering
+21,Anatomie,in die Höhe schießen,يطول بسرعة (طفرة طول),Bist du im letzten halben Jahr ordentlich in die Höhe geschossen?
+22,Anatomie,das halbe Jahr,نص سنة,Bist du im letzten halben Jahr ordentlich in die Höhe geschossen?
+23,Anatomie,der Zentimeter,سنتيمتر,"Ja voll, ich bin fast acht Zentimeter gewachsen!"
+24,Untersuchung,ordentlich,كويس / بشكل واضح,Bist du im letzten halben Jahr ordentlich in die Höhe geschossen?
+25,Untersuchung,sanft,بلطف / بشويش,Heute dehnen wir deinen Oberschenkel ganz sanft auf
+26,Untersuchung,dehnen,يمد / يشد العضلة,Heute dehnen wir deinen Oberschenkel ganz sanft auf
+27,Untersuchung,der Oberschenkel,الفخذ,Heute dehnen wir deinen Oberschenkel ganz sanft auf
+28,Therapie,das Entlastungstape,تايب تخفيف الحمل عن الوتر,und für das Training kleben wir dir ein Entlastungstape direkt unter die Kniescheibe
+29,Therapie,kleben,يلزق,und für das Training kleben wir dir ein Entlastungstape direkt unter die Kniescheibe
+30,Therapie,das Training,التمرين,und für das Training kleben wir dir ein Entlastungstape direkt unter die Kniescheibe
+31,Alltag,komplett,خالص / بالكامل,Muss ich jetzt komplett mit Fußball aufhören?
+32,Alltag,kürzertreten,يقلل المجهود / يخفف شوية,"Solange ich weiterspielen darf, wenn ich etwas kürzertrete, bin ich direkt erleichtert!"
+33,Alltag,weiterspielen,يكمل لعب,"Solange ich weiterspielen darf, wenn ich etwas kürzertrete, bin ich direkt erleichtert!"
+34,Alltag,erleichtert,مرتاح / مطمن,"Solange ich weiterspielen darf, wenn ich etwas kürzertrete, bin ich direkt erleichtert!"

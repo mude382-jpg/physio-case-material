@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Hüftbeuger-Syndrom,متلازمة عضلة ثني الورك (التشخيص المكتوب في الروشتة),Auf deinem Rezept steht 'Hüftbeuger-Syndrom rechts'
+2,Rezept,das Rezept,الروشتة,Auf deinem Rezept steht
+3,Radsport,das Rennrad,العجلة السريعة (الريسنج بايك),fährst du viel Rennrad?
+4,Radsport,der Fahrradmechaniker,ميكانيكي دراجات,Ich bin Fahrradmechaniker
+5,Radsport,die Werkstatt,الورشة,zur Werkstatt und zurück
+6,Radsport,dreißig Kilometer,تلاتين كيلومتر,jeden Tag dreißig Kilometer
+7,Radsport,die Rennrad-Haltung,قعدة الريسنج بايك,Typische Rennrad-Haltung
+8,Radsport,strampeln,يدوس في البتال,durch das viele Strampeln
+9,Radsport,der Bowdenzug,سلك الفرامل / سلك الغيار,wie ein zu kurz eingestellter Bowdenzug am Fahrrad
+10,Radsport,daran schrauben,يلف ويظبط فيها,daran schraube ich sonst jeden Tag selbst rum
+11,Alltag,absteigen,ينزل من العجلة,Wenn ich absteige
+12,Alltag,gerade stehen,يقف مستقيم,bis ich wieder gerade stehen kann
+13,Alltag,sich etwas merken,يفتكر حاجة ويسجلها في دماغه,das merk ich mir
+14,Klinik,die Leiste,أصل الفخذ (منطقة الأربية),weil es vorne in der Leiste zieht
+15,Klinik,es zieht,فيه شد / بيلزق,weil es vorne in der Leiste zieht
+16,Klinik,die Hüfte,الحوض / مفصل الورك,da ist die Hüfte dauerhaft gebeugt
+17,Klinik,dauerhaft gebeugt,مثني طول الوقت,da ist die Hüfte dauerhaft gebeugt
+18,Klinik,der Husten,الكحة,Hast du beim Husten Schmerzen in der Leiste
+19,Klinik,das Taubheitsgefühl,إحساس بالتنميل,oder irgendwelche Taubheitsgefühle im Oberschenkel?
+20,Klinik,der Bruch,الفتق (كسر/فتق),Bruch ist vom Arzt ausgeschlossen
+21,Klinik,kribbeln,يحصل تنميل / نمنمة,kribbeln tut auch nichts
+22,Klinik,es klemmt,بيلزق / محبوس,Es klemmt einfach nur vorne beim Strecken
+23,Klinik,sich strecken,يفرد جسمه,Es klemmt einfach nur vorne beim Strecken
+24,Klinik,der Hüftbeuger,عضلة ثني الورك,Dein tiefer Hüftbeuger ist durch das viele Strampeln verkürzt
+25,Klinik,verkürzt,متقصّر,durch das viele Strampeln verkürzt
+26,Klinik,der untere Rücken,أسفل الضهر,zieht dir beim Aufstehen direkt am unteren Rücken
+27,Untersuchung,die Liege,الشيزلونج / سرير الفحص,Leg dich mal bitte ganz an den Rand der Liege
+28,Untersuchung,das Knie zur Brust ziehen,يسحب الركبة على الصدر,zieh das linke Knie zur Brust
+29,Untersuchung,locker runterhängen,مرتخية وتنزل لوحدها,während das rechte Bein locker runterhängt
+30,Untersuchung,nachgeben,يستجيب ويدّي,wie weit die rechte Hüfte noch nachgibt
+31,Untersuchung,waagerecht,أفقي,das rechte Bein bleibt ja fast waagerecht in der Luft hängen
+32,Therapie,ausgiebig aufdehnen,يفرد العضلة كويس,Wir dehnen den jetzt gleich ausgiebig auf
+33,Therapie,die Gesäßmuskulatur,عضلات المؤخرة,aktivieren deine Gesäßmuskulatur als Gegenzug
+34,Therapie,der Gegenzug,الشد المعاكس,deine Gesäßmuskulatur als Gegenzug

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Osteoporose,هشاشة العظام,Mein Orthopäde hat mir bei meiner Osteoporose
+2,Rezept,das Kraft- und Gleichgewichtstraining,تمارين القوة والتوازن,gezieltes Kraft- und Gleichgewichtstraining verordnet
+3,Rezept,verordnen,يكتب/يوصف علاج,jetzt gezieltes Kraft- und Gleichgewichtstraining verordnet
+4,Rezept,der Orthopäde,دكتور العظام,Mein Orthopäde hat mir bei meiner Osteoporose
+5,Klinik,die manifeste Osteoporose,هشاشة عظام ظاهرة,Manifeste Osteoporose mit abgeheilten Wirbelkörper-Sinterungen
+6,Klinik,die Wirbelkörper-Sinterung,كسر انضغاطي في جسم الفقرة,mit abgeheilten Wirbelkörper-Sinterungen
+7,Klinik,abgeheilt,التأم وخف,Manifeste Osteoporose mit abgeheilten Wirbelkörper-Sinterungen
+8,Klinik,der Wirbelbruch,كسر في فقرة من فقرات الضهر,die alten Wirbelbrüche von vor zwei Jahren
+9,Klinik,verheilen,يلتئم,sind komplett verheilt
+10,Klinik,der Widerstand,مقاومة (في التمرين),bei Übungen mit Widerstand brechen könnten
+11,Klinik,brechen,يتكسر,dass meine Knochen bei Übungen mit Widerstand brechen könnten
+12,Klinik,die Angst,الخوف,ehrlich gesagt hab ich Angst
+13,Klinik,akut,حاد / حالي,Haben Sie denn aktuell akute Rückenschmerzen?
+14,Klinik,der Rückenschmerz,ألم في الضهر,Haben Sie denn aktuell akute Rückenschmerzen?
+15,Therapie,der Muskelzug,الشد العضلي على العضم,Ihre Knochen brauchen dosierten Muskelzug
+16,Therapie,dosiert,بجرعة محسوبة,Ihre Knochen brauchen dosierten Muskelzug
+17,Therapie,der Reiz,التحفيز / التحميل,ohne Reiz baut der Knochen weiter ab
+18,Therapie,abbauen,العضم بيفضل يترهل ويقل,ohne Reiz baut der Knochen weiter ab
+19,Therapie,die knochenaufbauenden Zellen,خلايا بناء العضم,damit die knochenaufbauenden Zellen überhaupt aktiviert werden
+20,Therapie,aktivieren,ينشّط,damit die knochenaufbauenden Zellen überhaupt aktiviert werden
+21,Therapie,die Knochenbaustelle,ورشة بناء العضم,wie ein regelmäßiger Weckruf für die Knochenbaustelle
+22,Therapie,der Weckruf,تنبيه بيوقّظ العضم,wie ein regelmäßiger Weckruf für die Knochenbaustelle
+23,Therapie,der Seilzug,جهاز السلك (الكابل),am Seilzug trainieren wir heute kontrolliert
+24,Therapie,der Rückenstrecker,عضلات الضهر الناصبة,trainieren wir heute kontrolliert Ihre Rückenstrecker
+25,Therapie,kontrolliert,بحركة متحكَّم فيها,am Seilzug trainieren wir heute kontrolliert Ihre Rückenstrecker
+26,Therapie,das Einrunden des Rückens,تدوير الضهر,Wir vermeiden starkes Einrunden des Rückens unter Last
+27,Therapie,unter Last,تحت حمل,Wir vermeiden starkes Einrunden des Rückens unter Last
+28,Therapie,der gerade Rücken,ضهر مفرود,gehen stattdessen mit geradem Rücken in die Knie
+29,Therapie,in die Knie gehen,ينزل بالركب,gehen stattdessen mit geradem Rücken in die Knie
+30,Therapie,das Knochendichte-Training,تمارين كثافة العظام,Knochendichte-Training & Sturzschutz
+31,Therapie,der Sturzschutz,الحماية من السقوط,Knochendichte-Training & Sturzschutz
+32,Alltag,das Bücken,الانحناء,ich bin nur vorsichtig beim Bücken
+33,Alltag,aufpassen,يحاسب / يخد باله,Genau beim Bücken passen wir auf
+34,Alltag,die Geräte,الأجهزة,das nimmt mir die Angst vor den Geräten

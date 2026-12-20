@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Adduktoren,العضلات الضامة (الفخذ من الداخل),Auf deinem Rezept steht 'Adduktoren- und Hüftdysbalance'
+2,Rezept,die Hüftdysbalance,عدم توازن في الورك,Auf deinem Rezept steht 'Adduktoren- und Hüftdysbalance'
+3,Rezept,das Rezept,الروشتة,Auf deinem Rezept steht
+4,Beruf,die Pferdewirtin,عاملة في تربية الخيل,ich bin Pferdewirtin
+5,Beruf,reiten,يركب الخيل,reite jeden Tag fünf bis sechs junge Pferde
+6,Beruf,das junge Pferd,الحصان الصغير,fünf bis sechs junge Pferde
+7,Beruf,der Sattel,السرج,viel im Sattel?
+8,Beruf,das Absteigen,النزول من على الحصان,Nach dem Absteigen laufe ich mittlerweile wie auf Stelzen
+9,Beruf,wie auf Stelzen laufen,يمشي زي اللي على سقالات,laufe ich mittlerweile wie auf Stelzen
+10,Beruf,ausmisten,ينضف الزريبة (يشيل الروث),beim Ausmisten danach immer schief im Rücken stehe
+11,Klinik,die Oberschenkelinnenseite,الفخذ من الداخل,die Oberschenkelinnenseiten total verkrampft sind
+12,Klinik,verkrampft,متكرمش / مشدود جامد,die Oberschenkelinnenseiten total verkrampft sind
+13,Klinik,es zieht im Gesäß,فيه شد ورا في المقعدة,es hinten im Gesäß zieht
+14,Klinik,das Gesäß,المقعدة,es hinten im Gesäß zieht
+15,Klinik,kribbeln,يحصل تنميل,Kribbelt es denn manchmal bis in die Füße
+16,Klinik,bis in die Füße,لحد الرجلين,Kribbelt es denn manchmal bis in die Füße
+17,Klinik,der Leistenschmerz,ألم في الأربية,noch Leistenschmerz beim Husten
+18,Klinik,beim Husten,وقت الكحة,noch Leistenschmerz beim Husten
+19,Klinik,brutal fest,جامد جداً,es ist einfach nur brutal fest an den Innenseiten
+20,Klinik,der Gegenspieler,العضلة المضادة (اللي بتشد في الاتجاه المعاكس),deine Gesäßmuskeln als Gegenspieler kaum noch zum Zug
+21,Untersuchung,sich auf den Rücken legen,ينام على ضهره,Leg dich mal bitte auf den Rücken
+22,Untersuchung,die Knie nach außen fallen lassen,يسيب الركب تقع لبره,lass die Knie locker nach außen fallen
+23,Untersuchung,das Spiel im Gelenk,مدى الحركة المتاح في المفصل,wie viel Spiel deine Hüftgelenke überhaupt noch haben
+24,Untersuchung,das Hüftgelenk,مفصل الورك,wie viel Spiel deine Hüftgelenke überhaupt noch haben
+25,Untersuchung,blockieren,يقفش / يتقفل,da blockiert es total
+26,Therapie,auf Zug sein,مشدود على طول,sind dauerhaft auf Zug wie eine Wäscheleine
+27,Therapie,die Wäscheleine,حبل الغسيل,"wie eine Wäscheleine, die zu straff gespannt wurde"
+28,Therapie,zu straff gespannt,مشدود زيادة عن اللزوم,"wie eine Wäscheleine, die zu straff gespannt wurde"
+29,Therapie,behutsam aufdehnen,يفك الشد بهدوء,Wir dehnen die Innenseiten jetzt erst mal behutsam auf
+30,Therapie,kräftigen,يقوّي,kräftigen danach gezielt die äußere Hüftmuskulatur
+31,Therapie,die äußere Hüftmuskulatur,عضلات الورك من بره,kräftigen danach gezielt die äußere Hüftmuskulatur
+32,Alltag,einseitig,من ناحية واحدة,trainiert die Innenseite extrem einseitig
+33,Alltag,schief im Rücken stehen,يقف مايل في ضهره,beim Ausmisten danach immer schief im Rücken stehe
+34,Alltag,kaum noch zum Zug kommen,مش قادر يشتغل خالص,kaum noch zum Zug

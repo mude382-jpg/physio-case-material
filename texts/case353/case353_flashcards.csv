@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Bursitis trochanterica,التهاب الجراب المدوري (الكيس اللي على جانب الورك),hat 'Bursitis trochanterica' aufgeschrieben!
+2,Diagnose,das gluteale Sehnenschmerzsyndrom,متلازمة ألم أوتار عضلات المؤخرة,Gluteales Sehnenschmerzsyndrom
+3,Diagnose,der Orthopäde,دكتور العظام,mein Orthopäde hat
+4,Diagnose,aufschreiben,يكتب (تشخيص أو روشتة) على الورق,aufgeschrieben!
+5,Diagnose,gereizt,متهيّج,Wenn der Schleimbeutel und die Sehnenansätze außen am Rollhügel gereizt sind
+6,Anatomie,der Schleimbeutel,الجراب (كيس صغير فيه سايل بين الوتر والعظمة),Wenn der Schleimbeutel und die Sehnenansätze
+7,Anatomie,der Rollhügel,المدوّر (النتوء اللي على عظمة الفخذ من برا),außen am Rollhügel gereizt sind
+8,Anatomie,die Sehnenansätze,أماكن اتصال الأوتار بالعظمة,und die Sehnenansätze außen am Rollhügel
+9,Anatomie,die Sehne,الوتر,die Sehne über den Knochen spannt
+10,Anatomie,der große Hüftknochen,عظمة الورك الكبيرة,Außen genau auf dem großen Hüftknochen rechts
+11,Anatomie,die Gesäßmuskeln,عضلات المؤخرة,hier kräftigen wir sanft die Gesäßmuskeln
+12,Anatomie,das obere Bein,الرجل اللي فوق (في وضع النوم على الجنب),damit das obere Bein nicht nach innen sinkt
+13,Klinik,seit Wochen,من أسابيع,tut es mir seit Wochen so weh
+14,Klinik,nachts,بالليل,dass ich nachts keine fünf Minuten
+15,Klinik,der direkte Druck,الضغط المباشر,sowohl der direkte Druck im Bett
+16,Klinik,das Abspreizen,إبعاد الرجل للجنب,als auch das Abspreizen beim Treppensteigen
+17,Klinik,das Treppensteigen,طلوع السلم,das Abspreizen beim Treppensteigen
+18,Klinik,ausstrahlen,بينزل / بينتشر (الألم),Strahlt es denn bis unter das Knie aus?
+19,Klinik,bis unter das Knie,لحد تحت الركبة,bis unter das Knie aus
+20,Klinik,punktgenau,في نقطة واحدة بالظبط,es bleibt punktgenau
+21,Klinik,stechend,ناخر / زي الشكة,diesen stechenden Druck
+22,Therapie,entlasten,يشيل الحمل / يخفف الضغط عن المكان,Dann entlasten wir diese Stelle
+23,Therapie,ab sofort,من دلوقتي,ab sofort konsequent
+24,Therapie,konsequent,بشكل منتظم ومستمر,ab sofort konsequent
+25,Therapie,kräftigen,يقوّي,hier kräftigen wir sanft
+26,Therapie,sanft,بلطف,kräftigen wir sanft die Gesäßmuskeln
+27,Therapie,nach innen sinken,تنزل لجوه (للداخل),nicht nach innen sinkt
+28,Therapie,über den Knochen spannen,يتشد على العظمة,die Sehne über den Knochen spannt
+29,Therapie,das Seil,الحبل,wie ein Seil
+30,Therapie,die scharfe Kante,الحرف / السنة الحادة,über eine scharfe Kante gezogen wird
+31,Alltag,das Kissen,المخدة,mit einem dicken Kissen zwischen den Knien
+32,Alltag,das Überschlagen der Beine,تعدية رجل على التانية,Dass das Überschlagen der Beine
+33,Alltag,schlafen ohne Kissen,النوم من غير مخدة,das Schlafen ohne Kissen
+34,Alltag,auf der linken Seite schlafen,تنام على الجنب الشمال,Nachts schlafen Sie auf der linken Seite

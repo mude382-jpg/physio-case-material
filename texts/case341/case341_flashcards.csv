@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Oberarmkopfbruch,كسر رأس عظمة العضد (كسر كتف العضد),Drei Wochen nach Ihrem unverschobenen Oberarmkopfbruch rechts
+2,Klinik,unverschoben,غير متزحزح (العضم في مكانه),Ihrem unverschobenen Oberarmkopfbruch rechts
+3,Klinik,die Bruchstelle,مكان الكسر,hält der körpereigene Knochenkitt die Bruchstelle schon gut zusammen
+4,Klinik,der körpereigene Knochenkitt,الأسمنت العضمي الطبيعي بتاع الجسم (الالتئام),der körpereigene Knochenkitt
+5,Klinik,sich verschieben,يتزحزح,dass sich der Knochen noch verschiebt
+6,Klinik,die Gelenkkapsel,محفظة المفصل (الغلاف اللي حوالين المفصل),damit die Gelenkkapsel nicht einrostet
+7,Klinik,einrosten,يصدّي ويتيبس من قلة الحركة,damit die Gelenkkapsel nicht einrostet
+8,Klinik,wehtun,يوجع,tut das überhaupt nicht weh
+9,Klinik,die Schwerkraft,الجاذبية,wenn der Arm einfach nur durch die Schwerkraft schwingt
+10,Klinik,die Angst,الخوف,jetzt hab ich natürlich Angst
+11,Klinik,hängen lassen,يسيبه مرخي ومعلّق,wenn ich den Arm hängen lasse
+12,Klinik,die Schultermuskeln,عضلات الكتف,ohne dass die Schultermuskeln an der Bruchstelle ziehen
+13,Diagnostik,der Orthopäde,دكتور العظام,hat der Orthopäde nach dem Kontrollröntgen
+14,Diagnostik,das Kontrollröntgen,صورة الأشعة المتابعة,nach dem Kontrollröntgen
+15,Diagnostik,grünes Licht geben,يدّي الضوء الأخضر (موافقة),jetzt grünes Licht für erste geführte Bewegungen gegeben
+16,Diagnostik,die geführte Bewegung,حركة موجّهة (بمساعدة),für erste geführte Bewegungen gegeben
+17,Therapie,das Pendeln,البندلة (تحريك الدراع بالتعليق),genau jetzt ist sanftes Pendeln wichtig
+18,Therapie,sanft,هادي ولطيف,ist sanftes Pendeln wichtig
+19,Therapie,das Uhrpendel,بندول الساعة,ganz locker wie ein Uhrpendel schwingen
+20,Therapie,schwingen,يتمايل,wie ein Uhrpendel schwingen
+21,Therapie,ohne Muskelkraft,من غير مجهود عضلي,ohne Muskelkraft
+22,Therapie,das Gelenk,المفصل,Wir bewegen das Gelenk von unten
+23,Therapie,von unten bewegen,يحرّك المفصل من تحت,Wir bewegen das Gelenk von unten
+24,Therapie,das aktive Hochheben,الرفع النشط بإرادته,aktives Hochheben gegen die Schwerkraft
+25,Therapie,die sechste Woche,الأسبوع السادس,bis zur sechsten Woche weg
+26,Therapie,weg lassen,يستغنى عنه ويأجله,lassen wir noch bis zur sechsten Woche weg
+27,Übung,sich vorbeugen,يميل بجسمه لقدّام,Stellen Sie sich mal leicht vorgebeugt an die Liege
+28,Übung,die Liege,الشريحة (ترابيزة العلاج),leicht vorgebeugt an die Liege
+29,Übung,sich abstützen,يتسند بحاجة,stützen Sie sich mit der gesunden linken Hand ab
+30,Übung,die gesunde Hand,الإيد السليمة,mit der gesunden linken Hand ab
+31,Alltag,der Verband,الرباط / اللفافة,wie hat das Schlafen mit dem Verband geklappt
+32,Alltag,der Sessel,الكرسي,Im Sessel halb aufrecht ging es ganz gut
+33,Alltag,halb aufrecht,نص عدلة,Im Sessel halb aufrecht ging es ganz gut
+34,Alltag,schlafen,ينام,wie hat das Schlafen mit dem Verband geklappt

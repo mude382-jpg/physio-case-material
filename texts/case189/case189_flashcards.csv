@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Hirnblutung,نزيف في المخ,nach Hirnblutung
+2,Klinik,die spastische Hemiparese,شلل نصفي تشنجي,Spastische Hemiparese rechts
+3,Klinik,die Aphasie,حبسة كلامية (خلل في الكلام بعد إصابة المخ),Aphasie-Begleitung
+4,Klinik,das rechte Bein,الرجل اليمين,Aber das rechte Bein... ist noch sehr schwer.
+5,Klinik,schwer,تقيل (حسّ التقّل في الطرف),ist noch sehr schwer
+6,Klinik,die Worte fehlen,الكلمات بتوحشه (بيبحث عن الكلام),Und die Worte... fehlen manchmal noch.
+7,Klinik,die rechte Hand,الإيد اليمين,Nur die rechte Hand... bleibt immer zu.
+8,Klinik,zu bleiben (die Hand bleibt zu),بتفضل مقفولة,bleibt immer zu
+9,Klinik,die Reha,التأهيل بعد المستشفى,wie geht es Ihnen heute nach der Reha?
+10,Untersuchung,das Hinsetzen,القعدة (إنه يقعد),Lassen Sie sich ganz in Ruhe Zeit beim Hinsetzen
+11,Untersuchung,sich Zeit lassen,ياخد وقته على راحته,Lassen Sie sich ganz in Ruhe Zeit beim Hinsetzen
+12,Untersuchung,das Aufstehen vom Stuhl,القيام من على الكرسي,Klappt das Aufstehen vom Stuhl zu Hause denn schon ohne Hilfe?
+13,Untersuchung,ohne Hilfe,من غير مساعدة,denn schon ohne Hilfe?
+14,Untersuchung,klappen,يمشي الحال / ينجح,Klappt das Aufstehen vom Stuhl zu Hause denn schon ohne Hilfe?
+15,Untersuchung,langsam,بالراحة / بالتدريج,"Ja, langsam... geht es."
+16,Therapie,der große Spiegel,المراية الكبيرة,vor den großen Spiegel
+17,Therapie,die linke Hand,الإيد الشمال,legen Ihre linke Hand unterstützend über die rechte
+18,Therapie,unterstützend,ساندة / مساعدة,Ihre linke Hand unterstützend über die rechte
+19,Therapie,über den Tisch nach vorne führen,يودّي الإيد لقدام على الترابيزة,führen den Arm ganz ruhig über den Tisch nach vorne
+20,Therapie,die Finger öffnen,يفرد الصوابع,damit sich die Finger wieder öffnen.
+21,Therapie,mithelfen,يساعد (بإيده الشمال),Wenn ich mit links... mithelfe
+22,Therapie,die Hand geht leichter auf,الإيد بتتفتح بسهولة أكتر,geht die Hand... leichter auf.
+23,Therapie,die gesunde Seite,الناحية السليمة,Ihre linke gesunde Seite
+24,Therapie,den Weg zeigen,يورّي الطريق,zeigt der rechten Seite jetzt wieder den Weg
+25,Therapie,die Handgriffe vormachen,يعمل الحركة قدامه,der einem Lehrling die Handgriffe noch mal ruhig vormacht
+26,Therapie,Bewegung und Sprache verbinden,يربط الحركة بالكلام,das verbindet Bewegung und Sprache optimal
+27,Alltag,zu Hause,في البيت,Klappt das Aufstehen vom Stuhl zu Hause
+28,Alltag,bei jedem Schritt laut mitsprechen,يتكلم بصوت عالي مع كل خطوة,zu Hause sprechen Sie bei jedem Schritt laut mit
+29,Alltag,alle Zeit der Welt,كل وقت الدنيا (مفيش استعجال),wir haben hier alle Zeit der Welt
+30,Alltag,wunderbar verstehen,يفهم الكلام تمامًا,ich verstehe Sie wunderbar
+31,Alltag,der erfahrene Kollege,الزميل الخبير,wie ein erfahrener Kollege
+32,Alltag,der Lehrling,التلميذ اللي بيتعلم,der einem Lehrling die Handgriffe
+33,Alltag,der Bäckermeister,الخباز المعلم,Ehemaliger Bäckermeister
+34,Alltag,Guten Morgen,صباح الخير,"Guten Morgen, Herr Stollberg!"

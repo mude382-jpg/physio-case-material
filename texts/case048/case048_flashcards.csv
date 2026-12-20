@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns eine langfristige Verordnung über Krankengymnastik mit?
+2,Rezept,die Krankengymnastik auf neurophysiologischer Grundlage,علاج طبيعي بالحركة على أساس عصبي فسيولوجي,Sie bringen uns eine langfristige Verordnung über Krankengymnastik auf neurophysiologischer Grundlage mit?
+3,Rezept,eine Verordnung ausstellen,يكتب الروشتة,Meine Neurologin hat mir wieder eine Verordnung ausgestellt.
+4,Rezept,die Neurologin,دكتورة المخ والأعصاب,"Meine Neurologin hat mir wieder eine Verordnung ausgestellt, weil mein linkes Bein in den letzten Wochen wieder schneller steif wird."
+5,Rezept,der Termin am Morgen,ميعاد الصبح,"Schön, dass wir einen Termin am Morgen für Sie gefunden haben."
+6,Klinik,die Multiple Sklerose (MS),التصلب المتعدد,Diese Zunahme der Muskelspannung bei Wärme ist bei Multipler Sklerose typisch.
+7,Rezept,der Vormittag,الصبح (وقت قبل الظهر),"Guten Vormittag, Frau Lindqvist, schön, dass wir einen Termin am Morgen für Sie gefunden haben."
+8,Klinik,die Ermüdungs-Spastik,التشنج اللي بيزيد مع التعب,Es ist wirklich diese bekannte Ermüdungs-Spastik bei Belastung.
+9,Klinik,der Schub,النوبة الحادة,"Nein, ein Schub liegt nicht vor."
+10,Klinik,die Sehstörung,اضطراب في النظر,Haben Sie plötzlich neue Sehstörungen bemerkt?
+11,Klinik,der Schwindel,دوخة,Haben Sie anhaltenden Schwindel bemerkt?
+12,Klinik,die Verschlechterung,تدهور في الحالة,eine rasche Verschlechterung wie bei einem akuten Schub
+13,Klinik,die Muskelspannung,شد العضلة,Diese Zunahme der Muskelspannung bei Wärme oder Ermüdung ist typisch.
+14,Klinik,die Grundspannung,الشد الأساسي للعضلة وقت الراحة,In der Wadenmuskulatur zeigt sich eine leichte Erhöhung der Grundspannung.
+15,Klinik,der Gegenspieler,العضلة المضادة,Der Gegenspieler an der Schienbeinvorderseite muss mehr Kraft aufwenden.
+16,Klinik,die Wade,السمانة,Nach zwanzig Minuten Spaziergang oder bei warmem Wetter zieht die linke Wade plötzlich fest.
+17,Klinik,die Schienbeinvorderseite,مقدمة الساق,wodurch der Gegenspieler an der Schienbeinvorderseite beim Anheben des Fußes mehr Kraft aufwenden muss
+18,Klinik,die Fußspitze,مقدمة القدم,Die Fußspitze hebt sich nicht mehr richtig.
+19,Klinik,die Bordsteinkante,حرف الرصيف,Ich bleibe leicht an Bordsteinkanten hängen.
+20,Klinik,sich bemerkbar machen,بيبان / بيظهر على المريض,Diese Steifigkeit macht sich im Alltag bemerkbar.
+21,Klinik,steif werden,ييبس,Mein linkes Bein wird in den letzten Wochen wieder schneller steif.
+22,Klinik,die Steifigkeit,التيبس,Wie macht sich diese Steifigkeit im Alltag bemerkbar?
+23,Klinik,festziehen,يتشنج فجأة ويشد,Bei warmem Wetter zieht die linke Wade plötzlich fest.
+24,Klinik,verkrampfen,يتشنج ويقفل,"Deshalb trainieren wir mit Pausen, bevor die Muskulatur verkrampft."
+25,Befund,das Gangbild,طريقة المشي وشكلها,Ich schaue mir Ihr Gangbild im Flur an.
+26,Befund,die Hüfte,الحوض,Ich prüfe die Muskelspannung in Ihrer linken Wade und Hüfte.
+27,Befund,die Bremswirkung,تأثير الفرملة اللي بيعطّل الحركة,"Unser Ziel ist es, diese Bremswirkung zu lösen."
+28,Therapie,dosiert,بجرعة محسوبة,Deshalb trainieren wir heute ganz dosiert mit Pausen.
+29,Therapie,die Wade dehnen,يفرد السمانة,Wir dehnen die Wade sanft.
+30,Therapie,die Fußheber aktivieren,ينشّط رافعات القدم,Wir aktivieren die Fußheber.
+31,Therapie,das bewusste Abrollen,لف القدم بشكل واعي أثناء الخطوة,Wir üben das bewusste Abrollen.
+32,Alltag,der Spaziergang,مشوار مشي,Planen Sie zwei kurze Spaziergänge von zehn Minuten ein.
+33,Alltag,die Gehstrecke,مسافة المشي,Ihre Gehstrecke ohne Überanstrengung zu erhalten
+34,Alltag,die Überanstrengung,الإجهاد الزائد,Wir erhalten Ihre Gehstrecke ohne Überanstrengung.

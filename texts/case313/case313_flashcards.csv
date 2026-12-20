@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,OP,die Beckenkorrektur,تصحيح الحوض (العملية),Acht Wochen nach Ihrer Beckenkorrektur rechts
+2,OP,die Teilbelastung,التحميل الجزئي (المشي بحمل جزء من الوزن),der Übergang auf die erhöhte Teilbelastung
+3,OP,der Übergang,الانتقال / المرحلة الانتقالية,der Übergang auf die erhöhte Teilbelastung
+4,OP,der Knochenschnitt,قطع العظم,Nach so einem gezielten Knochenschnitt am Becken
+5,OP,das Becken,الحوض,Nach so einem gezielten Knochenschnitt am Becken
+6,OP,die volle Last,الحمل الكامل على الرجل,bevor wieder volle Last darauf kommt
+7,Befund,das Röntgenbild,صورة الأشعة,das Röntgenbild sieht vielversprechend aus
+8,Befund,vielversprechend,مبشّر / شكله بيوعد بخير,das Röntgenbild sieht vielversprechend aus
+9,Befund,reizfrei,من غير تهيّج,Ist die Narbe denn reizfrei
+10,Befund,die Schwellung,التورم,die Schwellung abends überschaubar
+11,Befund,überschaubar,معقول / محدود ومش كبير,die Schwellung abends überschaubar
+12,Befund,die Narbe,الجرح (الأثر بعد العملية),die Narbe ist weich
+13,Befund,weich,طري / لين,die Narbe ist weich
+14,Befund,anschwellen,يتورم,abends schwillt der Oberschenkel nur noch leicht an
+15,Klinik,die Schmerzen,الألم,Im Liegen hab ich kaum noch Schmerzen
+16,Klinik,kaum noch,تقريباً مبقاش / بالعافية,Im Liegen hab ich kaum noch Schmerzen
+17,Klinik,der Hüftbeuger,عضلة مثنية الورك (من قدام),spannt der Hüftbeuger vorne noch ordentlich
+18,Klinik,spannen,يشد (شد العضلة),spannt der Hüftbeuger vorne noch ordentlich
+19,Klinik,ordentlich,بشكل واضح / محسوس,spannt der Hüftbeuger vorne noch ordentlich
+20,Klinik,müde,تعبان,ich bin nach zehn Minuten schnell müde
+21,Klinik,der Oberschenkel,الفخذ,abends schwillt der Oberschenkel nur noch leicht an
+22,Klinik,im Liegen,وهو مستلقي / نايم,Im Liegen hab ich kaum noch Schmerzen
+23,Therapie,kontrolliertes Aufstehen,القيام بتحكّم (من غير اندفاع),Dann üben wir heute kontrolliertes Aufstehen
+24,Therapie,die Beckenausrichtung,ضبط الحوض وتوجيهه,kontrolliertes Aufstehen mit sauberer Beckenausrichtung
+25,Therapie,sauber,مضبوط / مظبوط,kontrolliertes Aufstehen mit sauberer Beckenausrichtung
+26,Therapie,der Beckenboden,قاع الحوض,aktivieren den Beckenboden sowie die tiefe Rumpfmuskulatur
+27,Therapie,die tiefe Rumpfmuskulatur,عضلات الجذع العميقة,aktivieren den Beckenboden sowie die tiefe Rumpfmuskulatur
+28,Therapie,die Hebellänge,طول الرافعة (ذراع العضلة),um ihre neue Hebellänge wieder zu lernen
+29,Therapie,die Muskulatur,العضلات,braucht die Muskulatur Zeit
+30,Therapie,aktivieren,ينشّط,aktivieren den Beckenboden
+31,Alltag,der Stuhl,الكرسي,beim Aufstehen aus dem Stuhl
+32,Alltag,aufstehen,يقوم (من القعدة),beim Aufstehen aus dem Stuhl
+33,Alltag,das Neujustieren,إعادة الضبط / الوزن من جديد,wie das Neujustieren eines Rahmens
+34,Alltag,der Rahmen,الإطار / البرواز,wie das Neujustieren eines Rahmens

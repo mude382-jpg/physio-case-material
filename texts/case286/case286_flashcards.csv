@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Kreuzband-OP,عملية الرباط الصليبي,Zehn Wochen nach meiner zweiten Kreuzband-OP
+2,Klinik,die Quadrizepssehne,وتر العضلة الرباعية في الفخذ,meiner zweiten Kreuzband-OP mit der Quadrizepssehne
+3,Klinik,die Revisionsplastik,إعادة الترميم (عملية تانية بعد فشل الأولى),Bei einer sogenannten Revisionsplastik
+4,Klinik,die Bohrkanäle,قنوات الحفر في العظم,die Bohrkanäle im Knochen oft neu aufgefüllt werden
+5,Klinik,der Knochen,العظم,die Bohrkanäle im Knochen oft neu aufgefüllt werden
+6,Klinik,die Sehne,الوتر,die Sehne braucht etwas länger
+7,Klinik,einwachsen,يثبت ويلتحم في العظم,bis sie wieder fest einwächst
+8,Klinik,das Kreuzband,الرباط الصليبي,Dein neues Kreuzband ist gerade wie ein frisch einbetonierter Pfosten
+9,Klinik,das Band,الرباط,damit das Band diesmal bombenfest hält
+10,Klinik,der Pfosten,القايم / العمود,wie ein frisch einbetonierter Pfosten
+11,Befund,die Schwellung,الورم,die Schwellung ist komplett weg
+12,Befund,die Kniescheibe,صابونة الركبة,nur oberhalb der Kniescheibe
+13,Befund,überwärmt,سخن / حرارته عالية,noch dick oder überwärmt
+14,Befund,die Entnahmestelle,مكان أخذ الوتر,die Entnahmestelle muss sich erst wieder auffüllen
+15,Befund,entnehmen,ياخد / يستخرج جزء من الجسم,wo die Sehne entnommen wurde
+16,Befund,auffüllen,يتملي تاني,muss sich erst wieder auffüllen
+17,Befund,das Knie,الركبة,Ist das Knie denn nach längeren Spaziergängen noch dick
+18,Befund,einbetoniert,متصبّ عليه خرسانة,wie ein frisch einbetonierter Pfosten
+19,Therapie,das Aufbautraining,تمرين البناء والتقوية,beim Aufbautraining langsamer machen
+20,Therapie,die Kniebeuge,القرفصاء (سكوات),Heute starten wir mit kontrollierten Kniebeugen
+21,Therapie,kontrolliert,متحكم فيه / مضبوط,mit kontrollierten Kniebeugen
+22,Therapie,sechzig Grad,ستين درجة,bis sechzig Grad auf beiden Beinen
+23,Therapie,auf beiden Beinen,على الرجلين الاتنين,bis sechzig Grad auf beiden Beinen
+24,Therapie,die Drehbewegung,حركة لف ودوران,bevor wir Drehbewegungen unter voller Last zulassen
+25,Therapie,unter voller Last,تحت الحمل الكامل,Drehbewegungen unter voller Last zulassen
+26,Therapie,aushärten,يتماسك ويقسى,braucht aber noch Zeit zum Aushärten
+27,Alltag,der Alltag,الحياة اليومية,laufe ich im Alltag schon rund
+28,Alltag,rund laufen,يمشي كويس وبشكل طبيعي,laufe ich im Alltag schon rund
+29,Alltag,der D-Arzt,دكتور الحوادث بتاع التأمين,mein D-Arzt meinte
+30,Alltag,der Spaziergang,المشي / الفسحة,nach längeren Spaziergängen
+31,Alltag,das Treppensteigen,طلوع السلم,zieht es beim Treppensteigen noch
+32,Alltag,geduldig,صبور,dann bleibe ich lieber geduldig
+33,Alltag,bombenfest,محكم جداً وثابت,damit das Band diesmal bombenfest hält
+34,Alltag,diesmal,المرة دي,diesmal müssen wir beim Aufbautraining langsamer machen

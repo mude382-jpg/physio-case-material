@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Prostata-Operation,عملية البروستاتا,Ihre Prostata-Operation liegt jetzt fünf Wochen zurück
+2,Klinik,die Kontrolle über die Blase,التحكم في البول (المثانة),wie klappt die Kontrolle über die Blase aktuell im Stehen
+3,Klinik,unkontrolliert,من غير تحكم (البول بينزل لوحده),läuft es noch unkontrolliert
+4,Klinik,zügig,بسرعة,oder zügig spazieren gehe
+5,Klinik,aufs Gemüt schlagen,يأثر على النفسية,das schlägt mir langsam aufs Gemüt
+6,Klinik,trocken bleiben,يفضل ناشف (من غير تسريب),Im Liegen nachts bleibt alles trocken
+7,Klinik,die Haltekraft,قوة المسك,es fehlt einfach noch die Haltekraft unter Belastung
+8,Klinik,unter Belastung,وقت المجهود,die Haltekraft unter Belastung
+9,Klinik,die Basisspannung,الشد الأساسي للعضلة,ist ein super Zeichen für die Basisspannung
+10,Anamnese,das Brennen beim Wasserlassen,حرقان وقت التبول,Haben Sie denn Brennen beim Wasserlassen
+11,Anamnese,die Schmerzen im Unterbauch,وجع في أسفل البطن,oder Schmerzen im Unterbauch
+12,Anamnese,der Unterbauch,أسفل البطن,Schmerzen im Unterbauch
+13,Anamnese,der Hocker,كرسي بدون ظهر (سُتول),ganz aufrecht auf den Hocker
+14,Anamnese,aufrecht sitzen,يقعد مستقيم,Setzen Sie sich mal bitte ganz aufrecht
+15,Anamnese,das Aufstehen aus dem Sessel,القيام من الكرسي,beim Aufstehen aus dem Sessel
+16,Anatomie,der äußere Schließmuskel,العضلة العاصرة الخارجية,das gezielte Hochziehen des äußeren Schließmuskels
+17,Anatomie,das Hochziehen,الشد لفوق,das gezielte Hochziehen
+18,Anatomie,die entfernte Prostata,البروستاتا اللي اتشالت,die Arbeit der entfernten Prostata
+19,Anatomie,die Ausatmung,الزفير,mit einer ruhigen Ausatmung
+20,Anatomie,die Ausdauer,التحمّل (اللياقة),und erst Ausdauer aufbauen muss
+21,Anatomie,der Ersatzspieler,اللاعب البديل,wie ein Ersatzspieler
+22,Therapie,anspannen,يشد العضلة,Wenn ich vor dem Aufstehen erst anspanne und ausatme
+23,Therapie,ausatmen,يزفر,erst anspanne und ausatme
+24,Therapie,dreimal täglich,تلات مرات في اليوم,Mit dreimal täglich fünf Minuten kurzem Training
+25,Therapie,fünf Minuten,خمس دقايق,fünf Minuten kurzem Training
+26,Therapie,das kurze Training,التمرين القصير,kurzem Training wird das jede Woche deutlich besser
+27,Therapie,jede Woche deutlich besser,أحسن بوضوح كل أسبوع,wird das jede Woche deutlich besser
+28,Therapie,die Arbeit mitübernehmen,يشيل الشغل بدل العضو اللي اتشال,die Arbeit der entfernten Prostata mitübernehmen muss
+29,Therapie,neunzig Minuten,تسعين دقيقة,der plötzlich für neunzig Minuten aufs Feld kommt
+30,Therapie,aufs Feld kommen,ينزل الملعب,aufs Feld kommt
+31,Alltag,morgens aufstehen,يقوم الصبح,sobald ich morgens aufstehe
+32,Alltag,nachts im Liegen,بالليل وإنت نايم,nachts im Liegen alles trocken bleibt
+33,Alltag,die Blase,المثانة,die Kontrolle über die Blase
+34,Alltag,spazieren gehen,يتمشى,zügig spazieren gehe

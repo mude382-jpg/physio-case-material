@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Weisheitszahn-OP,عملية ضرس العقل,Du kommst drei Wochen nach einer Weisheitszahn-OP auf der linken Seite zu uns?
+2,Rezept,der Kieferchirurg,دكتور جراحة الفك,Mein Kieferchirurg hat mir sechsmal Manuelle Therapie verschrieben.
+3,Rezept,die Manuelle Therapie,العلاج اليدوي (مناورات وتمارين باليد),Mein Kieferchirurg hat mir sechsmal Manuelle Therapie verschrieben.
+4,Rezept,sechsmal,ست مرات,Er hat mir sechsmal Manuelle Therapie verschrieben.
+5,Beschwerden,die Kieferklemme,صعوبة فتح الفك (الكزاز),Nach einer schwierigen Weisheitszahn-OP ist so eine Kieferklemme gar nicht selten.
+6,Beschwerden,verspannt,مشدود,Mein linker Nacken ist total verspannt.
+7,Beschwerden,den Mund aufbekommen,يقدر يفتح بقه,Ich bekomme den Mund nur zwei Finger breit auf.
+8,Beschwerden,zwei Finger breit,بعرض صباعين,Ich bekomme den Mund immer noch nur zwei Finger breit auf.
+9,Beschwerden,beißen,يعضّ,In einen normalen Apfel beißen geht überhaupt nicht.
+10,Beschwerden,der Kieferwinkel,زاوية الفك,Es zieht vom linken Kieferwinkel bis hinters Ohr.
+11,Beschwerden,ziehen,يشدّ ويمتد,Nach ein paar Stunden Lesen zieht es bis in die Schulter.
+12,Beschwerden,die Schulter,الكتف,Es zieht vom Kieferwinkel bis hinters Ohr und in die Schulter.
+13,Anamnese,verheilt,خف والتأم,Die Wunde im Mund ist aber schon gut verheilt?
+14,Anamnese,die Fäden,الخيوط (خيوط الجراحة),Die Fäden sind längst raus.
+15,Anamnese,das Fieber,السخونية,Hast du aktuell noch Fieber?
+16,Anamnese,die dicke rote Backe,الخد المتورم والأحمر,Hast du eine dicke rote Backe?
+17,Anamnese,eitrig,فيه صديد,Hast du eitrigen Geschmack im Mund?
+18,Untersuchung,der Unterkiefer,الفك السفلي,"Ich schaue mir jetzt an, wie weit sich dein Unterkiefer öffnet."
+19,Untersuchung,die Halswirbelsäule,الفقرات العنقية,Ich prüfe die Beweglichkeit deiner oberen Halswirbelsäule.
+20,Untersuchung,die Beweglichkeit,الحركة والمرونة,Ich prüfe die Beweglichkeit deiner oberen Halswirbelsäule.
+21,Untersuchung,die Kaumuskulatur,عضلات المضغ,Ich taste behutsam die Kaumuskulatur an der Wange ab.
+22,Untersuchung,abtasten,يتحسس باللمس,Ich taste die Kaumuskulatur an der Wange ab.
+23,Untersuchung,die Wange,الخد,Ich taste behutsam die Kaumuskulatur an der Wange ab.
+24,Erklärung,die Schutzspannung,الشد الوقائي,Die Kaumuskulatur hat auf Schutzspannung geschaltet.
+25,Erklärung,die Schwellung,التورم,Durch die Schwellung danach hat die Kaumuskulatur auf Schutzspannung geschaltet.
+26,Erklärung,der Keil,السفه (الإسفين),"Wie eine Tür, bei der man einen Keil daruntergeschoben hat."
+27,Erklärung,die Mundöffnung,فتح الفم,Wir zeigen dir eine leichte Dehnübung für die Mundöffnung.
+28,Erklärung,zusammenarbeiten,يشتغلوا مع بعض,Damit Kiefer und Nacken wieder locker zusammenarbeiten.
+29,Therapie,entspannen,يفك ويرخي,Wir entspannen heute die Kaumuskulatur.
+30,Therapie,der Griff,الحركة باليد (القبضة),Wir entspannen die Muskeln mit ganz sanften Griffen.
+31,Therapie,die Dehnübung,تمرين الشد,Wir zeigen dir eine leichte Dehnübung für die Mundöffnung.
+32,Therapie,die Pause,الوقفة القصيرة,Gönn dir in der Bibliothek öfter eine kurze Pause.
+33,Therapie,die Zähne auseinander lassen,يسيب سنانه مفتوحة,Lass die Zähne locker auseinander.
+34,Alltag,die Doktorarbeit,رسالة الدكتوراه,Ich schreibe gerade an meiner Doktorarbeit.
+35,Alltag,das Brötchen,العيش الصغير (الكايزر),"Ich hoffe, ich kann bald wieder normal in ein Brötchen beißen."

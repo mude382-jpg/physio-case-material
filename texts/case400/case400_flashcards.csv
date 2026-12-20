@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,das Stechen,الوخز الحاد,Mir sticht es seit heute Morgen links an den Rippen
+2,Anamnese,tief einatmen,ياخد نفس عميق,sobald ich tief einatme oder den Oberkörper drehe
+3,Anamnese,der Oberkörper,النص العلوي من الجسم,sobald ich tief einatme oder den Oberkörper drehe
+4,Anamnese,sich drehen,يلف جسمه,wenn ich genau auf diese eine Rippe drücke oder mich drehe
+5,Anamnese,die Rippe / die Rippen,الضلع,links an den Rippen
+6,Anamnese,linksseitig,في الناحية الشمال,bei linksseitigem Bruststechen
+7,Anamnese,das mulmige Gefühl,إحساس بالقلق وعدم الارتياح,kriegt man bei linksseitigem Bruststechen ja sofort ein mulmiges Gefühl wegen des Herzens
+8,Anamnese,seit heute Morgen,من الصبح النهاردة,Mir sticht es seit heute Morgen links an den Rippen
+9,Red Flags,das Engegefühl,إحساس بالتقل والضيق في الصدر,Druck- oder Engegefühl hinter dem Brustbein
+10,Red Flags,das Druckgefühl,إحساس بالضغط,Druck- oder Engegefühl hinter dem Brustbein
+11,Red Flags,das Brustbein,عظمة الصدر (القص),hinter dem Brustbein
+12,Red Flags,die Ausstrahlung,امتداد الألم لمنطقة تانية,Ausstrahlung in Kiefer oder linken Arm
+13,Red Flags,der Kiefer,الفك,Ausstrahlung in Kiefer oder linken Arm
+14,Red Flags,der kalte Schweiß,العرق البارد,kalter Schweiß
+15,Red Flags,die Luftnot,ضيق النفس,"kalter Schweiß, Luftnot oder Verschlimmerung bei körperlicher Anstrengung"
+16,Red Flags,die Verschlimmerung,زيادة الألم وسوء الحالة,Verschlimmerung bei körperlicher Anstrengung
+17,Red Flags,die körperliche Anstrengung,المجهود البدني,Verschlimmerung bei körperlicher Anstrengung
+18,Red Flags,das Warnzeichen,علامة الخطر,wären klare Warnzeichen für eine sofortige ärztliche Abklärung
+19,Red Flags,die ärztliche Abklärung,الكشف والتقييم الطبي,wären klare Warnzeichen für eine sofortige ärztliche Abklärung
+20,Red Flags,linksseitige Brustschmerzen,ألم في الناحية الشمال من الصدر,Linksseitige Brustschmerzen nehmen wir immer sehr ernst
+21,Untersuchung,der Puls,النبض,Ihr Puls und Ihre Atmung in Ruhe sind völlig unauffällig
+22,Untersuchung,die Atmung,التنفس,Ihr Puls und Ihre Atmung in Ruhe sind völlig unauffällig
+23,Untersuchung,unauffällig,طبيعي ومفيهوش حاجة,Ihr Puls und Ihre Atmung in Ruhe sind völlig unauffällig
+24,Untersuchung,reproduzierbar,بيتكرر بنفس الشكل,der Schmerz ist klar mechanisch reproduzierbar
+25,Untersuchung,mechanisch,ميكانيكي (من الحركة مش من القلب),der Schmerz ist klar mechanisch reproduzierbar
+26,Untersuchung,auslösen,يثير الألم ويفجّره,der sich mit dem Finger an einer Rippe exakt auslösen lässt
+27,Untersuchung,auf etwas drücken,يدوس على حاجة,wenn ich genau auf diese eine Rippe drücke
+28,Therapie,das Rippengelenk,مفصل الضلع,das betroffene Rippengelenk
+29,Therapie,lösen,يفك ويفكك,wir lösen heute ganz sanft das betroffene Rippengelenk
+30,Therapie,sanft,بلطف وبهدوء,wir lösen heute ganz sanft das betroffene Rippengelenk
+31,Therapie,die Ausatmung,الزفير,im Rhythmus Ihrer Ausatmung
+32,Therapie,der Rhythmus,الإيقاع,im Rhythmus Ihrer Ausatmung
+33,Therapie,die Brustwirbelblockierung,قفلة في فقرة من الفقرات الصدرية,eine mechanische Rippen- oder Brustwirbelblockierung
+34,Abschluss,die Einordnung,التقييم والتوضيح,Vielen Dank für die klare Einordnung

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Rotationsblockierung,قفل دوراني في المفصل (الفقرة مش بتلف في اتجاه واحد),einseitiger Rotationsblockierung
+2,Klinik,das Wirbelbogengelenk,مفصل الفقرة (المفصل الصغير بين فقرتين),ein kleines Wirbelbogengelenk an der unteren Halswirbelsäule
+3,Klinik,die Halswirbelsäule,الفقرة العنقية / الرقبة,an der unteren Halswirbelsäule verklemmt
+4,Klinik,sich verklemmen,يتزنق / يتقفل,verklemmt
+5,Klinik,schwindelig,دايخ / حاسس بدوخة,Wird Ihnen denn schwindelig
+6,Klinik,kribbeln,تنميل / نمّش,kribbelt es im Arm
+7,Klinik,die Halsseite,جنب الرقبة,auf der linken Halsseite
+8,Klinik,mechanisch,ميكانيكي (من غير سبب عصبي أو مرضي),es blockiert einfach mechanisch
+9,Untersuchung,der Schulterblick,اللفة اللي بتعملها وانت بتبص على الجنب في العربية,beim Schulterblick im Auto
+10,Untersuchung,der Oberkörper,الجزء العلوي من الجسم,den ganzen Oberkörper mitdrehen
+11,Untersuchung,nach oben schauen,يبص لفوق,wenn Sie nach oben schauen
+12,Untersuchung,abtasten,يتحسس بالفحص,ich taste genau das blockierte kleine Wirbelgelenk
+13,Untersuchung,die Höhe C5/C6,مستوى الفقرة العنقية الخامسة/السادسة,auf Höhe C5/C6
+14,Untersuchung,die gepolsterte Liege,الكرسي/الترابيزة المبططة,Stirn entspannt auf die gepolsterte Liege
+15,Untersuchung,die Stirn,الجبهة,Stirn entspannt auf die gepolsterte Liege
+16,Untersuchung,auf dem Bauch liegen,ينام على بطنه,Legen Sie sich mal ganz bequem auf den Bauch
+17,Therapie,die manuelle Therapie,العلاج اليدوي,Manuelle Therapie (Maitland HWS)
+18,Therapie,das PA-Gleiten,الانزلاق من الخلف للأمام (posteroanterior),Unilaterales PA-Gleiten
+19,Therapie,unilateral,من جهة واحدة بس,Unilaterales PA-Gleiten
+20,Therapie,mobilisieren,يعمل موبيلايزيشن / يحرك المفصل بحركات صغيرة,mobilisiere es nach Maitland
+21,Therapie,nach Maitland,على طريقة مايتلاند,mobilisiere es nach Maitland
+22,Therapie,die Gleitbewegung,حركة انزلاق,"mit ganz feinen, schmerzfreien Gleitbewegungen"
+23,Therapie,fein,ناعم / خفيف جدًا,"mit ganz feinen, schmerzfreien Gleitbewegungen"
+24,Therapie,schmerzfrei,من غير ألم,schmerzfreien Gleitbewegungen
+25,Therapie,das Scharnier,المفصلة (زي مفصلة الباب),eines klemmenden Scharniers
+26,Therapie,das Lösen,الفك / الحل,wie das vorsichtige Lösen
+27,Alltag,heute Morgen aufwachen,يصحى النهاردة الصبح,Ich bin heute Morgen aufgewacht
+28,Alltag,kaum noch,بالعافية / تقريبًا مش قادر,kann den Kopf kaum noch nach links drehen
+29,Alltag,den Kopf drehen,يلف راسه,kann den Kopf kaum noch nach links drehen
+30,Alltag,mitdrehen,يلف جسمه معاه,musste ich gerade den ganzen Oberkörper mitdrehen
+31,Alltag,über Nacht,بين يوم وليلة / في الليل,Da hat sich über Nacht
+32,Alltag,im Sitzen,وهو قاعد,jetzt im Sitzen geht der Blick
+33,Alltag,frei,حر / مفتوح,fast komplett frei
+34,Alltag,vorsichtig,بحرص / بالراحة,wie das vorsichtige Lösen

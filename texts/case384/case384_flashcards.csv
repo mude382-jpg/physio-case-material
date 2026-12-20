@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anatomie,die Bizepssehne,وتر العضلة ذات الرأسين,Fünf Wochen nach der Tenodese meiner langen Bizepssehne rechts
+2,Anatomie,die lange Bizepssehne,الوتر الطويل للعضلة ذات الرأسين (اللي بيتثبت في الجراحة دي),meiner langen Bizepssehne rechts
+3,Anatomie,der Bizeps,العضلة ذات الرأسين,lassen den Bizeps noch konsequent in Ruhe
+4,Anatomie,der Oberarmknochen,عظمة العضد (عظمة الإيد الفوقانية),Die Sehne wurde im Oberarmknochen neu verankert
+5,Anatomie,die Schulter,الكتف,fühlt sich die Schulter schon prima an
+6,Anatomie,die Schulterblattstabilität,ثبات لوح الكتف,heute trainieren wir schmerzfrei deine Schulterblattstabilität
+7,OP,die Tenodese,تثبيت الوتر جراحياً في العظم,Fünf Wochen nach der Tenodese meiner langen Bizepssehne rechts
+8,OP,verankern,يثبّت / يرسّي في العظم,Die Sehne wurde im Oberarmknochen neu verankert
+9,OP,die Verankerung,التثبيت / المرساة,kräftiges Anbeugen mit Gewicht könnte die Verankerung ausreißen
+10,OP,ausreißen,يخلع / يقطع بالشد,könnte die Verankerung ausreißen
+11,OP,einwachsen,يلتحم في العظم,bis sie fest eingewachsen ist
+12,OP,frisch verankert,متثبت لسه (جديد),Wir behandeln die frisch verankerte Sehne
+13,OP,zwölf Wochen,تناشر أسبوع,und braucht zwölf Wochen
+14,Klinik,sich prima anfühlen,حاسس إنه تمام / زي الفل,fühlt sich die Schulter schon prima an
+15,Klinik,es zieht vorne,في شد من قدام,ohne dass es vorne zieht
+16,Klinik,locker,مرتاح / سهلة الحركة,geht der Arm schon locker bis Schulterhöhe hoch
+17,Klinik,bis Schulterhöhe,لحد مستوى الكتف,geht der Arm schon locker bis Schulterhöhe hoch
+18,Klinik,ohne Gewicht,من غير وزن,Ohne Gewicht geht der Arm schon locker
+19,Klinik,ohne Last,من غير حمل,Wie klappt das passive Durchbewegen ohne Last
+20,Klinik,das passive Durchbewegen,التحريك السلبي (المعالج أو الإيد التانية بتحرك),Wie klappt das passive Durchbewegen ohne Last
+21,Klinik,schmerzfrei,من غير ألم,heute trainieren wir schmerzfrei deine Schulterblattstabilität
+22,Schutz,kräftiges Anbeugen,ثني قوي للمرفق (عكس مقاومة),kräftiges Anbeugen mit Gewicht könnte die Verankerung ausreißen
+23,Schutz,mit Gewicht,بوزن / بمقاومة,kräftiges Anbeugen mit Gewicht
+24,Schutz,der Dübel,الخابور (المسمار اللي بيتغرز في الحيطة),wie einen Dübel in frisch verputzter Wand
+25,Schutz,frisch verputzte Wand,حيطة لسه متليسة,wie einen Dübel in frisch verputzter Wand
+26,Schutz,aushärten,ينشف ويتماسك خالص,der erst komplett aushärten muss
+27,Schutz,in Ruhe lassen,يسيبها في راحة,lassen den Bizeps noch konsequent in Ruhe
+28,Alltag,der Wasserkasten,كرتونة / جركن مياه,Bloß noch keinen Wasserkasten heben
+29,Alltag,heben,يشيل / يرفع,darf ich zu Hause wenigstens schon wieder einen Kasten Wasser aus dem Kofferraum heben
+30,Alltag,der Kofferraum,شنطة العربية,einen Kasten Wasser aus dem Kofferraum heben
+31,Alltag,zu Hause,في البيت,darf ich zu Hause wenigstens schon wieder
+32,Alltag,wenigstens schon wieder,على الأقل تاني (بدأت أرجع),darf ich zu Hause wenigstens schon wieder einen Kasten Wasser
+33,Alltag,noch ein paar Wochen,كام أسبوع كمان,dann trägt meine Frau die Wasserkästen noch ein paar Wochen
+34,Alltag,tragen,يشيل / يحمل,dann trägt meine Frau die Wasserkästen noch ein paar Wochen

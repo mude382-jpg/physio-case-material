@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Patellaspitzensyndrom,التهاب وتر الرضفة (جَمبرز كيني),ein Patellaspitzensyndrom links festgestellt
+2,Klinik,der Jumper's Knee,ركبة القفّاز (الاسم الشائع للحالة),Patellaspitzensyndrom / Jumper's Knee
+3,Klinik,die Kniescheibe,صابونة الركبة,der Schmerz unter der Kniescheibe fast weg
+4,Klinik,die untere Spitze der Kniescheibe,الطرف السفلي للصابونة,direkt an der unteren Spitze der Kniescheibe
+5,Klinik,der Sehnenschmerz,ألم الوتر,schwere Halteübungen den Sehnenschmerz direkt beruhigen
+6,Klinik,die überlastete Sehne,الوتر المُحمَّل زيادة عن طاقته,Reine Ruhe hilft einer überlasteten Sehne
+7,Klinik,der Schmerz,الألم,war der Schmerz unter der Kniescheibe fast weg
+8,Klinik,das Kino-Zeichen,علامة السينما (ألم عند القيام بعد قعدة طويلة),Klassisches Kino-Zeichen!
+9,Klinik,die Sportpause,فترة التوقف الكامل عن الرياضة,nach zwei Wochen kompletter Sportpause
+10,Untersuchung,der Sportorthopäde,دكتور عظام الرياضة,Mein Sportorthopäde hat im Ultraschall
+11,Untersuchung,der Ultraschall,السونار,hat im Ultraschall ein Patellaspitzensyndrom links festgestellt
+12,Untersuchung,feststellen,يحدّد / يشخّص,ein Patellaspitzensyndrom links festgestellt
+13,Untersuchung,die Beugung,ثني الركبة,bei sechzig Grad Beugung
+14,Untersuchung,im Sitzen bei angewinkeltem Knie,وإنت قاعد والركبة مثنية,im Sitzen bei angewinkeltem Knie weh
+15,Untersuchung,der Hörsaal,قاعة المحاضرات,nach langem Sitzen im Hörsaal
+16,Therapie,die Ruhe,الراحة,Reine Ruhe hilft einer überlasteten Sehne leider nur kurzfristig
+17,Therapie,belastbar,قادر يتحمّل الحمل,weil sie dadurch nicht belastbarer wird
+18,Therapie,der langsame Zug,الشد البطيء,"Eine Sehne braucht gezielten, langsamen Zug"
+19,Therapie,das elastische Bungee-Seil,الحبل المطاطي (بنچي),wie ein elastisches Bungee-Seil
+20,Therapie,neu verflochten werden,يتنسج من جديد,das wieder neu verflochten werden muss
+21,Therapie,die Sprünge,النطّات,statt plötzlich mit Sprüngen beschossen zu werden
+22,Therapie,die statische Halteübung,تمرين ثابت بالحمل,"mit schweren, statischen Halteübungen an der Beinpresse"
+23,Therapie,die Beinpresse,جهاز دفع الأرجل,an der Beinpresse bei sechzig Grad Beugung
+24,Therapie,das natürliche Schmerzmittel,مسكن طبيعي,wirkt wie ein natürliches Schmerzmittel für die Sehne
+25,Therapie,beruhigen,يهدّي,den Sehnenschmerz direkt beruhigen
+26,Therapie,verschlimmern,يزوّد الوضع سوء,statt ihn zu verschlimmern
+27,Dosierung,fünfmal fünfundvierzig Sekunden,٥ مرات × ٤٥ ثانية,fünfmal fünfundvierzig Sekunden halten
+28,Dosierung,sechzig Grad Beugung,ثني ٦٠ درجة,an der Beinpresse bei sechzig Grad Beugung
+29,Dosierung,nächste Woche,الأسبوع الجاي,und steigern nächste Woche
+30,Dosierung,die langsame Kniebeuge,القرفصاء البطيء,auf langsame Kniebeugen auf dem Schrägbrett
+31,Dosierung,das Schrägbrett,اللوح المائل,auf dem Schrägbrett
+32,Alltag,der Basketballspieler,لاعب كرة سلة,(Basketballspieler)
+33,Alltag,das Sitzen,القعدة,nach langem Sitzen im Hörsaal zieht es beim Aufstehen
+34,Alltag,beim Aufstehen,وقت ما تقوم من القعدة,zieht es beim Aufstehen direkt an der unteren Spitze

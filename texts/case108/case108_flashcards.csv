@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / ورقة التحويل للعلاج,Sie bringen uns heute eine Verordnung über Krankengymnastik für die Halswirbelsäule und rechte Schulter mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,eine Verordnung über Krankengymnastik für die Halswirbelsäule
+3,Rezept,die Halswirbelsäule,الفقرات العنقية,für die Halswirbelsäule und rechte Schulter mit?
+4,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde meinte
+5,Rezept,die Querflöte,الفلوت (الناي الأفقي),Die Querflöte verlangt durch die seitliche Haltung beider Arme
+6,Klinik,die Nackenschmerzen,وجع الرقبة,meine wiederkehrenden Nackenschmerzen
+7,Klinik,wiederkehrend,بيرجع تاني / متكرر,wiederkehrenden Nackenschmerzen kämen
+8,Klinik,einseitig,على ناحية واحدة,von der einseitigen Arm- und Kopfhaltung
+9,Klinik,die Kopfhaltung,وضعية الراس,Arm- und Kopfhaltung beim Querflötespielen
+10,Klinik,die Beschwerden,الأعراض / الشكوى,Wann merken Sie die Beschwerden am stärksten?
+11,Klinik,das Schulterblatt,لوح الكتف,bis unter das Schulterblatt
+12,Klinik,der Oberarm,العضد,mein rechter Oberarm fühlt sich richtig schwer an
+13,Klinik,das Kribbeln,تنميل / نمنمة,Haben Sie zusätzlich ein Kribbeln in den Fingern
+14,Klinik,der Schwindel,دوخة,Schwindel oder plötzliche Kopfschmerzen bemerkt?
+15,Klinik,das Brennen,حريق / حرقة,nur dieses müde Brennen zwischen Hals und Schulterblatt
+16,Klinik,die Muskelausdauer,تحمّل العضلة,eine ganz besondere Muskelausdauer
+17,Untersuchung,die Schulterblattstellung,وضع لوح الكتف,Ich schaue mir jetzt Ihre Schulterblattstellung im Stehen an
+18,Untersuchung,die Beweglichkeit,مرونة الحركة,prüfe die Beweglichkeit Ihrer Brustwirbelsäule
+19,Untersuchung,die Brustwirbelsäule,الفقرات الصدرية,die Beweglichkeit Ihrer Brustwirbelsäule
+20,Untersuchung,abtasten,يتحسس بالفحص,taste die Nackenmuskulatur behutsam ab
+21,Untersuchung,behutsam,بهدوء / بحرص,die Nackenmuskulatur behutsam ab
+22,Therapie,ermüden,يتعب,lässt die Schulterblattmuskulatur schnell ermüden
+23,Therapie,die obere Nackenmuskulatur,عضلات الرقبة العلوية,Ihre obere Nackenmuskulatur übernimmt beim Halten der Flöte die ganze Arbeit
+24,Therapie,der Schulterblattstabilisator,مثبّت لوح الكتف,die tieferen Schulterblattstabilisatoren zu stärken
+25,Therapie,lockern,يفك / يرخي,Wir lockern heute zuerst den oberen Nacken
+26,Therapie,das Übungsband,شريطة التمرين (إستيك),mit einem leichten Übungsband
+27,Therapie,die Schultern nach hinten unten ziehen,يسحب الكتفين لتحت ولورا,ziehen Sie die Schultern sanft nach hinten unten
+28,Therapie,die Arme ausschütteln,يفرقع / ينفض الدراعين,schütteln Sie die Arme aus
+29,Alltag,die Musikschule,مدرسة الموسيقى,Ich unterrichte an einer Musikschule
+30,Alltag,das Kammerkonzert,حفلة موسيقى الحجرة,probe selbst für ein Kammerkonzert
+31,Alltag,die Übungszeit,وقت التمرين,in meine Übungszeit ein
+32,Alltag,die 20-Minuten-Pause,بريك العشرين دقيقة,Die 20-Minuten-Pausen baue ich ab heute sofort in meine Übungszeit ein
+33,Alltag,unbewusst hochziehen,يرفع الكتف من غير ما يحس,warum ich die rechte Schulter beim Spielen immer unbewusst hochziehe
+34,Alltag,das Ziel,الهدف,"Unser Ziel ist es, die tieferen Schulterblattstabilisatoren zu stärken"

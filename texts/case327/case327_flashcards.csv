@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die tiefe Beinvenenthrombose (TVT),الجلطة الوريدية العميقة في الساق,Ihre tiefe Beinvenenthrombose links liegt jetzt vier Wochen zurück
+2,Klinik,die Wade,السمانة (بطة الرجل),wie fühlt sich die Wade aktuell beim Gehen an?
+3,Klinik,das Druckgefühl,إحساس بالشد والضغط,Das spannende Druckgefühl in der Wade ist fast weg
+4,Klinik,das Blutgerinnsel,الجلطة / التخثر الدموي,ob beim Fußtraining ein Blutgerinnsel losreißen könnte
+5,Klinik,losreißen,ينفصل ويتحرك من مكانه,ein Blutgerinnsel losreißen könnte
+6,Klinik,die Blutverdünnung,سيولة الدم (العلاج بمميعات),Nach vier Wochen unter Blutverdünnung und Kompression
+7,Klinik,die Venenwand,جدار الوريد,ist das Gerinnsel fest an der Venenwand verankert
+8,Klinik,verankert,متمسك / مثبّت في مكانه,fest an der Venenwand verankert
+9,Klinik,überwärmt,سخن زيادة (حرارة عالية),Ist das Bein denn aktuell stark überwärmt
+10,Klinik,feuerrot,أحمر زي النار,stark überwärmt oder feuerrot?
+11,Klinik,die Schwellung,الورم,die Schwellung ist super zurückgegangen
+12,Klinik,der Kompressionsstrumpf,الجورب الضاغط,und tragen Ihren Kompressionsstrumpf
+13,Therapie,die Kompression,الضغط العلاجي (الكومبريشن),Nach vier Wochen unter Blutverdünnung und Kompression
+14,Therapie,die Wadenmuskelpumpe,مضخة عضلات السمانة,aktivieren wir heute Ihre Wadenmuskelpumpe
+15,Therapie,die Wadenmuskulatur,عضلات السمانة,Gezielte Bewegung der Wadenmuskulatur ist jetzt die beste Medizin
+16,Therapie,die Wadenmuskeln,عضلات السمانة (جمع),Ihre Wadenmuskeln drücken dabei von außen
+17,Therapie,gezielt,موجّه / مقصود,Gezielte Bewegung
+18,Therapie,das Fußwippen,تحريك القدم لفوق ولتحت,mit rhythmischem Fußwippen und zügigem Gehen
+19,Therapie,rhythmisch,منتظم / بإيقاع,mit rhythmischem Fußwippen
+20,Therapie,das Fußtraining,تمارين القدم,beim Fußtraining ein Blutgerinnsel losreißen könnte
+21,Therapie,zügig,سريع / بسرعة,und zügigem Gehen
+22,Therapie,die natürliche Pumpe,مضخة طبيعية,wie eine natürliche Pumpe
+23,Therapie,zurückschieben,يدفع / يرجّع لفوق,die das Blut sauber nach oben zum Herzen zurückschiebt
+24,Therapie,von außen drücken,يضغط من برا,drücken dabei von außen gegen den Kompressionsstrumpf
+25,Therapie,das Blut,الدم,die das Blut sauber nach oben zum Herzen zurückschiebt
+26,Nachsorge,die Nachsorge,المتابعة بعد العلاج,Nachsorge nach tiefer Beinvenenthrombose
+27,Nachsorge,die Gerinnungshemmer,مميعات الدم,Sie nehmen Ihre Gerinnungshemmer regelmäßig
+28,Nachsorge,regelmäßig,بانتظام,nehmen Ihre Gerinnungshemmer regelmäßig und tragen
+29,Nachsorge,die vier Wochen,أربع أسابيع,liegt jetzt vier Wochen zurück
+30,Alltag,der Reisebusfahrer,سائق حافلات سياحية,TVT - Muskelpumpe & Kompressionsstrumpf (Reisebusfahrer)
+31,Alltag,das Gehen,المشي,wie fühlt sich die Wade aktuell beim Gehen an?
+32,Alltag,das Bein,الرجل,Ist das Bein denn aktuell stark überwärmt oder feuerrot?
+33,Alltag,der Respekt,الخوف / التحفظ,ich hab nur noch ein bisschen Respekt
+34,Alltag,das Herz,القلب,sauber nach oben zum Herzen zurückschiebt

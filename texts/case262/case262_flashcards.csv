@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Diagnose,die Menière-Attacke,نوبة مينيير (نوبة المرض),Nach so einer heftigen Menière-Attacke
+2,Diagnose,der Drehschwindel,الدوار الدوراني (الدنيا بتلف بيك),noch akuten Drehschwindel oder Übelkeit
+3,Diagnose,die Drehschwindel-Attacke,نوبة دوار دوراني,Nach meiner letzten Drehschwindel-Attacke vor zwei Wochen
+4,Diagnose,der Tinnitus,طنين الأذن,der Tinnitus rechts zwar wieder leiser geworden
+5,Diagnose,der Innenohrschaden,تلف الأذن الداخلية,Ihr Gehirn gleicht den einseitigen Innenohrschaden
+6,Symptom,steinhart,متحجر من التيبس,mein ganzer Nacken ist steinhart
+7,Symptom,die Übelkeit,الغثيان,noch akuten Drehschwindel oder Übelkeit
+8,Symptom,flau werden,يحس دوخة خفيفة وإن بطنه هتقف,wird mir kurz flau
+9,Symptom,leiser werden,يهدى (الصوت يقل),der Tinnitus rechts zwar wieder leiser geworden
+10,Symptom,das Gleichgewichtssystem,جهاز التوازن,verlernt das Gleichgewichtssystem
+11,Symptom,die Kopfbewegung,حركة الرأس,normale Kopfbewegungen sauber zu verarbeiten
+12,Symptom,der Nacken,الرقبة,Ihren Nacken mit ganz sanften Griffen
+13,Symptom,die Erholung,الشفا والتحسن,die Erholung sogar bremst
+14,Symptom,den Kopf tragen,يشيل راسه (يحملها),ich trage meinen Kopf seitdem wie ein rohes Ei
+15,Klinik,akut,حاد (لسه في أوله),noch akuten Drehschwindel oder Übelkeit
+16,Klinik,vorbei sein,يخلص ويعدي,die akute Attacke ist vorbei
+17,Klinik,heftig,جامد وشديد,Nach so einer heftigen Menière-Attacke
+18,Klinik,seitdem,من ساعتها,ich trage meinen Kopf seitdem wie ein rohes Ei
+19,Klinik,die Attacke,النوبة,Nach meiner letzten Drehschwindel-Attacke
+20,Therapie,lockern,يفك ويرخي,Dann lockern wir heute zuerst Ihren Nacken
+21,Therapie,der Griff,اللمسة / القبضة بالإيد,mit ganz sanften Griffen
+22,Therapie,im Sitzen,وإنت قاعد,starten danach im Sitzen
+23,Therapie,die Blickdrehung,تحريك النظر,mit langsamen Blick- und Kopfdrehungen
+24,Therapie,die Kopfdrehung,تحريك الرأس,mit langsamen Blick- und Kopfdrehungen
+25,Therapie,der feste Punkt,نقطة ثابتة,zu einem festen Punkt an der Wand
+26,Therapie,ausgleichen,يعوّض ويوازن,gleicht den einseitigen Innenohrschaden dadurch wie ein feines Navigationsgerät wieder aus
+27,Therapie,das Navigationsgerät,جهاز الملاحة,wie ein feines Navigationsgerät
+28,Therapie,das Gehirn,المخ,Ihr Gehirn gleicht den einseitigen Innenohrschaden
+29,Alltag,die Apotheke,الصيدلية,wenn ich in der Apotheke schnell ins Regal schaue
+30,Alltag,ins Regal schauen,يبص على الرف بسرعة,schnell ins Regal schaue
+31,Alltag,die Wand,الحيطة,zu einem festen Punkt an der Wand
+32,Alltag,die Bewegungsdaten,بيانات الحركة,wieder normale Bewegungsdaten liefern
+33,Alltag,festhalten,يمسك ويثبت حاجة,Dass das Festhalten des Kopfes
+34,Alltag,bremsen,يبطّأ,die Erholung sogar bremst

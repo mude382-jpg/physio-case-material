@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Gesäßhälfte,نص الفلق (المؤخرة),zieht es mir tief in der linken Gesäßhälfte
+2,Klinik,der Bandscheibenvorfall,الانزلاق الغضروفي (الديسك),dass ich einen Bandscheibenvorfall habe
+3,Klinik,die Angst,الخوف / القلق,ich hatte schon Angst
+4,Klinik,der Schmerz,الألم,der Schmerz bleibt oberhalb der Kniekehle
+5,Klinik,die Reizung,التهيّج,das spricht stark für eine Reizung
+6,Klinik,die harte Kante,الحرف الصلب,Zieht es beim Sitzen auf der harten Kante besonders stark?
+7,Klinik,genau dort,بالظبط هناك,"Ja, genau dort"
+8,Klinik,sich drehen,يتقلب / يلف جسمه,wenn ich mich im Bett auf die linke Seite drehe
+9,Klinik,die Bandscheibe,الغضروف (الديسك),statt einer Bandscheibe
+10,Anatomie,die Hüftaußenrotatoren,العضلات المدورة الخارجية للورك,der tiefen Hüftaußenrotatoren
+11,Anatomie,der Piriformis,العضلة الكمثرية,Piriformis-Reizung ohne Wurzelkompression
+12,Anatomie,die Wurzelkompression,ضغط على جذور الأعصاب,Piriformis-Reizung ohne Wurzelkompression
+13,Anatomie,die Gesäßmuskeln,عضلات المؤخرة,für die tiefen Gesäßmuskeln
+14,Anatomie,die Hüftabduktoren,العضلات المبعدة للورك,mit Kräftigung der Hüftabduktoren
+15,Anatomie,die Kniekehle,خلف الركبة,oberhalb der Kniekehle
+16,Anatomie,das Becken,الحوض,damit das Becken beim Sitzen nicht einseitig überlastet wird
+17,Anatomie,das Gegengewicht,ثقل موازن,wie das Ausbalancieren von zwei Gegengewichten
+18,Untersuchung,die Reflexe,ردود الفعل العصبية,Ihre Reflexe und Kraft im Bein sind völlig normal
+19,Untersuchung,die Kraft,القوة,Ihre Reflexe und Kraft im Bein sind völlig normal
+20,Untersuchung,völlig normal,طبيعي تماماً,Ihre Reflexe und Kraft im Bein sind völlig normal
+21,Untersuchung,das spricht stark für,ده بيدل بقوة على,das spricht stark für eine Reizung
+22,Untersuchung,oberhalb,فوق,oberhalb der Kniekehle
+23,Therapie,die Entspannung,إرخاء,sanfte Entspannung für die tiefen Gesäßmuskeln
+24,Therapie,sanft,خفيف / لطيف,sanfte Entspannung
+25,Therapie,die Kräftigung,تقوية,mit Kräftigung der Hüftabduktoren
+26,Therapie,kombinieren,يدمج / يجمع,Dann kombinieren wir heute sanfte Entspannung
+27,Therapie,das Ausbalancieren,الموازنة,wie das Ausbalancieren von zwei Gegengewichten
+28,Therapie,die Schmerztherapie,علاج الألم,Hüftorthopädie & Schmerztherapie
+29,Therapie,einseitig überlastet,محمّل زيادة على ناحية واحدة,nicht einseitig überlastet wird
+30,Alltag,der Schreibtisch,مكتب الشغل,Nach zwei Stunden am Schreibtisch
+31,Alltag,die Büroangestellte,موظفة مكتب,(Büroangestellte)
+32,Alltag,das Sitzen,القعدة,Zieht es beim Sitzen auf der harten Kante besonders stark?
+33,Alltag,beruhigen,يطمّن,das beruhigt mich schon sehr
+34,Alltag,gut zu wissen,حلو إنك تعرف,"Gut zu wissen, dass es kein Bandscheibenvorfall ist"

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,"die Wade, die Waden",السمانة (عضلة الساق),meine Waden zumachen
+2,Klinik,zumachen (die Wade macht zu),بتقفل / بتتشنج,weil meine Waden zumachen
+3,Klinik,stehen bleiben,يوقف / يفضل واقف مكانه,"immer stehen bleiben,"
+4,Klinik,der Schmerz,الألم,"bis der Schmerz nachlässt,"
+5,Klinik,nachlassen,يخف / يهدى,"Schmerz nachlässt,"
+6,Klinik,das Bergaufgehen,الطلوع / المشي طالع,und Bergaufgehen tut schneller weh
+7,Klinik,die Durchblutungsstörung,خلل في سريان الدم,einer Durchblutungsstörung der Beinarterien
+8,Klinik,die Beinarterien,شرايين الرجل,der Beinarterien
+9,Differenzialdiagnose,die Schaufensterkrankheit,مرض الفاترينة (العرج المتقطع),entweder die Schaufensterkrankheit der Gefäße
+10,Differenzialdiagnose,die Gefäße,الأوعية الدموية,Schaufensterkrankheit der Gefäße
+11,Differenzialdiagnose,die Spinalkanalstenose,تضيق القناة الشوكية,eine Spinalkanalstenose im Rücken!
+12,Differenzialdiagnose,der Rücken,الضهر,im Rücken!
+13,Differenzialdiagnose,das aufrechte Stehenbleiben,الوقوف منتصب,bloßes aufrechtes Stehenbleiben
+14,Differenzialdiagnose,das Vorbeugen des Rückens,إنحناء الضهر لقدام,das Vorbeugen des Rückens
+15,Differenzialdiagnose,das Hinsetzen,القعدة,"oder Hinsetzen, und"
+16,Differenzialdiagnose,das Fahrradfahren,ركوب العجلة,und Fahrradfahren klappt problemlos!
+17,Differenzialdiagnose,problemlos,من غير أي مشاكل,klappt problemlos!
+18,Untersuchung,"der Fußpuls, die Fußpulse",نبض الرجل,Ihre Fußpulse und
+19,Untersuchung,prüfen,يفحص / يتأكد,Wir prüfen jetzt
+20,Untersuchung,der Ultraschall,السونار (الموجات فوق الصوتية),einmal per Ultraschall bestätigt
+21,Untersuchung,bestätigen,يأكد,Ultraschall bestätigt hat.
+22,Untersuchung,der Gefäßarzt,دكتور الأوعية,Ihr Gefäßarzt das
+23,Therapie,das Intervall-Gehtraining,تدريب المشي المتقطع,heute ein strukturiertes Intervall-Gehtraining
+24,Therapie,strukturiert,منظم / متخطط,ein strukturiertes Intervall-Gehtraining
+25,Therapie,die Umgehungsstraße,مسار بديل يعدي منه الدم,Anlegen kleiner Umgehungsstraßen für
+26,Therapie,die Durchblutung,سريان الدم,"für die Durchblutung, nachdem"
+27,Therapie,die Gefäßdurchblutung,سريان الدم في الأوعية,auf die Gefäßdurchblutung hin!
+28,Therapie,das Anlegen,عمل / إنشاء,das Anlegen
+29,Alltag,der Spaziergang / Spazierengehen,المشية / الخروجة,Nach dreihundert Metern Spazierengehen
+30,Alltag,dreihundert Meter,تلاتمية متر,dreihundert Metern
+31,Alltag,der Nachbar,الجار,"mein Nachbar meinte,"
+32,Alltag,das Schaufenster,الفاترينة,"vor einem Schaufenster,"
+33,Alltag,zwei Minuten,دقيقتين,zwei Minuten
+34,Alltag,die Art des Stehenbleibens,طريقة الوقوف,die Art des Stehenbleibens

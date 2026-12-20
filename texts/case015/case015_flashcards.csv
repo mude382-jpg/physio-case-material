@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie kommen mit einer Verordnung Ihrer Gynäkologin zu uns?
+2,Rezept,die Gynäkologin / die Frauenärztin,دكتورة النساء,Meine Frauenärztin hat mir sechsmal Krankengymnastik verschrieben.
+3,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Meine Frauenärztin hat mir sechsmal Krankengymnastik verschrieben.
+4,Rezept,sechsmal,ست مرات,Meine Frauenärztin hat mir sechsmal Krankengymnastik verschrieben.
+5,Rezept,die Babypause,إجازة الولادة والوقت مع البيبي,"Schön, dass Sie es trotz Babypause zu uns geschafft haben."
+6,Rezept,die Kita,الحضانة (مكان رعاية الأطفال),Ich arbeite als Erzieherin in der Kita.
+7,Klinik,die Rektusdiastase,انفصال عضلات البطن المستقيمة,Zwischen den Bauchmuskeln liegt eine klassische Rektusdiastase.
+8,Klinik,die Bauchmitte,وسط البطن,Meine Bauchmitte ist acht Monate nach der Geburt noch nicht richtig fest.
+9,Klinik,der Querfinger,صباع بالعرض (وحدة قياس بالجس),Die Lücke ist etwa zwei Querfinger breit.
+10,Klinik,die Lücke / der Spalt,الفتحة / الفراغ بين العضلتين,Zwischen den Bauchmuskeln liegt noch eine Lücke von etwa zwei Querfingern.
+11,Klinik,die geraden Bauchmuskeln,عضلات البطن المستقيمة,Ich taste den Spalt zwischen Ihren geraden Bauchmuskeln ab.
+12,Klinik,der Beckenboden,قاع الحوض,"Ich prüfe, wie gut Ihr Beckenboden mit der tiefen Bauchmuskulatur zusammenarbeitet."
+13,Klinik,die Beckenboden-Schwäche,ضعف قاع الحوض,Bei Ihnen besteht eine Beckenboden-Schwäche.
+14,Klinik,Urin verlieren,يفقد شوية بول / يفوّت بول,Beim Niesen oder Husten verliere ich manchmal ein paar Tropfen Urin.
+15,Klinik,das Druckgefühl nach unten,إحساس بضغط نازل لتحت,Haben Sie ein starkes Druckgefühl nach unten im Becken?
+16,Klinik,der Schambeinbereich,منطقة عظمة العانة,Haben Sie Schmerzen im Schambeinbereich?
+17,Klinik,keinen Halt haben,مش ماسك نفسه / مفيش سند,"Es ist das Gefühl, als hätte die Körpermitte keinen Halt."
+18,Klinik,unangenehm,محرج / مش مريح,Das ist mir ziemlich unangenehm.
+19,Untersuchung,abtasten,يتحسس بالفحص,Ich taste im Liegen vorsichtig den Spalt zwischen Ihren Bauchmuskeln ab.
+20,Untersuchung,im Liegen,وإنت نايم على ضهرك,Ich taste jetzt im Liegen vorsichtig den Spalt ab.
+21,Untersuchung,die Atmung,التنفس,"Ich prüfe über die Atmung, wie gut Ihr Beckenboden arbeitet."
+22,Untersuchung,fachkundig beurteilen,يقيّم بشكل خبير,"Ich bin froh, wenn das jemand fachkundig beurteilt."
+23,Therapie,das Zwerchfell,الحجاب الحاجز,"Bauchdecke, Zwerchfell und Beckenboden bilden zusammen ein Drucksystem."
+24,Therapie,die tiefe Bauchmuskulatur,عضلات البطن العميقة,Ihr Beckenboden arbeitet mit der tiefen Bauchmuskulatur zusammen.
+25,Therapie,die Spannung,الشد / التماسك,"Unser Ziel ist es, diese natürliche Spannung wieder zu schließen."
+26,Therapie,die sanfte Aktivierung,التنشيط الهادي,Wir trainieren heute die sanfte Aktivierung des Beckenbodens.
+27,Therapie,das Ausatmen,الزفير (إخراج النفس),Wir trainieren die sanfte Aktivierung des Beckenbodens beim Ausatmen.
+28,Therapie,etwas komplett weglassen,يبطّل حاجة خالص,Klassische Sit-ups lassen wir ab sofort komplett weg!
+29,Therapie,die klassischen Sit-ups,تمارين البطن التقليدية (Sit-ups),Klassische Sit-ups lassen wir ab sofort komplett weg!
+30,Alltag,hochheben,يشيل من الأرض,"Wenn ich meinen Sohn hochhebe, wölbt sich mein Bauch spitz nach vorne."
+31,Alltag,über die Seite hochnehmen,يشيل من على الجنب,"Wir zeigen Ihnen, wie Sie Ihren Sohn über die Seite hochnehmen."
+32,Alltag,niesen,يعطس,Beim Niesen verliere ich manchmal ein paar Tropfen Urin.
+33,Alltag,husten,يكح,Beim Niesen oder Husten verliere ich manchmal ein paar Tropfen Urin.
+34,Alltag,wieder einsteigen,يرجع للشغل تاني,Ich muss bald wieder einsteigen.
+35,Alltag,sich körperlich anstrengen,يعمل مجهود جسماني,"Was spüren Sie, wenn Sie sich körperlich anstrengen?"

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Fersensporn,الشوكة العظمية في الكعب,einen Fersensporn rechts
+2,Klinik,die Fußsohle,باطن القدم,die ganze Fußsohle
+3,Klinik,das Brennen,الحرقان,fängt das Brennen unterm Fuß an
+4,Klinik,das Kribbeln,التنميل / النمنمة,"ein Brennen, Kribbeln oder Elektrisieren"
+5,Klinik,das Elektrisieren,إحساس بزيبّق كهربا,"ein Brennen, Kribbeln oder Elektrisieren"
+6,Klinik,der Tagesverlauf,مدار اليوم,das im Tagesverlauf zunimmt
+7,Klinik,zunehmen,يزيد,das im Tagesverlauf zunimmt
+8,Klinik,die Zehen,الصوابع,bis in die Zehen hinein
+9,Klinik,die Zehenspitze,طرف الصباع,kribbelt es genau bis in die Zehenspitzen
+10,Klinik,das Stehen,الوقوف,besonders abends nach langem Stehen im Laden
+11,Klinik,der Morgen,الصبح,Morgens beim Aufstehen
+12,Diagnose,der Unterschied,الفرق,Das ist ein entscheidender Unterschied
+13,Diagnose,die plantare Fasziitis,التهاب اللفافة الأخمصية,Eine plantare Fasziitis
+14,Diagnose,die Ferse,الكعب,punktuell innen unter der Ferse
+15,Diagnose,punktuell,في نقطة محددة بالظبط,punktuell innen unter der Ferse
+16,Diagnose,der erste Schritt,أول خطوة,bei den allerersten Schritten
+17,Diagnose,sich bessern,يتحسن,bessert sich nach dem Einlaufen
+18,Diagnose,das Einlaufen,المشي شوية لحد ما القدم تسخن,bessert sich nach dem Einlaufen
+19,Diagnose,das Tarsaltunnelsyndrom,متلازمة النفق الرسغي,auf ein Tarsaltunnelsyndrom hin
+20,Diagnose,die Einengung,الضيق / الانضغاط,eine Einengung des Schienbeinnervs
+21,Diagnose,der Schienbeinnerv,العصب الظنبوبي,eine Einengung des Schienbeinnervs
+22,Untersuchung,der Innenknöchel,الكعب الداخلي (العرقوب من جوه),hinter dem Innenknöchel
+23,Untersuchung,klopfen,يدقّ بخفة,wenn ich leicht hinter Ihren Innenknöchel klopfe
+24,Untersuchung,kribbeln,ينمّل,kribbelt es genau bis in die Zehenspitzen
+25,Untersuchung,der Nerv,العصب,ohne harte Pelotte unter dem Nerv
+26,Untersuchung,die Pelotte,الحشوة,ohne harte Pelotte unter dem Nerv
+27,Untersuchung,das Fußgewölbe,قوس القدم,Wir entlasten heute das Fußgewölbe
+28,Therapie,entlasten,يخفف الحمل عن,Wir entlasten heute das Fußgewölbe
+29,Therapie,das Nervengleiten,تمرين انزلاق العصب,sanftes Nervengleiten
+30,Therapie,die Leitung,السلك / الخط,wie das Befreien einer Leitung
+31,Therapie,der Schuhriemen,شراقة الجزمة,unter einem zu engen Schuhriemen
+32,Therapie,das Fersenkissen,حشوة الكعب,keine harten Fersenkissen gekauft
+33,Alltag,hart,صلب / ناشف,ohne harte Pelotte unter dem Nerv
+34,Alltag,am Problem vorbeidrücken,يدوس في حتة بعيدة عن المشكلة,die hätten ja völlig am Problem vorbei gedrückt

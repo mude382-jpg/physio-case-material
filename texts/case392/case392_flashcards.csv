@@ -1,0 +1,35 @@
+﻿nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Meniskusriss,تمزق الغضروف الهلالي,das sei bestimmt ein Meniskusriss
+2,Klinik,das patellofemorale Schmerzsyndrom (PFPS),متلازمة ألم مفصل الصابونة والفخذ,beim patellofemoralen Schmerzsyndrom
+3,Klinik,die Kniescheibe,صابونة الركبة,Meine rechte Kniescheibe tut beim Treppenabsteigen
+4,Klinik,stechende Schmerzen,ألم ناخز (خزات حادة),verursacht typischerweise stechende Schmerzen
+5,Klinik,die Drehbewegung,حركة اللف (الدوران),bei Drehbewegungen
+6,Klinik,die Gelenkschwellung,تورم في المفصل,manchmal mit Gelenkschwellung
+7,Klinik,das Blockieren,قفل الركبة (حس إنها مقفولة),oder echtem Blockieren
+8,Klinik,blockieren,تقفل (الركبة),Blockiert hat mein Knie noch nie
+9,Klinik,diffus,منتشر (مش في نقطة واحدة),sitzt der Schmerz diffus
+10,Klinik,der Unterschied,الفرق,Woran erkennen Sie den Unterschied
+11,Anamnese,beim Treppenabsteigen,وأنا نازل السلم,tut beim Treppenabsteigen
+12,Anamnese,nach langem Sitzen,بعد القعدة الطويلة,nach langem Sitzen im Büro
+13,Anamnese,beim Abwärtsgehen,وأنا ماشي نازل (نزلة),beim Abwärtsgehen
+14,Anamnese,beim Aufstehen,وأنا بقوم من القعدة,beim Abwärtsgehen und Aufstehen
+15,Anamnese,vorne,قدام,es schmerzt wirklich nur vorne
+16,Anamnese,dick,متورم / منفوخ,und dick war es auch nicht
+17,Anamnese,wehtun,يوجع,tut beim Treppenabsteigen und nach langem Sitzen im Büro weh
+18,Anatomie,der Gelenkspalt,فتحة المفصل (المسافة بين العضمين),direkt am inneren oder äußeren Gelenkspalt
+19,Anatomie,hinter der Kniescheibe,ورا الصابونة,diffus hinter oder rund um die Kniescheibe
+20,Anatomie,rund um die Kniescheibe,حوالين الصابونة,rund um die Kniescheibe
+21,Anatomie,der Schlitten,العربية الزحليقة,läuft wie ein Schlitten
+22,Anatomie,die Führungsrinne,المجرى اللي بيوجّه الصابونة,wie ein Schlitten in einer Führungsrinne
+23,Anatomie,die Hüftmuskeln,عضلات الحوض (الورك),wenn Hüft- und Oberschenkelmuskeln
+24,Anatomie,die Oberschenkelmuskeln,عضلات الفخذ,Hüft- und Oberschenkelmuskeln sie nicht sauber zentrieren
+25,Anatomie,der Quadrizeps,العضلة الرباعية (أمام الفخذ),Hüft- und Quadrizeps-Aktivierung
+26,Befund,gebeugt,مثنية,wenn das Knie stark gebeugt
+27,Befund,belastet,محمّل عليه (تحت حمل),gebeugt belastet wird
+28,Therapie,die Überlastung,حمل زائد / إجهاد زائد,klassisch für eine Überlastung hinter der Kniescheibe
+29,Therapie,klassisch,كلاسيكي (نموذجي),Das spricht klassisch für eine Überlastung
+30,Therapie,zentrieren,توسّط (تحافظ على التوسيط),sie nicht sauber zentrieren
+31,Therapie,der Druck,الضغط,entsteht Druck vorne
+32,Therapie,die Aktivierung,التفعيل,mit gezielter Hüft- und Quadrizeps-Aktivierung
+33,Therapie,die Führung,التوجيه (التحكم في مسار الصابونة),sondern wir die Führung trainieren können
+34,Therapie,reißen / gerissen,يتمزق / اتمزق,dass nichts im Gelenk gerissen ist

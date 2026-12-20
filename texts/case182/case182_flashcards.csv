@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (الورقة اللي الدكتور بيكتب فيها العلاج),Ihr Neurologe hat 'Post-Polio-Syndrom' auf die Verordnung geschrieben
+2,Rezept,der Neurologe,دكتور الأعصاب,Ihr Neurologe hat 'Post-Polio-Syndrom' auf die Verordnung geschrieben
+3,Rezept,das Post-Polio-Syndrom,متلازمة ما بعد شلل الأطفال,Diese Muskelzuckungen und die neue Schwäche kennen wir beim Post-Polio-Syndrom gut.
+4,Rezept,die Kraft,القوة,lässt die Kraft im rechten Bein nach all den Jahrzehnten plötzlich wieder nach?
+5,Rezept,das rechte Bein,الرجل اليمين,lässt die Kraft im rechten Bein nach all den Jahrzehnten plötzlich wieder nach?
+6,Klinik,die Schwäche,الضعف,Diese Muskelzuckungen und die neue Schwäche kennen wir beim Post-Polio-Syndrom gut.
+7,Klinik,die Muskelzuckungen,رعشة العضلات,Diese Muskelzuckungen und die neue Schwäche kennen wir beim Post-Polio-Syndrom gut.
+8,Klinik,der Oberschenkel,الفخذ (من فوق),abends zucken die Muskeln im Oberschenkel
+9,Klinik,bleischwer,تقيل زي الرصاص,seit einem halben Jahr wird es nach jedem Spaziergang bleischwer
+10,Klinik,der Spaziergang,الخروجة / المشوار,seit einem halben Jahr wird es nach jedem Spaziergang bleischwer
+11,Klinik,ein halbes Jahr (seit einem halben Jahr),نص سنة,seit einem halben Jahr wird es nach jedem Spaziergang bleischwer
+12,Klinik,die Luftnot,ضيق النفس,Haben Sie denn auch neue Schmerzen in den Gelenken oder Luftnot beim Treppensteigen bemerkt?
+13,Klinik,die Gelenke,المفاصل,Haben Sie denn auch neue Schmerzen in den Gelenken oder Luftnot beim Treppensteigen bemerkt?
+14,Klinik,das Treppensteigen,طلوع السلم,Haben Sie denn auch neue Schmerzen in den Gelenken oder Luftnot beim Treppensteigen bemerkt?
+15,Klinik,das Knie,الركبة,nur das rechte Knie knickt manchmal leicht weg
+16,Klinik,wegknicken,بتخون وتنزل منك فجأة,nur das rechte Knie knickt manchmal leicht weg
+17,Klinik,müde,تعبان,"nur das rechte Knie knickt manchmal leicht weg, wenn ich müde werde"
+18,Untersuchung,die Beweglichkeit,مدى الحركة / سهولة الحركة,ich prüfe die Beweglichkeit Ihres rechten Knies und Sprunggelenks ohne Anstrengung
+19,Untersuchung,das Sprunggelenk,الكاحل,ich prüfe die Beweglichkeit Ihres rechten Knies und Sprunggelenks ohne Anstrengung
+20,Untersuchung,ohne Anstrengung,من غير أي مجهود,ich prüfe die Beweglichkeit Ihres rechten Knies und Sprunggelenks ohne Anstrengung
+21,Untersuchung,prüfen,يفحص / يتأكد من,ich prüfe die Beweglichkeit Ihres rechten Knies und Sprunggelenks ohne Anstrengung
+22,Untersuchung,entlasten,يخفف الحمل عن,"damit wir schauen, wie wir das Bein entlasten können"
+23,Therapie,das Krafttraining,تمرين القوة,ich müsste jetzt wieder hartes Krafttraining machen
+24,Therapie,hart,شديد / عنيف,ich müsste jetzt wieder hartes Krafttraining machen
+25,Therapie,der Muskel,العضلة,damit der Muskel stärker wird
+26,Therapie,die Nervenzellen,الخلايا العصبية,Die verbliebenen Nervenzellen haben bei Ihnen fünfzig Jahre lang die Arbeit für zwei übernommen
+27,Therapie,die Arbeit für zwei übernehmen,يشيل شغل اتنين,Die verbliebenen Nervenzellen haben bei Ihnen fünfzig Jahre lang die Arbeit für zwei übernommen
+28,Therapie,der Dieselmotor,موتور ديزل,"wie ein alter Dieselmotor, der schon eine Million Kilometer gelaufen ist"
+29,Therapie,die Ruhe,الراحة,jetzt Ruhe statt Vollgas braucht
+30,Therapie,das Vollgas,بنزين على الآخر (أقصى مجهود),jetzt Ruhe statt Vollgas braucht
+31,Therapie,die Dehnung,تمرين شد / إطالة,Wir machen heute sanfte Dehnungen im warmen Wasser oder auf der Liege
+32,Therapie,sanft,خفيف / لطيف,Wir machen heute sanfte Dehnungen im warmen Wasser oder auf der Liege
+33,Alltag,die Pause,الراحة الوسطانية / البريك,und besprechen sinnvolle Pausen für Ihren Alltag
+34,Alltag,der Alltag,يومك العادي / الحياة اليومية,Ich habe das Bein mein ganzes Leben lang ganz normal im Alltag belastet

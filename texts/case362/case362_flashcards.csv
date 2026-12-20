@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة,Auf Ihrem Rezept steht
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,Manuelle Therapie linke Schulter bei Kapselverkürzung
+3,Rezept,die Kapselverkürzung,تقصّر محفظة المفصل,Manuelle Therapie linke Schulter bei Kapselverkürzung
+4,Klinik,die linke Schulter,الكتف الشمال,Manuelle Therapie linke Schulter bei Kapselverkürzung
+5,Klinik,das Schulterdach,سقف الكتف (الأكروميون),oben am Schulterdach anstoßen
+6,Klinik,anstoßen,يخبط / يصطدم,würde der Oberarmkopf oben am Schulterdach anstoßen
+7,Klinik,es blockiert oben,بيقفل من فوق,es blockiert oben
+8,Klinik,den Arm hochziehen,يشد الدراع لفوق,den Arm hochzuziehen
+9,Klinik,das Gefühl,الإحساس,Genau das Gefühl habe ich nämlich immer
+10,Klinik,zu Hause selbst versuchen,يحاول لوحده في البيت,wenn ich zu Hause selbst versuche
+11,Klinik,unangenehm,مزعج,spannt es überhaupt nicht unangenehm
+12,Klinik,befreiend,مريح / بيفكّ,sondern zieht richtig befreiend
+13,Klinik,spannen,بيشد / بيتوتر,spannt es überhaupt nicht unangenehm
+14,Anatomie,der Oberarmkopf,رأس عظمة العضد,würde der Oberarmkopf oben am Schulterdach anstoßen
+15,Anatomie,die Gelenkkugel,كورة المفصل,muss die runde Gelenkkugel gleichzeitig nach unten gleiten
+16,Anatomie,die Gelenkkapsel,محفظة المفصل,Weil wir unten in der Gelenkkapsel Platz schaffen
+17,Anatomie,der Rücken,الضهر,entspannt auf den Rücken
+18,Therapie,die Konvex-Konkav-Regel,قاعدة التحدب والتقعر,die Konvex-Konkav-Regel
+19,Therapie,nach Kaltenborn,على طريقة كالتنبورن,in der Manuellen Therapie nach Kaltenborn
+20,Therapie,gleiten,ينزلق,gleichzeitig nach unten gleiten
+21,Therapie,gleichzeitig,في نفس الوقت,muss die runde Gelenkkugel gleichzeitig nach unten gleiten
+22,Therapie,nach unten schieben,يدفع لتحت,schiebe den Oberarmkopf behutsam nach unten
+23,Therapie,behutsam,برفق / بحذر,schiebe den Oberarmkopf behutsam nach unten
+24,Therapie,die Traktion,التراكشن (الشد),eine sanfte Traktion zur Schmerzlinderung
+25,Therapie,sanft,خفيف / لطيف,ich gebe zuerst eine sanfte Traktion
+26,Therapie,die Schmerzlinderung,تسكين الألم,eine sanfte Traktion zur Schmerzlinderung
+27,Therapie,Platz schaffen,نعمل مساحة,Weil wir unten in der Gelenkkapsel Platz schaffen
+28,Therapie,lockern,نرخي / نفكك,wie beim Lockern eines zu engen Deckels
+29,Therapie,spürbar,محسوس,danach geht der Arm gleich spürbar höher
+30,Therapie,höher gehen,يطلع لفوق أكتر,geht der Arm gleich spürbar höher
+31,Therapie,hebeln,يرفع بالعتلة / بالقوة,einfach nur nach oben hebeln würden
+32,Therapie,entspannt,مرتاح / مسترخي,Legen Sie sich mal entspannt auf den Rücken
+33,Alltag,der zu enge Deckel,الغطا القافش,beim Lockern eines zu engen Deckels
+34,Alltag,aufdrehen,يفتح باللف,bevor man ihn aufdreht

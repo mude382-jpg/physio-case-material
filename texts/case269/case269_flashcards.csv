@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة,und auf dem Rezept steht 'ISG-Beschwerden rechts'
+2,Rezept,die ISG-Beschwerden,شكوى في المفصل العجزي الحرقفي (ISG),ISG-Beschwerden rechts
+3,Rezept,die Geburt,الولادة,Ihre Geburt liegt jetzt drei Monate zurück
+4,Klinik,der Stich,وخزة حادة,zieht es wie ein scharfer Stich hinten im Kreuzbein
+5,Klinik,die Pobacke,الأرداف,genau hinten über der rechten Pobacke
+6,Klinik,das Kreuzbein,عظمة العجز,hinten im Kreuzbein
+7,Klinik,ins Bein ausstrahlen,ينزل / يمتد في الرجل,ins Bein bis zum Fuß strahlt aber nichts aus
+8,Klinik,die Schwangerschaftshormone,هرمونات الحمل,Durch die Schwangerschaftshormone
+9,Klinik,das Band / die Bänder,الرباط / الأربطة,sind die Bänder rund um den Beckenring noch etwas weicher
+10,Klinik,der Beckenring,حلقة الحوض,rund um den Beckenring
+11,Klinik,das Kreuz-Darmbein-Gelenk,المفصل العجزي الحرقفي (بين العجز والحرقفة),sodass das Kreuz-Darmbein-Gelenk beim Einbeinstand mehr Spiel hat
+12,Klinik,der Einbeinstand,الوقوف على رجل واحدة,beim Einbeinstand mehr Spiel hat
+13,Klinik,mehr Spiel haben,بياخد مساحة حركة أكبر (رخاوة),beim Einbeinstand mehr Spiel hat
+14,Klinik,fies,وحش / بيوجع جدًا,dieser eine fiese Stich hinten rechts
+15,Klinik,der Stich hinten rechts,الوخزة اللي ورا على اليمين,es ist wirklich nur dieser eine fiese Stich hinten rechts
+16,Untersuchung,das Taubheitsgefühl,إحساس بالتنميل,Haben Sie denn Taubheitsgefühle im Schritt
+17,Untersuchung,der Schritt,منطقة العانة / ما بين الرجلين,Taubheitsgefühle im Schritt
+18,Untersuchung,der Kraftverlust,ضعف / فقدان القوة,oder Kraftverlust im Fuß
+19,Therapie,ins Lot bringen,يرجّعه مظبوط في مكانه,Dann bringen wir Ihren Beckenring heute wieder sauber ins Lot
+20,Therapie,lockern,يفكّ الشد / يرخي,Wir lockern zuerst die verspannte Gesäßmuskulatur
+21,Therapie,die Gesäßmuskulatur,عضلات الأرداف,die verspannte Gesäßmuskulatur
+22,Therapie,verspannt,مشدود,die verspannte Gesäßmuskulatur
+23,Therapie,aktivieren,يشغّل / ينشّط,und aktivieren danach die tiefen schrägen Bauch- und Beckenbodenmuskeln
+24,Therapie,die schrägen Bauchmuskeln,عضلات البطن الجانبية,die tiefen schrägen Bauch- und Beckenbodenmuskeln
+25,Therapie,die Beckenbodenmuskeln,عضلات قاع الحوض,schrägen Bauch- und Beckenbodenmuskeln
+26,Therapie,umschließen,يحيط / يلفّ حوالين,"die umschließen Ihr Becken wie ein natürlicher, fester Ledergürtel"
+27,Therapie,der Ledergürtel,حزام جلد,"wie ein natürlicher, fester Ledergürtel"
+28,Therapie,der Halt,الثبات / السند,und geben dem Gelenk sofort wieder Halt
+29,Therapie,das Gelenk,المفصل,geben dem Gelenk sofort wieder Halt
+30,Alltag,das Fotoshooting,جلسة التصوير,Sobald ich beim Fotoshooting mein Gewicht auf das rechte Bein verlagere
+31,Alltag,das Gewicht verlagern,ينقل الوزن على رجل,mein Gewicht auf das rechte Bein verlagere
+32,Alltag,sich im Bett umdrehen,يتقلب في السرير,wenn Sie sich im Bett umdrehen
+33,Alltag,eine Hose anziehen,يلبس بنطلون,oder eine Hose anziehen
+34,Alltag,beim Stehen auf einem Bein,وهو واقف على رجل واحدة,dass es beim Stehen auf einem Bein ohne diese Spannung wehtut

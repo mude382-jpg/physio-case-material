@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Raynaud-Syndrom,متلازمة رينو (مرض الأصابع البيضاء),mein Rheumatologe hat 'Raynaud-Syndrom' aufgeschrieben
+2,Klinik,der Gefäßkrampf,التشنج الوعائي (تقلص الأوعية),Bei diesem Gefäßkrampf ziehen sich die feinen Fingerarterien
+3,Klinik,kreideweiß,أبيض زي الطباشير,werden mein Zeige- und Mittelfinger plötzlich kreideweiß
+4,Klinik,gefühllos,فاقد الإحساس خالص,kreideweiß und völlig gefühllos
+5,Klinik,die Fingerkuppen,أطراف الصوابع,Haben Sie denn offene Stellen an den Fingerkuppen?
+6,Klinik,offene Stellen,جروح مفتوحة,Haben Sie denn offene Stellen an den Fingerkuppen?
+7,Klinik,pochen,ينبض (ألم نابض),pocht und brennt es unangenehm
+8,Klinik,brennen,يحرق (حرقان),pocht und brennt es unangenehm
+9,Klinik,verspannt,مشدود / متشنج,oder mein Nacken verspannt ist
+10,Klinik,die Nackenspannung,شدّ الرقبة,Dass die Nackenspannung das Zusammenziehen der Fingergefäße noch verstärkt
+11,Klinik,heil,سليم (الجلد سليم),"Nein, die Haut ist heil"
+12,Gefäße,die Fingerarterien,شرايين الصوابع,die feinen Fingerarterien bei Kälte oder Stress
+13,Gefäße,sich zusammenziehen,يتقلص,ziehen sich die feinen Fingerarterien bei Kälte oder Stress blitzschnell zusammen
+14,Gefäße,die Durchblutung,الدورة الدموية / التروية,bremst die Durchblutung zusätzlich
+15,Gefäße,die Gefäßwege,مسارات الأوعية,damit die Gefäßwege vom Hals bis in den Arm frei sind
+16,Gefäße,die ungedrosselte Wasserleitung,ماسورة مية من غير سدادة (تشبيه),wie eine ungedrosselte Wasserleitung
+17,Gefäße,blitzschnell,في لمح البصر / بسرعة جداً,blitzschnell zusammen
+18,Anamnese,der Rheumatologe,دكتور الروماتيزم,mein Rheumatologe hat
+19,Anamnese,nach zwanzig Minuten,بعد عشرين دقيقة,wenn die Finger nach zwanzig Minuten wieder rot werden
+20,Anamnese,merken,يحس / يلاحظ,merke ich schon beim Durchbewegen der Schultern
+21,Therapie,lösen (eine Verspannung lösen),يفكّ الشد,Dann lösen wir heute zuerst Ihren Nacken
+22,Therapie,die Wärme,الحرارة / الدفء,mit sanfter Wärme und Mobilisation
+23,Therapie,die Mobilisation,التحريك (موبيليزيشن),mit sanfter Wärme und Mobilisation
+24,Therapie,der obere Brustkorb,أعلى الصدر (القفص الصدري العلوي),Ihren Nacken und oberen Brustkorb
+25,Therapie,die Unterziehhandschuhe,جوانتي داخلي بيتلبس تحت,dünne beheizbare Unterziehhandschuhe
+26,Therapie,beheizbar,قابل للتسخين / بيتسخّن,dünne beheizbare Unterziehhandschuhe
+27,Therapie,sich etwas besorgen,يجيب لنفسه حاجة,besorgen Sie sich dünne beheizbare Unterziehhandschuhe
+28,Therapie,die Fingergefäße,أوعية الصوابع,das Zusammenziehen der Fingergefäße
+29,Alltag,der Kühlraum,غرفة التبريد,nur fünf Minuten im Kühlraum stehe
+30,Beruf,der Blumenladen,محل الورد,Sobald ich im Blumenladen
+31,Alltag,der Schultergürtel,حزام الكتف (منطقة الكتفين),ein verspannter Schultergürtel
+32,Alltag,der Stress,التوتر,bei Kälte oder Stress
+33,Alltag,die Kälte,البرد,bei Kälte oder Stress
+34,Alltag,das Durchbewegen,تحريك الأعضاء (تحريك الكتفين),beim Durchbewegen der Schultern

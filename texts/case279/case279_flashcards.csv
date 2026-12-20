@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Recht,die Arbeitsunfähigkeitsbescheinigung (AU),شهادة المرض اللي الدكتور بيعملها عشان تغيب عن الشغل,Arbeitsunfähigkeitsbescheinigung ausstellen
+2,Recht,die Krankschreibung,الإجازة المرضية (بالعامية الألمانية),eine Krankschreibung ausstellen
+3,Recht,ausstellen,يحرّر / يطلّع ورقة رسمية,eine Arbeitsunfähigkeitsbescheinigung ausstellen
+4,Recht,verordnen,يوصف / يكتب (فحص أو علاج) بوصفة,ein MRT verordnen
+5,Recht,anordnen,يطلب / يأمر بفحص,ein MRT anordnen
+6,Recht,der Hausarzt,دكتور الأسرة / الدكتور العام,Ihr Hausarzt oder Orthopäde
+7,Recht,der Orthopäde,دكتور العظام,oder Orthopäde
+8,Recht,die Physiotherapeutin,المعالجة الطبيعية,Als Physiotherapeutin
+9,Klinik,das Kreuz,وسط الضهر / أسفل الضهر (بالعامية),nur quer unten im Kreuz
+10,Klinik,der Rücken,الضهر,mein Rücken
+11,Klinik,ziehen,يشدّ (ألم ساحب),Rücken zieht heute wieder so fies im Kreuz
+12,Klinik,ins Bein ausstrahlen,بينزل / بيمتد في الرجل,Strahlt der Schmerz denn ins Bein aus
+13,Klinik,kribbeln,ينمّل / يحصّ (إحساس نمنمة),kribbelt der Fuß
+14,Klinik,die Ausstrahlung,نزول الألم في الرجل,Ohne Ausstrahlung oder Taubheit
+15,Klinik,die Taubheit,التنميل / فقدان الإحساس,oder Taubheit
+16,Klinik,die Nachtschicht,وردية الليل,nach der Nachtschicht
+17,Klinik,der Bandscheibenvorfall,الانزلاق الغضروفي,kein Bandscheibenvorfall
+18,Klinik,die Bandscheibe,الغضروف اللي بين الفقرات,eine Bandscheibe
+19,Klinik,die Wirbelgelenke,مفاصل الفقرات,steifen Wirbelgelenken
+20,Klinik,verspannt,متشنج / مشدود,verspannter Muskulatur
+21,Klinik,steif,متيبس,steifen Wirbelgelenken kommt
+22,Klinik,die Überlastung,الإجهاد / الحمل الزايد,nach Überlastung
+23,Klinik,verkrampft,متقلّص / مشدود بعنف,verkrampfter Muskel
+24,Untersuchung,das MRT,الرنين المغناطيسي,sofortiges MRT
+25,Untersuchung,sofortig,فوري,gar kein sofortiges MRT
+26,Therapie,auflockern,يفك / يرخي التشنج,lockern den Rücken jetzt gleich gezielt auf
+27,Therapie,gezielt,موجّه / مقصود لمكان معين,gezielt auf
+28,Kommunikation,die Entwarnung,تطمين / رفع القلق,eine wichtige Entwarnung
+29,Kommunikation,beruhigt sein,يبقى مطمن,dann bin ich schon mal beruhigt
+30,Kommunikation,eventuell,محتمل / ممكن,wegen einer eventuellen
+31,Kommunikation,anschließend,بعد كده / بعدين,rufen Sie anschließend
+32,Alltag,fies,شديد / وحش (بالمعنى الدارج),so fies im Kreuz
+33,Alltag,kaputt,بايظ / تالف,Bandscheibe kaputt
+34,Alltag,quer sitzen,حاسس إنه معترض / واخد وضع غلط,sitzt einfach nur quer

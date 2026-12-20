@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Lungenembolie,الجلطة الرئوية (انسداد في شريان الرئة),Ihre Lungenembolie liegt jetzt acht Wochen zurück
+2,Klinik,die Blutverdünner,مضادات التخثر (سيولة الدم),Sie nehmen Ihre Blutverdünner regelmäßig ein
+3,Klinik,das Lungengewebe,نسيج الرئة,braucht das Lungengewebe und das rechte Herz
+4,Klinik,das rechte Herz,القلب الأيمن,das Lungengewebe und das rechte Herz
+5,Klinik,die Ausdauer,التحمل / القدرة على المجهود,ein paar Monate für die volle Ausdauer
+6,Klinik,kurzatmig werden,يتعب في النفس بسرعة,ich werde viel schneller kurzatmig als früher
+7,Klinik,der Puls,النبض,schießt mein Puls hoch
+8,Klinik,das Herz-Kreislauf-System,جهاز القلب والدورة الدموية,Weil Ihr Herz-Kreislauf-System nach der Zwangspause
+9,Klinik,die Zwangspause,فترة التوقف القسري عن الحركة,nach der Zwangspause
+10,Therapie,die Thromboseprophylaxe,الوقاية من الجلطات,Belastungsaufbau & Thromboseprophylaxe
+11,Anamnese,die gerade Strecke,الأرض المستوية,Auf gerader Strecke geht es schon ganz ordentlich
+12,Anamnese,bergauf gehen,يمشي في طلعة,sobald es leicht bergauf geht
+13,Alltag,das Gehen im Alltag,المشي في يومه العادي,wie fühlt sich das Gehen im Alltag aktuell an
+14,Warnzeichen,die stechenden Brustschmerzen,وجع ناخز في الصدر,Haben Sie denn aktuell stechende Brustschmerzen beim Einatmen
+15,Warnzeichen,beim Einatmen,وقت الشهيق,stechende Brustschmerzen beim Einatmen
+16,Warnzeichen,der blutige Husten,الكحة اللي فيها دم,blutigen Husten oder eine neue Schwellung in der Wade
+17,Warnzeichen,die Wade,السمانة (بطة الرجل),eine neue Schwellung in der Wade
+18,Warnzeichen,die neue Schwellung,تورم جديد,eine neue Schwellung in der Wade
+19,Befund,der Kontroll-Ultraschall,سونار المتابعة (موجات فوق صوتية),beim Kontroll-Ultraschall an Herz und Beinen
+20,Befund,in bester Ordnung,تمام التمام / مفيش فيه حاجة,war letzte Woche alles in bester Ordnung
+21,Befund,die wichtige Basis,أساس مهم,Das ist eine wichtige Basis!
+22,Training,das Intervalltraining,التمرين المتقطع,mit einem kontrollierten Intervalltraining auf dem Laufband
+23,Training,kontrolliert,محسوب / تحت السيطرة,einem kontrollierten Intervalltraining
+24,Training,das Laufband,المشاية (السير),auf dem Laufband
+25,Training,das zügige Gehen,المشي السريع,zwei Minuten zügiges Gehen
+26,Training,das Schlendern,المشي الهوادي البطيء,danach zwei Minuten ganz langsames Schlendern
+27,Training,die Gehpause,فترة راحة المشي,Mit den geplanten Gehpausen zwischendurch
+28,Training,der Sauerstoffgehalt,نسبة الأكسجين في الدم,Ihren Sauerstoffgehalt und Puls im Blick behalten
+29,Training,im Blick behalten,يفضل مراقب حاجة,und Puls im Blick behalten
+30,Training,der Dauerlauf,الجري المستمر من غير توقف,statt sofort einen Dauerlauf durchzuziehen
+31,Training,die Intervalle,الفترات المتقطعة,erst wieder durch kleine Intervalle an Ausdauer gewinnt
+32,Training,die Verletzung,الإصابة,wie ein Läufer nach einer Verletzung
+33,Training,der Läufer,العدّاء,wie ein Läufer nach einer Verletzung
+34,Alltag,ruhig werden (der Puls),يهدى (النبض),wie der Puls sofort wieder ruhig wird

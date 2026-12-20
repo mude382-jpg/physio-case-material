@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Querschnittlähmung,شلل الحبل الشوكي (قطع النخاع),Bei deiner kompletten Querschnittlähmung ab Brustwirbel zehn
+2,Klinik,die Paraplegie,شلل نصفي سفلي (الرجلين),Paraplegie Th10
+3,Klinik,ab Brustwirbel zehn,من الفقرة الصدرية العاشرة,ab Brustwirbel zehn hast du ja volle Rumpf- und Armkraft
+4,Klinik,die Rumpfkraft,قوة عضلات الجذع (الوسط),volle Rumpf- und Armkraft
+5,Klinik,die Armkraft,قوة الدراعات,hast du ja volle Rumpf- und Armkraft
+6,Klinik,die Spastik,التشنج العضلي,zunehmende Spastik in den Beinen
+7,Klinik,die Beine bleiben ruhig,الرجلين هادية (مفيش تشنج),die Beine bleiben ruhig
+8,Transfer,das Umsetzen,النقل من مكان لمكان (تحويل الجسم),das Umsetzen vom Rollstuhl auf den Autositz trainieren
+9,Transfer,der Transfer,حركة الانتقال (النقل),wie klappt der Transfer aktuell ins Bett?
+10,Transfer,der Rollstuhl,الكرسي المتحرك,vom Rollstuhl auf den Autositz
+11,Transfer,der Autositz,كرسي العربية,auf den Autositz trainieren
+12,Transfer,das Rutschbrett,لوح التزحلق,Ins Bett geht es mittlerweile locker ohne Rutschbrett
+13,Transfer,der Einstieg,الدخول (للعربية),beim Auto ist der Einstieg etwas höher
+14,Transfer,der Türrahmen,قايم باب العربية,der Türrahmen im Weg
+15,Transfer,hängen bleiben,يتعلّق / يعلق في حاجة,da bleib ich mit der Hüfte noch leicht hängen
+16,Transfer,die Hüfte,الحوض / منطقة الوسط,mit der Hüfte noch leicht hängen
+17,Transfer,das Becken,الحوض (عظمة),damit das Becken nach oben wandert
+18,Transfer,der Oberkörper,الجزء العلوي من الجسم,mit dem Oberkörper nach vorne unten
+19,Transfer,der Schwung,الدفعة / الزخم,und üben den Schwung mit dem Oberkörper
+20,Therapie,die Therapieliege,طاولة العلاج,stellen wir unsere Therapieliege jetzt genau
+21,Therapie,die Höhe,الارتفاع,genau auf die Höhe deines Autositzes
+22,Therapie,einstellen,يظبّط / يعدّل,auf die Höhe deines Autositzes ein
+23,Therapie,der Durchgang,مرة كاملة من التمرين,Noch drei Durchgänge
+24,Therapie,das Prinzip einer Wippe,مبدأ اللُقّاصة (الوِبّة),das Prinzip einer Wippe
+25,Therapie,die Überlastung,الحمل الزايد / الإجهاد,deine Schultergelenke vor Überlastung
+26,Haut,die Druckstelle,قرح الضغط / مكان التحسّس,irgendwelche Druckstellen am Gesäß
+27,Haut,das Gesäß,المؤخرة,Druckstellen am Gesäß bemerkt
+28,Haut,die Haut,الجلد,die Haut kontrolliere ich jeden Abend
+29,Haut,der Spiegel,المراية,jeden Abend mit dem Spiegel
+30,Haut,einwandfrei,تمام / سليم زي الفل,alles einwandfrei
+31,Alltag,das Atelier,الورشة / الأتيليه,wieder allein ins Atelier fahren
+32,Alltag,das umgebaute Auto,العربية بعد التعديل,mein umgebautes Auto
+33,Alltag,hochdrücken,يشيل الحوض لفوق,wenn du die Hüfte hochdrückst
+34,Alltag,das Ziel,الهدف,Das ist ja ein geniales Ziel

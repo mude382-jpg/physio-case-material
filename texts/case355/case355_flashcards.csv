@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Tennisellenbogen,مرفق التنس (التهاب وتر المرفق الجانبي من برا),Mein Tennisellenbogen rechts nervt mich jetzt schon seit vier Monaten
+2,Klinik,die Epicondylitis lateralis,التهاب وتر المرفق الجانبي (الاسم الطبي),Chronische Epicondylitis lateralis / Tennisellenbogen
+3,Klinik,chronisch,مزمن (مش حاد، شغّال من فترة طويلة),Chronische Epicondylitis lateralis
+4,Klinik,die Entzündung,الالتهاب,nicht mehr um eine akute Entzündung
+5,Klinik,akut,حاد / جديد,um eine akute Entzündung
+6,Klinik,überlastet,متحمّل أكتر من طاقته,"eine überlastete, geschwächte Sehnenstruktur"
+7,Klinik,geschwächt,ضعيف / واهن,"eine überlastete, geschwächte Sehnenstruktur"
+8,Klinik,die Sehnenstruktur,بنية الوتر,geschwächte Sehnenstruktur am Sehnenansatz
+9,Klinik,der Sehnenansatz,مكان اتصال الوتر بالعضم,am Sehnenansatz
+10,Klinik,der Ellbogenknochen,عضم الكوع,sticht es außen am Ellbogenknochen
+11,Klinik,kribbeln,يتنمّل,Kribbelt es denn manchmal bis in die Finger?
+12,Klinik,der Finger,الصباع,bis in die Finger
+13,Untersuchung,das Greifen,المسك / القبض على حاجة,beim Greifen mit gestrecktem Arm
+14,Untersuchung,der gestreckte Arm,الدراع المفرود,beim Greifen mit gestrecktem Arm
+15,Untersuchung,der punktuelle Stich,وخزة في نقطة واحدة بالظبط,es ist einfach dieser punktuelle Stich
+16,Untersuchung,außen,من برا / من الخارج,sticht es außen am Ellbogenknochen
+17,Therapie,das exzentrische Training,التمرين اللامركزي (العضلة بتطول وهي شايلة الحمل),mit gezieltem exzentrischem Training für die Handgelenksstrecker
+18,Therapie,der Handgelenksstrecker,عضلة فرد الرسغ,für die Handgelenksstrecker
+19,Therapie,das Gewicht,الوزن / الثقل,Sie heben das kleine Gewicht
+20,Therapie,hochheben,يرفع لفوق,Sie heben das kleine Gewicht mit der gesunden linken Hand hoch
+21,Therapie,absinken,ينزل بالراحة,ganz langsam über vier Sekunden absinken
+22,Therapie,das Ablassen,التنزيل البطيء للحمل,wie das langsame Ablassen einer schweren Last
+23,Therapie,die Seilwinde,ونش الحبل,an einer Seilwinde
+24,Therapie,die Sehnenfaser,ليف الوتر,wodurch sich die Sehnenfasern wieder stabil neu ausrichten
+25,Therapie,sich neu ausrichten,يترتب من جديد,stabil neu ausrichten
+26,Therapie,abbremsen,يفرمل / يبطّئ الحركة,und rechts langsam abbremsen
+27,Therapie,hochhelfen,يساعد في الرفع,Mit der linken Hand hochhelfen
+28,Therapie,ganz langsam,ببطء شديد,ganz langsam über vier Sekunden
+29,Alltag,seit vier Monaten,من أربع شهور,seit vier Monaten
+30,Alltag,die Kaffeekanne,كنكة القهوة,eine volle Kaffeekanne hochhebe
+31,Alltag,nerven,يعذّب / يضايق,nervt mich jetzt schon seit vier Monaten
+32,Alltag,der Grafiker,مصمم جرافيك,(Grafiker)
+33,Alltag,die Orthopädie,طب العظام,Orthopädie & Sportmedizin
+34,Alltag,die Sportmedizin,الطب الرياضي,Orthopädie & Sportmedizin

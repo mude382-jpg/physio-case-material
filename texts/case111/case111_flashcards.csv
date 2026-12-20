@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Manuelle Therapie,العلاج اليدوي (شغل بالإيد على العضلات والمفاصل),eine Verordnung über Manuelle Therapie für den Kiefer- und Halsbereich
+2,Rezept,die Verordnung,الروشتة (ورقة التحويل للعلاج),eine Verordnung über Manuelle Therapie für den Kiefer- und Halsbereich
+3,Rezept,der HNO-Arzt,دكتور الأنف والأذن والحنجرة,mein HNO-Arzt hat mir sechsmal Manuelle Therapie verordnet
+4,Rezept,verordnen,يكتب/يوصف علاج,mein HNO-Arzt hat mir sechsmal Manuelle Therapie verordnet
+5,Klinik,die Kaumuskulatur,عضلات المضغ,taste behutsam die Kaumuskulatur von außen ab
+6,Klinik,verkrampfen,يتشنج ويتقلص,weil mein Kiefer beim langen Sprechen im Tonstudio schnell verkrampft
+7,Klinik,bis ins Ohr ziehen,بيشد لحد الودن,und bis ins Ohr zieht
+8,Klinik,die Wange,الخد,Nachmittags fühlt sich die rechte Wange hart an
+9,Klinik,das Gähnen,التثاؤب,das Gähnen tut weh
+10,Klinik,das Druckgefühl,إحساس بالضغط,abends habe ich ein dumpfes Druckgefühl hinter den Ohren
+11,Klinik,hinter den Ohren,ورا الودان,ein dumpfes Druckgefühl hinter den Ohren
+12,Klinik,das Taubheitsgefühl,إحساس بالتنميل,ein Taubheitsgefühl im Gesicht bemerkt
+13,Klinik,die Verhärtung,التحجر / التيبس,nur diese muskuläre Verhärtung an Wange und Schläfe
+14,Klinik,die Kiefersperre,قفل الفك,Haben Sie zusätzlich eine plötzliche Kiefersperre
+15,Klinik,die Daueranspannung,الشد المستمر,Diese Daueranspannung beim präzisen Sprechen ermüdet die kleinen Kaumuskeln stark
+16,Klinik,der Unterkiefer,الفك السفلي,dass mein Unterkiefer beim Gähnen immer leicht nach rechts ausweicht
+17,Klinik,ausweichen,يزيغ / يميل لناحية,dass mein Unterkiefer beim Gähnen immer leicht nach rechts ausweicht
+18,Untersuchung,die Mundöffnung,فتح البق / فتح الفم,Ich schaue mir jetzt die Mundöffnung an
+19,Untersuchung,die Beweglichkeit,مرونة الحركة,prüfe die Beweglichkeit Ihrer oberen Kopfgelenke
+20,Untersuchung,die oberen Kopfgelenke,مفاصل أعلى الرقبة,prüfe die Beweglichkeit Ihrer oberen Kopfgelenke
+21,Untersuchung,abtasten,يتحسس بالفحص,taste behutsam die Kaumuskulatur von außen ab
+22,Untersuchung,behutsam,بهُدوء وبحرص,taste behutsam die Kaumuskulatur
+23,Therapie,das Türscharnier,مفصلة الباب,"wie ein Türscharnier, das auf einer Seite etwas mehr Reibung hat"
+24,Therapie,die Reibung,الاحتكاك,das auf einer Seite etwas mehr Reibung hat
+25,Therapie,harmonisch entspannen,يرخي بشكل متوازن,beide Seiten wieder harmonisch zu entspannen
+26,Therapie,die manuellen Griffe,الحركات اليدوية,mit ruhigen manuellen Griffen
+27,Therapie,lösen,يفك / يرخي,Wir lösen heute sanft die Kaumuskulatur
+28,Therapie,das Lippenflattern,اللبلبة بالشفايف (تمرين صوتي),in jeder Aufnahmepause kurz lockeres Lippenflattern wie ein Pferd
+29,Therapie,den Unterkiefer fallen lassen,يسيب الفك السفلي ينزل,und lassen Sie den Unterkiefer fallen
+30,Beruf,die Synchronsprecherin,مذيعة دوبلاج,Ich arbeite als Synchronsprecherin
+31,Beruf,das Tonstudio,استوديو التسجيل,weil mein Kiefer beim langen Sprechen im Tonstudio schnell verkrampft
+32,Beruf,das Mikrofon,المايك,Im Tonstudio vor dem Mikrofon steht man ja oft sehr konzentriert still
+33,Beruf,die Aufnahmepause,بريك التسجيل,in jeder Aufnahmepause kurz lockeres Lippenflattern
+34,Beruf,einsprechen,يسجل كلام بصوته,spreche oft stundenlang schnelle Dialoge ein

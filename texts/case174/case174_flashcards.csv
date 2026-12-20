@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Guillain-Barré-Syndrom (GBS),متلازمة غيلان باريه (التهاب مناعي حاد في الأعصاب الطرفية),Drei Monate nach dem Guillain-Barré-Syndrom bin ich endlich aus der Reha-Klinik entlassen
+2,Klinik,entlassen werden,يخرج من المستشفى أو المصحة بعد انتهاء العلاج,endlich aus der Reha-Klinik entlassen
+3,Klinik,die Erschöpfung,الإرهاق السريع اللي بيوقف الواحد,nur die schnelle Erschöpfung bremst mich aus
+4,Klinik,das Taubheitsgefühl,إحساس بالتنميل (خدَر),oder wieder zunehmendes Taubheitsgefühl bemerkt
+5,Klinik,die Atemnot,ضيق النفس,Haben Sie aktuell Atemnot bei leichter Belastung
+6,Klinik,kribbeln,ينمّش / يحسّ بنمنمة,in den Fingerspitzen kribbelt es noch wie nach eingeschlafenen Händen
+7,Klinik,eingeschlafene Hände,إيدين نامت (حسّها راح),wie nach eingeschlafenen Händen
+8,Klinik,die Fingerspitzen,أطراف الصوابع,in den Fingerspitzen kribbelt es
+9,Klinik,die Oberschenkel,الفخدين,nach zehn Minuten zittern meine Oberschenkel
+10,Klinik,zittern,يرتعش / يرجف,nach zehn Minuten zittern meine Oberschenkel
+11,Klinik,der Muskel,العضلة,bevor ein Muskel anfängt zu zittern
+12,Klinik,der Muskelkater,وجع العضلات بعد المجهود,Bloß keinen Muskelkater!
+13,Klinik,die Isolierschicht,طبقة العزل (غلاف العصب / الميالين),Die Isolierschicht Ihrer Nerven wächst gerade erst wieder nach
+14,Klinik,die Überlastung,الحمل الزايد على العصب,bei Überlastung sofort heiß läuft
+15,Reha,der Rollator,المشاية (رولاتور),laufe ich schon kurze Strecken am Rollator
+16,Reha,die Strecke,المسافة,Im Haus laufe ich schon kurze Strecken am Rollator
+17,Reha,"der Weg, den man zurückgelegt hat",المشوار اللي عدّى عليه لحد دلوقتي,was für einen Weg Sie schon zurückgelegt haben
+18,Reha,einen Becher halten,يمسك كوباية,vor zwei Monaten konnte ich noch nicht mal einen Becher halten
+19,Untersuchung,die Liege,سرير / كرسي الفحص,Setzen Sie sich mal bitte hier auf die Liege
+20,Untersuchung,die Kraft testen,يقيس القوة,ich teste vorsichtig die Kraft Ihrer Fußheber und Handmuskeln
+21,Untersuchung,der Fußheber,العضلة اللي بترفع القدم,die Kraft Ihrer Fußheber und Handmuskeln
+22,Untersuchung,die Handmuskeln,عضلات الإيد,Ihrer Fußheber und Handmuskeln
+23,Untersuchung,vorsichtig,بحَرَص,ich teste vorsichtig die Kraft
+24,Therapie,das Gegenteil,العكس تماماً,müssen wir genau das Gegenteil von Vollgas machen
+25,Therapie,überfordern,يحمّل أكتر من طاقة العصب,damit wir die Nerven nicht überfordern
+26,Therapie,bremsen,يوقف / يهدّي,"Gut, dass Sie mich da bremsen"
+27,Therapie,die kleinen Pausen,الراحات الصغيرة بين المجهود,Wir trainieren heute mit vielen kleinen Pausen
+28,Therapie,ausheilen,يلتئم ويرجع لحاله,damit die Nerven in Ruhe ausheilen können
+29,Therapie,das Stromkabel,سلك الكهربا,"wie ein Stromkabel, das neu ummantelt wird"
+30,Therapie,ummanteln,يتغلف من جديد,das neu ummantelt wird
+31,Alltag,Vollgas geben,يدوس بنزين (يجري بأقصى قوة),will ich natürlich am liebsten sofort Vollgas geben
+32,Alltag,der Alltag,الحياة اليومية,Wie fühlen sich Beine und Hände aktuell im Alltag an?
+33,Alltag,die Krankenschwester,ممرضة,Als Krankenschwester will ich natürlich am liebsten sofort Vollgas geben
+34,Alltag,stetig bergauf gehen,في تحسّن مستمر,es geht stetig bergauf

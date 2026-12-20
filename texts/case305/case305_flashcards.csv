@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة,Auf Ihrem Rezept steht
+2,Rezept,die AC-Gelenksarthrose,خشونة مفصل الترقوة واللوح (AC),AC-Gelenksarthrose mit subakromialem Impingement rechts
+3,Rezept,das subakromiale Impingement,انحشار تحت الأخرم (تحت قبة الكتف),mit subakromialem Impingement rechts
+4,Rezept,die Impingement-Symptomatik,أعراض الانحشار,mit Impingement-Symptomatik
+5,Klinik,die schmerzhafte Stelle,المكان المؤلم,auf die schmerzhafte Stelle oben auf dem Schulterdach zeigen
+6,Klinik,das Schulterdach,قبة الكتف (الجزء اللي فوق من لوح الكتف),oben auf dem Schulterdach
+7,Klinik,der Knochenhöcker,النتوء العظمي,auf diesem kleinen Knochenhöcker am Ende vom Schlüsselbein
+8,Klinik,das Schlüsselbein,عظمة الترقوة,am Ende vom Schlüsselbein
+9,Klinik,das Schultereckgelenk,مفصل الترقوة واللوح (AC joint),drückt genau das kleine Schultereckgelenk zusammen
+10,Klinik,der Knochenanbau,نتوء عظمي زايد (تكوين عظمي),durch kleine Knochenanbauten nach unten
+11,Klinik,die Sehne,الوتر,drückt es gleichzeitig auf die Sehne darunter
+12,Klinik,die Gegenseite,الجهة المقابلة,Dieses Übergreifen zur Gegenseite
+13,Klinik,der Verschleiß,التآكل / الخشونة,Schultereckgelenks-Verschleiß
+14,Klinik,die Schulter,الكتف,es bleibt punktgenau oben auf der Schulter
+15,Klinik,die Hand,الإيد,in die Hand geht gar nichts
+16,Klinik,der Kfz-Mechaniker,ميكانيكي سيارات,Impingement-Symptomatik (Kfz-Mechaniker)
+17,Untersuchung,mit einem Finger zeigen,يشاور بصباعه,können Sie mit einem Finger genau auf die schmerzhafte Stelle oben auf dem Schulterdach zeigen?
+18,Untersuchung,punktgenau,في نفس النقطة بالظبط,es bleibt punktgenau oben auf der Schulter
+19,Untersuchung,kribbeln,يحس بتنميل,Kribbelt es denn manchmal bis in die Hand?
+20,Untersuchung,das Übergreifen,المد بالإيد للجهة التانية,Dieses Übergreifen zur Gegenseite drückt genau das kleine Schultereckgelenk zusammen
+21,Untersuchung,genau hier,بالظبط هنا,Genau hier oben auf diesem kleinen Knochenhöcker
+22,Therapie,mobilisieren,يحرّك المفصل (موبيلايزيشن),Dann mobilisieren wir heute behutsam das Schlüsselbein
+23,Therapie,behutsam,بحرص وبهدوء,mobilisieren wir heute behutsam das Schlüsselbein
+24,Therapie,kräftigen,يقوّي,und kräftigen Ihre unteren Schulterblattzieher
+25,Therapie,der Schulterblattzieher,العضلة اللي بتسحب لوح الكتف,Ihre unteren Schulterblattzieher
+26,Therapie,nach hinten oben kippen,يميل لورا وفوق,damit das Schulterdach leicht nach hinten oben gekippt wird
+27,Therapie,das Vordach,السقيفة (البروز اللي زي سقف صغير),wie das Anheben eines Vordachs
+28,Therapie,anheben,يرفع,wie das Anheben eines Vordachs
+29,Therapie,mehr Luft für die Sehne,مساحة أكبر للوتر,unter dem wieder mehr Luft für die Sehne entsteht
+30,Alltag,die Motorhaube,كبوت العربية,immer wenn ich unter der Motorhaube nach links rübergreife
+31,Alltag,der Sicherheitsgurt,حزام الأمان,oder den Sicherheitsgurt zuziehe
+32,Alltag,zuziehen,يشد ويقفل,oder den Sicherheitsgurt zuziehe
+33,Alltag,rübergreifen,يمد إيده للجهة التانية,unter der Motorhaube nach links rübergreife
+34,Alltag,es sticht,بيخزّ (وجع حاد لحظي),sticht es da oben

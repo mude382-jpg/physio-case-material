@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Gebärmutterentfernung,استئصال الرحم (العملية),Ihre Gebärmutterentfernung liegt jetzt sieben Wochen zurück
+2,Klinik,die Dranginkontinenz,سلس الإلحاح البولي,ein klassisches Beispiel für antrainierte Dranginkontinenz
+3,Klinik,antrainiert,متعلَّم / مكتسب بالتعود,antrainierte Dranginkontinenz
+4,Klinik,der Beckenboden,قاع الحوض,spannen den Beckenboden dreimal sanft nach innen oben an
+5,Klinik,der Harndrang,الإلحاح البولي,plötzlich einen furchtbaren Harndrang bekomme
+6,Klinik,der Drang,الإلحاح / الدفعة,es ist wirklich nur dieser überfallartige Drang
+7,Klinik,überfallartig,على غفلة / مباغت,dieser überfallartige Drang direkt vor der Wohnungstür
+8,Klinik,die Blase,المثانة,"so lernt die Blase, dass sie nicht sofort loslegen muss"
+9,Klinik,die innere Naht,الخياطة الداخلية,ist die innere Naht bei der Nachkontrolle schon komplett freigegeben worden
+10,Klinik,die Wohnungstür,باب الشقة,direkt vor der Wohnungstür
+11,Anamnese,die Nachkontrolle,كشف المتابعة,ist die innere Naht bei der Nachkontrolle schon komplett freigegeben worden
+12,Anamnese,der Ultraschall,السونار / الموجات فوق الصوتية,hat meine Ärztin alles per Ultraschall kontrolliert
+13,Anamnese,die Ärztin,الدكتورة,"Ja, gestern erst hat meine Ärztin alles per Ultraschall kontrolliert"
+14,Anamnese,das Schlüssel-im-Schloss-Syndrom,متلازمة المفتاح في القفل (إلحاح بيبدأ عند الباب),Dieses sogenannte Schlüssel-im-Schloss-Syndrom ist ein klassisches Beispiel
+15,Anamnese,das Schlüsselklappern,خبط / رنّة المفاتيح,das Gehirn hört das Schlüsselklappern
+16,Anamnese,das Gehirn,المخ,das Gehirn hört das Schlüsselklappern und gibt der Blase sofort das Startsignal
+17,Anamnese,das Startsignal,إشارة البدء,gibt der Blase sofort das Startsignal
+18,Therapie,die Beckenbodentherapie,علاج قاع الحوض,ich darf jetzt gezielt mit der Beckenbodentherapie starten
+19,Therapie,der Reflex,الريفلكس / رد الفعل,Dann überlisten wir diesen Reflex
+20,Therapie,überlisten,يغلب بالذكاء / يتحايل على,Dann überlisten wir diesen Reflex
+21,Therapie,anspannen,يشد العضلة,spannen den Beckenboden dreimal sanft nach innen oben an
+22,Therapie,sanft,بلطف / بهدوء,spannen den Beckenboden dreimal sanft nach innen oben an
+23,Therapie,nach innen oben,لجوه ولفوق,dreimal sanft nach innen oben an
+24,Therapie,der Schlüssel,المفتاح,bevor Sie den Schlüssel umdrehen
+25,Therapie,umdrehen,يلف / يدوّر,bevor Sie den Schlüssel umdrehen
+26,Therapie,loslegen,يبدأ على طول,dass sie nicht sofort loslegen muss
+27,Therapie,ruhig stehen bleiben,يقف بهدوء مكانه,bleiben Sie kurz ruhig stehen
+28,Alltag,die Haustür,باب البيت / باب العمارة,beim Aufschließen der Haustür
+29,Alltag,das Aufschließen,فتح الباب بالمفتاح,dass ich beim Aufschließen der Haustür plötzlich einen furchtbaren Harndrang bekomme
+30,Alltag,hektisch,مستعجل / متسرع,statt hektisch aufzuschließen
+31,Alltag,zählen,يعدّ,und zählen langsam bis fünf
+32,Alltag,ausprobieren,يجرّب,das probiere ich heute Nachmittag direkt aus
+33,Alltag,der Unterbauch,أسفل البطن,Haben Sie denn Schmerzen im Unterbauch oder Brennen
+34,Alltag,das Brennen,حرقان,Schmerzen im Unterbauch oder Brennen

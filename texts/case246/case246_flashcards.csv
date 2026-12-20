@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anatomie,das Handgelenk,المعصم / رسغ اليد,"Wenn das Handgelenk locker nach unten hängt, gehen die Finger von allein auf"
+2,Anatomie,der Handgelenksstrecker,باسطة المعصم (العضلة اللي بترفع المعصم),Heute kräftigen wir genau Ihren Handgelenksstrecker gegen Widerstand
+3,Anatomie,der Fingerbeuger,قابضة الصوابع (العضلة اللي بتقفل الصوابع),Genau deshalb dehnen wir Ihre Fingerbeuger niemals komplett lang auf
+4,Anatomie,der Daumen,الإبهام,schließen sich Daumen und Zeigefinger automatisch!
+5,Anatomie,der Zeigefinger,السبابة,schließen sich Daumen und Zeigefinger automatisch!
+6,Anatomie,die Finger,الصوابع,gehen die Finger von allein auf
+7,Anatomie,die Verkürzung der Finger,القصر/الشد البسيط في الصوابع,Dass man die leichte Verkürzung der Finger sogar absichtlich als Werkzeug nutzt
+8,Klinik,die Tetraplegie,الشلل الرباعي,Tetraplegie C6 / Tenodesis-Grifftraining für Alltagsfunktionen
+9,Klinik,die Querschnittlähmung,إصابة/قطع النخاع الشوكي,Bei Ihrer Querschnittlähmung auf Höhe C6 haben Sie ja volle Kraft
+10,Klinik,die Höhe C6,مستوى C6 (الفقرة العنقية السادسة),Bei Ihrer Querschnittlähmung auf Höhe C6
+11,Klinik,die Fingerkraft,قوة الصوابع,wie kriege ich denn ohne Fingerkraft eine Wasserflasche sicher gegriffen?
+12,Klinik,die volle Kraft,القوة الكاملة,haben Sie ja volle Kraft beim Hochziehen des Handgelenks
+13,Klinik,das Hochziehen des Handgelenks,رفع/سحب المعصم لفوق,volle Kraft beim Hochziehen des Handgelenks
+14,Therapie,der Tenodese-Effekt,تأثير التينوديسيس (المعصم لما يترفع بيقفل الصوابع),und genau diesen sogenannten Tenodese-Effekt nutzen wir jetzt aus!
+15,Therapie,das Tenodesis-Grifftraining,تدريب قبضة التينوديسيس,Tenodesis-Grifftraining für Alltagsfunktionen
+16,Therapie,das Kraft- und Greiftraining,تمارين القوة والقبضة,ich soll mit Ihnen unbedingt noch das Kraft- und Greiftraining über das Handgelenk üben
+17,Therapie,der Ergotherapeut,أخصائي العلاج الوظيفي,Mein Ergotherapeut meinte
+18,Therapie,kräftigen,يقوّي,Heute kräftigen wir genau Ihren Handgelenksstrecker
+19,Therapie,der Widerstand,المقاومة,Ihren Handgelenksstrecker gegen Widerstand
+20,Therapie,dehnen,يمطط,Genau deshalb dehnen wir Ihre Fingerbeuger niemals komplett lang auf
+21,Therapie,die Spannung,الشد,sondern halten sie bewusst etwas auf Spannung
+22,Therapie,auf Spannung halten,يسيبه مشدود شوية,halten sie bewusst etwas auf Spannung
+23,Therapie,der Bowdenzug,سلك الفرامل (البودن),wie ein Bowdenzug am Fahrrad
+24,Therapie,die Bremse,الفرامل,der die Bremse zuzieht
+25,Therapie,der Lenker,المقود,sobald man oben am Lenker zieht
+26,Therapie,der Griff,القبضة / المسكة,damit der Griff noch fester hält
+27,Therapie,das Werkzeug,أداة,absichtlich als Werkzeug nutzt
+28,Alltag,die Wasserflasche,إزازة المياه,eine Wasserflasche sicher gegriffen
+29,Alltag,die Flasche,إزازة,ohne Fingerkraft eine Wasserflasche
+30,Alltag,der Becher,الكوباية,klemmen die Finger den Becher richtig fest ein!
+31,Alltag,fest einklemmen,يحشرها جوا الصوابع بقوة,klemmen die Finger den Becher richtig fest ein!
+32,Alltag,sicher greifen,يمسكها بأمان,eine Wasserflasche sicher gegriffen
+33,Alltag,die Alltagsfunktionen,وظائف الحياة اليومية,Tenodesis-Grifftraining für Alltagsfunktionen
+34,Alltag,der Web-Entwickler,مطور مواقع ويب,für Alltagsfunktionen (Web-Entwickler)

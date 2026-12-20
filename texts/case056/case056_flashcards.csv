@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie haben eine Verordnung über Krankengymnastik für den linken Ellbogen mitgebracht?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sie haben eine Verordnung über Krankengymnastik mitgebracht?
+3,Rezept,der Hausarzt,دكتور العيلة,"Mein Hausarzt meinte, die Schwellung sei eine Schleimbeutelentzündung."
+4,Rezept,die Beweglichkeit,الحركة / مرونة المفصل,Jetzt soll die Beweglichkeit wieder komplett frei werden.
+5,Klinik,die Schwellung,الورم,Die Schwellung an der Ellbogenspitze sei eine gereizte Schleimbeutelentzündung.
+6,Klinik,die Schleimbeutelentzündung,التهاب الجراب (الكيس اللي تحت الجلد),Die Schwellung an der Ellbogenspitze ist eine gereizte Schleimbeutelentzündung.
+7,Klinik,der Schleimbeutel,الجراب / الكيس اللي بيبطّن العضم,Der Schleimbeutel liegt hinten am Ellbogen wie ein kleines Luftkissen.
+8,Klinik,gereizt,متهيّج,Das ist eine gereizte Schleimbeutelentzündung.
+9,Klinik,die Beule,البروز / الكتلة,Die dicke Beule ist zum Glück schon fast weg.
+10,Klinik,das Luftkissen,وسادة هوا,Der Schleimbeutel ist wie ein kleines Luftkissen.
+11,Klinik,der Dauerreiz,التهيّج المستمر,Durch den Dauerreiz war dieses Kissen zu prall aufgepumpt.
+12,Klinik,verkleben (verklebt),يلزق / يلتحم,Durch den Dauerreiz hat das Gewebe verklebt.
+13,Klinik,abklingen (abgeklungen),يخف / يهدى,"Gut, dann ist die Entzündung abgeklungen."
+14,Klinik,die Sehne,الوتر,Es spannt nur hinten an der Sehne.
+15,Klinik,spannen (es spannt),يشد / بيبقى مشدود,Es spannt nur hinten an der Sehne.
+16,Klinik,feuerrot,أحمر زي النار,Ist die Stelle aktuell noch feuerrot?
+17,Klinik,das Fieber,السخونية / الحمى,"Ist die Stelle noch feuerrot, richtig heiß oder haben Sie Fieber?"
+18,Klinik,die Ellbogenspitze,نهاية الكوع / طرف الكوع,Das ständige Aufstützen drückt direkt auf die Ellbogenspitze.
+19,Untersuchung,sich bemerkbar machen,يبان / يظهر في,Wie macht sich der Ellbogen im Alltag bei Ihnen bemerkbar?
+20,Untersuchung,strecken und beugen,يفرش ويقوّس (ينثني),"Ich prüfe vorsichtig, wie weit sich der Arm strecken und beugen lässt."
+21,Untersuchung,durchstrecken,يفرش الدراع للآخر,Beim kompletten Durchstrecken des Arms zieht es hinten noch unangenehm.
+22,Untersuchung,einverstanden,موافق,Einverstanden?
+23,Therapie,die Streckung,الفرد / التمديد,"Unser Ziel ist es jetzt, die volle Streckung wieder locker zu machen."
+24,Therapie,mobilisieren,يحرّك الأنسجة,Wir mobilisieren heute sanft das Gewebe rund um den Ellbogen.
+25,Therapie,dehnen,يشد,Wir dehnen den hinteren Oberarmmuskel.
+26,Therapie,der hintere Oberarmmuskel,عضلة الدراع العلوي من ورا,Wir dehnen den hinteren Oberarmmuskel.
+27,Therapie,polstern,يبطّن,Das Luftkissen polstert den Knochen beim Aufstützen.
+28,Alltag,sich abstützen (auf),يتسند على,Ich stütze beim Lesen oft stundenlang den linken Ellbogen auf dem Schreibtisch ab.
+29,Alltag,stundenlang,لساعات,Ich stütze beim Lesen oft stundenlang den Ellbogen auf dem Schreibtisch ab.
+30,Alltag,das Gelpad,جل باد (وسادة طرية),Legen Sie sich im Büro ein weiches Gelpad unter den Unterarm.
+31,Alltag,der Unterarm,الساعد,Legen Sie ein weiches Gelpad unter den Unterarm.
+32,Alltag,der Schreibtisch,مكتب الشغل,Ich stütze den linken Ellbogen auf dem Schreibtisch ab.
+33,Alltag,der Redakteur,محرر صحفي,Ich arbeite als Redakteur.
+34,Alltag,bestellen,يطلب,So ein Polster bestelle ich mir sofort.

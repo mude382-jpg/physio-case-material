@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das sekundäre Bein-Lymphödem,وذمة لمفاوية في الرجل جات بعد سبب تاني (جراحة/إشعاع)، مش خلقية,Sekundäres Bein-Lymphödem Stadium II
+2,Klinik,das Stadium II,المرحلة التانية من الوذمة: التورم بقى ثابت ومش بيروح بالراحة لوحدها,Stadium II nach Becken-Lymphknotenentfernung
+3,Klinik,die Becken-Lymphknotenentfernung,استئصال العقد اللمفاوية في الحوض,nach Becken-Lymphknotenentfernung
+4,Klinik,die onkologische Reha,تأهيل مرضى الأورام,Onkologische Reha
+5,Klinik,vollgelaufen sein,الرجل بقت منفوخة ومليانة سوائل تاني,ist das rechte Bein durch das viele Stehen im Schuhgeschäft wieder stärker vollgelaufen?
+6,Klinik,prall an,منفوخ ومشدود لآخره,schwillt der Fußrücken abends wieder richtig prall an
+7,Klinik,die Haut spannt,الجلد بيشد ومشدود على اللحم,die Haut spannt unangenehm
+8,Klinik,schwer wie Blei,تقيل زي الرصاص,nur schwer wie Blei
+9,Untersuchung,überwärmt,سخن زيادة عن الطبيعي (علامة التهاب),Ist das Bein denn irgendwo überwärmt
+10,Untersuchung,fleckig rot,بقع حمرا في الجلد,fleckig rot oder haben Sie Fieber bemerkt?
+11,Untersuchung,das Fieber,سخونية,haben Sie Fieber bemerkt?
+12,Untersuchung,die Rötung,احمرار,alles kühl und ohne Rötung
+13,Untersuchung,kühl,ساقع (مفيش سخونة),alles kühl und ohne Rötung
+14,Untersuchung,abmessen,ياخد مقاسات,bevor wir neu abmessen
+15,Untersuchung,die exakten Maße,المقاسات بالظبط,die exakten Maße für Ihren neuen flachgestrickten Strumpf nehmen können
+16,Untersuchung,in drei Tagen morgens,بعد تلات أيام الصبح,damit wir in drei Tagen morgens die exakten Maße
+17,Therapie,die Komplexe Physikalische Entstauungstherapie,العلاج الفيزيائي الكامل لتصريف الوذمة (CDT),Sie kommen heute zur Komplexen Physikalischen Entstauungstherapie
+18,Therapie,die Entstauungsphase,مرحلة التصريف: المرحلة المكثفة اللي بننزّل فيها التورم,"Gut, dass wir jetzt eine Entstauungsphase machen"
+19,Therapie,die Lymphdrainage,التصريف اللمفاوي باليد,eine ausführliche Lymphdrainage
+20,Therapie,einwickeln,يلف الرجل بالضمادة,wickeln das Bein anschließend mit Kurzzugbandagen ein
+21,Therapie,die Kurzzugbandage,ضمادة قصيرة الشد (بتقاوم عضلة السمانة),mit Kurzzugbandagen ein
+22,Therapie,die Bandage,الضمادة اللي بتتلف على الرجل,mit der Bandage läuft es sich morgen im Laden
+23,Kompression,der Kompressionsstrumpf,الجورب الضاغط,seit mein alter Kompressionsstrumpf etwas ausgeleiert ist
+24,Kompression,ausgeleiert,مرتخي وبقى واسع (فقد شدّه),seit mein alter Kompressionsstrumpf etwas ausgeleiert ist
+25,Kompression,der flachgestrickte Strumpf,جورب ضاغط مسطح الحياكة,Ihren neuen flachgestrickten Strumpf
+26,Kompression,der Gegenhalt von außen,سند ثابت من برا (الضغط اللي العضلة بتقاومه),wie ein fester Gegenhalt von außen
+27,Kompression,die Wadenmuskeln,عضلات السمانة,gegen den Ihre Wadenmuskeln die Flüssigkeit
+28,Alltag,das Schuhgeschäft,محل الأحذية,durch das viele Stehen im Schuhgeschäft
+29,Alltag,das viele Stehen,الوقفة الكتير على الرجلين,durch das viele Stehen im Schuhgeschäft
+30,Alltag,der Laden,المحل (مكان الشغل),läuft es sich morgen im Laden bestimmt direkt viel leichter
+31,Alltag,der Fußrücken,ظهر القدم,schwillt der Fußrücken abends wieder richtig prall an
+32,Alltag,abends,بالليل,abends wieder richtig prall an
+33,Alltag,beim Gehen,وقت المشي,die Bandage wirkt beim Gehen
+34,Alltag,die Flüssigkeit wie eine Pumpe nach oben drücken,السائل يتدفع لفوق زي الطرمبة,die Flüssigkeit wie eine Pumpe nach oben drücken können

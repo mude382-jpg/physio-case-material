@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anatomie,das Radiusköpfchen,رأس عظمة الكعبرة (الراديوس) عند المرفق,Fünf Wochen nach Ihrem Radiusköpfchenbruch rechts
+2,Anatomie,das Ellenbogengelenk,مفصل المرفق,Das Ellenbogengelenk reagiert auf Ruhigstellung
+3,Anatomie,der Unterarm,الساعد,wie klappt das Drehen des Unterarms
+4,Anatomie,die Handfläche,راحة الكف,aber die Handfläche ganz nach oben drehen
+5,Anatomie,die Ellenbeuge,ثنية المرفق من جوه (الكوع من الناحية اللي قدام),es spannt einfach nur vorne in der Ellenbeuge beim Strecken
+6,Klinik,der Radiusköpfchenbruch,كسر رأس عظمة الكعبرة,Fünf Wochen nach Ihrem Radiusköpfchenbruch rechts – wie klappt
+7,Klinik,die Ruhigstellung,التثبيت / إن الدراع يفضل مرتاح من غير حركة,reagiert auf Ruhigstellung leider immer sehr beleidigt
+8,Klinik,die Kapselsteifigkeit,تيبس محفظة المفصل,neigt schnell zu Kapselsteifigkeit
+9,Klinik,überwärmt,سخن زيادة (حرارة أعلى من الطبيعي),Ist der Ellbogen denn abends noch überwärmt oder dick?
+10,Klinik,geschwollen,وارم / منفخ,"Nein, weder heiß noch geschwollen"
+11,Klinik,dick,متورّم (منفوخ),abends noch überwärmt oder dick?
+12,Klinik,es spannt,فيه شد / بيتشد,es spannt einfach nur vorne in der Ellenbeuge
+13,Klinik,beleidigt reagieren,يتضايق ويرد فعل وحش,immer sehr beleidigt und neigt schnell zu Kapselsteifigkeit
+14,Bewegung,das Drehen,اللف,"das Drehen des Unterarms, wenn Sie einen Schlüssel umdrehen"
+15,Bewegung,durchstrecken,يفرد الدراع للآخر,den Arm komplett durchstrecken fehlt noch ein gutes Stück
+16,Bewegung,die feine Drehung,اللفة الناعمة الدقيقة,in meiner Goldschmiedewerkstatt brauche ich genau diese feine Drehung
+17,Bewegung,einen Schlüssel umdrehen,يلف مفتاح,wenn Sie einen Schlüssel umdrehen oder eine Suppe löffeln?
+18,Bewegung,eine Suppe löffeln,يغرف شوربة بالمعلقة,oder eine Suppe löffeln?
+19,Bewegung,die Handfläche nach oben drehen,يقلب الكف لفوق (سوبينيشن),die Handfläche ganz nach oben drehen
+20,Therapie,die Dehnung,الشد / التمديد,"mit ruhiger, anhaltender Dehnung in der Endstellung"
+21,Therapie,anhaltend,مستمر وثابت (مش لحظة وخلاص),"ruhiger, anhaltender Dehnung"
+22,Therapie,sanft,بشويش / بهدوء,darum dehnen wir heute sanft und lange
+23,Therapie,ruckartig,بحركة مفاجئة / عنيفة,niemals mit ruckartigem Drücken
+24,Therapie,die Endstellung,آخر المدى / أقصى وضع بيوصله المفصل,anhaltender Dehnung in der Endstellung
+25,Therapie,das Aufbiegen,إنك تلوي حاجة بشويش لحد ما تفك,wie beim sanften Aufbiegen eines festen Drahtes
+26,Therapie,nachgeben,يلين / يستسلم للشد بالراحة,"der langsam nachgibt, statt ihn ruckartig zu knicken"
+27,Therapie,die Schwerkraft,الجاذبية,damit die Schwerkraft den Arm sanft langzieht
+28,Alltag,die Goldschmiedewerkstatt,ورشة المجوهرات,und in meiner Goldschmiedewerkstatt brauche ich
+29,Alltag,die Goldschmiedin,صائغة مجوهرات,Bewegungsaufbau (Goldschmiedin)
+30,Alltag,beim Lesen,وقت القراية,Zu Hause halten Sie beim Lesen einfach mal eine leichte Wasserflasche
+31,Alltag,die leichte Wasserflasche,زجاجة ميه خفيفة,eine leichte Wasserflasche in der Hand
+32,Alltag,der feste Draht,السلك الصلب,eines festen Drahtes
+33,Therapie,ruckartig knicken,يكسر / يلوي بحركة مفاجئة,statt ihn ruckartig zu knicken
+34,Alltag,zu Hause,في البيت,Zu Hause halten Sie beim Lesen

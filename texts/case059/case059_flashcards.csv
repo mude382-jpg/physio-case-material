@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (الورقة اللي الدكتور بيكتب فيها العلاج),Sie bringen uns eine Verordnung über Krankengymnastik mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Mein Hausarzt hat mir sechsmal Krankengymnastik aufgeschrieben.
+3,Rezept,der Hausarzt,دكتور البيت / دكتور الأسرة,Mein Hausarzt hat mir sechsmal Krankengymnastik aufgeschrieben.
+4,Rezept,die Brustwirbelsäule (BWS),الفقرات الصدرية,Die Verordnung gilt für die Brust- und Halswirbelsäule.
+5,Rezept,die Halswirbelsäule (HWS),الفقرات العنقية,Die Verordnung gilt für die Brust- und Halswirbelsäule.
+6,Anamnese,die Verspannung,الشد / التصلب العضلي,Wo genau sitzt diese Verspannung?
+7,Anamnese,verspannt sein,يبقى مشدود,Mein oberer Rücken ist seit Monaten total verspannt.
+8,Anamnese,die Buchhaltung,قسم المحاسبة,Ich arbeite in der Buchhaltung.
+9,Anamnese,die Zahlenkolonnen,أعمدة الأرقام,Ich sitze den ganzen Tag vor Zahlenkolonnen auf dem Bildschirm.
+10,Anamnese,der Bildschirm,الشاشة,Ich sitze den ganzen Tag vor Zahlenkolonnen auf dem Bildschirm.
+11,Anamnese,gegen Nachmittag,بعد الضهر / ناحية العصر,Gegen Nachmittag brennt es genau zwischen meinen Schulterblättern.
+12,Anamnese,brennen,يحرق / حرقان,Gegen Nachmittag brennt es genau zwischen meinen Schulterblättern.
+13,Anamnese,das Schulterblatt,لوح الكتف,Gegen Nachmittag brennt es genau zwischen meinen Schulterblättern.
+14,Anamnese,der Muskelkater,شد عضلي بعد مجهود,"Es ist wirklich nur dieser müde, brennende Muskelkater."
+15,Anamnese,das Kribbeln,تنميل / نمنمة,Haben Sie ein Kribbeln in den Händen bemerkt?
+16,Anamnese,der Schwindel,دوخة,Haben Sie zusätzlich Schwindel bemerkt?
+17,Anamnese,der Brustkorb,الصدر / القفص الصدري,Haben Sie plötzliche starke Schmerzen im Brustkorb bemerkt?
+18,Befund,die Sitzhaltung,وضعية القعدة,Ich schaue mir jetzt Ihre Sitzhaltung an.
+19,Befund,die Beweglichkeit,مرونة الحركة,Ich prüfe die Beweglichkeit Ihrer Brustwirbelsäule.
+20,Befund,abtasten,يتحسس باللمس,Ich taste die Muskulatur zwischen den Schulterblättern ab.
+21,Befund,einverstanden,موافق؟,Einverstanden?
+22,Erklärung,nach vorne wandern,يتحرك لقدام,"Wenn der Kopf weit nach vorne wandert, wird es unangenehm."
+23,Erklärung,Schwerstarbeit leisten,يشتغل شغل تقيل جداً,Die kleinen Muskeln müssen ständig Schwerstarbeit leisten.
+24,Erklärung,die Einkaufstüte,شنطة السوبر ماركت,"Fast so, als würden Sie eine schwere Einkaufstüte tragen."
+25,Erklärung,entlasten,يريّح / يخفف الحمل,"Unser Ziel ist es, diese Muskeln zu entlasten."
+26,Erklärung,aufrichten,يعدّل القوام / يفرد,"Unser Ziel ist es, den Brustkorb wieder aufzurichten."
+27,Behandlung,lockern,يفك / يرخي,Wir lockern heute zuerst die verkrampfte Muskulatur.
+28,Behandlung,verkrampft,متشنج / مشدود,Wir lockern die verkrampfte Muskulatur zwischen den Schulterblättern.
+29,Behandlung,die Aufrichtungsbewegungen,حركات تعديل القوام,Wir üben sanfte Aufrichtungsbewegungen für die Brustwirbelsäule.
+30,Ergonomie,auf Augenhöhe,على مستوى العين,Stellen Sie Ihren Bildschirm im Büro auf Augenhöhe.
+31,Ergonomie,der Augenarzt,دكتور العيون,"Lassen Sie beim Augenarzt prüfen, ob die Brille noch passt."
+32,Ergonomie,die Bildschirmbrille,نضارة الكمبيوتر,Ihre Bildschirmbrille passt vielleicht nicht mehr genau.
+33,Ergonomie,die Lesebrille,نضارة القراية,An meine Lesebrille habe ich noch gar nicht gedacht.
+34,Abschluss,Bis Mittwoch!,نشوفك يوم الأربع!,"Vielen Dank, bis Mittwoch!"

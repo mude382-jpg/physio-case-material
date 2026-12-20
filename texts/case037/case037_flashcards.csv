@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج),Du bringst uns heute eine Verordnung über Krankengymnastik mit dem Vermerk Kubitaltunnelsyndrom links mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Du bringst uns heute eine Verordnung über Krankengymnastik mit dem Vermerk Kubitaltunnelsyndrom links mit?
+3,Rezept,der Vermerk,الملاحظة المكتوبة على الروشتة,Du bringst uns heute eine Verordnung über Krankengymnastik mit dem Vermerk Kubitaltunnelsyndrom links mit?
+4,Rezept,das Kubitaltunnelsyndrom,متلازمة النفق المرفقي (ضغط العصب الزندي عند الكوع),Du bringst uns heute eine Verordnung über Krankengymnastik mit dem Vermerk Kubitaltunnelsyndrom links mit?
+5,Rezept,die Nervenleitgeschwindigkeit,سرعة التوصيل العصبي,Mein Neurologe hat die Nervenleitgeschwindigkeit gemessen.
+6,Klinik,der Ellennerv,العصب الزندي,Mein Ellennerv sei am Ellbogen gereizt.
+7,Klinik,gereizt,متهيّج,"Mein Ellennerv sei am Ellbogen gereizt, aber noch nicht so schlimm."
+8,Klinik,die Nervenreizung,تهيّج العصب,Wie macht sich diese Nervenreizung bei dir im Alltag bemerkbar?
+9,Klinik,kribbeln,ينملّ / يحسّ نمنمة,Nach einer Stunde kribbeln mein kleiner Finger und der Ringfinger.
+10,Klinik,der Ringfinger,البنصر,Nach einer Stunde kribbeln mein kleiner Finger und der Ringfinger.
+11,Klinik,der kleine Finger,الخنصر,Nach einer Stunde kribbeln mein kleiner Finger und der Ringfinger.
+12,Klinik,das Einschlafen,التنميل (الصباع «بينام»),Es ist wirklich nur dieses lästige Kribbeln und Einschlafen der beiden äußeren Finger.
+13,Klinik,der Nervenschaden,ضرر / تلف في العصب,Das ist ein super Zeichen für eine reine Reizung ohne Nervenschaden.
+14,Klinik,die Kraft,القوة,"Nein, Kraft habe ich noch voll."
+15,Klinik,die Muskulatur,العضلات / الكتلة العضلية,"Hast du schon gemerkt, dass dir beim Greifen Kraft fehlt oder die Muskulatur zwischen Daumen und Zeigefinger eingefallen wirkt?"
+16,Klinik,eingefallen,غاطس / ضامر,Die Muskulatur zwischen Daumen und Zeigefinger wirkt eingefallen.
+17,Untersuchung,die Beweglichkeit,مرونة / مدى الحركة,Ich prüfe jetzt die Beweglichkeit deiner Halswirbelsäule.
+18,Untersuchung,die Halswirbelsäule,الفقرات العنقية,"Ich prüfe jetzt die Beweglichkeit deiner Halswirbelsäule, deines Ellbogens und führe einen sanften Gleittest für den Ellennerv durch."
+19,Untersuchung,der Gleittest,اختبار انزلاق العصب,Ich führe einen sanften Gleittest für den Ellennerv durch.
+20,Untersuchung,sanft,خفيف / لطيف,Ich führe einen sanften Gleittest für den Ellennerv durch.
+21,Untersuchung,die Nervenrinne,قناة العصب,Das Aufstützen drückt direkt auf die Nervenrinne am Ellbogen.
+22,Untersuchung,die Knochenrinne,القناة العظمية,Der Nerv hat in seiner engen Knochenrinne am Ellbogen durch den dauernden Druck etwas an Gleitfähigkeit verloren.
+23,Untersuchung,die Gleitfähigkeit,القدرة على الانزلاق,Der Nerv hat etwas an Gleitfähigkeit verloren.
+24,Therapie,die Nervenmobilisationsübung,تمرين تحريك العصب,Wir machen heute sanfte Nervenmobilisationsübungen.
+25,Therapie,das Pendel,البندول,Die Übungen kannst du wie ein kleines Pendel selbst durchführen.
+26,Therapie,die Armlehne,مسند الإيد,Polstere zu Hause deine Armlehne weich ab.
+27,Therapie,abpolstern,يبطّن / يحطّ حاجة طرية,Polstere zu Hause deine Armlehne weich ab.
+28,Therapie,spitz gebeugt,مثني بزاوية حادة,"Stelle den Stuhl höher, damit der Ellbogen nicht spitz gebeugt ist."
+29,Therapie,einknicken,يتني / ينثني,"Lege nachts ein Handtuch um den Ellbogen, damit er im Schlaf nicht komplett einknickt."
+30,Therapie,das Handtuch,الفوطة,Lege dir nachts locker ein Handtuch um den Ellbogen.
+31,Alltag,sich abstützen,يستند / يتكئ,Dabei stütze ich meinen linken Ellbogen auf der harten Tischkante ab.
+32,Alltag,die Tischkante,حرف المكتب / حرف الترابيزة,Dabei stütze ich meinen linken Ellbogen auf der harten Tischkante ab.
+33,Alltag,stundenlang,لساعات,Dabei stütze ich meinen linken Ellbogen stundenlang spitz gebeugt ab.
+34,Alltag,das E-Sport-Team,فريق الرياضات الإلكترونية,Ich trainiere abends noch im E-Sport-Team.

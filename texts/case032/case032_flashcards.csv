@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Ergotherapie oder Krankengymnastik für die rechte Hand mit?
+2,Rezept,die Ergotherapie,العلاج الوظيفي (بيعدّل الحركة وأدوات البيت),Sie bringen uns heute eine Verordnung über Ergotherapie oder Krankengymnastik für die rechte Hand mit?
+3,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,"Genau, mein Handchirurg hat mir sechsmal Krankengymnastik mit Paraffinbad verordnet, weil mein Daumengrundgelenk seit Monaten schmerzt."
+4,Rezept,das Paraffinbad,حمام البارافين (شمع دافي للتدفئة),"Genau, mein Handchirurg hat mir sechsmal Krankengymnastik mit Paraffinbad verordnet, weil mein Daumengrundgelenk seit Monaten schmerzt."
+5,Rezept,der Handchirurg,جراح اليد,"Genau, mein Handchirurg hat mir sechsmal Krankengymnastik mit Paraffinbad verordnet, weil mein Daumengrundgelenk seit Monaten schmerzt."
+6,Rezept,verordnen,يكتب روشتة / يوصف علاج,"Genau, mein Handchirurg hat mir sechsmal Krankengymnastik mit Paraffinbad verordnet, weil mein Daumengrundgelenk seit Monaten schmerzt."
+7,Anamnese,das Daumengrundgelenk,مفصل قاعدة الإبهام,"Genau, mein Handchirurg hat mir sechsmal Krankengymnastik mit Paraffinbad verordnet, weil mein Daumengrundgelenk seit Monaten schmerzt."
+8,Anamnese,die Chemielaborantin,فنية مختبر كيميائي,Ich arbeite als Chemielaborantin und muss ständig kleine Schraubdeckel öffnen oder Pipetten bedienen.
+9,Anamnese,der Schraubdeckel,غطاء بمسمار (غطاء برطمان),Ich arbeite als Chemielaborantin und muss ständig kleine Schraubdeckel öffnen oder Pipetten bedienen.
+10,Anamnese,die Pipette,الماصة (بيبيت),Ich arbeite als Chemielaborantin und muss ständig kleine Schraubdeckel öffnen oder Pipetten bedienen.
+11,Anamnese,einklemmen,يزنق / يقبض على حاجة بين صباعين,"Sobald ich etwas fest zwischen Daumen und Zeigefinger einklemme, sticht es heftig an der Daumenbasis, und morgens ist das Gelenk ganz steif."
+12,Anamnese,stechen,يخزّ (وخزة حادة),"Sobald ich etwas fest zwischen Daumen und Zeigefinger einklemme, sticht es heftig an der Daumenbasis, und morgens ist das Gelenk ganz steif."
+13,Anamnese,die Daumenbasis,قاعدة الإبهام,"Sobald ich etwas fest zwischen Daumen und Zeigefinger einklemme, sticht es heftig an der Daumenbasis, und morgens ist das Gelenk ganz steif."
+14,Anamnese,steif,متيبس,"Sobald ich etwas fest zwischen Daumen und Zeigefinger einklemme, sticht es heftig an der Daumenbasis, und morgens ist das Gelenk ganz steif."
+15,Befund,der Schlüsselgriff,القبضة المفتاحية (بين الإبهام والسبابة),Dieser sogenannte Schlüsselgriff belastet das Daumensattelgelenk enorm.
+16,Befund,das Daumensattelgelenk,مفصل سرج الإبهام (الرسغي السنعي الأول),Dieser sogenannte Schlüsselgriff belastet das Daumensattelgelenk enorm.
+17,Befund,überwärmt,سخن / سخونة زيادة,"Ist das Gelenk aktuell hochrot, stark überwärmt oder haben Sie ein Kribbeln in der Daumenkuppe bemerkt?"
+18,Befund,das Kribbeln,تنميل / نمنمة,"Ist das Gelenk aktuell hochrot, stark überwärmt oder haben Sie ein Kribbeln in der Daumenkuppe bemerkt?"
+19,Befund,die Daumenkuppe,بنانة الإبهام (طرفه),"Ist das Gelenk aktuell hochrot, stark überwärmt oder haben Sie ein Kribbeln in der Daumenkuppe bemerkt?"
+20,Befund,der Entzündungsschub,نوبة التهاب (هجمة),"Gut, dann liegt keine akute Entzündungsschub-Phase vor."
+21,Befund,die Daumenballenmuskulatur,العضلات الصغيرة في كف الإبهام,"Ich schaue mir jetzt die Stellung Ihres Daumens in Ruhe an, prüfe die Beweglichkeit des Sattelgelenks und teste die Kraft der kleinen Daumenballenmuskulatur."
+22,Therapie,die Gelenktraktion,شد المفصل (شفط لطيف يفتح مسافة المفصل),Wir starten heute mit einer sanften Gelenktraktion und stabilisierenden Greifübungen im offenen C-Bogen.
+23,Therapie,der C-Bogen,وضع القوس المفتوح C (الإبهام مفتوح مش مقبوض),Wir starten heute mit einer sanften Gelenktraktion und stabilisierenden Greifübungen im offenen C-Bogen.
+24,Therapie,die Greifübung,تمرين القبض,Wir starten heute mit einer sanften Gelenktraktion und stabilisierenden Greifübungen im offenen C-Bogen.
+25,Therapie,abspreizen,يباعد / يفتح الإبهام,"Unser Ziel ist es, den Gelenkspalt zu entlasten und den Daumen durch gezielte Muskelstabilisation wieder schön abzuspreizen."
+26,Therapie,die Muskelstabilisation,تثبيت بالعضلات,"Unser Ziel ist es, den Gelenkspalt zu entlasten und den Daumen durch gezielte Muskelstabilisation wieder schön abzuspreizen."
+27,Therapie,entlasten,يخفف الحمل عن,"Unser Ziel ist es, den Gelenkspalt zu entlasten und den Daumen durch gezielte Muskelstabilisation wieder schön abzuspreizen."
+28,Therapie,der Gelenkspalt,مسافة المفصل (الفراغ بين العظمتين),"Unser Ziel ist es, den Gelenkspalt zu entlasten und den Daumen durch gezielte Muskelstabilisation wieder schön abzuspreizen."
+29,Therapie,aufeinanderreiben,يحتكّ ببعضه,"Der Daumen zieht leicht nach innen zur Handfläche, wodurch das Sattelgelenk bei jedem Greifen einseitig aufeinanderreibt – wie ein Mörser, der immer nur an einer Kante gedrückt wird."
+30,Alltag,die Greifhilfe,أداة مساعدة للقبض / فتاحة,Solche Greifhilfen besorge ich mir noch heute.
+31,Alltag,die Öffnungshilfe,أداة فتح للبرطمانات,Nutzen Sie im Labor und zu Hause spezielle Öffnungshilfen für Schraubgläser und vermeiden Sie das feste Einklemmen von dünnen Gegenständen.
+32,Alltag,das Schraubglas,برطمان بغطاء مسمار,Nutzen Sie im Labor und zu Hause spezielle Öffnungshilfen für Schraubgläser und vermeiden Sie das feste Einklemmen von dünnen Gegenständen.
+33,Alltag,der Haustürschlüssel,مفتاح باب الشقة,"Kein Wunder, dass mir sogar das Umdrehen des Haustürschlüssels mittlerweile wehtut!"
+34,Alltag,der Mörser,المدقة (الهون),"Der Daumen zieht leicht nach innen zur Handfläche, wodurch das Sattelgelenk bei jedem Greifen einseitig aufeinanderreibt – wie ein Mörser, der immer nur an einer Kante gedrückt wird."

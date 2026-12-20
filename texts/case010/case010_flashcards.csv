@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Nachbehandlung,المتابعة العلاجية بعد العملية,Wir können direkt mit der Nachbehandlung beginnen.
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Der Handchirurg hat mir sofort sechsmal Krankengymnastik verordnet.
+3,Rezept,verordnen,يكتب / يوصف علاج,Der Handchirurg hat mir sofort sechsmal Krankengymnastik verordnet.
+4,Rezept,der Handchirurg,جراح اليد,Der Handchirurg hat mir sechsmal Krankengymnastik verordnet.
+5,Klinik,der Eingriff,العملية / التدخل الجراحي,Wie fühlt sich die Hand jetzt drei Wochen nach dem Eingriff an?
+6,Klinik,die Fäden ziehen,يشيل الغرز,Die Fäden an Ihrer rechten Hand sind schon gezogen worden.
+7,Klinik,das Karpaltunnelsyndrom,متلازمة النفق الرسغي (ضغط العصب الأوسط في الرسغ),Die Narbe mitten in der Handfläche ist nach der Operation am Karpaltunnelsyndrom steinhart.
+8,Klinik,das Kribbeln,التنميل والوخز,Das nächtliche Kribbeln in den Fingern ist komplett verschwunden.
+9,Klinik,überwärmt,سخنة زيادة,Ist die Hand aktuell stark überwärmt?
+10,Klinik,pochen,بينبض,Pocht sie in Ruhe?
+11,Klinik,die Wunde,الجرح,Die Wunde ist komplett trocken und verheilt.
+12,Klinik,spannen,مشدود وبيشد,Sie spannt nur wie verrückt.
+13,Narbe,die Narbe,الندبة,Die Narbe mitten in der Handfläche ist steinhart.
+14,Narbe,steinhart,صلب زي الحجر,Die Narbe mitten in der Handfläche ist steinhart.
+15,Narbe,brennen,يحرق / يلسع,"Die Narbe brennt, sobald ich eine Türklinke herunterdrücke."
+16,Narbe,das Narbengewebe,نسيج الندبة,Das Narbengewebe verklebt leicht mit den darunterliegenden Sehnen.
+17,Narbe,verkleben,يلتصق / يلزق,Das Narbengewebe verklebt leicht mit den darunterliegenden Sehnen.
+18,Narbe,geschmeidig,طري ومرن,"Unser Ziel ist es, die Narbe geschmeidig zu machen."
+19,Narbe,die Überempfindlichkeit,فرط الحساسية,"Unser Ziel ist es, die Überempfindlichkeit der Haut abzubauen."
+20,Narbe,der Reißverschluss,السوستة,"Fast wie ein Reißverschluss, der noch etwas hakelt."
+21,Untersuchung,die Handinnenfläche,راحة اليد,Die Handinnenfläche ist extrem reich an Nervenenden.
+22,Untersuchung,die Nervenenden,نهايات الأعصاب,Die Handinnenfläche ist extrem reich an Nervenenden.
+23,Untersuchung,die Beweglichkeit,مدى الحركة,Ich prüfe die Beweglichkeit aller Fingergelenke.
+24,Untersuchung,das Fingergelenk,مفصل الصباع,Ich prüfe die Beweglichkeit aller Fingergelenke.
+25,Untersuchung,die Feinmotorik,الحركة الدقيقة,Ich teste die Feinmotorik zwischen Daumen und Zeigefinger.
+26,Untersuchung,behutsam,بلطف وبحذر,Darf ich Ihre Hand dafür behutsam nehmen?
+27,Therapie,die Sehnengleitübung,تمرين انزلاق الوتر,Wir machen heute sanfte Sehnengleitübungen.
+28,Therapie,die Sehne,الوتر,Das Narbengewebe verklebt mit den darunterliegenden Sehnen.
+29,Therapie,der Igelball,كورة مساج شوكها طري,Wir gewöhnen die Handfläche mit einem weichen Igelball an Berührungsreize.
+30,Therapie,der Berührungsreiz,إحساس اللمس,Wir gewöhnen die Handfläche langsam wieder an Berührungsreize.
+31,Therapie,eincremen,يحط كريم,Cremen Sie die Narbe zu Hause dreimal täglich ein.
+32,Therapie,die Fettsalbe,مرهم دهني,Cremen Sie die Narbe mit einer unparfümierten Fettsalbe ein.
+33,Alltag,die Supermarktkasse,كاشير السوبرماركت,Ich arbeite an der Supermarktkasse.
+34,Alltag,über den Scanner ziehen,يمرر البضاعة على الاسكانر,Wie ich jemals wieder Waren über den Scanner ziehen soll.
+35,Alltag,ein Stein fällt vom Herzen,يترفع حجر من على القلب,Da fällt mir ein Stein vom Herzen.

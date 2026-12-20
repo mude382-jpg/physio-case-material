@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Krankengymnastik für die linke Gesäß- und Oberschenkelregion mit?
+2,Rezept,die Krankengymnastik,علاج طبيعي بالحركة والتمارين,eine Verordnung über Krankengymnastik für die linke Gesäß- und Oberschenkelregion
+3,Rezept,der Sportorthopäde,دكتور عظام الرياضة,mein Sportorthopäde hat eine Reizung des Sehnenansatzes direkt am linken Sitzbeinhöcker festgestellt
+4,Rezept,die Reizung,تهيّج,mein Sportorthopäde hat eine Reizung des Sehnenansatzes direkt am linken Sitzbeinhöcker festgestellt
+5,Rezept,der Sehnenansatz,مكان ما الوتر بيبدأ (منشأ الوتر),eine Reizung des Sehnenansatzes direkt am linken Sitzbeinhöcker
+6,Anatomie,der Sitzbeinhöcker,عظمة الجلوس,direkt am linken Sitzbeinhöcker
+7,Anatomie,der Gesäßknochen,عظمة الجلوس,Diese Stelle direkt unter dem Gesäßknochen ist beim Sitzen wirklich extrem unangenehm!
+8,Anatomie,der Oberschenkel,الفخذ,für die linke Gesäß- und Oberschenkelregion
+9,Anatomie,die hintere Oberschenkelmuskulatur,عضلات الفخذ من ورا,prüfe die Kraft und Dehnfähigkeit Ihrer hinteren Oberschenkelmuskulatur
+10,Anatomie,die hintere Oberschenkelsehne,وتر الفخذ من ورا,Die hintere Oberschenkelsehne ist oben am Sitzknochen leicht gereizt
+11,Anatomie,die Beinrückseite,ضهر الرجل,das kräftige Dehnen der Beinrückseite
+12,Klinik,der Schmerz / die Schmerzen,الألم,weil ich beim Sitzen auf harten Stühlen immer Schmerzen habe
+13,Klinik,das Kribbeln,نمنمة / تنميل,Haben Sie zusätzlich ein Kribbeln bis in den Fuß
+14,Klinik,der Kraftverlust,ضعف في القوة,oder Kraftverlust im Bein bemerkt?
+15,Klinik,der Ischiasnerv,عصب النسا,dann ist der Ischiasnerv nicht eingeklemmt
+16,Klinik,einklemmen,ينحشر / ينضغط,dann ist der Ischiasnerv nicht eingeklemmt
+17,Klinik,der Druck,الضغط,Der Druck auf dem schmalen Rudersitz
+18,Klinik,die Zugbelastung,حمل الشد,kombiniert mit der Zugbelastung strapaziert genau diesen Sehnenansatz
+19,Klinik,strapazieren,يِجهد / يستهلك,kombiniert mit der Zugbelastung strapaziert genau diesen Sehnenansatz
+20,Klinik,das Dehnen,الشد / الاستطالة,starkes Dehnen zieht die Sehne nur noch fester über den Knochen
+21,Untersuchung,abtasten,يتحسّس بالفحص,Ich taste jetzt den Sehnenansatz am Sitzbeinhöcker vorsichtig ab
+22,Untersuchung,prüfen,يختبر / يفحص,prüfe die Kraft und Dehnfähigkeit Ihrer hinteren Oberschenkelmuskulatur
+23,Untersuchung,die Dehnfähigkeit,المطاطية / القدرة على الاستطالة,prüfe die Kraft und Dehnfähigkeit Ihrer hinteren Oberschenkelmuskulatur
+24,Untersuchung,die Kraft,القوة,prüfe die Kraft und Dehnfähigkeit
+25,Therapie,die Halteübung,تمرين ثبات (تحتفظ بالوضعية),Wir starten heute mit schmerzlindernden Halteübungen für den hinteren Oberschenkel
+26,Therapie,schmerzlindernd,مسكّن للألم,Wir starten heute mit schmerzlindernden Halteübungen
+27,Therapie,kräftigen,يقوّي,und kräftigen die Gesäßmuskulatur
+28,Therapie,die Gesäßmuskulatur,عضلة الجلوس,und kräftigen die Gesäßmuskulatur
+29,Therapie,belastbar,يتحمّل الحمل,die Sehne langsam wieder belastbar zu machen
+30,Therapie,aufgeraut,متخشن / خشن,"wie ein Abschleppseil, das direkt am Haken etwas aufgeraut ist"
+31,Alltag,der Bio-Bauernhof,مزرعة عضوية,Ich arbeite auf einem Bio-Bauernhof
+32,Alltag,rudern,يتجدّف,und rudere in meiner Freizeit im Verein
+33,Alltag,der Verein,النادي,und rudere in meiner Freizeit im Verein
+34,Alltag,der Traktorsitz,كرسي التراكتر,oder auf dem Traktorsitz über unebene Felder fahre

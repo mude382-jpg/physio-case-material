@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة,Auf deinem Rezept steht
+2,Rezept,die Ringband-Überlastung,حمل زائد على الرباط الحلقي,Ringband-Überlastung am Mittelfinger links
+3,Rezept,der Mittelfinger,الإصبع الأوسط,am Mittelfinger links
+4,Rezept,das Bouldern,البولدرينج (تسلق من غير حبل على ارتفاع قليل),hast du beim Bouldern an einer kleinen Leiste gehangen?
+5,Klinik,die Leiste,الحافة الضيقة اللي بتتمسك بالصوابع,an einer kleinen Leiste gehangen
+6,Klinik,der Zug,السحبة / الشد,bei einem Zug an einer winzigen Leiste
+7,Klinik,die Finger spitz aufstellen,يوقف صوابعيه مضمومة (قبضة كريمب),die Finger spitz aufstelle
+8,Klinik,wegrutschen,يتزحلق,der Fuß weggerutscht
+9,Klinik,das Gewicht,الوزن / الحمل,das ganze Gewicht hing plötzlich an den gebeugten Fingern
+10,Klinik,gebeugt,مثني,an den gebeugten Fingern
+11,Klinik,knallen,يطقطق,Geknallt hat nichts
+12,Klinik,die Innenseite,الناحية الداخلية,tut die Innenseite vom Grundglied bei Druck weh
+13,Klinik,das Grundglied,السلامى الأساسية (أول عظمة في الصباع),vom Grundglied bei Druck
+14,Klinik,geschwollen,منتفخ,Ist der Finger denn dick geschwollen
+15,Klinik,taub,متنمل / مخدّر,blau oder taub an der Kuppe
+16,Klinik,die Kuppe,رأس الإصبع,taub an der Kuppe
+17,Untersuchung,das Kissen,الوسادة,Leg die Hand mal ganz locker hier aufs Kissen
+18,Untersuchung,abtasten,يتحسس بالفحص,ich taste vorsichtig die Beugesehne an der Fingerinnenseite ab
+19,Untersuchung,die Beugesehne,الوتر المثني,die Beugesehne an der Fingerinnenseite
+20,Untersuchung,sich vorwölben,يبرز للخارج,ob sich beim Beugen irgendwas vorwölbt
+21,Untersuchung,das Gelenk,المفصل,zwischen dem ersten und zweiten Gelenk
+22,Untersuchung,der Punkt,نقطة الوجع,sitzt der Punkt
+23,Therapie,das Band,الرباط,dann ist das Band nicht gerissen
+24,Therapie,reißen,يتمزق / يتقطع,das Band nicht gerissen
+25,Therapie,zerren,يتشد بعنف,sondern nur ordentlich gezerrt
+26,Therapie,überdehnen,يتشد أكتر من طاقته,wurde diese Schlaufe ruckartig überdehnt
+27,Therapie,die Schlaufe,الحلقة,wie eine Schlaufe am Gürtel
+28,Therapie,der Knochen,العضم,hält deine Beugesehne am Knochen
+29,Therapie,das Ringband-Tape,لصق الرباط الحلقي,ein spezielles Ringband-Tape zur Entlastung
+30,Therapie,die Entlastung,تخفيف الحمل,Ringband-Tape zur Entlastung
+31,Alltag,der Henkel,الحافة الكبيرة اللي بتتمسك بالإيد كلها,nur große Henkel mit offener Hand
+32,Alltag,mit offener Hand,بإيد مفتوحة,große Henkel mit offener Hand
+33,Alltag,die nächsten drei Wochen,التلات أسابيع الجاية,die nächsten drei Wochen
+34,Alltag,stabil,ثابت,fühlt sich der Finger direkt viel stabiler an

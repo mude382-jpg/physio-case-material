@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,die Blockierung,"الانغلاق/القفل في الفقرة (إن الفقرة ""اتقفلت"")",mein Hausarzt hat eine Blockierung der Brustwirbelsäule festgestellt
+2,Anamnese,der Hausarzt,دكتور الأسرة / الدكتور العام,mein Hausarzt hat eine Blockierung der Brustwirbelsäule festgestellt
+3,Anamnese,seit gestern Morgen,من امبارح الصبح,Seit gestern Morgen sticht es mir
+4,Anamnese,tief einatmen,ياخد نفس عميق,sobald ich tief einatme
+5,Anamnese,sich nach links drehen,يلف جسمه لجنب الشمال,oder den Oberkörper nach links drehe
+6,Klinik,die Brustwirbelsäule (BWS),الفقرات الصدرية,eine Blockierung der Brustwirbelsäule
+7,Klinik,der Brustwirbel,فقرة من الفقرات الصدرية,die Rippen an den Brustwirbeln an
+8,Klinik,die Rippen,الضلوع,setzen ja auch die Rippen an den Brustwirbeln an
+9,Klinik,das Rippengelenk,مفصل الضلع,wenn ein kleines Rippengelenk klemmt
+10,Klinik,klemmen,يتعلّق / ينشّ في مكانه,wenn ein kleines Rippengelenk klemmt
+11,Klinik,stechen,يخز / بيشك زي الإبرة,sticht es mir zwischen den Schulterblättern rechts
+12,Klinik,zwischen den Schulterblättern,بين لوحي الكتف,zwischen den Schulterblättern rechts
+13,Klinik,der Atemzug,النفس / الشهيق,sticht es bei jedem tiefen Atemzug
+14,Klinik,das Engegefühl,إحساس بالزنقة والضيق,Engegefühl vorne in der Brust
+15,Klinik,die Atemnot,ضيق النفس,oder Atemnot in Ruhe
+16,Klinik,der spitze Punkt,الوجعة المدببة / النقطة الحادة,dieser eine spitze Punkt hinten rechts
+17,Untersuchung,auf den Bauch legen,يتمدد على بطنه,Legen Sie sich mal bequem auf den Bauch
+18,Untersuchung,bequem,مرتاح / على راحته,Legen Sie sich mal bequem auf den Bauch
+19,Untersuchung,ertasten,يتحسس بإيده,ich ertaste genau das blockierte Segment
+20,Untersuchung,das blockierte Segment,الجزء/الفقرة المقفولة,ich ertaste genau das blockierte Segment
+21,Untersuchung,in Ruhe,في وقت الراحة,oder Atemnot in Ruhe
+22,Therapie,die manuelle Therapie,العلاج اليدوي,Manuelle Therapie (Maitland-Konzept)
+23,Therapie,das Maitland-Konzept,مفهوم مايتلاند في العلاج اليدوي,löse es nach dem Maitland-Konzept
+24,Therapie,die PA-Mobilisation,الموبيلايزيشن من الخلف للأمام,Segmentale PA-Mobilisation der Brustwirbelsäule
+25,Therapie,die Druckimpulse,نبضات الضغط,"mit sanften, federnden Druckimpulsen"
+26,Therapie,federnd,مرن / بيرجع زي الزنبرك,"mit sanften, federnden Druckimpulsen"
+27,Therapie,sanft,لطيف / هادي,"mit sanften, federnden Druckimpulsen"
+28,Therapie,die Ausatmung,الزفير,im Rhythmus Ihrer Ausatmung
+29,Therapie,das ruckartige Knacken,الطقة المفاجئة,komplett ohne ruckartiges Knacken
+30,Therapie,lösen,يفك / يحل,und löse es nach dem Maitland-Konzept
+31,Alltag,das rhythmische Federn,الاهتزاز الإيقاعي,Dieses rhythmische Federn beim Ausatmen
+32,Alltag,die Spannung,الشد / التوتر,löst die Spannung ja sofort
+33,Alltag,tief durchatmen,يتنفس بعمق من تاني,jetzt kann ich schon wieder tief durchatmen
+34,Alltag,die Steuerberaterin,مستشارة ضرائب (مهنة المريضة),BWS-Blockierung beim tiefen Atmen (Steuerberaterin)

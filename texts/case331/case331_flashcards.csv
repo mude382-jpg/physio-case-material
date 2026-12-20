@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,OP,die Entlastungs-OP,عملية تحرير الضغط (توسيع القناة الشوكية),Sechs Wochen nach meiner Entlastungs-OP an der Halswirbelsäule
+2,OP,die Halswirbelsäule,الفقرات العنقية,an der Halswirbelsäule ist der schlimme Druck im Nacken weg
+3,OP,die OP,العملية,braucht es nach der OP einfach Zeit
+4,OP,das Rückenmark,النخاع الشوكي,Wenn das Rückenmark im Halsbereich über Monate eingeengt war
+5,OP,eingeengt,مضغوط / متضيّق,im Halsbereich über Monate eingeengt war
+6,OP,die Nervenbahn,مسار العصب,bis die Nervenbahnen wieder flüssig leiten
+7,OP,die Narbe,الجرح وأثر العملية,die Narbe hinten am Hals ist super verheilt
+8,Klinik,der Druck im Nacken,الضغط في الرقبة,ist der schlimme Druck im Nacken weg
+9,Klinik,der Nacken,الرقبة (القفا),der schlimme Druck im Nacken weg
+10,Klinik,ungeschickt,مش متقن / بيتلخبط,meine Finger fühlen sich beim Hemdknöpfen noch ungeschickt an
+11,Klinik,das Hemdknöpfen,ربط زراير القميص,beim Hemdknöpfen noch ungeschickt an
+12,Klinik,die Finger,الصوابع,aber meine Finger fühlen sich
+13,Klinik,steif,متيبس,meine Beine sind beim Gehen noch steif
+14,Klinik,das Bein,الرجل,meine Beine sind beim Gehen noch steif
+15,Klinik,die feine Steuerung,التحكم الدقيق في الحركة,es fehlt einfach noch die feine Steuerung
+16,Klinik,fehlen,ناقص / لسه محتاج,es fehlt einfach noch die feine Steuerung
+17,Untersuchung,ruckartig,مفاجئ / بعنف,ruckartige Kopfbewegungen nach hinten
+18,Untersuchung,die Kopfbewegung,حركة الرأس,Wir vermeiden ruckartige Kopfbewegungen nach hinten
+19,Untersuchung,nach hinten,لورا (للفة الرقبة),ruckartige Kopfbewegungen nach hinten
+20,Untersuchung,vermeiden,يتجنب,Wir vermeiden ruckartige Kopfbewegungen nach hinten
+21,Untersuchung,das Fieber,السخونية / الحمى,Haben Sie denn neue Schmerzen oder Fieber?
+22,Therapie,die Feinmotorik,المهارات الحركية الدقيقة,Dann trainieren wir heute genau diese Feinmotorik und das Gleichgewicht
+23,Therapie,das Gleichgewicht,التوازن,genau diese Feinmotorik und das Gleichgewicht
+24,Therapie,die Nervenleitung,التوصيل العصبي,Ihre Nervenleitungen erholen sich wie ein Gartenschlauch
+25,Therapie,der Gartenschlauch,خرطوم الجنينة (مثال توضيحي),"wie ein Gartenschlauch, auf dem lange ein schwerer Stein lag"
+26,Therapie,der Stein,الطوبة / الحجر,auf dem lange ein schwerer Stein lag
+27,Therapie,die Greifübung,تمرين المسك,mit gezielten Greifübungen und ruhigem Gangtraining
+28,Therapie,das Gangtraining,تدريب المشي,ruhigem Gangtraining regelmäßig Impulse
+29,Therapie,der Impuls,دفعة تحفيز / إشارة عصبية,regelmäßig Impulse
+30,Therapie,regelmäßig,بانتظام,"regelmäßig Impulse, damit der Fluss wieder normal wird"
+31,Therapie,gezielt,موجه / مستهدف,mit gezielten Greifübungen
+32,Alltag,das Greiftraining,تدريب المسك / القبض,Mit dem Greiftraining am Tisch merke ich sofort
+33,Alltag,der Tisch,الترابيزة,Mit dem Greiftraining am Tisch
+34,Alltag,wach werden,يصحى / ينتبه,wie die Finger wieder wacher werden

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Ihre Verordnung vom Orthopäden liegt bereits an der Anmeldung vor.
+2,Rezept,der Orthopäde,دكتور العظام,Ihre Verordnung vom Orthopäden liegt bereits an der Anmeldung vor.
+3,Rezept,das Rezept,الروشتة,Ich habe vor zwei Wochen das Rezept über sechsmal Krankengymnastik bekommen.
+4,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Ich habe das Rezept über sechsmal Krankengymnastik mit Ultraschall bekommen.
+5,Rezept,sechsmal,ست مرات,Ich habe das Rezept über sechsmal Krankengymnastik bekommen.
+6,Rezept,fristgerecht,في الميعاد / في المدة النظامية,Alles ist fristgerecht und vollständig.
+7,Rezept,die Anmeldung,الاستقبال (مكان التسجيل),Ihre Verordnung vom Orthopäden liegt bereits an der Anmeldung vor.
+8,Klinik,der Fersensporn,نتوء الكعب,Der Fersensporn tut morgens beim ersten Schritt am meisten weh.
+9,Klinik,die Plantarfasziitis,التهاب اللفافة الأخمصية,Die Plantarfasziitis tut morgens beim ersten Schritt am meisten weh.
+10,Klinik,die Fußschmerzen,وجع الرجلين,Wann treten diese Fußschmerzen denn am heftigsten auf?
+11,Klinik,die allerersten Schritte,أول خطوات خالص,Am schlimmsten sind die allerersten Schritte morgens nach dem Aufstehen.
+12,Klinik,auftreten,يحط رجله على الأرض / يدوس,Ich kann kaum noch auftreten.
+13,Klinik,in einen Nagel treten,يدوس على مسمار,"Da fühlt es sich an, als würde ich direkt in einen Nagel treten."
+14,Klinik,die Ferse,الكعب,"Haben Sie bemerkt, ob die Ferse abends stark anschwillt?"
+15,Klinik,anschwellen,يتورم,"Haben Sie bemerkt, ob die Ferse abends stark anschwillt?"
+16,Klinik,dumpf pochen,ينبض نبض غامق,"Sie pocht nur dumpf, wenn ich endlich auf dem Sofa sitze."
+17,Klinik,hinken,يعرج,Nachmittags hinke ich nur noch durch mein Viertel.
+18,Untersuchung,das Fußgewölbe,قوس الرجل,Ich möchte mir jetzt Ihr Fußgewölbe im Stand ansehen.
+19,Untersuchung,die Wadenmuskulatur,عضلة السمانة,Ich möchte die Wadenmuskulatur auf Verkürzungen prüfen.
+20,Untersuchung,die Verkürzung,قصر العضلة,Ich möchte die Wadenmuskulatur auf Verkürzungen prüfen.
+21,Untersuchung,abtasten,يتحسس باللمس,Ich möchte die Fußsohle vorsichtig abtasten.
+22,Untersuchung,die Fußsohle,باطن الرجل,Ich möchte die Fußsohle vorsichtig abtasten.
+23,Untersuchung,der innere Fersenrand,حرف الكعب من جوه,Drücken Sie am inneren Fersenrand nicht zu fest.
+24,Untersuchung,behutsam,بالراحة / بحرص,"Keine Sorge, ich gehe ganz behutsam vor."
+25,Therapie,die Sehnenplatte,الصفيحة الوترية في باطن الرجل,Ihre Wadenmuskulatur zieht enorm stark an der Sehnenplatte der Fußsohle.
+26,Therapie,der Ansatzpunkt,نقطة الالتصاق (بداية الوتر),Dadurch entsteht genau am Ansatzpunkt eine chronische Reizung.
+27,Therapie,die chronische Reizung,التهاب مزمن,Dadurch entsteht genau am Ansatzpunkt eine chronische Reizung.
+28,Therapie,den Zug reduzieren,يقلل الشد,Wir wollen diesen Zug dauerhaft reduzieren.
+29,Therapie,tiefgehend lockern,يفك العضلة من جوه,Heute lockern wir die Wadenmuskulatur tiefgehend.
+30,Therapie,der therapeutische Ultraschall,الموجات فوق الصوتية العلاجية,Heute setzen wir den therapeutischen Ultraschall ein.
+31,Alltag,die Zustellerin,ساعية بريد,Ich bin Zustellerin und laufe täglich fünfzehn Kilometer.
+32,Alltag,täglich fünfzehn Kilometer,خمستاشر كيلو كل يوم,Ich bin Zustellerin und laufe täglich fünfzehn Kilometer.
+33,Alltag,der gekühlte Tennisball,كورة تنس متبردة,Rollen Sie Ihre Fußsohle abends fünf Minuten über einen gekühlten Tennisball.
+34,Alltag,schmerzfrei,من غير وجع,Damit Ihre Morgenstunden wieder schmerzfrei beginnen.

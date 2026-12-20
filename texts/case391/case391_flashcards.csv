@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة (ورقة العلاج),auf das Rezept geschrieben
+2,Rezept,der Hausarzt,دكتور الأسرة اللي بيحوّل,Mein Hausarzt hat
+3,Rezept,die Lumboischialgie,ألم أسفل الضهر نازل في الرجل (عرق النسا القطني),Lumboischialgie links
+4,Klinik,die Pobacke,نص الطيز / ضهرة الحوض,tief in der linken Pobacke
+5,Klinik,die Wade,السمانة (بطّة الرجل),bis in die Wade
+6,Klinik,die Rückenschmerzen,وجع الضهر,aber ich habe gar keine Rückenschmerzen
+7,Klinik,der Bandscheibenvorfall,الانزلاق الغضروفي,Ist das jetzt ein Bandscheibenvorfall
+8,Klinik,das Piriformis-Syndrom,متلازمة العضلة الكمثرية,eher das Piriformis-Syndrom
+9,Klinik,die Wurzelkompression,انضغاط جذر العصب,Bei einer echten L5-Wurzelkompression
+10,Klinik,der Kraftverlust,فقدان القوة / ضعف العضلة,Kraftverlust beim Fußheben
+11,Klinik,die Taubheit,التنميل / فقدان الإحساس,Taubheit am Fußrücken
+12,Klinik,der Fußrücken,ظهر القدم,Taubheit am Fußrücken
+13,Klinik,das Gesäß,منطقة الأرداف,im Gesäß ausgelöst wird
+14,Untersuchung,die Differentialdiagnose,التشخيص التفريقي,in der physiotherapeutischen Differentialdiagnose
+15,Untersuchung,die Testkombination,مجموعة الاختبارات مع بعض,genau diese Testkombination zeigt
+16,Untersuchung,das Fußheben,رفع القدم لفوق (ثني الكعب),Kraftverlust beim Fußheben
+17,Untersuchung,die Reflexabschwächung,ضعف رد الفعل العصبي,oft Reflexabschwächungen
+18,Untersuchung,das Vorbeugen,الانحناء لقدام,beim Vorbeugen im Rücken
+19,Untersuchung,die Hüft-Innendrehung,لف الورك للداخل,bei Hüft-Innendrehung
+20,Untersuchung,die klinischen Tests,الاختبارات الإكلينيكية,mit diesen klinischen Tests
+21,Therapie,das tiefe Gluteal-Syndrom,المتلازمة الألوية العميقة,beim tiefen Gluteal-Syndrom
+22,Therapie,der Ischiasnerv,عصب العرق النسا,dass der Ischiasnerv nicht oben
+23,Therapie,die Wirbelsäule,العمود الفقري,an der Wirbelsäule
+24,Therapie,die Hüftrotatoren,عضلات لف الورك العميقة,unter den tiefen Hüftrotatoren
+25,Therapie,einengen,يضيّق / يحصر العصب,eingeengt wird
+26,Therapie,die Gesäßmuskulatur,عضلات الأرداف,die tiefe Gesäßmuskulatur
+27,Therapie,gezielt behandeln,يعالج بشكل مستهدف,behandeln heute gezielt
+28,Therapie,nachlassen,يخف / يهدى,sofort nachlässt
+29,Therapie,beobachten,يتابع / يلاحظ النتيجة,"und beobachten, ob"
+30,Alltag,das lange Sitzen,القعدة الطويلة,beim langen Sitzen
+31,Alltag,auslösen,بيطلّع / بيثير الألم,im Gesäß ausgelöst wird
+32,Alltag,frei beweglich,حر الحركة,der Rücken selbst frei beweglich ist
+33,Alltag,stechen,نغزة / وخزة,auf der linken Seite sticht
+34,Alltag,die Sicherheit,طمأنينة / ثقة,gibt mir echt Sicherheit

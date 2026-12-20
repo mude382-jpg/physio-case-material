@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,die Bandscheibenoperation,عملية غضروف الفقرات,Sie kommen fünf Wochen nach Ihrer Bandscheibenoperation zu uns?
+2,Anamnese,mikrochirurgisch entfernen,يتشال بعملية ميكروسكوبية صغيرة,Vor fünf Wochen wurde ein vorgefallenes Stück Bandscheibe mikrochirurgisch entfernt.
+3,Anamnese,der Nervenschmerz,ألم العصب,Der unerträgliche Nervenschmerz im rechten Bein war direkt nach dem Aufwachen weg!
+4,Anamnese,der Alltag,يومك العادي / الحياة اليومية,"Wie geht es Ihnen jetzt im Alltag beim Gehen, Liegen und kurzen Sitzen?"
+5,Anamnese,am Stück,على بعضه / متواصل,Spazieren gehen klappt schon eine halbe Stunde am Stück ohne Probleme.
+6,Anamnese,müde werden,يتعب بسرعة,Der untere Rücken wird nach zwanzig Minuten Sitzen schnell müde.
+7,Klinik,das Restkribbeln,التنميل الباقي,Hinten an der Wade ist noch ein leichtes Restkribbeln zu spüren.
+8,Klinik,die Wade,السمانة (كعب الرجل من ورا),Hinten an der Wade ist noch ein leichtes Restkribbeln zu spüren.
+9,Klinik,die Quetschung,الضغط / العصر على العصب,Der Nerv kribbelt nach einer längeren Quetschung noch leicht nach.
+10,Klinik,nachkribbeln,يفضل يعمل تنميل خفيف,Der Nerv kribbelt noch ein paar Wochen leicht nach.
+11,Warnzeichen,die zunehmenden Beinschmerzen,ألم الرجل اللي بيرجع ويزيد,Haben Sie wieder zunehmende Beinschmerzen bemerkt?
+12,Warnzeichen,die Kraftlosigkeit im Fuß,ضعف / فقدان قوة في القدم,Haben Sie neue Kraftlosigkeit im Fuß bemerkt?
+13,Warnzeichen,das Wasserlassen,التبول,Haben Sie Probleme beim Wasserlassen bemerkt?
+14,Klinik,die Kraft im Fuß,قوة القدم,Die Kraft im Fuß ist komplett zurückgekehrt.
+15,Klinik,reizlos,نضيف من غير التهاب,Die Narbe ist reizlos.
+16,Untersuchung,die Aufrichtung im Stand,الوقفة والاستقامة وإنت واقف,Ich schaue mir jetzt Ihre Aufrichtung im Stand an.
+17,Untersuchung,der Fußheber,العضلة اللي بترفع مشط القدم,Ich prüfe die Kraft Ihrer Fußheber.
+18,Untersuchung,die tiefe Bauch- und Rückenmuskulatur,عضلات البطن والضهر العميقة,Ich teste im Liegen Ihre tiefe Bauch- und Rückenmuskulatur.
+19,Untersuchung,behutsam,بهدوء وبحرص,Ich teste im Liegen ganz behutsam Ihre Muskulatur.
+20,Therapie,der Faserring,حلقة الغضروف اللي حوالين النواة,Der Faserring der Bandscheibe braucht noch Zeit zum Verheilen.
+21,Therapie,verheilen,يلتحم / يقفل,Der Faserring braucht noch Zeit zum Verheilen.
+22,Therapie,die Naht,الخياطة,Das ist wie eine frisch geklebte Naht.
+23,Therapie,auf Zug bringen,تشده,Die Naht darf man nicht sofort wieder auf Zug bringen.
+24,Therapie,das Stützpolster,وسادة سند,Unser Ziel ist ein stabiles Stützpolster aus Rumpfmuskulatur.
+25,Therapie,die Rumpfmuskulatur,عضلات الجذع,Wir bauen Ihre Rumpfmuskulatur als Stützpolster auf.
+26,Therapie,die Stabilisationsübung,تمرين تثبيت,Heute beginnen wir mit sanften Stabilisationsübungen im Liegen.
+27,Therapie,die Sitzzeit steigern,نزوّد وقت القعدة بالتدريج,Wir steigern die Sitzzeit in den nächsten Wochen schrittweise.
+28,Therapie,rückenschonend,بطريقة بتحمي الضهر,"Wir zeigen Ihnen, wie Sie rückenschonend über die Seite aus dem Bett aufstehen."
+29,Therapie,über die Seite aufstehen,تقوم على جنبك,Sie stehen über die Seite aus dem Bett auf.
+30,Therapie,schweres Heben vermeiden,ابعد عن شيل التقيل,Vermeiden Sie schweres Heben und tiefes Bücken.
+31,Therapie,das tiefe Bücken,الانحناء لتحت,Vermeiden Sie schweres Heben und tiefes Bücken.
+32,Arbeit,der Reisebus,حافلة الرحلات,Ich fahre beruflich Reisebusse.
+33,Arbeit,hinterm Steuer sitzen,تقعد ورا الطارة,Vier Stunden am Stück hinterm Steuer sitzen.
+34,Arbeit,die Sitzpause,فترة راحة من القعدة,Ich halte mich strikt an die Sitzpausen.

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Thema,Multisensorischer Schwindel,دوخة من أكتر من مصدر (إحساس + نظر + اتزان),Multisensorischer Schwindel & Gangunsicherheit
+2,Thema,die Gangunsicherheit,عدم اتزان في المشي,Gangunsicherheit bei Polyneuropathie
+3,Thema,die Sehschwäche,ضَعف في النظر,Polyneuropathie + Sehschwäche
+4,Thema,der ehemalige Förster,حارس غابات متقاعد,Als ehemaliger Förster sind Sie ja früher über jeden Waldweg marschiert
+5,Klinik,die diabetische Polyneuropathie,اعتلال الأعصاب السكري,durch meine diabetische Polyneuropathie
+6,Klinik,die Fußsohlen,بطن الرجل (أسفل القدم),spüre ich in den Fußsohlen kaum noch
+7,Klinik,kaum noch spüren,بالعافية يحس / حسه خفيف خالص,spüre ich in den Fußsohlen kaum noch
+8,Klinik,schief,مايل,ob der Boden schief ist
+9,Klinik,dämmern,يدخل الليل ويقل النور,sobald es abends dämmert
+10,Klinik,schwanken,يتمايل,schwanke ich wie auf einem Wackelpudding
+11,Klinik,der Wackelpudding,جيلي,wie auf einem Wackelpudding
+12,Klinik,das Gleichgewichtssystem,سيستم التوازن,fehlt dem Gleichgewichtssystem plötzlich die doppelte Rückmeldung
+13,Klinik,die doppelte Rückmeldung,المعلومة بتيجي من مصدرين مع بعض,fehlt dem Gleichgewichtssystem plötzlich die doppelte Rückmeldung
+14,Klinik,fehlen,ناقص / بيفقد,fehlt dem Gleichgewichtssystem plötzlich die doppelte Rückmeldung
+15,Klinik,der Boden,الأرض اللي تحت رجلك,ob der Boden schief ist
+16,Untersuchung,gestürzt sein,يكون وقع (على الأرض),Sind Sie denn zuletzt mal gestürzt?
+17,Untersuchung,zuletzt,في أي وقت قريب,Sind Sie denn zuletzt mal gestürzt?
+18,Untersuchung,melden,يبعت / يبلّغ,Wenn die Fußsohlen weniger melden
+19,Therapie,die Trekkingstöcke,عصايات المشي (تريكينج),zwei Trekkingstöcke mitnehme
+20,Therapie,goldrichtig,صح مية في المية,Die zwei Stöcke sind goldrichtig!
+21,Therapie,der Fühler,حساس / مجس بيحس بالأرض,Sie wirken wie zwei zusätzliche Fühler am Boden
+22,Therapie,zusätzlich,إضافي,wie zwei zusätzliche Fühler am Boden
+23,Therapie,die Hüft- und Rumpfreaktionen,ردود فعل الحوض والجذع,trainieren wir heute gezielt die Hüft- und Rumpfreaktionen auf weichen Matten
+24,Therapie,weiche Matten,حصائر طرية,auf weichen Matten
+25,Therapie,die Unebenheit,نتوء / عدم استواء في الأرض,damit Sie kleine Unebenheiten blitzschnell ausgleichen
+26,Therapie,ausgleichen,يعوّض / يوازن,damit Sie kleine Unebenheiten blitzschnell ausgleichen
+27,Therapie,blitzschnell,بسرعة جداً,damit Sie kleine Unebenheiten blitzschnell ausgleichen
+28,Therapie,gezielt trainieren,يتمرن بشكل مقصود,trainieren wir heute gezielt
+29,Alltag,der Waldweg,درب الغابة,über jeden Waldweg marschiert
+30,Alltag,die unebene Wiese,مرج غير مستوي,eine leicht unebene Wiese
+31,Alltag,wackelig,مش ثابت / بيتزحزح,eine leicht unebene Wiese wackelig an
+32,Alltag,der Wald,الغابة,weil ich im Wald jetzt immer zwei Trekkingstöcke mitnehme
+33,Alltag,die Praxis,العيادة,Hier in der Praxis trainieren wir heute gezielt
+34,Alltag,die Hände,الإيدين,über die Ihre Hände dem Gehirn sofort melden

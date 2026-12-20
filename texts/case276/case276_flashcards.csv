@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Berufsgenossenschaft (BG),التأمين ضد إصابات العمل (هيئة التأمين بتاعة حوادث الشغل),der D-Arzt von der Berufsgenossenschaft
+2,Rezept,der D-Arzt,دكتور إصابات العمل المعتمد من التأمين,hat mir der D-Arzt von der Berufsgenossenschaft jetzt erweiterte ambulante Physiotherapie aufgeschrieben
+3,Rezept,die erweiterte ambulante Physiotherapie (EAP),العلاج الطبيعي الموسع في العيادة الخارجية,erweiterte ambulante Physiotherapie aufgeschrieben
+4,Rezept,aufschreiben,يكتب (روشتة أو إحالة),jetzt erweiterte ambulante Physiotherapie aufgeschrieben
+5,Rezept,die Wiedereingliederung,الرجوع للشغل,eine stufenweise Wiedereingliederung
+6,Rezept,stufenweise,على مراحل / تدريجي,stufenweise Wiedereingliederung
+7,Rezept,die Reha,التأهيل,Postoperative Reha nach lumbaler Spondylodese
+8,Klinik,die Spondylodese,تثبيت (دمج) الفقرات جراحيًا,nach lumbaler Spondylodese
+9,Klinik,die Wirbelkörperversteifung,تثبيت جسم الفقرة,Wirbelkörperversteifung L4/L5
+10,Klinik,die Wirbelsäulenversteifung,تثبيت العمود الفقري,Zwölf Wochen nach meiner Wirbelsäulenversteifung L4/L5
+11,Klinik,die Knochenbrücke,الجسر العظمي بين الفقرات,weil die Knochenbrücke zwischen den verschraubten Wirbeln
+12,Klinik,verschraubt,مربوط بمسامير,zwischen den verschraubten Wirbeln
+13,Klinik,stabil durchgebaut,مبني ومتماسك (العظم نبت وشد),jetzt stabil durchgebaut ist
+14,Klinik,der Meilenstein,محطة / نقطة مهمة,Zwölf Wochen sind ein wichtiger Meilenstein
+15,Klinik,einschießende Schmerzen,ألم بييجي زي الشكّة,noch einschießende Schmerzen oder Taubheitsgefühle
+16,Klinik,das Taubheitsgefühl,إحساس بالتنميل,oder Taubheitsgefühle in den Beinen
+17,Klinik,die Etage,المستوى (بين فقرتين),die Bewegung der versteiften Etage
+18,Klinik,der Übergang,منطقة الانتقال,nur am Übergang direkt oberhalb der Versteifung
+19,Klinik,die Versteifung,التثبيت,direkt oberhalb der Versteifung
+20,Klinik,müde,تعبان / بيحس بإجهاد,fühlt sich der Rücken nach längerem Stehen noch schnell müde an
+21,Therapie,die benachbarten Bandscheiben,الغضاريف المجاورة,denn die benachbarten Bandscheiben müssen jetzt
+22,Therapie,mitausgleichen,يعوّض (يشارك في تعويض الحركة),die Bewegung der versteiften Etage mitausgleichen
+23,Therapie,die tiefe Rumpfmuskulatur,عضلات الجذع العميقة,genau Ihre tiefe Rumpfmuskulatur
+24,Therapie,das Stützkorsett,حزام دعم للضهر,wie ein natürliches Stützkorsett
+25,Therapie,trainieren,يتدرّب / يدرّب,Deshalb trainieren wir heute genau Ihre tiefe Rumpfmuskulatur
+26,Therapie,abfangen,يستقبل / يمتص الحمل,die Nachbarwirbel jetzt mehr abfangen müssen
+27,Therapie,der Nachbarwirbel,الفقرة المجاورة,Dass die Nachbarwirbel jetzt mehr abfangen müssen
+28,Therapie,das schwere Heben,الشيل التقيل,fürs schwere Heben auf dem Bau
+29,Therapie,das Muskelkorsett,حزام العضلات,fangen wir mit dem Muskelkorsett an
+30,Alltag,der Bau,موقع البناء / الورشة,fürs schwere Heben auf dem Bau
+31,Alltag,der Alltag,الحياة اليومية,im Alltag laufe ich schon prima
+32,Alltag,zupacken,يشيل ويشد بجده,wann darf ich wieder richtig zupacken?
+33,Alltag,der Gerüstbauer,عامل سقالات,(Gerüstbauer)
+34,Alltag,einleuchten,يوصل للمخ / يبقى منطقي,leuchtet mir sofort ein

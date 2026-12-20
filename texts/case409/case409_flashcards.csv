@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Wunde,die Narbe am Rücken,الجرح اللي في الضهر,die Narbe am Rücken komplett zugeheilt und trocken
+2,Wunde,zugeheilt,التئم / خف,ist die Narbe am Rücken komplett zugeheilt und trocken
+3,Wunde,trocken (Narbe),ناشف من غير إفرازات,die Narbe am Rücken komplett zugeheilt und trocken
+4,Wunde,komplett geschlossen,مقفول تمامًا,Dass die Narbe komplett geschlossen ist
+5,Wunde,das Ziehen an der Narbe,شد في الجرح,und komplett ohne Ziehen an der Narbe
+6,Klinik,die Wirbelsäulenversteifung,تثبيت الفقرات (عملية تدبيس العمود الفقري),Acht Wochen nach meiner Wirbelsäulenversteifung L4/L5
+7,Klinik,der Stauchungsdruck,ضغط ضاغط على الفقرات,ohne dass Stauchungsdruck auf die benachbarten Bandscheiben kommt
+8,Klinik,die benachbarten Bandscheiben,الغضاريف المجاورة,ohne dass Stauchungsdruck auf die benachbarten Bandscheiben kommt
+9,Klinik,der Oberkörper,النص العلوي من الجسم,ruckartige Drehungen des Oberkörpers
+10,Klinik,das Becken,الحوض,Ihre Rumpfmuskeln das Becken wie ein festes Ankerseil stabil halten
+11,Klinik,der Bauch,البطن,merkt man sofort im ganzen Bauch und Rücken
+12,Klinik,der Rücken,الضهر,merkt man sofort im ganzen Bauch und Rücken
+13,Wasser,das Bewegungsbad,حوض العلاج الحركي في الماء,jetzt sei das Bewegungsbad ideal für den Muskelaufbau
+14,Wasser,der Wasserwiderstand,مقاومة المية,gegen den Wasserwiderstand kräftigen
+15,Wasser,die Voraussetzung fürs Wasser,الشرط الأساسي لدخول المية,war die wichtigste Voraussetzung fürs Wasser
+16,Therapie,der Muskelaufbau,بناء العضلات,jetzt sei das Bewegungsbad ideal für den Muskelaufbau
+17,Therapie,die tiefe Bauch- und Rückenmuskulatur,عضلات البطن والضهر العميقة,Ihre tiefe Bauch- und Rückenmuskulatur
+18,Therapie,kräftigen,يقوّي,gegen den Wasserwiderstand kräftigen
+19,Therapie,die Rumpfmuskeln,عضلات الوسط (الجذع),Ihre Rumpfmuskeln das Becken
+20,Reha,der Chirurg,الجراح,mein Chirurg meinte
+21,Übung,das Einsteigen über die Treppe,الطلوع على السلم للدخول للحوض,beim Einsteigen über die Treppe
+22,Übung,das Üben im Wasser,التمرين في المية,beim Üben im Wasser besonders achten
+23,Übung,worauf achten,يخد باله من إيه,Worauf muss ich beim Einsteigen über die Treppe und beim Üben im Wasser besonders achten
+24,Übung,ruckartig,مفاجئ / بعنف,ruckartige Drehungen des Oberkörpers
+25,Übung,die Drehung des Oberkörpers,لف النص العلوي من الجسم,ruckartige Drehungen des Oberkörpers
+26,Übung,die Schwimmnudel,النودل (أسطوانة الطفو),Sie halten die Schwimmnudel mit beiden Händen ruhig vor der Brust
+27,Übung,mit beiden Händen,بالإيدين الاتنين,Sie halten die Schwimmnudel mit beiden Händen ruhig vor der Brust
+28,Übung,ruhig vor der Brust halten,تمسكها بهدوء قدام الصدر,Sie halten die Schwimmnudel mit beiden Händen ruhig vor der Brust
+29,Übung,sanft drücken,تضغط بلطف,drücken sie sanft gegen das Wasser
+30,Übung,stabil halten,يثبت / يخلي ثابت,das Becken wie ein festes Ankerseil stabil halten
+31,Übung,das Ankerseil,حبل المرساة,das Becken wie ein festes Ankerseil stabil halten
+32,Alltag,merken,يحس / يلاحظ,merkt man sofort im ganzen Bauch und Rücken
+33,Reha,die Spondylodese,تثبيت الفقرة جراحيًا,Postoperative Reha nach lumbaler Spondylodese
+34,Reha,die Rumpfstabilisation,تثبيت عضلات الوسط,Rumpfstabilisation im Wasser

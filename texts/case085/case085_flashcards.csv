@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة,Du bringst uns heute eine Verordnung über Krankengymnastik für die Brustwirbelsäule und Atemtherapie mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Du bringst uns heute eine Verordnung über Krankengymnastik für die Brustwirbelsäule und Atemtherapie mit?
+3,Rezept,die Atemtherapie,علاج بالتمارين التنفسية,Du bringst uns heute eine Verordnung über Krankengymnastik für die Brustwirbelsäule und Atemtherapie mit?
+4,Rezept,die Brustwirbelsäule,الفقرات الصدرية,Du bringst uns heute eine Verordnung über Krankengymnastik für die Brustwirbelsäule und Atemtherapie mit?
+5,Rezept,der Orthopäde,دكتور العظام,"Genau, mein Orthopäde meinte, durch meine leichte Trichterbrust und mein schnelles Wachstum hätte sich mein oberer Rücken stark nach vorne eingerundet."
+6,Klinik,die Trichterbrust,الصدر الغاطس,"Genau, mein Orthopäde meinte, durch meine leichte Trichterbrust und mein schnelles Wachstum hätte sich mein oberer Rücken stark nach vorne eingerundet."
+7,Klinik,das Wachstum,النمو / الطول السريع,"Genau, mein Orthopäde meinte, durch meine leichte Trichterbrust und mein schnelles Wachstum hätte sich mein oberer Rücken stark nach vorne eingerundet."
+8,Klinik,der obere Rücken,الضهر العلوي,"Genau, mein Orthopäde meinte, durch meine leichte Trichterbrust und mein schnelles Wachstum hätte sich mein oberer Rücken stark nach vorne eingerundet."
+9,Klinik,sich einrunden,يتكوّر / يتقوّس لقدام,"Genau, mein Orthopäde meinte, durch meine leichte Trichterbrust und mein schnelles Wachstum hätte sich mein oberer Rücken stark nach vorne eingerundet."
+10,Klinik,die Verspannung,الشد / التشنّج,Fall 085: Fasziale Brustkorb- & Rückenverspannung bei Trichterbrust / Haltungsschwäche
+11,Klinik,faszial,لِفافي (بيخص اللفافة),Fall 085: Fasziale Brustkorb- & Rückenverspannung bei Trichterbrust / Haltungsschwäche
+12,Klinik,die Haltungsschwäche,ضعف القوام,Fall 085: Fasziale Brustkorb- & Rückenverspannung bei Trichterbrust / Haltungsschwäche
+13,Klinik,die vordere Brustmuskulatur,عضلات الصدر من قدام,Deine vordere Brustmuskulatur ist durch das Sitzen am Laptop verkürzt
+14,Klinik,verkürzt,متقصّرة,Deine vordere Brustmuskulatur ist durch das Sitzen am Laptop verkürzt
+15,Klinik,die Schultern nach vorne ziehen,يشد الكتاف لقدام,Deine vordere Brustmuskulatur ist durch das Sitzen am Laptop verkürzt und zieht die Schultern nach vorne
+16,Klinik,der Brustkorb,القفص الصدري,ich kriege den Brustkorb nicht richtig weit auf zum Luftholen
+17,Klinik,das Luftholen,أخد النفس,ich kriege den Brustkorb nicht richtig weit auf zum Luftholen
+18,Klinik,zusammensacken,يترخي وينهدّ,"Kein Wunder, dass ich automatisch immer wieder zusammensacke!"
+19,Klinik,stechende Brustschmerzen,ألم ناخز في الصدر,"Wurde dein Herz und deine Lunge beim Arzt schon abgeklärt, und hast du jemals stechende Brustschmerzen in Ruhe?"
+20,Untersuchung,abklären,يتفحص ويتأكد طبياً,Wurde dein Herz und deine Lunge beim Arzt schon abgeklärt
+21,Untersuchung,organisch gesund,سليم عضوياً,"Super, dann ist organisch alles gesund."
+22,Untersuchung,die Aufrichtung,انتصاب الجسم / الضهر,Ich schaue mir jetzt deine Aufrichtung im Sitzen und Stehen an
+23,Untersuchung,die Beweglichkeit,مدى الحركة,prüfe die Beweglichkeit deiner Brustwirbelsäule
+24,Untersuchung,die Dehnfähigkeit,المرونة / القدرة على التمدد,prüfe die Beweglichkeit deiner Brustwirbelsäule sowie die Dehnfähigkeit deiner vorderen Brustmuskulatur
+25,Untersuchung,in Ruhe,في وقت الراحة,und in Ruhe habe ich gar keine Schmerzen.
+26,Therapie,aufdehnen,يمدّد,Wir dehnen heute deine Brustmuskulatur auf
+27,Therapie,kräftigen,يقوّي,und kräftigen die Muskeln zwischen den Schulterblättern
+28,Therapie,die tiefe Bauchmuskulatur,عضلات البطن العميقة,sowie die tiefe Bauchmuskulatur
+29,Therapie,die tiefen Atemübungen,تمارين نفس عميق,mach zweimal täglich tiefe Atemübungen mit erhobenen Armen
+30,Therapie,zweimal täglich,مرتين في اليوم,mach zweimal täglich tiefe Atemübungen mit erhobenen Armen
+31,Therapie,der Laptopständer,ستاند اللابتوب,Einen Laptopständer besorge ich mir morgen direkt in der Firma.
+32,Therapie,die externe Tastatur,كيبورد خارجي,Stell deinen Laptop im Betrieb auf einen Ständer mit externer Tastatur
+33,Alltag,die Ausbildung,التدريب المهني,Wie macht sich das bei dir im Alltag oder in der Ausbildung bemerkbar?
+34,Alltag,der Fachinformatiker,أخصائي تكنولوجيا معلومات,Ich mache eine Ausbildung zum Fachinformatiker und sitze viel vor dem Laptop.

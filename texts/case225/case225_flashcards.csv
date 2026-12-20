@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Schwindeltherapie,علاج الدوار (علاج طبيعي متخصص للدوار),Mein HNO-Arzt hat mir dringend Schwindeltherapie verschrieben
+2,Rezept,der HNO-Arzt,دكتور الأنف والأذن والحنجرة,Mein HNO-Arzt hat mir dringend Schwindeltherapie verschrieben
+3,Rezept,verschreiben,يكتب / يوصف علاج,hat mir dringend Schwindeltherapie verschrieben
+4,Klinik,der Lagerungsschwindel,دوار بييجي مع تغيير وضع الجسم ووضعية الراس,ein klassischer gutartiger Lagerungsschwindel
+5,Klinik,gutartig,حميد (مش خطير ومش بيسيب أثر دائم),klassischer gutartiger Lagerungsschwindel
+6,Klinik,harmlos,مش مؤذي / مافيهوش خطر,aber völlig harmlos und super schnell behandelbar
+7,Klinik,die Kopfbewegung,حركة الراس,bei einer bestimmten Kopfbewegung dreht
+8,Klinik,das Karussell,الكاروسيل (الإحساس إن كل حاجة بتلف حواليك),dreht sich das ganze Schlafzimmer wie ein Karussell
+9,Klinik,das Schlafzimmer,أوضة النوم,seit drei Tagen dreht sich das ganze Schlafzimmer
+10,Klinik,sich auf die rechte Seite drehen,يتقلب على ناحية اليمين,sobald ich mich im Bett auf die rechte Seite drehe
+11,Klinik,zwanzig Sekunden,عشرين ثانية,immer nur für zwanzig Sekunden
+12,Klinik,die Angst,الخوف,machen mir jedes Mal furchtbare Angst
+13,Klinik,der Hörverlust,فقدان السمع,Haben Sie denn Ohrgeräusche oder Hörverlust bemerkt?
+14,Klinik,die Ohrgeräusche,طنين / دوشة في الودان,Haben Sie denn Ohrgeräusche oder Hörverlust bemerkt?
+15,Anatomie,das Gleichgewichtsorgan,عضو التوازن,Im Gleichgewichtsorgan im Innenohr
+16,Anatomie,das Innenohr,الأذن الداخلية,Im Gleichgewichtsorgan im Innenohr haben sich winzige Ohrsteinchen gelöst
+17,Anatomie,die Ohrsteinchen,حصوات الأذن الصغيرة (أوتوكونيا),haben sich winzige Ohrsteinchen gelöst
+18,Anatomie,die Sandkörner,حبات رمل,wie kleine Sandkörner in einer Wasserwaage
+19,Anatomie,die Wasserwaage,ميزان الماء (اللي بيظبط الأفقي),wie kleine Sandkörner in einer Wasserwaage
+20,Anatomie,kullern,يتدحرج / بيتنطط من ناحية للتانية,hin und her kullern
+21,Anatomie,der falsche Alarm,إنذار غلط,und dem Gehirn falschen Alarm melden
+22,Anatomie,das Gehirn,المخ,und dem Gehirn falschen Alarm melden
+23,Therapie,das Lagerungsmanöver,مناورة تغيير الوضع,Mit einem gezielten Lagerungsmanöver
+24,Therapie,gezielt,موجّه / مقصود,Mit einem gezielten Lagerungsmanöver spülen wir
+25,Therapie,spülen,يشطف / يرجّع الحصوات بالماء,spülen wir die jetzt wieder an ihren richtigen Platz zurück
+26,Therapie,der richtige Platz,المكان الصح,an ihren richtigen Platz zurück
+27,Therapie,die Liege,سرير الفحص,mitten auf die Liege
+28,Therapie,den Kopf festhalten,يمسك الراس بثبات,ich halte Ihren Kopf sicher fest
+29,Therapie,Schritt für Schritt,خطوة بخطوة,führe Sie Schritt für Schritt durch die Bewegung
+30,Alltag,die Behandlung,جلسة علاج,"nach ein, zwei Behandlungen weggeht"
+31,Alltag,die Sitzung,الجلسة,nach ein bis zwei Sitzungen vorbei
+32,Alltag,der Spuk,الحكاية / المشكلة (كلمة عامية ألمانية),Meistens ist der Spuk tatsächlich nach ein bis zwei Sitzungen vorbei
+33,Alltag,weggehen,يروح / يختفي,"nach ein, zwei Behandlungen weggeht"
+34,Alltag,sofort,على طول / فوراً,mache ich sofort mit

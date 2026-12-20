@@ -1,0 +1,37 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,OP,die MPFL-Bandplastik,ترقيع رباط MPFL (عملية تثبيت الصابونة برباط),Sie kommen sechs Wochen nach einer MPFL-Bandplastik an der linken Kniescheibe zu uns?
+2,OP,die Kniescheibe,الصابونة (عظمة الركبة),Sie kommen sechs Wochen nach einer MPFL-Bandplastik an der linken Kniescheibe zu uns?
+3,OP,die Schiene,الدعامة / الجبيرة اللي بتتلبس بعد العملية,Gestern durfte ich die Schiene endlich ablegen.
+4,OP,die Schiene ablegen,يشيل الدعامة,Gestern durfte ich die Schiene endlich ablegen.
+5,OP,das Halteband,الرباط الماسك (الرباط اللي بيثبّت الصابونة),"Ja genau, nachdem mir die Kniescheibe zweimal nach außen herausgesprungen war, wurde vor sechs Wochen ein neues Halteband eingesetzt."
+6,OP,herausspringen,تطلع بره / تنط (الصابونة),"Ja genau, nachdem mir die Kniescheibe zweimal nach außen herausgesprungen war, wurde vor sechs Wochen ein neues Halteband eingesetzt."
+7,OP,der Verlauf,سير الحالة / التطور,Das ist ein super Verlauf.
+8,Klinik,die Narbe,الجرح / أثر العملية,"Nein, die Narbe an der Innenseite ist gut verheilt und das Knie ist kaum noch geschwollen."
+9,Klinik,geschwollen,وارم,"Ist das Knie aktuell stark geschwollen, überwärmt oder schmerzt es an der Innenseite bei jeder Bewegung?"
+10,Klinik,überwärmt,سخنة (حرارة زيادة),"Ist das Knie aktuell stark geschwollen, überwärmt oder schmerzt es an der Innenseite bei jeder Bewegung?"
+11,Klinik,die Innenseite,الناحية الداخلية,"Ist das Knie aktuell stark geschwollen, überwärmt oder schmerzt es an der Innenseite bei jeder Bewegung?"
+12,Klinik,die Außenseite,الناحية الخارجية / من برا,"Ihre innere Oberschenkelmuskulatur ist nach sechs Wochen Schiene noch etwas schwach, während die Außenseite noch leicht zieht."
+13,Klinik,wegrutschen,تزحلق / تفلت من مكانها,"Auf gerader Strecke laufe ich schon ganz gut, aber sobald ich die Treppe hinuntergehe oder das Knie stärker anwinkle, habe ich sofort wieder Angst, die Kniescheibe könnte wegrutschen."
+14,Klinik,die Angst,الخوف,"Auf gerader Strecke laufe ich schon ganz gut, aber sobald ich die Treppe hinuntergehe oder das Knie stärker anwinkle, habe ich sofort wieder Angst, die Kniescheibe könnte wegrutschen."
+15,Klinik,das Vertrauen,الثقة,Das Bild mit dem Zug auf den Schienen gibt mir wirklich Vertrauen in das neue Band!
+16,Untersuchung,die Führung der Kniescheibe,مسار / توجيه الصابونة,Ich schaue mir jetzt die Führung Ihrer Kniescheibe im Sitzen an und prüfe die Spannung der inneren Oberschenkelmuskulatur.
+17,Untersuchung,die Spannung prüfen,يشوف شد العضلة,Ich schaue mir jetzt die Führung Ihrer Kniescheibe im Sitzen an und prüfe die Spannung der inneren Oberschenkelmuskulatur.
+18,Untersuchung,die Oberschenkelmuskulatur,عضلة الفخذ,Ich schaue mir jetzt die Führung Ihrer Kniescheibe im Sitzen an und prüfe die Spannung der inneren Oberschenkelmuskulatur.
+19,Untersuchung,einverstanden,موافق؟,Einverstanden?
+20,Anatomie,die Knochenrinne,مجرى العظم (اللي بتقعد فيه الصابونة),"Die Kniescheibe gleitet beim Beugen in einer Knochenrinne wie ein Zug auf seinen Schienen – und unsere Muskeln sorgen dafür, dass der Zug sauber in der Mitte bleibt."
+21,Anatomie,gleiten,بتتحرك / بتزحلق بنعومة,"Die Kniescheibe gleitet beim Beugen in einer Knochenrinne wie ein Zug auf seinen Schienen – und unsere Muskeln sorgen dafür, dass der Zug sauber in der Mitte bleibt."
+22,Anatomie,der Zug auf den Schienen,القطر على القضبان (تشبيه),Das Bild mit dem Zug auf den Schienen gibt mir wirklich Vertrauen in das neue Band!
+23,Therapie,die muskuläre Führung,التوجيه العضلي,Unser Ziel ist genau diese muskuläre Führung.
+24,Therapie,aktivieren,يشغّل العضلة,"Wir aktivieren heute ganz gezielt den inneren Oberschenkelmuskel im Sitzen und üben kontrollierte Mini-Kniebeugen vor dem Spiegel, damit Sie sehen, wie stabil Ihr Knie läuft."
+25,Therapie,die Mini-Kniebeuge,نص-قرفصاء صغيرة (سكوات خفيف),"Wir aktivieren heute ganz gezielt den inneren Oberschenkelmuskel im Sitzen und üben kontrollierte Mini-Kniebeugen vor dem Spiegel, damit Sie sehen, wie stabil Ihr Knie läuft."
+26,Therapie,der Spiegel,المراية,"Wir aktivieren heute ganz gezielt den inneren Oberschenkelmuskel im Sitzen und üben kontrollierte Mini-Kniebeugen vor dem Spiegel, damit Sie sehen, wie stabil Ihr Knie läuft."
+27,Therapie,kontrolliert,متحكم فيه / بتحكم,"Wir aktivieren heute ganz gezielt den inneren Oberschenkelmuskel im Sitzen und üben kontrollierte Mini-Kniebeugen vor dem Spiegel, damit Sie sehen, wie stabil Ihr Knie läuft."
+28,Therapie,stabil laufen,تمشي ثابت / الركبة تشتغل ثابتة,"Wir aktivieren heute ganz gezielt den inneren Oberschenkelmuskel im Sitzen und üben kontrollierte Mini-Kniebeugen vor dem Spiegel, damit Sie sehen, wie stabil Ihr Knie läuft."
+29,Therapie,vermeiden,يتجنب / يبعد عن,Vermeiden Sie vorerst tiefe Hockpositionen und abrupte Drehungen.
+30,Therapie,die tiefe Hockposition,القعدة العميقة (قرفصاء لآخر مدى),Vermeiden Sie vorerst tiefe Hockpositionen und abrupte Drehungen.
+31,Therapie,die abrupte Drehung,اللف المفاجئ,Vermeiden Sie vorerst tiefe Hockpositionen und abrupte Drehungen.
+32,Alltag,die Buchbinderin,تجليد كتب (شغل تجليد الكتب),Ich arbeite als Buchbinderin und stehe viel an der Schneidemaschine.
+33,Alltag,die Schneidemaschine,ماكينة القص,Ich arbeite als Buchbinderin und stehe viel an der Schneidemaschine.
+34,Alltag,die Treppe hinuntergehen,ينزل السلم,"Auf gerader Strecke laufe ich schon ganz gut, aber sobald ich die Treppe hinuntergehe oder das Knie stärker anwinkle, habe ich sofort wieder Angst, die Kniescheibe könnte wegrutschen."
+35,Alltag,anwinkeln,يثني الركبة,"Auf gerader Strecke laufe ich schon ganz gut, aber sobald ich die Treppe hinuntergehe oder das Knie stärker anwinkle, habe ich sofort wieder Angst, die Kniescheibe könnte wegrutschen."
+36,Alltag,die gerade Strecke,الأرض المستوية / المشي المستقيم,"Auf gerader Strecke laufe ich schon ganz gut, aber sobald ich die Treppe hinuntergehe oder das Knie stärker anwinkle, habe ich sofort wieder Angst, die Kniescheibe könnte wegrutschen."

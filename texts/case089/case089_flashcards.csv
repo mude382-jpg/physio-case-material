@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة,Du bringst uns heute eine Verordnung über Krankengymnastik für den rechten Daumen und das Handgelenk mit?
+2,Rezept,die Krankengymnastik,علاج طبيعي بالحركة والتمارين,eine Verordnung über Krankengymnastik für den rechten Daumen
+3,Rezept,der Hausarzt,دكتور الأسرة,"mein Hausarzt meinte, ich hätte mir durch zu viel Tippen und Wischen eine Überlastung der Daumenmuskulatur eingefangen."
+4,Rezept,die Überlastung,إجهاد / تحميل زيادة على العضلة,durch zu viel Tippen und Wischen eine Überlastung der Daumenmuskulatur
+5,Rezept,das Handgelenk,الرسغ,für den rechten Daumen und das Handgelenk mit?
+6,Klinik,die Daumenmuskulatur,عضلات الإبهام,eine Überlastung der Daumenmuskulatur eingefangen.
+7,Klinik,das Tippen und Wischen,الكتابة والمسح على الشاشة,durch zu viel Tippen und Wischen
+8,Klinik,der Smartphone- und Zeichenstift-Daumen,إبهام الموبايل والقلم الرقمي,Der klassische Smartphone- und Zeichenstift-Daumen!
+9,Klinik,der Eingabestift,القلم الرقمي للتابلت,zeichne viel mit dem Eingabestift auf dem Tablet
+10,Klinik,das Ziehen,الشد,Wann merkst du dieses Ziehen im Alltag oder im Studium am stärksten?
+11,Klinik,der Daumenballen,لحمة قاعدة الإبهام,Irgendwann fängt der Daumenballen an zu brennen
+12,Klinik,brennen,يحرق / يلسع,fängt der Daumenballen an zu brennen
+13,Klinik,die Kraft fehlt,القوة بتغيب,beim Halten einer Wasserflasche fehlt mir richtig die Kraft
+14,Klinik,die Wasserflasche,إزازة المية,beim Halten einer Wasserflasche
+15,Klinik,die Wiederholungen,التكرارات,Diese kleinen Daumenmuskeln machen täglich tausende Wiederholungen auf engstem Raum.
+16,Klinik,feuerrot,محمر جداً,Ist der Daumen aktuell feuerrot
+17,Klinik,geschwollen,وارم,stark geschwollen
+18,Klinik,kribbeln,ينمل / يحصل تنميل,oder kribbelt die Fingerspitze?
+19,Klinik,die Fingerspitze,بنان الصباع,oder kribbelt die Fingerspitze?
+20,Klinik,steinhart,حجر / متصلب جداً,der Daumenballen fühlt sich einfach nur steinhart und müde an.
+21,Klinik,müde,متعب,steinhart und müde an.
+22,Untersuchung,abtasten,يتحسس بالفحص,Ich taste jetzt deinen Daumenballen und die Unterarmmuskulatur vorsichtig ab
+23,Untersuchung,die Unterarmmuskulatur,عضلات الساعد,deinen Daumenballen und die Unterarmmuskulatur vorsichtig ab
+24,Untersuchung,die Beweglichkeit,مدى الحركة,und prüfe die Beweglichkeit des Daumens in alle Richtungen
+25,Untersuchung,in alle Richtungen,في كل الاتجاهات,die Beweglichkeit des Daumens in alle Richtungen
+26,Untersuchung,überarbeitet,مرهق من كتر الشغل,Der kleine Daumenballenmuskel ist komplett überarbeitet
+27,Untersuchung,eine Pause gönnen,يديه راحة,ohne ihm jemals eine Pause zu gönnen
+28,Untersuchung,Liegestütze machen,يعمل تمرين ضغط,als würdest du den ganzen Tag mit einem einzigen Finger Liegestütze machen
+29,Untersuchung,streiken,يرفض يشتغل,dass der Muskel irgendwann streikt!
+30,Therapie,lockern,يفك / يرخي,Wir lockern heute behutsam den Daumenballen und den Unterarm
+31,Therapie,behutsam,بالراحة / بحذر,heute behutsam den Daumenballen
+32,Therapie,die Dehnübung,تمرين شد,zeigen dir einfache Dehnübungen für zwischendurch
+33,Therapie,ergonomisch,أريح / إرجونومي,den Griff am Stift ergonomischer zu machen
+34,Therapie,die Griffhülse,كفر / غلاف المسكة,Besorg dir für deinen Tablet-Stift eine dickere Griffhülse
+35,Therapie,die Sprachnachricht,الرسالة الصوتية,nutze am Handy öfter die Sprachnachricht

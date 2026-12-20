@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة,Du hast auf deinem Rezept 'Krankengymnastik Mukoviszidose' stehen
+2,Rezept,die Krankengymnastik,علاج طبيعي بالحركة والتمارين,'Krankengymnastik Mukoviszidose' stehen
+3,Rezept,die Mukoviszidose,التليف الكيسي (اسم المرض),Mukoviszidose / Zystische Fibrose
+4,Rezept,die Atemtherapie,علاج التنفس,Atemtherapie: Mukoviszidose
+5,Klinik,der Schleim,البلغم,sitzt der Schleim morgens in den unteren Bronchien
+6,Klinik,zäh,لزج / تقيل,gerade wieder besonders zäh
+7,Klinik,die Bronchien,الشعب الهوائية,in den unteren Bronchien
+8,Klinik,der Wetterumschwung,تقلب الجو,seit dem Wetterumschwung vor drei Tagen
+9,Klinik,inhalieren,يعمل جلسة استنشاق,brauche ich morgens ewig beim Inhalieren
+10,Klinik,der Husten,الكحة,beim normalen Husten krieg ich den Schleim
+11,Klinik,die tiefen Bereiche,المناطق العميقة,aus den tiefen Bereichen kaum hoch
+12,Klinik,die Rippen,الضلوع,ohne dass mir die Rippen wehtun
+13,Klinik,wehtun,يوجع,ohne dass mir die Rippen wehtun
+14,Klinik,das Fieber,السخونية,Hast du denn aktuell Fieber
+15,Klinik,der Auswurf,البلغم اللي بيطلع مع الكحة,blutigen Auswurf oder Luftnot
+16,Klinik,blutig,فيه دم,blutigen Auswurf
+17,Klinik,die Luftnot,ضيق النفس,Luftnot in Ruhe bemerkt
+18,Klinik,der Hustenreiz,إحساس الكحة اللي بيضايق,ohne diesen fiesen Hustenreiz
+19,Untersuchung,die Sauerstoffsättigung,نسبة تشبع الأكسجين في الدم,der Sauerstoffwert am Fingerclip
+20,Untersuchung,der Fingerclip,مشبك الصباع لقياس الأكسجين,am Fingerclip liegt ganz normal
+21,Therapie,die autogene Drainage,التصريف الذاتي (تمرين تنفسي لطرد البلغم),eine Runde autogene Drainage
+22,Therapie,das Ausatem-Vibrationsgerät,جهاز اهتزاز الزفير,deinem Ausatem-Vibrationsgerät
+23,Therapie,flach atmen,يتنفس سطحي,Erst ganz flach atmen
+24,Therapie,sammeln,يتجمّع / يجمع,um den Schleim ganz unten zu sammeln
+25,Therapie,tief durchatmen,يتنفس بعمق,dann erst langsam tiefer durchatmen
+26,Therapie,abhauchen,يزفر براحة من غير كحة,bevor wir ihn sanft abhauchen
+27,Therapie,sanft,بهودوء / بلطف,sanft anhaucht
+28,Therapie,stufenweise,على مراحل,Wenn man es so stufenweise macht
+29,Therapie,die Atemwege,الممرات الهوائية,drückt die kleinen Atemwege oft nur zusammen
+30,Therapie,zusammendrücken,يضغط / يقفل,drückt die kleinen Atemwege oft nur zusammen
+31,Therapie,das Schütteln,الرج والعنف,heftiges Schütteln verschmiert ihn nur
+32,Alltag,morgens,الصبح,sitzt der Schleim morgens
+33,Alltag,ewig brauchen,ياخد وقت طويل جدًا,brauche ich morgens ewig
+34,Alltag,das Vorbeiströmen,مرور الهوا,"ruhiges, gezieltes Vorbeiströmen der Luft"

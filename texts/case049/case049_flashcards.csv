@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Aufnahme,der Nachbehandlungsplan,خطة ما بعد العملية اللي الجراح بيكتب فيها التمارين والمراحل,"Das Abspreizkissen durfte ich letzte Woche endlich ablegen, und hier ist der Nachbehandlungsplan des Operateurs."
+2,Aufnahme,der Operateur,الجراح اللي عمل العملية,Hier ist der Nachbehandlungsplan des Operateurs.
+3,Aufnahme,das Abspreizkissen,وسادة الإبعاد اللي بتخلي الذراع بعيد عن الجسم,"Das Abspreizkissen durfte ich letzte Woche endlich ablegen, und hier ist der Nachbehandlungsplan des Operateurs."
+4,Aufnahme,die Praxis,العيادة,Herzlich willkommen in unserer Praxis.
+5,Aufnahme,die Naht,الخياطة (الغرزة اللي بيمسك بيها الوتر في العضم),Unser Ziel ist jetzt die sanfte Beweglichkeitssteigerung ohne Zug auf die Naht.
+6,Klinik,die Sehne,الوتر,"Jawohl, vor sieben Wochen wurde eine gerissene Sehne wieder am Oberarmkopf angenäht."
+7,Klinik,gerissen,ممزوق,Eine gerissene Sehne wurde wieder am Oberarmkopf angenäht.
+8,Klinik,der Oberarmkopf,رأس عظمة العضد,"Jawohl, vor sieben Wochen wurde eine gerissene Sehne wieder am Oberarmkopf angenäht."
+9,Klinik,die Außenseite,الناحية الخارجية (من برّه),"Ohne Kissen hängt der Arm jetzt wieder frei, aber ich bekomme ihn aus eigener Kraft noch kaum vom Körper weggehoben, und nachts zieht es noch manchmal an der Außenseite."
+10,Klinik,es zieht,فيه شد / بيتشد,Nachts zieht es noch manchmal an der Außenseite.
+11,Klinik,überwärmt,سخنة زيادة (سخونة موضعية),Ist die Schulter aktuell stark überwärmt?
+12,Klinik,der reißende Schmerz,ألم خاطف زي التمزق,"Ist die Schulter aktuell stark überwärmt, feuerrot oder haben Sie plötzlich einen reißenden Schmerz nach einer unbedachten Bewegung gespürt?"
+13,Klinik,reizfrei,من غير التهاب ولا تهيج,"Nein, ich habe mich strikt an das Hebeverbot gehalten, und die kleinen Narben sind völlig reizfrei."
+14,Untersuchung,die passive Beweglichkeit,الحركة السلبية (المعالج بيحرّك وإنت سايب),Die passive Beweglichkeit ist schon erstaunlich gut!
+15,Untersuchung,aktiv-assistiv,حركة مساعدة نشطة (إنت بتحاول وهو بيساعد),Laut Nachbehandlungsplan dürfen wir jetzt von rein passiver auf aktiv-assistive Bewegung übergehen.
+16,Untersuchung,das Gelenk gleitet,المفصل بيتزحلق / بيتحرك بسلاسة,"Ich bewege Ihren Arm jetzt ganz behutsam im Liegen, um zu prüfen, wie frei das Gelenk gleitet."
+17,Untersuchung,behutsam,بهدوء وبحرص,"Ich bewege Ihren Arm jetzt ganz behutsam im Liegen, um zu prüfen, wie frei das Gelenk gleitet."
+18,Untersuchung,loslassen,يسيّب,"Ich versuche, komplett loszulassen, auch wenn mir das Nichtstun schwerfällt."
+19,Untersuchung,die Beweglichkeitssteigerung,زيادة مدى الحركة,Unser Ziel ist jetzt die sanfte Beweglichkeitssteigerung ohne Zug auf die Naht.
+20,Untersuchung,der Zug auf die Naht,الشد على الخياطة,Unser Ziel ist jetzt die sanfte Beweglichkeitssteigerung ohne Zug auf die Naht.
+21,Therapie,einwachsen,يثبت / ينمو جوه العضم,Die angenähte Sehne wächst gerade erst fest in den Knochen ein.
+22,Therapie,der Rebstock,شتلة العنب,Die Sehne ist wie ein frisch gepflanzter Rebstock im Weinberg.
+23,Therapie,Wurzeln schlagen,تضرب جذور,Der Rebstock muss erst tiefe Wurzeln schlagen.
+24,Therapie,die Traubenlast,حمل العنب,Erst dann trägt der Rebstock Sturm und Traubenlast.
+25,Therapie,die geführte Bewegung,حركة موجهة (المعالج بيقودها),Wir üben heute geführte Bewegungen auf dem Tisch mit einem Gleittuch und mobilisieren Ihr Schulterblatt.
+26,Therapie,das Gleittuch,قماشة بتزحلق (بتسهّل حركة الذراع على الترابيزة),Wir üben heute geführte Bewegungen auf dem Tisch mit einem Gleittuch und mobilisieren Ihr Schulterblatt.
+27,Therapie,das Schulterblatt mobilisieren,نحرّك لوح الكتف,Wir mobilisieren Ihr Schulterblatt.
+28,Therapie,das Tragen von Eimern,شيل الجرادل,Aktives Heben gegen die Schwerkraft oder das Tragen von Eimern bleibt noch mindestens fünf Wochen streng tabu.
+29,Arbeit,der Winzer,صانع النبيذ,"Als Winzer fällt es mir wahnsinnig schwer, im Weinberg nur zuzuschauen."
+30,Arbeit,der Weinberg,الكروم,"Als Winzer fällt es mir wahnsinnig schwer, im Weinberg nur zuzuschauen."
+31,Arbeit,aus eigener Kraft,بقوتي لوحدي,"Ohne Kissen hängt der Arm jetzt wieder frei, aber ich bekomme ihn aus eigener Kraft noch kaum vom Körper weggehoben, und nachts zieht es noch manchmal an der Außenseite."
+32,Arbeit,frei hängen,سايبة ومتدلدلة,Ohne Kissen hängt der Arm wieder frei.
+33,Arbeit,der Alltag,يومك العادي / الحياة اليومية,Wie geht es Ihnen jetzt in der ersten Woche ohne Kissen im Alltag?
+34,Arbeit,vorbildlich,ممتاز (مثال يحتذى بيه),Das ist vorbildlich.

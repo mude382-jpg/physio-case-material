@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das Läuferknie,ركبة العدّاء (ألم الجانب الخارجي للركبة من كتر الجري),Mein Läuferknie rechts macht mich wahnsinnig
+2,Klinik,wahnsinnig machen,يجنّن الواحد / يهيّجه,Mein Läuferknie rechts macht mich wahnsinnig
+3,Klinik,das Zeitfenster,الفترة الزمنية اللي الألم بيظهر فيها,Dieses typische Zeitfenster
+4,Klinik,typisch,معتاد / مميز للحالة دي,Dieses typische Zeitfenster
+5,Klinik,es sticht / stechen,وجع ناخز زي الإبرة,an zu stechen
+6,Klinik,abbrechen,يقطع الجري / يوقفه,bis ich abbrechen muss
+7,Klinik,das Ziehen,شد / سحب,Spürst du das Ziehen auch beim Bergablaufen?
+8,Klinik,bergab,في النزلة / نازل,"Ja, bergab geht es fast gar nicht"
+9,Klinik,der Gelenkspalt,خط المفصل (الفرجة بين العضمين),außen am Gelenkspalt
+10,Klinik,die Außenseite,الجانب الخارجي,Statt die Außenseite mit der Faszienrolle
+11,Anatomie,die Kniescheibe,صابونة الركبة,außen an der Kniescheibe
+12,Anatomie,die seitliche Hüftmuskulatur,عضلات الورك الجانبية,deine seitliche Hüftmuskulatur ermüdet
+13,Anatomie,ermüden,يتعب / ينهك,seitliche Hüftmuskulatur ermüdet
+14,Anatomie,das Becken,الحوض,dann kippt das Becken leicht ab
+15,Anatomie,abkippen,يميل / يقع لجهة,kippt das Becken leicht ab
+16,Anatomie,nach innen wandern,يتجه لجوه,das Knie wandert nach innen
+17,Anatomie,der Faszienstreifen,الشريط اللفافي (الإليوتيبال),der Faszienstreifen reibt außen am Knochen
+18,Anatomie,reiben,يحتك,reibt außen am Knochen
+19,Anatomie,der Knochen,العضم,reibt außen am Knochen
+20,Anatomie,der seitliche Gesäßmuskel,عضلة المؤخرة الجانبية (الجلوتيال),deinen seitlichen Gesäßmuskeln
+21,Anatomie,der Spanngurt,حزام شد / حزام ربط,wie ein Spanngurt
+22,Anatomie,der Mast,السارية / العمود,der den Mast gerade hält
+23,Anatomie,nach innen einknicken,يتلوى / ينثني لجوه,damit das Bein weniger nach innen einknickt
+24,Therapie,die Faszienrolle,أسطوانة الفاشيا (الرول),mit der Faszienrolle
+25,Therapie,plattwalzen (plattzuwalzen),يفرد / يدعك بقوة لحد ما يفلطح,brutal plattzuwalzen
+26,Therapie,brutal,بعنف / بقسوة,brutal plattzuwalzen
+27,Therapie,Kraft aufbauen,يبني قوة,bauen wir heute erst mal gezielt Kraft
+28,Therapie,gezielt,بشكل مستهدف / مقصود,erst mal gezielt Kraft
+29,Therapie,nachhaltig,بيفضل / مستدام,Klingt viel nachhaltiger
+30,Therapie,die schmerzende Stelle,المكان اللي بيوجع,auf die schmerzende Stelle zu rollen
+31,Therapie,blind rollen,يدعك على العميان من غير تفكير,einfach nur blind auf die schmerzende Stelle
+32,Lauftraining,die Schrittfrequenz,معدل الخطوات في الدقيقة (الكادنس),leicht die Schrittfrequenz
+33,Lauftraining,das Lauftraining,تدريب الجري,erhöhen im Lauftraining leicht
+34,Beratung,erst mal,الأول / مبدئياً,bauen wir heute erst mal gezielt

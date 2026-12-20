@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,der Neurologe,دكتور المخ والأعصاب,Mein Neurologe hat Migräne ausgeschlossen
+2,Rezept,die Migräne,المايجريـن (الصداع النصفي),Mein Neurologe hat Migräne ausgeschlossen
+3,Rezept,ausschließen,يستبعد,hat Migräne ausgeschlossen und 'zervikogenen
+4,Rezept,aufschreiben,يكتب في التقرير,aufgeschrieben – der Schmerz zieht
+5,Rezept,der zervikogene Kopfschmerz,صداع عنقي المنشأ,'zervikogenen Kopfschmerz' aufgeschrieben
+6,Klinik,der Nackenansatz,أصل الرقبة تحت مؤخرة الراس,rechts vom Nackenansatz über das Ohr bis hinter die Stirn
+7,Klinik,die Stirn,الجبهة,"bis hinter die Stirn, sobald ich länger"
+8,Klinik,einseitig,في ناحية واحدة,Genau diese einseitige Schmerzbahn vom Hinterkopf
+9,Klinik,die Schmerzbahn,مسار الألم,diese einseitige Schmerzbahn vom Hinterkopf bis zur Stirn
+10,Klinik,der Hinterkopf,مؤخرة الراس,vom Hinterkopf bis zur Stirn ist typisch für
+11,Klinik,die Halswirbel,فقرات الرقبة,"typisch für die oberen drei Halswirbel, weil"
+12,Klinik,der Nervenkern,مركز العصب,weil deren Nervenkerne im Hirnstamm direkt
+13,Klinik,der Hirnstamm,جذع المخ,Nervenkerne im Hirnstamm direkt neben den
+14,Klinik,der Gesichtsnerv,عصب الوش,neben den Gesichts- und Stirnnerven liegen
+15,Klinik,schwindelig,دوخة / دوّار,Wird Ihnen denn dabei schwindelig oder kribbelt ein Arm?
+16,Klinik,kribbeln,يحس بتنميل,schwindelig oder kribbelt ein Arm?
+17,Klinik,zäh,ماسك وصعب يفك (ألم),"es ist einfach ein zäher, ziehender Schmerz"
+18,Untersuchung,der Zug am Hinterkopf,الشد من مؤخرة الراس,Schon beim leichten Zug am Hinterkopf lässt der Druck
+19,Untersuchung,der Druck hinter dem Auge,الضغط اللي ورا العين,lässt der Druck hinter dem rechten Auge spürbar nach
+20,Untersuchung,spürbar nachlassen,يقل بشكل ملحوظ,spürbar nach!
+21,Untersuchung,das Hinterhaupt,مؤخرة الجمجمة,direkt unter dem Hinterhaupt mit sanfter Traktion
+22,Therapie,die Traktion,الشد (تراكشن),mit sanfter Traktion und Wärmeanwendung
+23,Therapie,die Wärmeanwendung,التدفئة / الكمادات السخنة,mit sanfter Traktion und Wärmeanwendung – wie das Lockern
+24,Therapie,das kleine Gelenk,المفصل الصغير,zuerst die kleinen Gelenke und Tiefenmuskeln
+25,Therapie,die Tiefenmuskeln,العضلات العميقة,die kleinen Gelenke und Tiefenmuskeln direkt unter dem
+26,Therapie,lockern,يفك / يرخي,wie das Lockern eines zu eng sitzenden Stirnbands
+27,Therapie,das Stirnband,حزام الجبهة,eines zu eng sitzenden Stirnbands – und kräftigen
+28,Therapie,kräftigen,يقوّي,und kräftigen danach Ihre tiefen vorderen Halsbeuger
+29,Therapie,die tiefen vorderen Halsbeuger,عضلات الرقبة الأمامية العميقة,"Ihre tiefen vorderen Halsbeuger, damit der Kopf am Monitor"
+30,Alltag,der Bildschirm,الشاشة,auf die Tabellen am Bildschirm starre!
+31,Alltag,die Tabellen,الجداول,auf die Tabellen am Bildschirm starre!
+32,Alltag,starren,يبصّ ويبحلق,am Bildschirm starre!
+33,Alltag,der Monitor,شاشة الكمبيوتر,damit der Kopf am Monitor nicht mehr nach vorne kippt
+34,Alltag,nach vorne kippen,يميل لقدام,nicht mehr nach vorne kippt.

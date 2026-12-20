@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,das patellofemorale Schmerzsyndrom,متلازمة ألم الصابونة (ألم مقدمة الركبة),patellofemorales Schmerzsyndrom links
+2,Klinik,der vordere Knieschmerz,ألم مقدمة الركبة,Vorderer Knieschmerz bei langem Sitzen
+3,Klinik,das Kino-Zeichen,علامة السينما (الألم اللي بييجي بعد القعدة الطويلة),Dieses sogenannte Kino-Zeichen ist ganz typisch
+4,Klinik,das Brennen,الحرقة / إحساس حرقان,es ist einfach nur dieses dumpfe Brennen vorne
+5,Klinik,dumpf,مبهم / خفيف (ألم مش حاد),dieses dumpfe Brennen vorne
+6,Klinik,einklemmen,يزنق (الركبة تتزنق),Klemmt das Knie denn manchmal richtig ein
+7,Klinik,anschwellen,يتورم,oder schwillt es dick an?
+8,Klinik,der Meniskus,الغضروف الهلالي,dann ist der Meniskus ruhig
+9,Anatomie,die Kniescheibe,صابونة الركبة,brennt es direkt hinter der Kniescheibe
+10,Anatomie,die Knorpelrinne,مجرى الغضروف اللي بتقعد فيه الصابونة,fest in ihre Knorpelrinne gedrückt
+11,Anatomie,die Hüftmuskeln,عضلات الحوض,die Hüft- und Oberschenkelmuskeln
+12,Anatomie,die Oberschenkelmuskeln,عضلات الفخذ,die Hüft- und Oberschenkelmuskeln
+13,Anatomie,der innere Oberschenkel,الفخذ من الداخل,und den inneren Oberschenkel
+14,Anatomie,die äußere Hüftmuskulatur,عضلات الحوض الخارجية,gezielt deine äußere Hüftmuskulatur
+15,Anatomie,die Hüfte,الحوض,Dass die Hüfte steuert
+16,Untersuchung,der Schlitten,الزحليقة (تشبيه لحركة الصابونة في المجرى),wie ein Schlitten fest in ihre Knorpelrinne
+17,Untersuchung,mittig führen,يمسكها في النص بالظبط,sie nicht sauber mittig führen
+18,Untersuchung,schief laufen,تمشي مايلة,ob die Kniescheibe schief läuft
+19,Therapie,kräftigen,يقوّي,kräftigen wir heute gezielt
+20,Therapie,der Zügel,حزام / لجام (تشبيه لعضلتين بيمسكوا الصابونة),wie zwei Zügel
+21,Therapie,die Rinne,المجرى,in der Mitte der Rinne halten
+22,Therapie,die tiefe Kniebeuge,القرفصاء العميق,mit tiefen Kniebeugen
+23,Therapie,quälen,يعذّب / يرهق,Statt das Knie jetzt mit tiefen Kniebeugen zu quälen
+24,Therapie,reiben,يحك,reibt es an einer Seite
+25,Alltag,die Vorlesung,المحاضرة,nach zwei Stunden Vorlesung im Hörsaal
+26,Alltag,der Hörsaal,المدرج / القاعة الكبيرة,zwei Stunden Vorlesung im Hörsaal
+27,Alltag,das Treppenruntergehen,نزول السلالم,beim Treppenruntergehen brennt es
+28,Alltag,das Spazierengehen,المشي / التمشية,beim Spazierengehen gar nicht weh
+29,Alltag,die Architekturstudentin,طالبة هندسة معمارية,(Architekturstudentin)
+30,Alltag,der Orthopäde,دكتور العظام,Mein Orthopäde hat
+31,Alltag,aufschreiben,يكتب (في التقرير),'patellofemorales Schmerzsyndrom links' aufgeschrieben
+32,Alltag,wehtun,يوجع,tut mir das Knie beim Spazierengehen gar nicht weh
+33,Alltag,das Knie,الركبة,tut mir das Knie beim Spazierengehen
+34,Alltag,angewinkelt,مثنية (الركبة بزاوية كبيرة),Bei stark angewinkeltem Knie

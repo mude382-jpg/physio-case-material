@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,chronisch,مزمن,Chronische funktionelle Sprunggelenksinstabilität
+2,Klinik,die Sprunggelenksinstabilität,عدم استقرار الكاحل,Chronische funktionelle Sprunggelenksinstabilität
+3,Klinik,das Sprunggelenk,مفصل الكاحل,mit dem linken Sprunggelenk umgeknickt
+4,Klinik,umknicken,يتلوّى (الكاحل),dreimal innerhalb eines Jahres mit dem linken Sprunggelenk umgeknickt
+5,Klinik,die Distorsion,الالتواء,Nach mehreren Distorsionen
+6,Klinik,reißen,يتمزق,obwohl nichts gerissen war
+7,Klinik,die Schwellung,ورم,Hast du aktuell Schwellung oder Schmerzen im Gelenk?
+8,Klinik,der Schmerz,ألم,Hast du aktuell Schwellung oder Schmerzen im Gelenk?
+9,Klinik,schmerzfrei,من غير ألم,"Nee, schmerzfrei ist es komplett"
+10,Klinik,wackelig,متقلقل / مش ثابت,es fühlt sich nur wackelig an
+11,Untersuchung,der Einbeinstand,الوقوف على رجل واحدة,Wir starten im Einbeinstand auf der weichen Matte
+12,Untersuchung,die weiche Matte,الماة الطرية,im Einbeinstand auf der weichen Matte mit kleinen Ballwürfen
+13,Untersuchung,der Ballwurf,رمية الكرة,mit kleinen Ballwürfen
+14,Untersuchung,auf einem Bein landen,ينزل على رجل واحدة,sobald ich auf einem Bein lande
+15,Untersuchung,die Tiefensensoren,مستقبلات الإحساس العميق,reagieren die kleinen Tiefensensoren in den Gelenkbändern oft zu langsam
+16,Untersuchung,die Gelenkbänder,أربطة المفصل,die kleinen Tiefensensoren in den Gelenkbändern
+17,Untersuchung,der Wadenbeinmuskel,عضلة الشظية (برا),die Wadenbeinmuskeln außen spannen dann erst an
+18,Therapie,das Balancetraining,تدريب التوازن,Sensomotorisches Balancetraining
+19,Therapie,sensomotorisch,حسّي-حركي,Sensomotorisches Balancetraining
+20,Therapie,das Frühwarnsystem,نظام الإنذار المبكر,wecken wir heute genau dieses schnelle Frühwarnsystem wieder auf
+21,Therapie,gegensteuern,يعمل تصحيح مضاد,blitzschnell gegensteuern
+22,Therapie,der Airbag,الإيرباج (الوسادة الهوائية),wie ein schneller Airbag
+23,Therapie,die Fußmuskeln,عضلات القدم,damit deine Fußmuskeln wie ein schneller Airbag
+24,Therapie,nach außen kippen,يميل للخارج,sobald der Fuß leicht nach außen kippt
+25,Therapie,anspannen,يتقلّص / يتشد,spannen dann erst an
+26,Sport,die Basketballspielerin,لاعبة كرة سلة,Basketballspielerin
+27,Sport,innerhalb eines Jahres,في خلال سنة,dreimal innerhalb eines Jahres
+28,Sport,die Bordsteinkante,حافة الرصيف,sogar einfach auf einer kleinen Bordsteinkante
+29,Sport,den Ball fangen,يمسك الكرة,Sobald ich den Ball fangen muss
+30,Sport,das Fußgelenk,مفصل القدم,wie das Fußgelenk hochkonzentriert mitarbeitet
+31,Alltag,mitarbeiten,يشتغل معاك / يشارك,hochkonzentriert mitarbeitet
+32,Alltag,hochkonzentriert,بتركيز عالي,hochkonzentriert mitarbeitet
+33,Alltag,das Gelenk,المفصل,Schwellung oder Schmerzen im Gelenk
+34,Alltag,die Sportmedizin,الطب الرياضي,Sprunggelenk & Sportmedizin

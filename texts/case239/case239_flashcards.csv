@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,Morbus Parkinson,مرض باركنسون,Morbus Parkinson / Sturzangst & Starthemmung im engen Badezimmer
+2,Klinik,die Starthemmung,تجمّد/تعطّل بداية الحركة,Sturzangst & Starthemmung im engen Badezimmer
+3,Klinik,die Sturzangst,الخوف من السقوط,Morbus Parkinson / Sturzangst & Starthemmung im engen Badezimmer
+4,Klinik,wie angewurzelt stehen bleiben,يفضل واقف كأنه متسمّر في الأرض,im engen Badezimmer bleiben Sie vor der Dusche plötzlich wie angewurzelt stehen
+5,Klinik,die Blockade,القفل اللي بيمنع الحركة,löst sich die Blockade ja sofort
+6,Klinik,"die Angst, rückwärts umzukippen",الخوف من إنه يقع لورا,"ich bekomme sofort Angst, rückwärts umzukippen"
+7,Klinik,der Reflex,ردّ الفعل,Enge Räume lösen bei Parkinson oft genau diesen Reflex aus
+8,Klinik,enge Räume,الأماكن الضيقة,Enge Räume lösen bei Parkinson oft genau diesen Reflex aus
+9,Anamnese,die Tochter,البنت,Ihre Tochter meinte vorhin
+10,Anamnese,das Wohnzimmer,الصالة (قعدة البيت),zu Hause klappt das Gehen im Wohnzimmer super
+11,Anamnese,das Badezimmer,الحمام,im engen Badezimmer bleiben Sie vor der Dusche plötzlich wie angewurzelt stehen
+12,Anamnese,die Dusche,الدش,eine rutschfeste Matte in der Dusche
+13,Anamnese,sich umdrehen,يلف حول نفسه,sobald es eng wird und ich mich umdrehen muss
+14,Anamnese,das Loslaufen,البدء في المشي,nur das Loslaufen von der Tür bis zur Dusche klemmt jedes Mal
+15,Anamnese,von der Tür bis zur Dusche,من الباب لحد الدش,von der Tür bis zur Dusche klemmt jedes Mal
+16,Anamnese,keinen Millimeter mehr rühren,مش بيتحرك ولا مليم,rühren sich meine Füße keinen Millimeter mehr
+17,Therapie,der Rhythmus-Trick,حيلة الإيقاع,Dann probieren wir heute unseren Rhythmus-Trick
+18,Therapie,ruhig stehen bleiben,يفضل واقف ساكن بهدوء,bleiben Sie kurz ruhig stehen
+19,Therapie,ausatmen,يطلّع النفس,atmen aus
+20,Therapie,das Gewicht schaukeln,يرجّح الوزن,schaukeln das Gewicht einmal kräftig von links nach rechts
+21,Therapie,von links nach rechts,من الشمال لليمين,einmal kräftig von links nach rechts
+22,Therapie,im Takt marschieren,يمشي على الإيقاع,mit großen Schritten los
+23,Therapie,mit großen Schritten,بخطوات واسعة,mit großen Schritten los
+24,Therapie,laut mitzählen,يعدّ بصوت عالي,und laut mitzähle
+25,Therapie,das Standbein entlasten,يخفّف الحمل عن الرجل الثابتة,Weil das seitliche Schaukeln erst das Standbein entlastet
+26,Therapie,frei nach vorne schwingen,يطلع لقدام بحرية,damit das andere Bein überhaupt frei nach vorne schwingen kann
+27,Alltag,der Haltegriff,المساكة,"Ja, Haltegriffe sind montiert"
+28,Alltag,die Haltegriffe an der Wand,مساكات على الحيطة,Haben Sie denn schon Haltegriffe an der Wand
+29,Alltag,die rutschfeste Matte,السجادة مانعة الانزلاق,eine rutschfeste Matte in der Dusche
+30,Alltag,die Klebestreifen,الشرايط اللاصقة,drei bunte Klebestreifen als Schrittmarkierung
+31,Alltag,die Schrittmarkierung,علامات الخطوات,als Schrittmarkierung auf die Fliesen
+32,Alltag,die Fliesen,البلاط,auf die Fliesen
+33,Alltag,kleben,يلزق,kleben Sie sich im Bad zusätzlich drei bunte Klebestreifen
+34,Alltag,im Bad,في الحمام,zu Hause kleben Sie sich im Bad zusätzlich drei bunte Klebestreifen als Schrittmarkierung auf die Fliesen

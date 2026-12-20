@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Multiple Sklerose (MS),التصلب المتعدد (المرض نفسه),Das passiert bei Multiple Sklerose ganz häufig
+2,Klinik,der Schub,النوبة (نوبة نشاط المرض),war das mit großer Sicherheit kein neuer Schub
+3,Klinik,der MS-Schub,نوبة التصلب المتعدد,ist das schon wieder ein neuer MS-Schub?
+4,Klinik,das Uhthoff-Phänomen,ظاهرة أوثوف (أعراض مؤقتة بترجع مع الحرارة),sondern das sogenannte Uhthoff-Phänomen
+5,Klinik,die Nervenbahn,مسار عصبي,leiten die vorgeschädigten Nervenbahnen einfach vorübergehend langsamer
+6,Klinik,vorgeschädigt,متضرر من قبل (من نوبات قديمة),die vorgeschädigten Nervenbahnen
+7,Klinik,die Nervenhülle,غلاف العصب (الميالين),weil erwärmte Nervenhüllen wie ein leicht überhitztes WLAN-Kabel langsamer funken
+8,Klinik,die Wärme,الحرارة / الدفء,bei Wärme leiten die vorgeschädigten Nervenbahnen
+9,Klinik,die Kühle,البرودة,sobald wieder Kühle da ist
+10,Klinik,erwärmt,مسخّن / دافي,weil erwärmte Nervenhüllen
+11,Symptom,zittern,يرتعش,mein linkes Bein hat total gezittert
+12,Symptom,geradeaus laufen,يمشي في خط مستقيم,konnte ich plötzlich kaum noch geradeaus laufen
+13,Symptom,das Gleichgewicht,التوازن,gezielt Ihr Gleichgewicht
+14,Symptom,das Abkühlen,التبريد,Wenn es nach dem Abkühlen wieder verschwunden ist
+15,Symptom,verschwinden,يختفي,nach dem Abkühlen wieder verschwunden ist
+16,Symptom,vorübergehend,مؤقت,einfach vorübergehend langsamer
+17,Symptom,sich normalisieren,يرجع طبيعي,Hat es sich nach einer Stunde Ruhe wieder normalisiert?
+18,Symptom,die Ruhe,الراحة,nach einer Stunde Ruhe
+19,Symptom,die Sicherheit (mit großer Sicherheit),التأكد (بدرجة كبيرة من التأكد),war das mit großer Sicherheit kein neuer Schub
+20,Alltag,die heiße Dusche,الدش السخن,Nach einer heißen Dusche konnte ich plötzlich kaum noch geradeaus laufen
+21,Alltag,der Schreck,الخضة / الفزعة,Ich hab gestern einen riesigen Schreck bekommen
+22,Alltag,gestern,امبارح,Ich hab gestern einen riesigen Schreck bekommen
+23,Alltag,das Wohnzimmer,الصالة,nach einer Stunde im kühlen Wohnzimmer
+24,Alltag,wie vorher,زي الأول,war alles wieder wie vorher
+25,Alltag,die Kühlweste,السترة المبردة,vor dem Sport ziehen Sie sich einfach eine leichte Kühlweste an
+26,Alltag,der Sport,الرياضة,vor dem Sport ziehen Sie sich einfach eine leichte Kühlweste an
+27,Alltag,der kühle Raum,المكان البارد,hier im angenehm kühlen Raum
+28,Alltag,einen Stein vom Herzen nehmen,يشيل حمل كبير من على القلب,nimmt mir einen riesigen Stein vom Herzen
+29,Therapie,gezielt trainieren,يتدرب بشكل مستهدف,trainieren wir heute hier im angenehm kühlen Raum gezielt Ihr Gleichgewicht
+30,Therapie,das WLAN-Kabel,سلك الواي فاي (تشبيه للعصب),wie ein leicht überhitztes WLAN-Kabel
+31,Therapie,überhitzt,مسخّن زيادة,wie ein leicht überhitztes WLAN-Kabel
+32,Therapie,die Verbindung,الوصلة / الاتصال العصبي,läuft die Verbindung sofort wieder stabil
+33,Therapie,stabil,ثابت,läuft die Verbindung sofort wieder stabil
+34,Therapie,häufig,كتير / شائع,Das passiert bei Multiple Sklerose ganz häufig

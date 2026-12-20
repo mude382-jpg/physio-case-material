@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Krücken,العكاز (السند اللي بيتشال تحت الإبط),Endlich darf ich die Krücken im Haus weglassen
+2,Klinik,die Knorpel-OP,عملية الغضروف,acht Wochen nach der Knorpel-OP im rechten Sprunggelenk
+3,Klinik,das Sprunggelenk,مفصل الكاحل,ich fasse vorsichtig ans Sprunggelenk
+4,Klinik,der Knöchel,الكاحل (العضم البارز),Wird der Knöchel denn abends heiß oder richtig dick?
+5,Klinik,geschwollen,متورم,nur ein ganz kleines bisschen geschwollen
+6,Klinik,die Einstichstellen,فتحات المنظار/الخياطة الصغيرة,rund um die kleinen Einstichstellen
+7,Klinik,der Knorpel,الغضروف,Der neu eingewachsene Knorpel ist jetzt noch empfindlich
+8,Klinik,die Osteochondrosis dissecans,التهاب عظمي غضروفي مفتّت (قطعة غضروف وعضم بتفصل),Osteochondrosis-dissecans-OP
+9,Untersuchung,die Kante,حرف / طرف الحاجة,Setzen Sie sich mal bitte hier auf die Kante
+10,Untersuchung,fassen (an etwas),يمسك / يحط إيده على,ich fasse vorsichtig ans Sprunggelenk
+11,Untersuchung,testen,يختبر / يقيس,"und teste, wie weit sich der Fuß"
+12,Untersuchung,ohne Druck,من غير ضغط,wie weit sich der Fuß ohne Druck nach oben ziehen lässt
+13,Untersuchung,nach oben ziehen,يسحب لفوق,ohne Druck nach oben ziehen lässt
+14,Therapie,weglassen,يستغنى عن / يبطل يستخدم,Endlich darf ich die Krücken im Haus weglassen
+15,Therapie,das Runterspringen,النط من فوق,Das Runterspringen von der Ladefläche lassen wir auf jeden Fall noch lange weg
+16,Therapie,die Ladefläche,صندوق التحميل بتاع العربية,Runterspringen von der Ladefläche
+17,Therapie,die Laderampe,رامب التحميل,beim Runtersteigen von der Laderampe
+18,Therapie,das Abrollen,تدحرج القدم / لفها على الأرض,Wir trainieren heute das weiche Abrollen auf der Matte
+19,Therapie,die Matte,السجادة,das weiche Abrollen auf der Matte
+20,Therapie,rückwärts absteigen,ينزل على ورا,steigen Sie vorerst konsequent rückwärts über die Trittstufen ab
+21,Therapie,die Trittstufe,درجة السلم / السلم الصغير,über die Trittstufen ab
+22,Therapie,durchhärten,يقسى تمامًا / يجف للآخر,der erst komplett durchhärten muss
+23,Alltag,der Schritt,الخطوة,fühlt sich jeder Schritt ohne Stützen schon fast normal an
+24,Alltag,die Stützen,السند / العكاز,jeder Schritt ohne Stützen
+25,Alltag,flüssig,سلس / ماشي طبيعي,Das sieht ja schon richtig flüssig aus
+26,Alltag,gemütlich gehen,يمشي على راحته,"Solange ich gemütlich gehe, merk ich fast nichts"
+27,Alltag,merken,يحس / يلاحظ,merk ich fast nichts
+28,Alltag,der Estrich,أرضية أسمنت / سيراميك أسمنتي,wie frisch verlegter Estrich
+29,Alltag,empfindlich,حساس / بيتألم بسرعة,ist jetzt noch empfindlich
+30,Beruf,der Lieferwagen,عربية التوصيل,Ich fahre beruflich einen großen Lieferwagen
+31,Beruf,der Paketfahrer,سايق توصيل الطلبات,(Postbote / Paketfahrer)
+32,Beruf,überlegen,يفكر / يحسب,überlege ich mir noch dreimal
+33,Beruf,aufsetzen,يحط القدم على الأرض,wie ich den Fuß aufsetze
+34,Beruf,stauchen,يلوي / يجهد المفصل بالضغط,damit nichts staucht

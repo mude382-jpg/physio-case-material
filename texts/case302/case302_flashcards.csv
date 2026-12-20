@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Sport,der Tennis-Aufschlag,الإرسال في التنس,Beim Tennis-Aufschlag sticht es mir neuerdings hinten tief in der rechten Schulter
+2,Sport,der Schläger,المضرب,sobald ich den Schläger weit nach hinten aushole
+3,Sport,ausholen,يرجّع المضرب لورا (مرحلة التحضير للضربة),sobald ich den Schläger weit nach hinten aushole
+4,Sport,der Überkopfsportler,لاعب رياضة بتشتغل فوق الرأس,Genau das nennt man bei Überkopfsportlern ein GIRD-Syndrom
+5,Sport,die Abbremsbewegung,حركة الفرملة (توقيف الدراع بعد الضربة),Durch die tausenden Abbremsbewegungen beim Schlag
+6,Sport,der Aufschlag,الإرسال,damit der Oberarmkopf beim Aufschlag wieder sauber in der Pfannenmitte dreht
+7,Klinik,der Sportarzt,دكتور الرياضة,der Sportarzt meinte
+8,Klinik,stechen (es sticht),وخزة / بيوخز,Beim Tennis-Aufschlag sticht es mir neuerdings hinten tief
+9,Klinik,neuerdings,من قريب / بقى جديد,sticht es mir neuerdings hinten tief
+10,Klinik,die Schulter,الكتف,hinten tief in der rechten Schulter
+11,Klinik,das Impingement,الاصطدام / الانحصار,es sei ein inneres Impingement
+12,Klinik,die Kapsel,المحفظة (غلاف المفصل),durch eine verkürzte hintere Kapsel
+13,Klinik,verkürzt,متقصر / قصير ومشدود,durch eine verkürzte hintere Kapsel
+14,Klinik,kribbeln,نمنمة / تنميل,Kribbelt es denn manchmal in den Fingern?
+15,Klinik,die Finger,الصوابع,Kribbelt es denn manchmal in den Fingern?
+16,Klinik,das Einklemmen,الانحصار / التزنيق,hört dieses Einklemmen hinten beim Ausholen also von selbst auf
+17,Klinik,von selbst aufhören,يخف لوحده من غير تدخل,hört dieses Einklemmen hinten beim Ausholen also von selbst auf
+18,Diagnose,das GIRD-Syndrom,متلازمة GIRD (نقص الدوران الداخلي للكتف),Genau das nennt man bei Überkopfsportlern ein GIRD-Syndrom
+19,Diagnose,die hintere Gelenkkapsel,محفظة المفصل الخلفية,verdickt sich die hintere Gelenkkapsel
+20,Diagnose,sich verdicken,يتخن / يتسمك,verdickt sich die hintere Gelenkkapsel
+21,Diagnose,der Oberarmkopf,رأس عظمة العضد,schiebt den Oberarmkopf beim Ausholen nach hinten oben
+22,Diagnose,die Gelenklippe,شفة المفصل (الجلينويد),nach hinten oben gegen die Gelenklippe
+23,Diagnose,die Pfannenmitte,وسط تجويف المفصل,wieder sauber in der Pfannenmitte dreht
+24,Untersuchung,nach innen drehen,يلف لجوه (دوران داخلي),kaum noch nach innen drehen kann
+25,Untersuchung,im Vergleich zu links,لو قارنّاه بالشمال,"ich merke nur, dass ich den rechten Arm im Vergleich zu links kaum noch nach innen drehen kann"
+26,Untersuchung,kaum noch,بالعافية / بالكاد,kaum noch nach innen drehen kann
+27,Therapie,dehnen,يمدد / يشد,Dann dehnen wir heute gezielt Ihre hintere Schulterkapsel
+28,Therapie,gezielt,بشكل مستهدف,Dann dehnen wir heute gezielt
+29,Therapie,der Sleeper-Stretch,تمرين سليبَر سترتش (تمدية وإنت نايم على جنبك),mit dem sogenannten Sleeper-Stretch in Seitenlage
+30,Therapie,die Seitenlage,وضع النوم على الجنب,mit dem sogenannten Sleeper-Stretch in Seitenlage
+31,Therapie,das Lockern,تفكيك / إرخاء,wie das Lockern eines zu straffen Scharniers
+32,Therapie,das Scharnier,المفصلة (بتاعة الباب),wie das Lockern eines zu straffen Scharniers
+33,Therapie,nachgeben,يلين / يستجيب,Wenn die hintere Kapsel wieder nachgibt
+34,Therapie,straff,مشدود / متوتر,eines zu straffen Scharniers

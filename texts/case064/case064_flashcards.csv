@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,die Verordnung,الروشتة / إحالة الدكتور,Sie kommen auf Verordnung Ihres Zahnarztes wegen Beschwerden am rechten Kiefergelenk zu uns?
+2,Anamnese,der Zahnarzt,دكتور الأسنان,Sie kommen auf Verordnung Ihres Zahnarztes wegen Beschwerden am rechten Kiefergelenk zu uns?
+3,Anamnese,die Wurzelbehandlung,حشو العصب,"Ja genau, vor drei Wochen hatte ich eine fast zweistündige Wurzelbehandlung, bei der ich den Mund extrem weit offen halten musste."
+4,Anamnese,den Mund weit offen halten,يفضل فاتح بقه على آخره,"Ja genau, vor drei Wochen hatte ich eine fast zweistündige Wurzelbehandlung, bei der ich den Mund extrem weit offen halten musste."
+5,Anamnese,die Beschwerden,الشكوى / الأعراض,Sie kommen auf Verordnung Ihres Zahnarztes wegen Beschwerden am rechten Kiefergelenk zu uns?
+6,Anamnese,das Kiefergelenk,مفصل الفك,Sie kommen auf Verordnung Ihres Zahnarztes wegen Beschwerden am rechten Kiefergelenk zu uns?
+7,Anamnese,die Wange,الخد,Seitdem tut mir beim Kauen von härterem Brot die rechte Wange und der obere Nacken weh.
+8,Anamnese,der obere Nacken,أعلى الرقبة,Seitdem tut mir beim Kauen von härterem Brot die rechte Wange und der obere Nacken weh.
+9,Anamnese,das Knacken,الطقطقة,"Haben Sie zusätzlich ein lautes Knacken, eine plötzliche Mundsperre oder starke Ohrenschmerzen bemerkt?"
+10,Anamnese,die Mundsperre,قفل الفم المفاجئ,"Haben Sie zusätzlich ein lautes Knacken, eine plötzliche Mundsperre oder starke Ohrenschmerzen bemerkt?"
+11,Anamnese,die Ohrenschmerzen,وجع الودان,"Nein, weder Knacken noch Ohrenschmerzen"
+12,Anamnese,der Muskelkater,شد عضلي بعد مجهود,als hätte ich einen dauerhaften Muskelkater im Kiefer
+13,Klinik,die Kaumuskulatur,عضلات المضغ,So langes Offenhalten überdehnt die Kaumuskulatur und die kleinen Gelenkkapseln oft ordentlich.
+14,Klinik,die Gelenkkapsel,كبسولة المفصل,So langes Offenhalten überdehnt die Kaumuskulatur und die kleinen Gelenkkapseln oft ordentlich.
+15,Klinik,überdehnen,يتمدّد زيادة عن اللازم,So langes Offenhalten überdehnt die Kaumuskulatur und die kleinen Gelenkkapseln oft ordentlich.
+16,Klinik,die Gelenkblockade,انسداد المفصل,"Gut, dann liegt keine mechanische Gelenkblockade vor."
+17,Klinik,der Kaumuskel,عضلة المضغ,Der große Kaumuskel hat nach der langen Überdehnung beim Zahnarzt auf Schutzspannung geschaltet
+18,Klinik,die Schutzspannung,الشد الوقائي,Der große Kaumuskel hat nach der langen Überdehnung beim Zahnarzt auf Schutzspannung geschaltet
+19,Klinik,sich verkrampfen,يتشنّج,als hätte sich der Muskel vor Schreck verkrampft
+20,Klinik,die Verkrampfung,التشنّج,"Unser Ziel ist es, diese Verkrampfung behutsam zu lösen"
+21,Klinik,lockerlassen,يرتخي ويسيب,und traut sich jetzt nicht mehr lockerzulassen
+22,Untersuchung,die Beweglichkeit,مدى الحركة,Ich prüfe jetzt die Beweglichkeit Ihrer oberen Halswirbelsäule
+23,Untersuchung,die obere Halswirbelsäule,الفقرات العنقية العليا,Ich prüfe jetzt die Beweglichkeit Ihrer oberen Halswirbelsäule
+24,Untersuchung,abtasten,يتحسس بالفحص,und taste behutsam die Kaumuskulatur an Wange und Schläfe ab
+25,Untersuchung,behutsam,بلطف / بحرص,und taste behutsam die Kaumuskulatur an Wange und Schläfe ab
+26,Untersuchung,die Schläfe,الصدغ,und taste behutsam die Kaumuskulatur an Wange und Schläfe ab
+27,Untersuchung,vorsichtig vorgehen,ياخد باله وهو بيتعامل,gehen Sie nur an der rechten Wange etwas vorsichtig vor
+28,Therapie,die Druck- und Dehntechnik,تقنية ضغط وشد,mit ganz sanften Druck- und Dehntechniken
+29,Therapie,entspannen,يفك ويرخي,Ich entspanne heute die Kaumuskulatur und die oberen Nackenmuskeln
+30,Therapie,der warme Waschlappen,فوطة دافية,legen Sie abends einen warmen Waschlappen auf die rechte Wange
+31,Therapie,weichere Speisen,أكل أطرى,Essen Sie in den nächsten Tagen lieber weichere Speisen
+32,Therapie,die Wärme,الدفا,Die Wärme tut bestimmt sofort gut.
+33,Alltag,die Schulsekretärin,سكرتيرة مدرسة,Als Schulsekretärin muss ich ja auch den ganzen Vormittag telefonieren und reden
+34,Alltag,telefonieren und reden,يتكلم في التليفون ويتكلم مع الناس,Als Schulsekretärin muss ich ja auch den ganzen Vormittag telefonieren und reden

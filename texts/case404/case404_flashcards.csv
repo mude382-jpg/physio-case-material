@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der untere Rücken,أسفل الظهر,tut mir mein unterer Rücken beim Autofahren
+2,Klinik,es klemmt,بيتقفل / بيشدّ (حس إن حاجة قافشة),klemmt es links neben der Wirbelsäule
+3,Klinik,die Wirbelsäule,العمود الفقري,links neben der Wirbelsäule
+4,Klinik,sich nach hinten strecken,يمدّ ضهره لورا,mich nach hinten strecke
+5,Klinik,zehn Minuten stehen,يقف عشر دقايق,sobald ich zehn Minuten stehe
+6,Klinik,stechen,بيخزّ (ألم حاد زي الإبرة),nur beim Stehen im Hohlkreuz sticht es
+7,Klinik,das Hohlkreuz,تقويسة الضهر (الظهر المقوّس),im Hohlkreuz aufeinanderdrücken
+8,Klinik,das Schuhebinden,ربط الجزمة,Beim Husten oder Schuhebinden merke ich überhaupt nichts
+9,Diagnose,das Bewegungsmuster,نمط الحركة,Genau dieses Bewegungsmuster hilft uns
+10,Diagnose,die Differentialdiagnose,التشخيص التفريقي,hilft uns in der Differentialdiagnose
+11,Diagnose,der Bandscheibenschmerz,ألم القرص الغضروفي,Ein klassischer Bandscheibenschmerz verstärkt sich
+12,Diagnose,das Bandscheibenproblem,مشكلة القرص الغضروفي,passt das überhaupt zu einem Bandscheibenproblem?
+13,Diagnose,sich verstärken,بيزيد / بيشتد,verstärkt sich typischerweise beim langen Sitzen
+14,Diagnose,nachlassen,بيرتاح / بيخف,und im Sitzen nachlässt
+15,Diagnose,das Vorbeugen,الانحناء للأمام,"beim langen Sitzen, Vorbeugen und Husten"
+16,Diagnose,das Rückwärtsneigen,الانحناء للخلف,beim Rückwärtsneigen und Drehen zunimmt
+17,Diagnose,hindeuten auf,بيشير لـ / بيدل على,deutet das klar auf gereizte kleine Wirbelbogengelenke hin
+18,Anatomie,gereizt,متهيّج,auf gereizte kleine Wirbelbogengelenke hin
+19,Anatomie,das Wirbelbogengelenk,المفصل الخلفي للفقرة,gereizte kleine Wirbelbogengelenke
+20,Anatomie,das Facettengelenks-Syndrom,متلازمة المفاصل الخلفية للفقرات,also ein Facettengelenks-Syndrom!
+21,Anatomie,die hinteren Gelenke,المفاصل الخلفية,Weil die kleinen hinteren Gelenke im Hohlkreuz aufeinanderdrücken
+22,Anatomie,die tiefen Bauchmuskeln,عضلات البطن العميقة,kräftigen Ihre tiefen Bauchmuskeln
+23,Anatomie,das Becken,الحوض,damit das Becken aus dem Hohlkreuz herauskommt
+24,Therapie,das Segment,المقطع / المستوى الفقري,heute mobilisieren wir diese Segmente sanft
+25,Therapie,mobilisieren,يعمل تحريك لطيف للمفصل (موبيليزيشن),heute mobilisieren wir diese Segmente sanft
+26,Therapie,sanft,بلطف / بهدوء,diese Segmente sanft
+27,Therapie,kräftigen,يقوّي,kräftigen Ihre tiefen Bauchmuskeln
+28,Therapie,aufeinanderdrücken,بيضغطوا على بعض,im Hohlkreuz aufeinanderdrücken wie zwei Zahnräder
+29,Therapie,das Zahnrad,الترس,wie zwei Zahnräder unter zu viel Spannung
+30,Therapie,die Spannung,الشد / التوتر,unter zu viel Spannung
+31,Alltag,das Autofahren im Sitzen,السواقة وإنت قاعد,beim Autofahren im Sitzen fast gar nicht weh
+32,Alltag,nach der Arbeit,بعد الشغل,das normale Rückwärtsdehnen nach der Arbeit
+33,Alltag,das Rückwärtsdehnen,تمرين مدّ الضهر لورا,warum mir das normale Rückwärtsdehnen nach der Arbeit
+34,Alltag,überhaupt nichts merken,مبيحسّش بحاجة خالص,merke ich überhaupt nichts

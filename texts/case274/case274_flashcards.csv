@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Verlauf,der letzte Termin,آخر جلسة / الموعد اللي فات,nach unserem letzten Termin ergangen
+2,Verlauf,das Atemtraining zu Hause,تدريب التنفس في البيت,hat das ruhige Atemtraining zu Hause gutgetan
+3,Verlauf,abstürzen,يهبط / يتعب خالص بعد المجهود,ohne dass Sie danach abgestürzt sind
+4,Verlauf,der Crash,الانهيار اللي بيجي بعد المجهود,keinen sogenannten Crash
+5,Verlauf,das erste Mal,أول مرة,"Ja, das erste Mal hatte ich am nächsten Tag keinen sogenannten Crash"
+6,Klinik,die Belastungsintoleranz,عدم تحمل المجهود,Bei Post-COVID mit Belastungsintoleranz ist klassisches Auspowern
+7,Klinik,das Post-COVID,ما بعد كوفيد,Bei Post-COVID mit Belastungsintoleranz
+8,Klinik,das Auspowern,الاستنزاف بالتمرين لحد الإجهاد,klassisches Auspowern tatsächlich kontraproduktiv
+9,Klinik,der Brustschmerz,ألم في الصدر,Haben Sie denn heute Brustschmerzen oder Schwindel in Ruhe?
+10,Klinik,der Schwindel,دوخة,Brustschmerzen oder Schwindel in Ruhe
+11,Klinik,in Ruhe,في الراحة / وإنت مرتاح,in Ruhe ist alles ruhig
+12,Klinik,das Herzrasen,تسارع ضربات القلب,mit Herzrasen und Kurzatmigkeit flach
+13,Klinik,die Kurzatmigkeit,نهجان / ضيق نفس,Herzrasen und Kurzatmigkeit
+14,Klinik,flachliegen,يقع من التعب / ينام بالعرض,und lag danach zwei Tage mit Herzrasen und Kurzatmigkeit flach
+15,Erklärung,die Energiegewinnung,إنتاج الطاقة,weil die Energiegewinnung in den Zellen noch gedrosselt läuft
+16,Erklärung,die Zelle,الخلية,die Energiegewinnung in den Zellen
+17,Erklärung,gedrosselt,مقيّد / مبطّأ,noch gedrosselt läuft
+18,Erklärung,kontraproduktiv,بيضر أكتر ما بينفع,tatsächlich kontraproduktiv
+19,Erklärung,die Tagesenergie,طاقة اليوم,wir behandeln Ihre Tagesenergie wie ein kleines Handyguthaben
+20,Erklärung,das Handyguthaben,رصيد الموبايل,wie ein kleines Handyguthaben
+21,Erklärung,der Akku,البطارية,damit der Akku gar nicht erst komplett leer läuft
+22,Erklärung,der Restakku,الشحن الفاضل في البطارية,Bei dreißig Prozent Restakku schon Pause machen
+23,Therapie,die Zwerchfellatmung,تنفس بالحجاب الحاجز,bei sanfter Zwerchfellatmung im Liegen
+24,Therapie,im Liegen,وإنت نايم / مستلقي,Zwerchfellatmung im Liegen
+25,Therapie,die Brustkorbmobilisation,تحريك القفص الصدري,lockerer Brustkorbmobilisation im Sitzen
+26,Therapie,im Sitzen,وإنت قاعد,Brustkorbmobilisation im Sitzen
+27,Therapie,sanft,هادي / لطيف,Dann bleiben wir heute bei sanfter Zwerchfellatmung
+28,Therapie,locker,مرتخي / خفيف,und lockerer Brustkorbmobilisation
+29,Pacing,die ruhige Pause,راحة هادية,legen Sie bewusst eine ruhige Pause ein
+30,Pacing,bewusst,بانتباه / بقصد,bewusst eine ruhige Pause
+31,Pacing,dreißig Prozent,تلاتين في المية,Sobald noch dreißig Prozent drauf sind
+32,Pacing,die feste Regel,قاعدة ثابتة,das merke ich mir als feste Regel
+33,Alltag,unter Stress,تحت الضغط,dass ich unter Stress sofort wieder flach in die Schultern atme
+34,Alltag,flach in die Schultern atmen,يتنفس من فوق ناحية الكتفين,sofort wieder flach in die Schultern atme

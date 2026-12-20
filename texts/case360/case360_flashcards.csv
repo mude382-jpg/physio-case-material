@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,das operierte Knie,الركبة اللي اتعملتلها عملية,Mein operiertes linkes Knie macht sich super
+2,Anamnese,die Knie-OP,عملية الركبة,nach einer Knie-OP plus Langstreckenflug
+3,Anamnese,der Rückflug,رحلة الطيران اللي رجعت بيها,seit gestern nach meinem langen Rückflug
+4,Anamnese,der Langstreckenflug,رحلة طيران طويلة,nach einer Knie-OP plus Langstreckenflug
+5,Anamnese,der Flugzeugsitz,كرسي الطيارة,vom engen Flugzeugsitz
+6,Anamnese,seit gestern,من امبارح,seit gestern nach meinem langen Rückflug
+7,Klinik,die Wade,بطة الساق,Ihre linke Wade ist deutlich dicker als rechts
+8,Klinik,spannen,يشد / فيه شد,spannt meine linke Wade plötzlich so komisch
+9,Klinik,plötzlich,فجأة,spannt meine linke Wade plötzlich so komisch
+10,Klinik,deutlich dicker,أتخن بشكل واضح,Ihre linke Wade ist deutlich dicker als rechts
+11,Klinik,überwärmt,سخنة زيادة,ist überwärmt
+12,Klinik,bei Druck wehtun,بيوجع لما تضغط عليه,tut bei Druck weh
+13,Warnzeichen,das Warnzeichen,علامة خطر,sind das klassische Warnzeichen für eine tiefe Beinvenenthrombose
+14,Warnzeichen,die tiefe Beinvenenthrombose,الجلطة الوريدية العميقة في الساق,klassische Warnzeichen für eine tiefe Beinvenenthrombose
+15,Warnzeichen,der Thromboseverdacht,الاشتباه بجلطة,Bei Thromboseverdacht ist jede Massage oder kräftige Bewegung tabu
+16,Warnzeichen,die kräftige Bewegung,حركة قوية,jede Massage oder kräftige Bewegung tabu
+17,Warnzeichen,tabu,ممنوع تماماً,jede Massage oder kräftige Bewegung tabu
+18,Warnzeichen,harmlos,بسيط / مش خطر,es wäre nur ein harmloser Muskelkrampf vom engen Flugzeugsitz
+19,Notfall,der Stopp,وقف,"Stopp, wir fassen die Wade heute auf keinen Fall mit Massage an"
+20,Notfall,die Massage,المساج,wir fassen die Wade heute auf keinen Fall mit Massage an
+21,Notfall,kräftig durchmassieren,يعمل مساج جامد,sollen wir sie heute direkt mal kräftig durchmassieren?
+22,Notfall,anfassen,يلمس,wir fassen die Wade heute auf keinen Fall mit Massage an
+23,Notfall,das Gerinnsel,قطة الدم / التجلط,damit sich kein Gerinnsel löst
+24,Notfall,sich lösen,يتفكك ويتحرك,damit sich kein Gerinnsel löst
+25,Notfall,der Pfropfen,السدادة,wie ein Pfropfen in einer Leitung
+26,Notfall,die Leitung,الماسورة,wie ein Pfropfen in einer Leitung
+27,Therapie,auf Nummer sicher gehen,يمشي على الآمن,Genau deshalb gehen wir auf Nummer sicher
+28,Therapie,sich hinsetzen,يقعد,Sie setzen sich jetzt ruhig hin
+29,Therapie,ruhig,بهدوء,Sie setzen sich jetzt ruhig hin
+30,Therapie,der Orthopäde,دكتور العظام,wir rufen sofort Ihren Orthopäden oder die Notaufnahme
+31,Therapie,die Notaufnahme,قسم الطوارئ,Ihren Orthopäden oder die Notaufnahme für einen schnellen Gefäßultraschall an
+32,Diagnostik,der Gefäßultraschall,سونار على الأوعية الدموية,für einen schnellen Gefäßultraschall an
+33,Diagnostik,der Ultraschall,السونار,ich fahre direkt zum Ultraschall
+34,Diagnostik,sofort,فوراً / على طول,und wir rufen sofort Ihren Orthopäden

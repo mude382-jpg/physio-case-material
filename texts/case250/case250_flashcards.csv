@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Hemiparese,الشلل النصفي,"Dieses sogenannte Zehenkrallen ist ein klassischer Beugereflex bei einer spastischen Hemiparese, sobald Druck unter den Vorfuß kommt."
+2,Klinik,die spastische Hemiparese,الشلل النصفي التشنجي,"Dieses sogenannte Zehenkrallen ist ein klassischer Beugereflex bei einer spastischen Hemiparese, sobald Druck unter den Vorfuß kommt."
+3,Klinik,das Zehenkrallen,كرل الصوابع (انقباضها لتحت),"Dieses sogenannte Zehenkrallen ist ein klassischer Beugereflex bei einer spastischen Hemiparese, sobald Druck unter den Vorfuß kommt."
+4,Klinik,der Beugereflex,رد الفعل الانثنائي,"Dieses sogenannte Zehenkrallen ist ein klassischer Beugereflex bei einer spastischen Hemiparese, sobald Druck unter den Vorfuß kommt."
+5,Klinik,der Vorfuß,مقدمة القدم,sobald Druck unter den Vorfuß kommt
+6,Klinik,der Schlaganfall,الجلطة الدماغية,Hemiparese rechts nach Schlaganfall
+7,Klinik,die Spastikreduktion,تقليل التشنج,Spastikreduktion im Fuß & Sohlenwahrnehmung
+8,Klinik,die Sohlenwahrnehmung,الإحساس بباطن القدم,Spastikreduktion im Fuß & Sohlenwahrnehmung
+9,Klinik,der Greifreflex,رد فعل القبض (التشبث),so kann der Greifreflex endlich loslassen
+10,Klinik,die Unsicherheit,عدم الأمان,deshalb krallen sich die Zehen aus Unsicherheit fest
+11,Klinik,das Gefühl,الإحساس,"weil ich dachte, das sei besser fürs Gefühl"
+12,Anamnese,aufstehen,يقوم من السرير,Sobald ich morgens aufstehe
+13,Anamnese,das Gewicht,الوزن (الحمل على الرجل),Gewicht auf mein rechtes Bein gebe
+14,Anamnese,das rechte Bein,الرجل اليمين,Gewicht auf mein rechtes Bein gebe
+15,Anamnese,sich festkrallen,ينقبض ويتشبث بقوة,krallen sich meine Zehen sofort fest nach unten in die Socke hinein
+16,Anamnese,die Socke,الشراب (الجورب),krallen sich meine Zehen sofort fest nach unten in die Socke hinein
+17,Anamnese,wehtun,يوجع,das tut nach zehn Minuten richtig weh
+18,Anamnese,die Stoppersocke,شراب سميك مانع للانزلاق,Meistens laufe ich auf dicken Stoppersocken
+19,Anamnese,der Druck,الضغط,sobald Druck unter den Vorfuß kommt
+20,Untersuchung,die Fußwurzel,رسغ القدم,ich mobilisiere jetzt erst einmal sanft Ihre Fußwurzel
+21,Untersuchung,mobilisieren,يحرك المفصل بشويش (موبايلايزيشن),ich mobilisiere jetzt erst einmal sanft Ihre Fußwurzel
+22,Untersuchung,die Zehenbeuger,عضلات ثني الصوابع,dehne die kleinen Zehenbeuger aus
+23,Untersuchung,dehnen,يشد / يمدد,dehne die kleinen Zehenbeuger aus
+24,Untersuchung,das Stehen,الوقوف,"danach testen wir das Stehen in einem Schuh mit fester, gerader Sohle"
+25,Untersuchung,die gerade Sohle,نعل مستقيم,"danach testen wir das Stehen in einem Schuh mit fester, gerader Sohle"
+26,Therapie,die feste Sohle,النعل الثابت,Tragen Sie denn zu Hause Schuhe mit einer festen Sohle oder laufen Sie nur auf Socken?
+27,Therapie,der Gegendruck,الضغط المضاد,Auf weichen Socken hat der Fuß keinen festen Gegendruck
+28,Therapie,weiche Socken,شراب طري,Auf weichen Socken hat der Fuß keinen festen Gegendruck
+29,Therapie,das Fundament,الأساس,dem Fuß wie ein stabiles Fundament das Signal gibt
+30,Therapie,wegrutschen,يتزحلق,dass er nicht wegrutscht
+31,Therapie,loslassen,يسيب / يرخي,so kann der Greifreflex endlich loslassen
+32,Alltag,die Fußsohle,باطن القدم,Wenn die Fußsohle flach auf der festen Schuhsohle aufliegt
+33,Alltag,flach aufliegen,يستقر مسطح على النعل,Wenn die Fußsohle flach auf der festen Schuhsohle aufliegt
+34,Alltag,ruhig bleiben,يفضل هادي,bleiben die Zehen viel ruhiger

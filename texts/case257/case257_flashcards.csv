@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Fibromyalgie,الفيبروميالجيا (ألم مزمن منتشر في الجسم),bei Fibromyalgie ist das Schmerzsystem im Nervensystem überempfindlich
+2,Klinik,das Schmerzsystem,نظام الألم في الجسم,bei Fibromyalgie ist das Schmerzsystem im Nervensystem überempfindlich
+3,Klinik,das Nervensystem,الجهاز العصبي,Weil Ihr Nervensystem wie ein Lautstärkeregler funktioniert
+4,Klinik,überempfindlich,حساس زيادة عن اللزوم,ist das Schmerzsystem im Nervensystem überempfindlich
+5,Klinik,die Schmerzen am ganzen Körper,ألم في الجسم كله,danach lag ich drei Tage mit Schmerzen am ganzen Körper flach
+6,Klinik,die Gelenkschwellung,تورم في المفاصل,Haben Sie denn neue Gelenkschwellungen oder Fieber bemerkt?
+7,Klinik,das Fieber,السخونية,neue Gelenkschwellungen oder Fieber bemerkt
+8,Klinik,bleiern müde,إرهاق تقيل زي الرصاص,ich bin bleiern müde
+9,Anamnese,das Auf und Ab,الطلوع والنزول,Dieses klassische Auf und Ab nennen wir den Boom-and-Bust-Kreislauf
+10,Anamnese,der Boom-and-Bust-Kreislauf,دايرة الطلوع والنزول (مجهود كبير وبعدها انهيار),Dieses klassische Auf und Ab nennen wir den Boom-and-Bust-Kreislauf
+11,Anamnese,der Kraftakt,مجهود مفاجئ كبير,bestraft solche plötzlichen Kraftakte sofort
+12,Anamnese,bestrafen,يعاقب,bestraft solche plötzlichen Kraftakte sofort
+13,Anamnese,bemerken,يلاحظ,Haben Sie denn neue Gelenkschwellungen oder Fieber bemerkt?
+14,Anamnese,der gute Tag,اليوم الحلو,zwei richtig gute Tage mit wenig Schmerzen
+15,Anamnese,wenig Schmerzen,ألم قليل,zwei richtig gute Tage mit wenig Schmerzen
+16,Therapie,das Pacing-Prinzip,مبدأ التقسيم (توزيع الطاقة على مدار اليوم),Dann trainieren wir heute genau unser Pacing-Prinzip
+17,Therapie,das Ausdauertraining,تمارين التحمّل,zwanzig Minuten sanftes Ausdauer- und Dehntraining
+18,Therapie,das Dehntraining,تمارين الشد,sanftes Ausdauer- und Dehntraining
+19,Therapie,sanft,هادي / لطيف,zwanzig Minuten sanftes Ausdauer- und Dehntraining
+20,Therapie,der Wohlfühlbereich,حدود الراحة (من غير ما الألم يزيد),im Wohlfühlbereich
+21,Therapie,der Lautstärkeregler,زرار الصوت,Weil Ihr Nervensystem wie ein Lautstärkeregler funktioniert
+22,Therapie,der Bewegungsimpuls,إشارة حركة,"mit gleichmäßigen, sanften Bewegungsimpulsen"
+23,Therapie,gleichmäßig,منتظم / على وتيرة واحدة,"mit gleichmäßigen, sanften Bewegungsimpulsen"
+24,Therapie,die Übertreibung,المبالغة,ohne Übertreibung drehen wir diesen Regler
+25,Therapie,aufdrehen,يفتح / يزوّد (مجازي),der viel zu weit aufgedreht ist
+26,Pacing,hundert Prozent geben,يدّي مية في المية من طاقته,Statt an guten Tagen hundert Prozent zu geben
+27,Pacing,bei siebzig Prozent stoppen,يوقف عند سبعين في المية,stoppen wir bewusst schon bei siebzig Prozent
+28,Pacing,bewusst,بوعي / عن قصد,stoppen wir bewusst schon bei siebzig Prozent
+29,Pacing,die Überwindung,مجهود النفس / إنك تغلّب نفسك,kostet echt Überwindung
+30,Pacing,anklopfen,يخبط على الباب (الألم قبل ما يبدأ),bevor der Schmerz überhaupt anklopft
+31,Alltag,die Wohnung putzen,ينضف الشقة,habe ich direkt die ganze Wohnung geputzt
+32,Alltag,einkaufen,يعمل السوق,die ganze Wohnung geputzt und eingekauft
+33,Alltag,flachliegen,يرقد عاجز على السرير,danach lag ich drei Tage mit Schmerzen am ganzen Körper flach
+34,Alltag,verdammt vernünftig,منطقي جداً,klingt aber verdammt vernünftig

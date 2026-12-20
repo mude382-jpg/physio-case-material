@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,der Urologe,دكتور المسالك,Mein Urologe hat mir Manuelle Therapie für den Beckenboden verordnet
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,Manuelle Therapie für den Beckenboden
+3,Rezept,verordnen,يوصف / يكتب علاج,hat mir Manuelle Therapie für den Beckenboden verordnet
+4,Rezept,organisch,عضوي,organisch und bakteriell wurde alles ausgeschlossen
+5,Rezept,bakteriell,بكتيري,organisch und bakteriell wurde alles ausgeschlossen
+6,Rezept,ausschließen,يستبعد,wurde alles ausgeschlossen
+7,Klinik,der Beckenboden,قاع الحوض,Bei einem sogenannten hypertonen Beckenboden
+8,Klinik,hyperton,متشنج / زايد التوتر,Bei einem sogenannten hypertonen Beckenboden
+9,Klinik,die Muskulatur,العضلات,ist die Muskulatur nicht zu schwach
+10,Klinik,verkrampft,متشنج,sondern dauerhaft verkrampft
+11,Klinik,der Dammbereich,منطقة العجان,nach langen Bürotagen zieht es im Dammbereich
+12,Klinik,der Unterbauch,أسفل البطن,im Unterbauch wie ein Dauerkrampf
+13,Klinik,der Dauerkrampf,تشنج مستمر,im Unterbauch wie ein Dauerkrampf
+14,Klinik,der Bürotag,يوم المكتب,nach langen Bürotagen
+15,Klinik,das Wochenende,الويك إند,Wird es denn am Wochenende
+16,Klinik,das warme Bad,الحمام الدافي,nach einem warmen Bad spürbar besser
+17,Klinik,spürbar,محسوس,nach einem warmen Bad spürbar besser
+18,Klinik,die Entspannung,الاسترخاء,"Ja, totale Entspannung!"
+19,Klinik,der Stress,التوتر / الضغط,Sobald ich Stress habe
+20,Klinik,unbewusst,من غير ما أحس,ziehe ich unten unbewusst alles zusammen
+21,Therapie,das Krafttraining,تمارين القوة,genau das Gegenteil von klassischem Krafttraining
+22,Therapie,das Gegenteil,العكس,genau das Gegenteil von klassischem Krafttraining
+23,Therapie,das Loslassen,الإرخاء / التخلي,Wir bringen Ihrem Beckenboden wieder das Loslassen bei
+24,Therapie,beibringen,يعلّم,Wir bringen Ihrem Beckenboden wieder das Loslassen bei
+25,Therapie,bequem,مرتاح,Legen Sie sich mal bequem auf den Rücken
+26,Therapie,angewinkelte Beine,رجلين مثنية,mit angewinkelten Beinen
+27,Therapie,die Bauchatmung,التنفس في البطن,tiefe Bauchatmung
+28,Therapie,die Rückenlage,النوم على الضهر,in der Rückenlage
+29,Therapie,die geballte Faust,قبضة إيد مقفولة,wie eine dauerhaft geballte Faust ist
+30,Therapie,die Hantel,دمبل,die braucht keine weiteren Hanteln
+31,Alltag,der Schreibtisch,مكتب الشغل,konzentriert am Schreibtisch sitze
+32,Alltag,zusammenziehen,يشد / يضم,ziehe ich unten unbewusst alles zusammen
+33,Alltag,hochgelegt,مرفوع,mit hochgelegten Unterschenkeln
+34,Alltag,der Unterschenkel,السمانة,mit hochgelegten Unterschenkeln

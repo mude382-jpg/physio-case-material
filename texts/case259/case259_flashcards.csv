@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Schwellung,الورم,ist die Schwellung an Ihrem linken Zeigefinger ja schon deutlich zurückgegangen
+2,Klinik,der Zeigefinger,صباع السبابة,Ihren Zeigefinger im warmen Rapsbad
+3,Klinik,die Ferse,الكعب,braucht die linke Ferse immer noch zwanzig Minuten
+4,Klinik,die Morgensteifigkeit,التصلب الصباحي,es ist einfach nur dieses zähe Morgensteifigkeitsgefühl
+5,Klinik,zäh,عنيد / بطيء ما بيروحش بسهولة,dieses zähe Morgensteifigkeitsgefühl
+6,Klinik,heiß,سخن,Ist die Ferse denn aktuell heiß oder feuerrot?
+7,Klinik,feuerrot,أحمر زي النار,Ist die Ferse denn aktuell heiß oder feuerrot?
+8,Klinik,empfindlich,حساس / بيتوجع بسرعة,sind genau diese Sehnenansätze oft empfindlich
+9,Klinik,auftreten,يحط رجله ويقف عليها,bis ich flüssig auftreten kann
+10,Klinik,flüssig,بسلاسة / من غير تعتيل,bis ich flüssig auftreten kann
+11,Diagnose,die Psoriasis-Arthritis,التهاب المفاصل الصدفي,Bei einer Psoriasis-Arthritis sind genau diese Sehnenansätze oft empfindlich
+12,Diagnose,die Daktylitis,التهاب الصباع كله (الأنبوبي),Daktylitis & Enthesitis der Achillessehne
+13,Diagnose,die Enthesitis,التهاب منشأ الوتر,Daktylitis & Enthesitis der Achillessehne
+14,Diagnose,der Sehnenansatz,منشأ الوتر / مكان ما الوتر بيعلق في العضم,sind genau diese Sehnenansätze oft empfindlich
+15,Diagnose,die Achillessehne,وتر أخيل,wie fühlt sich der Ansatz der Achillessehne aktuell an?
+16,Diagnose,der Ansatz,المنشأ / بداية الوتر,wie fühlt sich der Ansatz der Achillessehne aktuell an?
+17,Diagnose,die Rheumatologie,الروماتولوجي (باطنة المفاصل),Rheumatologie & Orthopädie
+18,Diagnose,die Orthopädie,العظام,Rheumatologie & Orthopädie
+19,Therapie,mobilisieren,يحرّك / يفتح الحركة,Dann mobilisieren wir heute zuerst ganz behutsam
+20,Therapie,behutsam,بهُدوء وبحرص,zuerst ganz behutsam Ihren Zeigefinger
+21,Therapie,das Rapsbad,حمام دافي بزيت اللفت,im warmen Rapsbad
+22,Therapie,die Restschwellung,الورم اللي فاضل,um die Restschwellung abzubauen
+23,Therapie,abbauen,ينزّل / يقلّل,um die Restschwellung abzubauen
+24,Therapie,die statische Halteübung,تمرين ثابت بالاحتفاظ بالوضع,"sanfte, statische Halteübungen für die Wade"
+25,Therapie,die Wade,السمانة,"sanfte, statische Halteübungen für die Wade"
+26,Therapie,die Spannung,الشد العضلي,"starten mit sanfter, schmerzfreier Spannung"
+27,Therapie,schmerzfrei,من غير ألم,"starten mit sanfter, schmerzfreier Spannung"
+28,Therapie,das Wippen,النطّ / تحريك الجسم لفوق وتحت,darum lassen wir kräftiges Wippen auf den Zehenspitzen noch weg
+29,Therapie,die Zehenspitzen,أطراف الصوابع / مقدمة القدم,kräftiges Wippen auf den Zehenspitzen
+30,Therapie,das Eintauchen,التغطيس,tut schon beim Eintauchen richtig gut
+31,Alltag,die Rheuma-Medikamente,أدوية الروماتيزم,Seit Ihre neuen Rheuma-Medikamente wirken
+32,Alltag,zurückgehen,يخف / ينزل,ja schon deutlich zurückgegangen
+33,Alltag,tagsüber,طول النهار,aber tagsüber wird es viel besser
+34,Alltag,die Grafikdesignerin,مصممة جرافيك,Enthesitis der Achillessehne (Grafikdesignerin)

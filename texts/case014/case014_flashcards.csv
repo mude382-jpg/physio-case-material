@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Krankengymnastik auf neurophysiologischer Grundlage,علاج طبيعي حركي على أساس فسيولوجي عصبي,"Ihre Neurologin hat Ihnen Krankengymnastik auf neurophysiologischer Grundlage verordnet, richtig?"
+2,Rezept,die Neurologin,دكتورة الأعصاب,"Ihre Neurologin hat Ihnen Krankengymnastik auf neurophysiologischer Grundlage verordnet, richtig?"
+3,Rezept,das gezielte Bewegungstraining,تدريب حركة موجّه ومحدد,"Sie meinte, ich brauche dringend gezieltes Bewegungstraining."
+4,Alltag,der Alltag,يومك العادي / الحياة اليومية,Wo im Alltag merken Sie diese Veränderungen beim Gehen oder Drehen am stärksten?
+5,Symptom,die Schrittlänge,طول الخطوة,beobachte Ihre Schrittlänge im Flur
+6,Symptom,kleiner werden (die Schritte),الخطوات بتبقى أصغر,weil meine Schritte in den letzten Monaten immer kleiner geworden sind
+7,Symptom,das Freezing,التجمّد — الجسم يوقف فجأة وما يقدرش يكمل الخطوة,Dieses sogenannte Freezing vor Türschwellen kenne ich von vielen Patienten.
+8,Symptom,die Türschwelle,عتبة الباب,Dieses sogenannte Freezing vor Türschwellen kenne ich von vielen Patienten.
+9,Symptom,der Türrahmen,حلق الباب / إطار الباب,wenn ich durch enge Türrahmen im Flur gehe
+10,Symptom,der Flur,الطرقة / الكوريدور,wenn ich durch enge Türrahmen im Flur gehe
+11,Symptom,festgeklebt,لازق في الأرض,da bleiben meine Füße manchmal wie am Boden festgeklebt
+12,Symptom,die Teppichkante,حرف السجادة,Letzte Woche bin ich fast über die Teppichkante gestolpert
+13,Symptom,stolpern,يتعثر,Letzte Woche bin ich fast über die Teppichkante gestolpert
+14,Symptom,stürzen (der Sturz),يقع (الوقعة),Sind Sie in den letzten Wochen denn tatsächlich gestürzt oder hatten Sie Kreislaufprobleme beim Aufstehen?
+15,Symptom,die Kreislaufprobleme,مشاكل في الدورة الدموية / دوخة عند القيام,oder hatten Sie Kreislaufprobleme beim Aufstehen?
+16,Symptom,schwindelig,حاسس بدوخة,und schwindelig war mir auch nicht
+17,Klinik,sich festhalten,يتشبث / يمسك نفسه,ich konnte mich gerade noch an der Kommode festhalten
+18,Klinik,die Kommode,الكومودينو,ich konnte mich gerade noch an der Kommode festhalten
+19,Klinik,die Angst,الخوف,das hat mir doch etwas Angst gemacht
+20,Klinik,mitschwingen (die Arme),الدراعات بتتحرك مع الجسم,Beim Gehen schwingen Ihre Arme kaum mit
+21,Klinik,der Oberkörper,الجزء العلوي من الجسم,der Oberkörper neigt sich leicht nach vorne
+22,Klinik,der Schwerpunkt,مركز الثقل,wodurch der Schwerpunkt eilt
+23,Klinik,eilen (der Schwerpunkt eilt),يسبق / يتسرّع لقدام,wodurch der Schwerpunkt eilt
+24,Klinik,das Bewegungssystem,جهاز الحركة,Stellen Sie sich Ihr Bewegungssystem wie ein Orchester vor
+25,Klinik,der Taktgeber,اللي بيدّي الإيقاع,bei dem der Taktgeber etwas zu leise spielt
+26,Klinik,der Impuls,الاندفاعة / الدفعة,"mit großen, bewussten Impulsen geben wir den Takt wieder laut vor"
+27,Untersuchung,vom Stuhl aufstehen,يقوم من على الكرسي,"Ich schaue mir jetzt an, wie Sie vom Stuhl aufstehen"
+28,Untersuchung,die Gleichgewichtsreaktionen,ردود فعل التوازن,prüfe Ihre Gleichgewichtsreaktionen
+29,Untersuchung,die Sicherheit geben,يدي إحساس بالأمان,"es gibt mir Sicherheit, wenn Sie neben mir bleiben"
+30,Therapie,die visuelle Markierung,علامة بصرية على الأرض,mit visuellen Markierungen auf dem Boden
+31,Therapie,der Ausfallschritt,خطوة واسعة لقدام (لانج),Genau das üben wir heute mit visuellen Markierungen auf dem Boden und großen Ausfallschritten.
+32,Cueing,laut zählen,يعدّ بصوت عالي,"zählen Sie beim Losgehen laut eins, zwei, um den Startimpuls zu setzen"
+33,Cueing,der Startimpuls,دفعة البداية,um den Startimpuls zu setzen
+34,Alltag,die Teppichbrücke,السجادة الصغيرة السايبة,Entfernen Sie zu Hause bitte lose Teppichbrücken im Flur
+35,Alltag,das Ziel: große und sichere Schritte,الهدف: خطوات كبيرة وآمنة,"Unser Ziel ist es, Ihre Schritte wieder groß und sicher zu machen."

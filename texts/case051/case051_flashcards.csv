@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة / أمر العلاج,Sie bringen uns heute eine Verordnung über Krankengymnastik für das rechte Knie mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة,Sie bringen uns heute eine Verordnung über Krankengymnastik für das rechte Knie mit?
+3,Rezept,die Physiotherapie,العلاج الطبيعي,"Mein Orthopäde meinte, Physiotherapie sei jetzt der beste Weg."
+4,Rezept,der Orthopäde,دكتور العظام,"Mein Orthopäde meinte, Physiotherapie sei jetzt der beste Weg."
+5,Rezept,der Gelenkverschleiß,خشونة المفصل,Im Ultraschall wurde neben einem leichten Gelenkverschleiß eine Baker-Zyste entdeckt.
+6,Klinik,die Baker-Zyste,كيس بيكر (كيس ورا الركبة),Im Ultraschall wurde eine sogenannte Baker-Zyste in der Kniekehle entdeckt.
+7,Klinik,die Kniekehle,حفرة الركبة من ورا,Der Druck sitzt wirklich nur hinten in der Kniekehle.
+8,Klinik,das Begleitsymptom,عرض مصاحب,Die Zyste ist meist nur ein Begleitsymptom eines gereizten Gelenks.
+9,Klinik,das gereizte Gelenk,المفصل المتهيج,Die Zyste ist meist nur ein Begleitsymptom eines gereizten Gelenks.
+10,Klinik,der Gelenkknorpel,غضروف المفصل,"Wenn der Gelenkknorpel etwas gereizt ist, produziert das Knie mehr Gelenkflüssigkeit."
+11,Klinik,die Gelenkflüssigkeit,سائل المفصل,"Wenn der Gelenkknorpel etwas gereizt ist, produziert das Knie mehr Gelenkflüssigkeit."
+12,Klinik,die Schwellung,الورم,Ich schaue mir jetzt die Schwellung in der Kniekehle im Stand an.
+13,Klinik,die Wade,السمانة,Ist die Wade darunter jemals plötzlich hart angeschwollen?
+14,Klinik,die Thrombose,الجلطة,Damit schließen wir eine geplatzte Zyste oder Thrombose aus.
+15,Klinik,die geplatzte Zyste,الكيس اللي اتفتح,Damit schließen wir eine geplatzte Zyste oder Thrombose aus.
+16,Untersuchung,die Streckung,الفرد (فرد الرجل),Ich prüfe die Streckung und Beugung auf der Liege.
+17,Untersuchung,die Beugung,الثني,Ich prüfe die Streckung und Beugung auf der Liege.
+18,Untersuchung,die Oberschenkelmuskulatur,عضلات الفخذ,Ich teste die Kraft Ihrer Oberschenkelmuskulatur.
+19,Untersuchung,die Kniescheibe,صابونة الركبة,Wir mobilisieren heute behutsam die Kniescheibe.
+20,Untersuchung,die Kraft testen,يختبر القوة,Ich teste die Kraft Ihrer Oberschenkelmuskulatur.
+21,Untersuchung,die Ausstülpung,الجيب الطالع من المفصل,Die Flüssigkeit weicht nach hinten in eine kleine Ausstülpung aus.
+22,Therapie,das Überlaufventil,صمام الزيادة (صمام الأمان),Die Flüssigkeit weicht nach hinten aus wie ein Überlaufventil an einem Kessel.
+23,Therapie,das Gelenk entlasten,يخفف الحمل عن المفصل,"Unser Ziel ist es, das Gelenk durch sanfte Muskelkräftigung zu entlasten."
+24,Therapie,die Muskelkräftigung,تقوية العضلات,"Unser Ziel ist es, das Gelenk durch sanfte Muskelkräftigung zu entlasten."
+25,Therapie,mobilisieren,يحرك المفصل بلطف,Wir mobilisieren heute behutsam die Kniescheibe.
+26,Therapie,behutsam,بحنية / بلطف,Wir mobilisieren heute behutsam die Kniescheibe.
+27,Therapie,der Gelenkdruck,الضغط على المفصل,Wir kräftigen die vordere Oberschenkelmuskulatur ohne hohen Gelenkdruck.
+28,Therapie,die vordere Oberschenkelmuskulatur,العضلة الأمامية في الفخذ,Wir kräftigen die vordere Oberschenkelmuskulatur ohne hohen Gelenkdruck.
+29,Alltag,der Postschalter,شباك البوسطة,Ich arbeite am Postschalter und stehe oder sitze abwechselnd hinter der Theke.
+30,Alltag,die Theke,الكاونتر,Ich stehe oder sitze abwechselnd hinter der Theke.
+31,Alltag,das Bein hochlegen,يرفع الرجل على حاجة عالية,Legen Sie das Bein abends hoch.
+32,Alltag,die Radfahrbewegungen in der Luft,حركات العجلة في الهوا,Machen Sie lockere Radfahrbewegungen in der Luft.
+33,Alltag,der pralle Tennisball,كورة التنس المليانة,"Es fühlt sich an, als hätte ich einen prallen Tennisball eingeklemmt."
+34,Alltag,durchstrecken,يفرد الرجل بالكامل,Ich kann das Bein weder ganz durchstrecken noch tief beugen.

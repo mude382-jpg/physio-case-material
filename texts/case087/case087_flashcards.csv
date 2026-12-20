@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Umstellungsosteotomie (HTO),جراحة تصحيح محور العظم (بتتقطّع العظمة وتتعدّل زاويتها),Sie kommen sieben Wochen nach einer Umstellungsosteotomie am rechten Schienbein zu uns?
+2,Klinik,das Schienbein,عظمة الساق (القصبة),Sie kommen sieben Wochen nach einer Umstellungsosteotomie am rechten Schienbein zu uns?
+3,Klinik,die Beinachse,محور الرجل (الخط اللي الوزن بيمشي عليه من الورك للكاحل),mein Chirurg hat meine Beinachse begradigt
+4,Klinik,begradigen,يعدّل ويخليها مستقيمة,mein Chirurg hat meine Beinachse begradigt
+5,Klinik,die Winkelplatte,بلاطة زاوية (شريحة معدنية بتثبّت العظم),mit einer Winkelplatte stabilisiert
+6,Klinik,stabilisieren,يثبّت,mit einer Winkelplatte stabilisiert
+7,Klinik,die Innenseite des Knies,الناحية الداخلية من الركبة,um die Innenseite des Knies zu entlasten
+8,Klinik,entlasten,يخفف الحمل عن / يفرّغ,um die Innenseite des Knies zu entlasten
+9,Klinik,die Röntgenkontrolle,أشعة المتابعة,Seit gestern darf ich nach der Röntgenkontrolle schrittweise auf Vollbelastung gehen.
+10,Klinik,schrittweise,شوية بشوية / بالتدريج,schrittweise auf Vollbelastung gehen
+11,Klinik,die Vollbelastung,التحميل الكامل على الرجل,schrittweise auf Vollbelastung gehen
+12,Klinik,die Teilbelastung,التحميل الجزئي (جزء من الوزن بس),Nach sieben Wochen Teilbelastung muss sich der Knochen und das Gehirn erst wieder an den normalen Druck gewöhnen.
+13,Klinik,die Gehstützen,العكازتين,Wie läuft der Übergang von den Gehstützen zur vollen Belastung aktuell bei Ihnen?
+14,Klinik,der Übergang,الانتقال من مرحلة لمرحلة,Wie läuft der Übergang von den Gehstützen zur vollen Belastung aktuell bei Ihnen?
+15,Befund,überwärmt,سخن زيادة (علامة التهاب),"Ist das Knie oder der Unterschenkel aktuell stark überwärmt, feuerrot oder schmerzt es in Ruhe?"
+16,Befund,feuerrot,حمرا زي النار,"Ist das Knie oder der Unterschenkel aktuell stark überwärmt, feuerrot oder schmerzt es in Ruhe?"
+17,Befund,die Narbe,الجرح / الأثر,"Nein, die Narbe ist komplett verheilt und reizfrei"
+18,Befund,reizfrei,من غير أي تهيّج,"Nein, die Narbe ist komplett verheilt und reizfrei"
+19,Untersuchung,die Streckung,فرد الركبة,Ich schaue mir jetzt die Streckung und Beugung Ihres Knies auf der Liege an
+20,Untersuchung,die Beugung,ثني الركبة (القرفصة),Ich schaue mir jetzt die Streckung und Beugung Ihres Knies auf der Liege an
+21,Untersuchung,die Waage,الميزان,"prüfe auf der Waage, wie viel Gewicht Sie aktuell tatsächlich schon auf das rechte Bein abgeben"
+22,Untersuchung,Gewicht abgeben auf,يحط وزن على رجل معينة,"prüfe auf der Waage, wie viel Gewicht Sie aktuell tatsächlich schon auf das rechte Bein abgeben"
+23,Therapie,die Gewichtsverlagerung,نقل الوزن من رجل للتانية,Wir üben heute die bewusste Gewichtsverlagerung im Stand
+24,Therapie,die Oberschenkelmuskulatur,عضلة الفخذ,nur die Oberschenkelmuskulatur ist noch spürbar schwach
+25,Therapie,die Gesäßmuskulatur,عضلة المقعدة,kräftigen die Oberschenkel- und Gesäßmuskulatur ohne hohe Drehbelastung
+26,Therapie,die Drehbelastung,حمل اللف والدوران على الركبة,kräftigen die Oberschenkel- und Gesäßmuskulatur ohne hohe Drehbelastung
+27,Therapie,die Gehstütze,عكازة (واحدة),Nutzen Sie draußen noch eine Woche lang eine Gehstütze auf der linken Seite
+28,Therapie,hinken,يعرج,bis Sie nicht mehr hinken
+29,Therapie,das hinkfreie Gangbild,مشية سليمة من غير عرج,"Unser Ziel ist ein flüssiges, hinkfreies Gangbild."
+30,Alltag,der Obsthof,مزرعة / بستان الفاكهة,Ich betreibe einen Obsthof
+31,Alltag,auf den Beinen sein,يبقى على رجليه طول اليوم,Ich betreibe einen Obsthof und bin normalerweise den ganzen Tag auf den Beinen.
+32,Alltag,aus Gewohnheit,من العادة,"ich merke, dass ich aus Gewohnheit noch das meiste Gewicht auf die Gehstützen verlagere"
+33,Alltag,sich etwas angewöhnen,يتعوّد على حاجة من غير ما ياخد باله,damit ich mir kein Hinken angewöhne
+34,Alltag,die Achsvermessung,ضبط زوايا العجل (في العربية),wie bei einem Auto nach einer frischen Achsvermessung

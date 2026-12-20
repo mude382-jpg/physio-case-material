@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die muskuläre Dysbalance,عدم توازن عضلي (اختلال في توازن العضلات),muskuläre Dysbalance der BWS und LWS
+2,Klinik,die BWS (Brustwirbelsäule),الفقرات الصدرية (وسط الضهر),muskuläre Dysbalance der BWS und LWS
+3,Klinik,die LWS (Lendenwirbelsäule),الفقرات القطنية (أسفل الضهر),muskuläre Dysbalance der BWS und LWS
+4,Klinik,der Orthopäde,دكتور العظام,Mein Orthopäde hat 'muskuläre Dysbalance der BWS und LWS' aufgeschrieben
+5,Klinik,das Schlagzeugspielen,العزف على الدرامز,nach drei Stunden Schlagzeugspielen fühlt sich mein Rücken an wie ein Brett
+6,Klinik,der Rumpf,الجذع,während der Rumpf alles ausbalancieren muss
+7,Klinik,die Beckenstellung,وضعية الحوض,ich schaue mir mal deine Beckenstellung und Schulterhaltung an
+8,Klinik,die Schulterhaltung,وضعية الكتف,deine Beckenstellung und Schulterhaltung
+9,Klinik,der untere Rücken,أسفل الضهر,rechts im unteren Rücken
+10,Klinik,die Schulterblätter,لوحي الكتف,zwischen den Schulterblättern
+11,Klinik,brennen,حرقان / لسعة,es brennt einfach nur fies
+12,Klinik,die Verspannung,شد / توتر عضلي,Fasziale Brustkorb- & Rückenverspannung
+13,Klinik,die Faszie (faszial),اللفافة (الفاشيا),Fasziale Brustkorb- & Rückenverspannung bei langer Sitzhaltung am Schlagzeug
+14,Anamnese,ins Bein runterziehen,شد نازل لحد الرجل,Zieht es denn manchmal bis ins Bein runter?
+15,Anamnese,aufschreiben,يكتب / يسجّل في الورقة,hat 'muskuläre Dysbalance der BWS und LWS' aufgeschrieben
+16,Anamnese,sich anfühlen wie ein Brett,يحس إن ضهره بقى لوح خشب,fühlt sich mein Rücken an wie ein Brett
+17,Anamnese,schnell spielen,يعزف بسرعة,wenn ich schnell spiele
+18,Anamnese,vorrutschen auf die Hockerkante,يزحلق لقدام على حرف الكرسي,rutsche ich immer ganz weit vor auf die Hockerkante
+19,Untersuchung,der Schlagzeughocker,كرسي الدرامز,wie du auf deinem Schlagzeughocker sitzt
+20,Untersuchung,die Hockerkante,حرف / حافة الكرسي,auf die Hockerkante
+21,Untersuchung,sich hinsetzen,يقعد,Setz dich mal kurz so hin
+22,Untersuchung,sich etwas anschauen,يبص على حاجة ويفحصها,ich schaue mir mal deine Beckenstellung
+23,Untersuchung,den Rücken rund machen,يقوّس / يدوّر ضهره,mache den Rücken rund
+24,Therapie,lockern,يفك / يرخي العضلة,Wir lockern den Rücken jetzt erst mal auf
+25,Therapie,gegenhalten,يقاوم بالشد العكسي,müssen deine Rückenmuskeln ununterbrochen gegenhalten
+26,Therapie,der Stoßdämpfer,المساعد اللي بيمتص الصدمات,wie ein Stoßdämpfer auf einer holprigen Schotterpiste
+27,Therapie,die Rückenmuskeln,عضلات الضهر,deine Rückenmuskeln ununterbrochen gegenhalten
+28,Therapie,das Becken kippt nach hinten,الحوض يميل لورا,Wenn dein Becken nach hinten kippt
+29,Therapie,ausbalancieren,يوازن,der Rumpf alles ausbalancieren muss
+30,Alltag,der Proberaum,غرفة البروفة,für den Proberaum stellst du deinen Hocker etwas höher
+31,Alltag,den Hocker höher stellen,يعلّي الكرسي,stellst du deinen Hocker etwas höher
+32,Alltag,die Hüften über Kniehöhe,الحوض أعلى من مستوى الركبة بشوية,sodass deine Hüften leicht über Kniehöhe sind
+33,Alltag,die Probe,البروفة,teste ich heute Abend direkt bei der Probe
+34,Alltag,die Sitzhaltung,وضعية القعود,bei langer Sitzhaltung am Schlagzeug

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Lungenlappen-OP,عملية استئصال الفص الرئوي,Drei Wochen nach meiner Lungenlappen-OP bin ich jetzt aus der Klinik entlassen
+2,Klinik,die Drainage,الدرناج (خرطوم تصريف السوائل من الصدر),die Drainage ist längst raus
+3,Klinik,das Röntgenbild,صورة الأشعة,das Röntgenbild war top
+4,Klinik,die Narbe,الناربة (أثر العملية),die Narbe an der rechten Brustkorbseite zieht noch ordentlich
+5,Klinik,die Brustkorbseite,ناحية الصدر,die Narbe an der rechten Brustkorbseite
+6,Klinik,ziehen (die Narbe zieht),يشد,die Narbe an der rechten Brustkorbseite zieht noch ordentlich
+7,Klinik,der seitliche Zugang,فتح جانبي من الجنب,Nach einem seitlichen Zugang zwischen den Rippen
+8,Klinik,zwischen den Rippen,بين الضلوع,Nach einem seitlichen Zugang zwischen den Rippen
+9,Klinik,das Spannungsgefühl,إحساس الشد,ist dieses Spannungsgefühl völlig normal
+10,Klinik,stechen,ينخز,ohne dass es an der Narbe sticht
+11,Klinik,der verbliebene Lungenlappen,الفص الرئوي المتبقي,Weil Ihr verbliebener Lungenlappen jetzt wie ein elastischer Schwamm mehr Raum einnimmt
+12,Klinik,der elastische Schwamm,الإسفنجة المرنة,Weil Ihr verbliebener Lungenlappen jetzt wie ein elastischer Schwamm mehr Raum einnimmt
+13,Klinik,Raum einnehmen,ياخد مساحة أكبر,wie ein elastischer Schwamm mehr Raum einnimmt
+14,Anamnese,das Fieber,سخونية / حمى,"Haben Sie denn aktuell Fieber, Luftnot in Ruhe oder ein Plätschern im Brustkorb?"
+15,Anamnese,die Luftnot in Ruhe,ضيق نفس وإنت مرتاح,"Haben Sie denn aktuell Fieber, Luftnot in Ruhe oder ein Plätschern im Brustkorb?"
+16,Anamnese,das Plätschern im Brustkorb,إحساس بترقرق ماية جوه الصدر,"Haben Sie denn aktuell Fieber, Luftnot in Ruhe oder ein Plätschern im Brustkorb?"
+17,Anamnese,aus Vorsicht,من باب الحذر,ich atme nur aus Vorsicht noch ziemlich flach
+18,Anamnese,flach atmen,يتنفس بضحالة (سطحي),ich atme nur aus Vorsicht noch ziemlich flach
+19,Atmung,die Flankenatmung,تنفس موجّه للأجناب,Dann kombinieren wir heute gezielte Flankenatmung mit sanfter Schulter- und Rippenmobilisation
+20,Atmung,der Atemzug / die Atemzüge,النفس / الأنفاس,und sich durch solche ruhigen Atemzüge wieder bis in den letzten Winkel entfaltet
+21,Atmung,tief einatmen,ياخد نفس عميق,wenn ich tief einatme oder den rechten Arm hebe
+22,Atmung,in die Hand einatmen,ياخد نفسه في اتجاه الإيد,atmen Sie ruhig in meine Hand an Ihren rechten Rippen ein
+23,Atmung,sich entfalten,يتفتح وينفرد,damit der Brustkorb sich wieder voll entfaltet
+24,Atmung,der Brustkorb,القفص الصدري,damit der Brustkorb sich wieder voll entfaltet
+25,Atmung,sich aufdehnen,يتفتح ويتمدد,"Unglaublich, wie weit sich die rechte Seite dabei aufdehnt"
+26,Atmung,der letzte Winkel,آخر زاوية,bis in den letzten Winkel entfaltet
+27,Therapie,behutsam dehnen,يمد بلطف,"wichtig ist, dass wir jetzt behutsam dehnen"
+28,Therapie,die Schulter- und Rippenmobilisation,تحريك الكتف والضلوع,mit sanfter Schulter- und Rippenmobilisation
+29,Therapie,sich auf die linke Seite legen,يرقد على جنبه الشمال,Legen Sie sich mal bequem auf die linke Seite
+30,Therapie,die Flanke,الجنب,wir legen ein kleines Kissen unter die linke Flanke
+31,Therapie,das Kissen,المخدة,wir legen ein kleines Kissen unter die linke Flanke
+32,Therapie,den Arm über den Kopf führen,يودّي دراعه فوق راسه,während Sie den rechten Arm locker über den Kopf führen
+33,Therapie,die Rippen,الضلوع,an Ihren rechten Rippen
+34,Therapie,die Mobilisation,التحريك / التعبئة,mit sanfter Schulter- und Rippenmobilisation

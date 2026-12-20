@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Bandscheibenvorfall,الانزلاق الغضروفي,Fußheberlähmung nach Bandscheibenvorfall L5
+2,Klinik,die Bandscheiben-OP,عملية الانزلاق الغضروفي,Der Rückenschmerz nach der Bandscheiben-OP ist weg
+3,Klinik,der Rückenschmerz,ألم الظهر,Der Rückenschmerz nach der Bandscheiben-OP ist weg
+4,Klinik,die Nervenwurzelquetschung,هرس (كبس) جذر العصب,nach einer Nervenwurzelquetschung oft mehrere Monate Geduld
+5,Klinik,die Fußheberparese,ضعف رافع القدم,Diese sogenannte Fußheberparese braucht
+6,Klinik,die Fußheberlähmung,شلل رافع القدم,Peroneusparese / Fußheberlähmung nach Bandscheibenvorfall L5
+7,Klinik,die Peroneusparese,ضعف العصب الشظوي,Peroneusparese / Fußheberlähmung
+8,Klinik,die Erholung des Nervs,تعافي العصب,ein tolles Zeichen für die Erholung des Nervs
+9,Symptom,das Taubheitsgefühl,إحساس بالتنميل,das Taubheitsgefühl auf dem Spann ist schon deutlich kleiner geworden
+10,Symptom,der Spann,مشط القدم,auf dem Spann
+11,Symptom,der Fußrücken,ظهر القدم,auf dem Fußrücken schon wieder etwas mehr Gefühl
+12,Symptom,die Kraft zum Hochziehen,القوة اللي ترفع القدم,nur die Kraft zum Hochziehen fehlt noch
+13,Symptom,der Fuß kommt nicht richtig hoch,القدم مش بترتفع صح,weil der Fuß nicht richtig hochkommt
+14,Symptom,auf den Boden klatschen,يخبط في الأرض,Ihr rechter Fuß klatscht beim Auftreten immer noch laut auf den Boden
+15,Symptom,hängen bleiben,يتلخبط في حاجة ويعطل,bleibe mit der rechten Schuhspitze ständig an Teppichkanten oder Bordsteinen hängen
+16,Symptom,die Schuhspitze,مقدم الجزمة,mit der rechten Schuhspitze
+17,Symptom,der Bordstein,الرصيف,oder Bordsteinen hängen
+18,Symptom,die Teppichkante,طرف السجادة,an Teppichkanten
+19,Symptom,das Gefühl,الإحساس,schon wieder etwas mehr Gefühl als direkt nach der OP
+20,Symptom,zwickt,بيقرص / بيوجع,Im Rücken zwickt gar nichts mehr
+21,Therapie,die PNF-Bewegungsmuster,أنماط حركة PNF,gezielte PNF-Bewegungsmuster
+22,Therapie,die Elektrostimulation,التنبيه الكهربائي,mit sanfter Elektrostimulation
+23,Therapie,der vordere Schienbeinmuskel,العضلة الأمامية للقصبة,um den vorderen Schienbeinmuskel wieder anzusteuern
+24,Therapie,ansteuern,يوصّل إشارة لـ,den vorderen Schienbeinmuskel wieder anzusteuern
+25,Therapie,der Stromimpuls,نبضة الكهربا,der Stromimpuls hält den Muskel solange wach
+26,Therapie,die Stromleitung,سلك الكهربا,wie eine leicht eingeklemmte Stromleitung
+27,Therapie,eingeklemmt,مكبوس / مزنوق,leicht eingeklemmte Stromleitung
+28,Therapie,die Fußheberschiene,دعامة رفع القدم,Ihre leichte Fußheberschiene
+29,Therapie,der Muskel,العضلة,hält den Muskel solange wach
+30,Therapie,das Gerät,الجهاز,Wenn das Gerät den Impuls gibt
+31,Alltag,die Stolpervermeidung,تجنب التعثر,zur Stolpervermeidung
+32,Alltag,der Garten,الجنينة,Draußen im Garten tragen Sie
+33,Alltag,das Auftreten,لحظة وضع القدم,klatscht beim Auftreten
+34,Alltag,die Geduld,الصبر,oft mehrere Monate Geduld

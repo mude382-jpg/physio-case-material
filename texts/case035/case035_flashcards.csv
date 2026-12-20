@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (توجيه الدكتور للعلاج),Sie bringen uns eine Verordnung über Krankengymnastik bei Osteoporose mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sie bringen uns eine Verordnung über Krankengymnastik mit?
+3,Rezept,die Osteoporose,هشاشة العظام,Eine Verordnung über Krankengymnastik bei Osteoporose.
+4,Rezept,die Osteologin,دكتورة متخصصة في العظام والهشاشة,Meine Osteologin hat mir regelmäßige Bewegungstherapie ans Herz gelegt.
+5,Rezept,jemandem etwas ans Herz legen,ينصح حد بحاجة من كل قلبه,Meine Osteologin hat mir regelmäßige Bewegungstherapie ans Herz gelegt.
+6,Klinik,die Deckplattenimpression,انضغاط الصفيحة العلوية لجسم الفقرة,Vor vier Monaten wurde eine ältere Deckplattenimpression an der Brustwirbelsäule festgestellt.
+7,Klinik,die Brustwirbelsäule (BWS),الفقرات الصدرية (الضهر الصدري),Eine ältere Deckplattenimpression an der Brustwirbelsäule wurde festgestellt.
+8,Klinik,die Knochendichte,كثافة العظم,Gezieltes Kraft- und Gleichgewichtstraining ist für die Knochendichte unverzichtbar.
+9,Klinik,die Knochensubstanz,المادة العظمية,Der Körper baut neue Knochensubstanz auf.
+10,Klinik,der Sturz,الوقعة / السقوط,Es ist eher eine allgemeine Schwäche im Rücken und die Angst vor einem Sturz.
+11,Klinik,stolpern,يتعثر,"Ich habe Angst, auf unebenem Kopfsteinpflaster zu stolpern."
+12,Klinik,das Kopfsteinpflaster,البلاط الحجر المرصوص,Tragen Sie bei Spaziergängen auf Kopfsteinpflaster Schuhe mit guter Profilsohle.
+13,Klinik,uneben,مش مستوي,"Ich habe Angst, auf unebenem Kopfsteinpflaster zu stolpern."
+14,Klinik,der Rückenschmerz,ألم الضهر,"Haben Sie aktuell neue, plötzliche Rückenschmerzen bemerkt?"
+15,Klinik,das Kribbeln,نمنمة / كربجة في الرجل,Haben Sie ein Kribbeln in den Beinen bemerkt?
+16,Klinik,die Schwäche,ضعف,Es ist eher eine allgemeine Schwäche im Rücken.
+17,Klinik,akut,حاد / في الوقت الحالي,Akute Schmerzen habe ich keine mehr.
+18,Untersuchung,die Aufrichtung,الانتصاب / اعتدال القامة,Ich schaue mir jetzt Ihre Aufrichtung im Stand an.
+19,Untersuchung,im Stand,وإنت واقف,Ich schaue mir Ihre Aufrichtung im Stand an.
+20,Untersuchung,die Rückenstreckmuskulatur,عضلات الضهر الباسطة,Ihre Rückenstreckmuskulatur ist noch etwas schwach.
+21,Untersuchung,das Gleichgewicht,التوازن,Ich teste Ihr Gleichgewicht sicher neben der Sprossenwand.
+22,Untersuchung,die Sprossenwand,السلم السويدي,Ich teste Ihr Gleichgewicht neben der Sprossenwand.
+23,Therapie,der Muskelzug,شد العضلة,Unsere Knochen reagieren auf gezielten Muskelzug wie ein Baum im Wind.
+24,Therapie,aufbauen,يبني,"Der Körper bekommt das Signal, neue Knochensubstanz aufzubauen."
+25,Therapie,das Ziel,الهدف,"Unser Ziel ist es, Ihren Rücken aufzurichten."
+26,Therapie,verzichten auf,يستغنى عن,Wir verzichten konsequent auf ruckartiges Vorbeugen.
+27,Therapie,ruckartig,مفاجئ وبعنف,Wir verzichten auf ruckartiges Vorbeugen oder Drehen unter Last.
+28,Therapie,das Vorbeugen,الانحناء لقدام,Wir verzichten auf ruckartiges Vorbeugen oder Drehen unter Last.
+29,Therapie,die Gleichgewichtsübung,تمرين توازن,Wir trainieren Gleichgewichtsübungen mit Festhalten.
+30,Therapie,mit Festhalten,وإنت ماسك في حاجة,Wir trainieren Gleichgewichtsübungen mit Festhalten.
+31,Therapie,die Trittsicherheit,ثبات الخطو على الأرض,"Unser Ziel ist es, Ihre Trittsicherheit zu stärken."
+32,Alltag,das Antiquariat,مكتبة الكتب القديمة,Ich habe früher ein Antiquariat geführt.
+33,Alltag,flanieren,يتمشى على راحته,Ich bin immer gern durch die Altstadt flaniert.
+34,Alltag,die Profilsohle,نعل بنقشة بيتمسك بالأرض,Tragen Sie bei Spaziergängen auf Kopfsteinpflaster Schuhe mit guter Profilsohle.

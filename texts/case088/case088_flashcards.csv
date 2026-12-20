@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Verordnung,die Verordnung,الروشتة / التحويل الطبي,Sie bringen uns eine Verordnung über Manuelle Therapie mit Wärmebehandlung mit?
+2,Verordnung,die Manuelle Therapie,العلاج اليدوي (تحريك المفاصل بالإيد),eine Verordnung über Manuelle Therapie mit Wärmebehandlung
+3,Verordnung,die Wärmebehandlung,العلاج بالحرارة,Verordnung über Manuelle Therapie mit Wärmebehandlung
+4,Verordnung,der HNO-Arzt,دكتور الأنف والأذن,mein HNO-Arzt hat mir nach einem stressbedingten Hörsturz
+5,Verordnung,die Halswirbelsäule,فقرات الرقبة,dringend Physiotherapie für die Halswirbelsäule empfohlen
+6,Klinik,der Hörsturz,هبوط سمعي مفاجئ,"nach einem stressbedingten Hörsturz, der zum Glück wieder abgeklungen ist"
+7,Klinik,stressbedingt,ناتج عن الإجهاد,einem stressbedingten Hörsturz
+8,Klinik,abklingen,يخف بالتدريج ويروح,der zum Glück wieder abgeklungen ist
+9,Klinik,der Schwindel,الدوخة,Haben Sie aktuell noch neuen Schwindel
+10,Klinik,das Ohrgeräusch,صوت أو طنين في الودن,Ohrgeräusche mit Hörverlust oder ein Taubheitsgefühl in den Händen?
+11,Klinik,der Hörverlust,نقص السمع,Ohrgeräusche mit Hörverlust
+12,Klinik,das Taubheitsgefühl,إحساس بالتنميل,ein Taubheitsgefühl in den Händen
+13,Klinik,die Verhärtung,التصلب والتحجر,es ist wirklich nur diese extreme Verhärtung direkt am Schädelansatz
+14,Klinik,steinhart,حجر / متحجر من الشد,Mein Nacken direkt unter dem Hinterkopf ist steinhart
+15,Klinik,der Schädelansatz,بداية الجمجمة من تحت,direkt am Schädelansatz
+16,Anamnese,der Nacken,الرقبة من ورا,Wie fühlt sich der Nacken- und Schulterbereich aktuell im Alltag für Sie an?
+17,Anamnese,der Schulterbereich,منطقة الكتف,der Nacken- und Schulterbereich
+18,Anamnese,der Chor,الكورال / الجوقة,Ich leite zwei große Chöre
+19,Anamnese,die Probe,البروفة,stehe bei den Proben stundenlang mit erhobenen Armen da
+20,Anamnese,mit erhobenen Armen,وإيديا مرفوعة,mit erhobenen Armen
+21,Anamnese,dirigieren,يقود الكورال / الأوركسترا,Das ständige Halten der Arme beim Dirigieren verlangt den oberen Nackenmuskeln Schwerstarbeit ab
+22,Anamnese,das Druckgefühl,إحساس بالضغط والتقل,abends habe ich oft ein dumpfes Druckgefühl hinter den Ohren
+23,Untersuchung,das Kopfgelenk,مفصل الراس العلوي,die Beweglichkeit Ihrer oberen Kopfgelenke im Liegen
+24,Untersuchung,abtasten,يجس بإيده,taste behutsam die Muskulatur direkt unter dem Hinterhaupt ab
+25,Untersuchung,behutsam,بحنية وبرفق,und taste behutsam die Muskulatur
+26,Untersuchung,das Hinterhaupt,مؤخرة الراس,direkt unter dem Hinterhaupt
+27,Befund,das Kamerastativ,حامل الكاميرا (تشبيه),"wie ein Kamerastativ, bei dem die Feststellschraube viel zu fest angezogen wurde"
+28,Befund,die Feststellschraube,مسمار التثبيت,bei dem die Feststellschraube viel zu fest angezogen wurde
+29,Befund,lockern,يفك ويرخي,"Unser Ziel ist es, diese Schraube wieder zu lockern"
+30,Therapie,der Entspannungsgriff,لمسة تفكيك للاسترخاء,mit sehr sanften Entspannungsgriffen
+31,Therapie,die Wärmepackung,كمادة سخنة,eine wohltuende Wärmepackung
+32,Therapie,der Schultergürtel,حزام الكتف,und den Schultergürtel zu entlasten
+33,Therapie,entlasten,يخفف الحمل عن,den Schultergürtel zu entlasten
+34,Alltag,die Probenpause,فترة الراحة في البروفة,Senken Sie in den Probenpausen ganz bewusst die Schultern

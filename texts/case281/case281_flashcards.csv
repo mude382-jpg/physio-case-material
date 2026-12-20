@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,OP,die Platten-OP,عملية تثبيت الكسر بشريحة ومسامير,Sechs Wochen nach der Platten-OP am rechten Mittelhandknochen
+2,OP,die Platte,الشريحة المعدنية اللي بتتثبت على العظم,Nach einer Platte auf dem Handrücken
+3,OP,die Schiene,الجبيرة,darf ich die Schiene jetzt weglassen
+4,OP,der D-Arzt,دكتور الحوادث المعتمد من تأمين الحوادث (BG),der Knochen ist laut D-Arzt stabil
+5,OP,die Osteosynthese,تثبيت الكسر جراحيًا (شريحة أو مسامير),MHK-IV-Plattenosteosynthese
+6,OP,der Mittelhandknochen,عظمة مشط اليد,am rechten Mittelhandknochen
+7,OP,der Handrücken,ضهر اليد (ظهر الكف),Nach einer Platte auf dem Handrücken
+8,Klinik,der Maschinenunfall,حادث ماكينة,nach Maschinenunfall
+9,Klinik,die Mittelhandfraktur,كسر في مشط اليد,Komplexe Mittelhandfraktur
+10,Klinik,die Hohlhand,راحة اليد (باطن الكف),bis in die Hohlhand einrollen
+11,Klinik,der Faustschluss,قفل اليد (عمل قبضة),bremst beim Faustschluss
+12,Klinik,geschwollen,وارم / منفّخ,noch stark geschwollen
+13,Klinik,überwärmt,سخن زيادة عن الطبيعي,oder überwärmt?
+14,Klinik,die Narbe,الجرح وأثره بعد العملية,klebt die Strecksehne oft leicht an der Narbe fest
+15,Klinik,die Strecksehne,وتر الباسط (اللي بيفرد الصباع),die Strecksehne
+16,Klinik,der Ringfinger,الصباع الرابع (البنصر),der Ringfinger lässt sich noch nicht
+17,Klinik,das Grundgelenk,المفصل الأساسي (المفصل السنعي السلامي),dehne das Grundgelenk des Ringfingers
+18,Untersuchung,stabil,ثابت / متماسك (العظم),laut D-Arzt stabil
+19,Untersuchung,mobilisieren,يحرّك / يفكك الالتصاق بالحركة,ich mobilisiere zuerst behutsam die Narbe
+20,Untersuchung,behutsam,بلطف / بالراحة,zuerst behutsam
+21,Untersuchung,dehnen,يمدّد / يشد,dehne das Grundgelenk
+22,Untersuchung,die Beugung,الانثناء (ثني الصباع),sanft in die Beugung
+23,Therapie,die Haut verschieben,يزحزح الجلد (حركة الجلد على الأنسجة اللي تحته),wenn Sie die Haut über der Platte so leicht verschieben
+24,Therapie,das Kissen,المخدة اللي بترتاح عليها اليد,ganz locker hier aufs Kissen
+25,Therapie,die Sehne gleitet frei,الوتر بينزلق بحرية,damit die Sehne wieder frei gleitet
+26,Therapie,der Bowdenzug,سلك الفرامل (تشبيه لانزلاق الوتر),wie ein gut geschmierter Bowdenzug
+27,Therapie,der Schraubenschlüssel,مفتاح الربط (مفتاح إنجليزي),den Schraubenschlüssel zu umfassen
+28,Therapie,umfassen,يقبض على / يلف إيده حوالين حاجة,den Schraubenschlüssel zu umfassen
+29,Therapie,die Handfläche,راحة اليد (الكف),zwei Zentimeter bis zur Handfläche
+30,Alltag,der Industriemechaniker,ميكانيكي صناعي,(Industriemechaniker)
+31,Alltag,der Knochen,العظم,der Knochen ist laut D-Arzt stabil
+32,Alltag,der Finger,الصباع,geht der Finger direkt ein Stück weiter runter
+33,Alltag,der Zentimeter,سنتيمتر,fehlen mir noch zwei Zentimeter
+34,Alltag,ein Stück weiter,شوية كمان (مسافة زيادة),geht der Finger direkt ein Stück weiter runter

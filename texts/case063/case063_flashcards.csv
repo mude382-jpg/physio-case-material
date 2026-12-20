@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة الدكتور),Sie bringen uns heute eine Verordnung über Krankengymnastik mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sie bringen eine Verordnung über Krankengymnastik mit?
+3,Rezept,der Orthopäde,دكتور العظام,Mein Orthopäde hat einen Sehnenriss ausgeschlossen.
+4,Rezept,der Ultraschall,السونار / الموجات الصوتية,Mein Orthopäde hat im Ultraschall einen Sehnenriss ausgeschlossen.
+5,Rezept,der Sehnenriss,تمزق الوتر,Mein Orthopäde hat im Ultraschall einen Sehnenriss ausgeschlossen.
+6,Klinik,die Achillessehne,وتر العرقوب,Wann meldet sich dieser Schmerz an der Achillessehne am deutlichsten?
+7,Klinik,die Achillessehnenreizung,التهاب وتر العرقوب,Sie bringen eine Verordnung wegen einer Achillessehnenreizung links mit.
+8,Klinik,chronisch überlastet,متحمّل أكتر من طاقته على المدى الطويل,Die Sehne sei einfach chronisch überlastet.
+9,Klinik,die Ferse,الكعب,Die Sehne ist drei Zentimeter oberhalb der Ferse ganz dick und steif.
+10,Klinik,verdickt,متخن / منفوخ,Die Sehne ist in der Mitte leicht verdickt.
+11,Klinik,steif,متصلب,Die Sehne ist ganz dick und steif.
+12,Klinik,der Anlaufschmerz,ألم أول الحركة,Dieser typische Anlaufschmerz zeigt eine klassische Sehnenreizung.
+13,Klinik,die Wade,السمانة (عضلة الساق),Ich prüfe die Dehnfähigkeit Ihrer Wade.
+14,Klinik,die Wadenmuskulatur,عضلات السمانة,Die Wadenmuskulatur zieht dauerhaft an der Sehne.
+15,Klinik,die tiefen Wadenmuskeln,عضلات السمانة العميقة,Wir lockern heute zuerst die tiefen Wadenmuskeln.
+16,Klinik,feuerrot,محمرّ زي النار,Ist die Stelle aktuell feuerrot?
+17,Klinik,stark überwärmt,سخن أوي,Ist die Stelle aktuell stark überwärmt?
+18,Klinik,das Schnalzen,الطرقعة / صوت الطقطقة,Spüren Sie ein plötzliches Schnalzen beim Gehen?
+19,Klinik,geschmeidiger werden,يبقى أطرى / أسهل في الحركة,Nach zehn Minuten Einlaufen wird es etwas geschmeidiger.
+20,Untersuchung,abtasten,يتحسس بالفحص,Ich taste jetzt den Verlauf der Sehne vorsichtig ab.
+21,Untersuchung,der Verlauf der Sehne,مسار الوتر,Ich taste jetzt den Verlauf der Sehne vorsichtig ab.
+22,Untersuchung,die Dehnfähigkeit,المرونة / القدرة على الشد,Ich prüfe die Dehnfähigkeit Ihrer Wade.
+23,Untersuchung,das Abrollverhalten,طريقة دحرجة القدم على الأرض,Ich schaue mir Ihr Abrollverhalten im Stand an.
+24,Therapie,der Fersenheber,رفع الكعب,Wir zeigen Ihnen langsame Fersenheber-Übungen an der Treppenstufe.
+25,Therapie,die Treppenstufe,درجة السلم,Wir zeigen Ihnen langsame Fersenheber-Übungen an der Treppenstufe.
+26,Therapie,das Fersenkissen,وسادة الكعب,Legen Sie sich ein kleines Fersenkissen in Ihre Lederschuhe.
+27,Therapie,entlasten,يرتاح / نقلل الحمل عليه,Damit die Sehne beim Stehen etwas entlastet wird.
+28,Therapie,belastbar machen,نخليه يستحمل تاني,Die Sehne durch gezieltes Training wieder belastbar machen.
+29,Therapie,lockern,يرخّي / يفك التوتر,"Unser Ziel ist es, die Wade zu lockern."
+30,Therapie,das Gummiband,الأستيك,Wie ein zu straff gespanntes Gummiband.
+31,Alltag,der Antiquitätenladen,محل التحف والأنتيكات,Ich betreibe einen kleinen Antiquitätenladen.
+32,Alltag,der Flohmarkt,سوق الروبابيكيا,Am Wochenende stehe ich oft den ganzen Tag auf Flohmärkten.
+33,Alltag,die harten Lederschuhe,الجزمة الجلد الناشفة,Ich stehe den ganzen Tag in recht harten Lederschuhen.
+34,Alltag,die Treppe hinunterkommen,ينزل السلم,Am nächsten Morgen komme ich kaum die Treppe hinunter.

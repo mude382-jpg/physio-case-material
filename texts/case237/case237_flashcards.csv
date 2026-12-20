@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Bandscheiben-OP,عملية الغضروف (عملية الظهر),Sechs Wochen nach meiner Bandscheiben-OP ist der Beinschmerz komplett weg
+2,Klinik,der Beinschmerz,ألم الرجل,der Beinschmerz komplett weg
+3,Klinik,die Blase,المثانة,wenn die Blase voll ist
+4,Klinik,das Wasserlassen,التبول,beim Wasserlassen muss ich immer leicht mitpressen
+5,Klinik,mitpressen,يزق بالعافية وقت التبول,beim Wasserlassen muss ich immer leicht mitpressen
+6,Klinik,der Restharn,البول المتبقي في المثانة,dass kein großer Restharn in der Blase zurückbleibt
+7,Klinik,die Nervenleitung,التوصيل العصبي,die Nervenleitung zum Beckenboden müsse erst wieder sauber zusammenarbeiten
+8,Klinik,der Beckenboden,قاع الحوض,die Nervenleitung zum Beckenboden müsse erst wieder sauber zusammenarbeiten
+9,Klinik,die Entwarnung,طمأنة (تأكيد إن مفيش خطر),Das ist eine wichtige Entwarnung
+10,Klinik,das Pressen,العصر / الزق,genau das Pressen beim Wasserlassen lassen wir ab sofort weg
+11,Untersuchung,der Urologe,دكتور المسالك البولية,Wurde beim Urologen per Ultraschall schon geprüft
+12,Untersuchung,der Ultraschall,السونار,Wurde beim Urologen per Ultraschall schon geprüft
+13,Untersuchung,prüfen,يتأكد / يفحص,Wurde beim Urologen per Ultraschall schon geprüft
+14,Untersuchung,zurückbleiben,يفضل جوه,in der Blase zurückbleibt
+15,Untersuchung,fast nichts,تقريبًا ولا حاجة,es bleibt fast nichts drin
+16,Untersuchung,gestern erst,لسه امبارح,"Ja, gestern erst"
+17,Untersuchung,der Arzt meinte nur,الدكتور قال بس,der Arzt meinte nur
+18,Therapie,die Toilette,التواليت,Setzen Sie sich auf der Toilette ganz aufrecht hin
+19,Therapie,aufrecht,مفرود / مستقيم,Setzen Sie sich auf der Toilette ganz aufrecht hin
+20,Therapie,der Hocker,كرسي صغير تحت الرجلين,die Füße flach auf einem kleinen Hocker
+21,Therapie,flach,مسطح (مفرود على الأرض),die Füße flach auf einem kleinen Hocker
+22,Therapie,in den Bauch ausatmen,يزفر في بطنه,atmen Sie ruhig in den Bauch aus
+23,Therapie,lockerlassen,يرخي / يسيب,während Sie unten bewusst lockerlassen
+24,Therapie,bewusst,بوعي / بانتباه,während Sie unten bewusst lockerlassen
+25,Therapie,verkrampfen,يتشنج,weil das den Beckenboden nur verkrampft
+26,Therapie,sich öffnen wie ein Tor,يتفتح زي باب,Wenn der Beckenboden sich durch das ruhige Ausatmen wie ein Tor öffnet
+27,Therapie,entleeren,يفرغ,kann die Blase ganz ohne Druck von oben entleeren
+28,Alltag,ausprobieren,يجرب,das probiere ich zu Hause direkt aus
+29,Alltag,zu Hause,في البيت,das probiere ich zu Hause direkt aus
+30,Alltag,ab sofort,من دلوقتي,lassen wir ab sofort weg
+31,Alltag,wichtig vorab,مهم من الأول,Wichtig vorab
+32,Alltag,das eingespielte Team,فريق متعود على بعضه,wie ein eingespieltes Team arbeiten
+33,Alltag,zusammenarbeiten,يشتغلوا مع بعض,sauber zusammenarbeiten
+34,Alltag,der Druck von oben,الضغط من فوق,kann die Blase ganz ohne Druck von oben entleeren

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,OP,die Trichterbrust-OP,عملية تصحيح الصدر المقعر (عملية نَس),Deine Trichterbrust-OP mit dem Metallbügel liegt jetzt acht Wochen zurück
+2,OP,der Metallbügel,القضيب المعدني المثبت في القفص الصدري,Deine Trichterbrust-OP mit dem Metallbügel liegt jetzt acht Wochen zurück
+3,OP,die postoperative Reha,التأهيل بعد العملية,Postoperative Reha nach Brustbein- oder Rippenbogen-Korrektur
+4,OP,die Brustbein-Korrektur,تصحيح عظمة القص (عظمة الصدر الوسطى),Postoperative Reha nach Brustbein- oder Rippenbogen-Korrektur
+5,OP,die Rippenbogen-Korrektur,تصحيح الأضلاع السفلية,Postoperative Reha nach Brustbein- oder Rippenbogen-Korrektur
+6,Klinik,die Trichterbrust,الصدر المقعر (الصدر الغاطس من النص),Deine Trichterbrust-OP mit dem Metallbügel liegt jetzt acht Wochen zurück
+7,Klinik,der Brustkorb,القفص الصدري,"der Bügel hält den Brustkorb ja jetzt in seiner neuen, aufrechten Form"
+8,Klinik,die Rippenbögen,الأضلاع السفلية اللي بتعمل قوس,es zieht einfach nur in den Rippenbögen
+9,Klinik,die Zwischenrippenmuskeln,العضلات اللي بين الضلوع,die Zwischenrippenmuskeln müssen sich erst an die neue Weite gewöhnen
+10,Klinik,die Achseln,الإبطين,spannt es an den Seiten unter den Achseln noch ziemlich
+11,Klinik,die Schmerzmittel,المسكنات,ich brauche keine Schmerzmittel mehr
+12,Klinik,die Narben,الجروح وآثار العملية,Sind die kleinen Narben an den Seiten denn ruhig und reizfrei?
+13,Klinik,verheilt,خفّ والتأم,"Ja, die sind komplett verheilt und trocken"
+14,Klinik,reizfrei,من غير تهيّج ولا التهاب,Sind die kleinen Narben an den Seiten denn ruhig und reizfrei?
+15,Klinik,"die neue, aufrechte Form",الشكل الجديد المستقيم,"der Bügel hält den Brustkorb ja jetzt in seiner neuen, aufrechten Form"
+16,Untersuchung,der Hocker,الكرسي الصغير اللي من غير مسند,Setz dich mal bitte ganz entspannt auf den Hocker
+17,Untersuchung,die Rippen,الضلوع,ich lege meine Hände seitlich an deine Rippen
+18,Untersuchung,prüfen,يفحص ويتأكد,"und prüfe, wie locker sich der Brustkorb beim Einatmen schon mitbewegt"
+19,Untersuchung,sich mitbewegen,يتحرك مع الحركة,"und prüfe, wie locker sich der Brustkorb beim Einatmen schon mitbewegt"
+20,Untersuchung,flach atmen,يتنفس بضحالة,dass ich aus Vorsicht noch ziemlich flach atme
+21,Untersuchung,die Arme strecken,يمد دراعاته,oder wenn ich morgens die Arme strecke
+22,Untersuchung,es spannt,بيشد,spannt es an den Seiten unter den Achseln noch ziemlich
+23,Untersuchung,es zieht,شد خفيف بيسحب,es zieht einfach nur in den Rippenbögen
+24,Therapie,die Atemübungen,تمارين التنفس,ich bleibe vorerst beim lockeren Spazierengehen und den Atemübungen
+25,Therapie,die Schulterblattbewegungen,حركات لوح الكتف,Wir üben heute sanfte Atem- und Schulterblattbewegungen
+26,Therapie,sanft,خفيف ولطيف,Wir üben heute sanfte Atem- und Schulterblattbewegungen
+27,Therapie,sich gewöhnen an,يتعوّد على,die Zwischenrippenmuskeln müssen sich erst an die neue Weite gewöhnen
+28,Therapie,der Kontaktsport,رياضة الاحتكاك (زي كرة القدم والمصارعة),oder Kontaktsport bleiben noch mindestens vier Monate tabu
+29,Therapie,tabu,ممنوع,oder Kontaktsport bleiben noch mindestens vier Monate tabu
+30,Therapie,den Oberkörper verdrehen,يلف الجذع,aber verdrehen des Oberkörpers unter Last
+31,Alltag,der Uni-Alltag,يوم الجامعة,wie kommst du im Uni-Alltag damit klar?
+32,Alltag,das Spazierengehen,المشي والتمشية الخفيفة,ich bleibe vorerst beim lockeren Spazierengehen und den Atemübungen
+33,Alltag,der Student,طالب جامعي,Trichterbrust-OP nach Nuss (Student)
+34,Alltag,unter Last,تحت حمل (بوزن أو مقاومة),aber verdrehen des Oberkörpers unter Last

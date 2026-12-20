@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Nerven- und Sehnennaht,خياطة الأعصاب والأوتار,Acht Wochen nach der Nerven- und Sehnennaht am linken Unterarm
+2,Anatomie,der Unterarm,الساعد,am linken Unterarm
+3,Klinik,die Schiene,الجبيرة / الدعامة,darf ich die Schiene jetzt tagsüber immer öfter weglassen
+4,Alltag,weglassen,يشيل / يستغنى عن حاجة,darf ich die Schiene jetzt tagsüber immer öfter weglassen
+5,Klinik,der Handchirurg,جراح اليد,hier ist der Bericht vom Handchirurgen
+6,Klinik,der Bericht,التقرير,hier ist der Bericht vom Handchirurgen
+7,Untersuchung,die Narbe,أثر الجرح,die Narbe am Unterarm ist schon super verheilt
+8,Klinik,verheilt,خف / التأم,die Narbe am Unterarm ist schon super verheilt
+9,Anatomie,die Fingerkuppe,طرف الصباع,wenn Sie mit den Fingerkuppen über verschiedene Stoffe streichen
+10,Untersuchung,der Stoff / die Stoffe,القماش / الخامة,über verschiedene Stoffe streichen
+11,Untersuchung,streichen,يمرر / يمسح بالإيد,mit den Fingerkuppen über verschiedene Stoffe streichen
+12,Anatomie,der Daumen,الإبهام,Im Daumen und Zeigefinger kommt langsam wieder ein leichtes Kribbeln an
+13,Anatomie,der Zeigefinger,السبابة,Im Daumen und Zeigefinger kommt langsam wieder ein leichtes Kribbeln an
+14,Anatomie,der kleine Finger,الخنصر,der kleine Finger ist noch komplett pelzig
+15,Klinik,das Kribbeln,تنميل / وخز خفيف,kommt langsam wieder ein leichtes Kribbeln an
+16,Klinik,pelzig,مخدّر / حاسس زي الفروة,der kleine Finger ist noch komplett pelzig
+17,Klinik,gegen die anderen Finger drücken,يضغط على الصوابع التانية,der Daumen lässt sich noch nicht kräftig gegen die anderen Finger drücken
+18,Klinik,die Nervenfaser,ليف عصبي,die genähten Nervenfasern fleißig nachwachsen
+19,Klinik,nachwachsen,ينمو من جديد,die genähten Nervenfasern fleißig nachwachsen
+20,Klinik,geschwollen,متورم,Ist die Hand denn abends stark geschwollen
+21,Klinik,kälteempfindlich,بيتعب بسرعة من البرد,oder extrem kälteempfindlich
+22,Alltag,der Fäustling,جوانتي تقيل بدون صوابع,deshalb ziehe ich immer einen dicken Fäustling an
+23,Therapie,die Wärme,الدفء,"Perfekt, Wärme schützt die heilenden Nerven"
+24,Therapie,die Schale,الطبق / الوعاء,in die Schale mit warmen Rapssamen
+25,Therapie,der Rapssamen,بذور اللفت (الكانولا),in die Schale mit warmen Rapssamen
+26,Therapie,das Sensibilitätstraining,تدريب الإحساس,wir machen heute sanftes Sensibilitätstraining
+27,Therapie,das Nervensignal,إشارة عصبية,die neuen Nervensignale wieder richtig zuzuordnen
+28,Therapie,zuordnen,يربط / يصنّف,die neuen Nervensignale wieder richtig zuzuordnen
+29,Therapie,die Leitung,الخط / المسار العصبي,Ihr Gehirn muss die neuen Leitungen jetzt erst wieder einlesen
+30,Therapie,einlesen,يسجّل / يحمّل من جديد,Ihr Gehirn muss die neuen Leitungen jetzt erst wieder einlesen
+31,Therapie,die Tastatur,الكيبورد,an den man eine neue Tastatur anschließt
+32,Therapie,das Material / die Materialien,الخامات,Jeden Tag fünf Minuten mit verschiedenen Materialien zu Hause üben
+33,Therapie,beschleunigen,يسرّع,beschleunigt das enorm
+34,Alltag,angenehm,مريح,Die warmen Körner fühlen sich richtig angenehm an

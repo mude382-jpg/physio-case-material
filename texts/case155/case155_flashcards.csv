@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Lungenentzündung,التهاب رئوي,Meine Lungenentzündung ist laut Röntgenbild endlich ausgeheilt
+2,Klinik,das Röntgenbild,صورة الأشعة,Meine Lungenentzündung ist laut Röntgenbild endlich ausgeheilt
+3,Klinik,ausgeheilt,خفى خلاص / شُفي,Meine Lungenentzündung ist laut Röntgenbild endlich ausgeheilt
+4,Klinik,der Brustkorb,القفص الصدري,fühlt sich mein Brustkorb noch wie ein enger Panzer an
+5,Klinik,der enge Panzer,زي درع ضيق,fühlt sich mein Brustkorb noch wie ein enger Panzer an
+6,Klinik,das tiefe Luftholen,الشهيق العميق,aber beim tiefen Luftholen
+7,Klinik,die Zwischenrippenmuskeln,عضلات ما بين الضلوع,Nach so einem schweren Infekt ziehen sich die Zwischenrippenmuskeln oft richtig zusammen
+8,Klinik,das Fieber,السخونية / الحمى,Haben Sie denn noch Fieber oder Luftnot
+9,Klinik,die Luftnot,ضيق النفس,Haben Sie denn noch Fieber oder Luftnot
+10,Klinik,der Infekt,العدوى,Nach so einem schweren Infekt
+11,Untersuchung,sich zusammenziehen,يتقبض,ziehen sich die Zwischenrippenmuskeln oft richtig zusammen
+12,Untersuchung,ganz ruhig sitzen,يقعد هادي خالص,wenn Sie ganz ruhig sitzen
+13,Untersuchung,die Rippen,الضلوع,stoppt es unten an den Rippen
+14,Untersuchung,die unteren Rippen,الضلوع اللي تحت,legen Sie beide Hände seitlich an Ihre unteren Rippen
+15,Untersuchung,beobachten,يلاحظ / يراقب,ich beobachte mal
+16,Untersuchung,sich dehnen,يتمدد,wie weit sich der Brustkorb beim Einatmen schon wieder dehnt
+17,Untersuchung,die Schonatmung,التنفس الحذر / المتحفظ,Durch die Schonatmung ist Ihr Brustkorb noch etwas steif
+18,Untersuchung,oben mit den Schultern atmen,يتنفس من فوق بالكتفين,dass ich fast nur oben mit den Schultern atme
+19,Therapie,steif,متيبس,Durch die Schonatmung ist Ihr Brustkorb noch etwas steif
+20,Therapie,der Lederhandschuh,جوانتي جلد,wie ein neuer Lederhandschuh
+21,Therapie,geschmeidig,طري / لين,der erst wieder geschmeidig bewegt werden muss
+22,Therapie,sich weiten,يتوسع,damit er sich ganz weitet
+23,Therapie,die Flankendehnung,تمدد الجانبين,Wir machen jetzt gleich sanfte Flankendehnungen im Sitzen
+24,Therapie,sanft,هادي / لطيف,Wir machen jetzt gleich sanfte Flankendehnungen im Sitzen
+25,Therapie,die Lunge,الرئة,damit wieder richtig Luft nach unten in die Lunge strömt
+26,Therapie,einatmen,يشهق,wie weit sich der Brustkorb beim Einatmen schon wieder dehnt
+27,Therapie,die Luft strömt,النفس يدخل,damit wieder richtig Luft nach unten in die Lunge strömt
+28,Therapie,spürbar,محسوس بيه,Das tut beim ersten Versuch schon spürbar gut
+29,Therapie,der erste Versuch,أول محاولة,Das tut beim ersten Versuch schon spürbar gut
+30,Alltag,das Treppensteigen,طلوع السلالم,Nur beim Treppensteigen
+31,Alltag,das Chorleiten,قيادة الجوقة,wenn ich beim Chorleiten kräftig einatmen will
+32,Alltag,die Schultern,الكتفين,oben mit den Schultern atme
+33,Alltag,sich ganz bequem hinsetzen,يقعد مرتاح خالص,Setzen Sie sich mal bitte ganz bequem hin
+34,Alltag,die Hände seitlich anlegen,يحط إيديه على الجنبين,legen Sie beide Hände seitlich an Ihre unteren Rippen

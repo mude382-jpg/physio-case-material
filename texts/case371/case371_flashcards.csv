@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,der Muskelfaserriss,تمزق ألياف العضلة (تمزق صغير في ليف العضلة),im Ultraschall kam ein Muskelfaserriss im inneren Gastrocnemius raus
+2,Klinik,der Tennis Leg,«تنس ليج»: تمزق السمانة من جوه (الرأس الداخلي),typisch für den sogenannten 'Tennis Leg'
+3,Klinik,die Wade,السمانة (الجزء الخلفي من الساق),fühlte es sich hinten in meiner rechten Wade plötzlich an
+4,Klinik,der Zwillingswadenmuskel,عضلة السمانة التوأمية (اللي ليها راسين),im oberflächlichen Zwillingswadenmuskel
+5,Klinik,der Gastrocnemius,عضلة السمانة (الاسم التشريحي),ein Muskelfaserriss im inneren Gastrocnemius
+6,Klinik,die Muskelfaser,ليفة العضلة,die gerissenen Fasern kleben gerade erst zusammen
+7,Klinik,der Unterschenkel,الساق (من الركبة لتحت),einen Tennisball an den Unterschenkel geschossen
+8,Klinik,die Wucht,القوة الشديدة / قوة الضربة,als hätte mir jemand mit voller Wucht einen Tennisball
+9,Klinik,der Balltreffer,ضربة الكورة (إحساس إن حاجة خبطتك),Dieses klassische Gefühl wie ein Steinwurf oder Balltreffer
+10,Klinik,der Steinwurf,رمية الطوبة,Dieses klassische Gefühl wie ein Steinwurf
+11,Klinik,der Muskelbauch,بطن العضلة (الجزء اللحمي),der Fersenkeil entlastet den Muskelbauch jetzt genau richtig
+12,Untersuchung,der Ultraschall,السونار (الأشعة التلفزيونية),im Ultraschall kam ein Muskelfaserriss
+13,Untersuchung,geschwollen,متورم,Ist die Wade denn extrem hart und dick geschwollen
+14,Untersuchung,hart,ناشف / متصلب,Ist die Wade denn extrem hart
+15,Untersuchung,aufsetzen,يحط الرجل على الأرض,kannst du den Fuß schon wieder leicht aufsetzen
+16,Untersuchung,abrollen,يدحرج الرجل على الأرض وهو ماشي,kann ich schon vorsichtig abrollen
+17,Untersuchung,durchstrecken,يفرد الرجل بالكامل,nur ganz durchstrecken beim Gehen ziept noch ordentlich
+18,Therapie,der Fersenkeil,الكعب الصغير (ودج) اللي بيترفع في الجزمة,Mit dem kleinen Fersenkeil im Schuh
+19,Therapie,der Kompressionsverband,لفافة ضغط على السمانة,einen leichten Kompressionsverband mit sanfter Lymphdrainage
+20,Therapie,die Lymphdrainage,تصريف ليمفاوي (مساج خفيف لتصريف التورم),mit sanfter Lymphdrainage an
+21,Therapie,die Spannungsübung,تمرين شد العضلة من غير حركة,völlig schmerzfreie Spannungsübungen
+22,Therapie,schmerzfrei,من غير أي ألم,völlig schmerzfreie Spannungsübungen
+23,Therapie,entlasten,يخفف الحمل عن العضلة,der Fersenkeil entlastet den Muskelbauch
+24,Therapie,zusammenkleben,يلزق في بعضه (التئام الألياف),die gerissenen Fasern kleben gerade erst zusammen
+25,Therapie,der Fahrradschlauch,جوان العجلة (تشبيه للالتئام),wie ein frisch geflickter Fahrradschlauch
+26,Therapie,aufpumpen,ينفخ (يرجع الحمل الكامل),wieder voll aufpumpen darf
+27,Alltag,das Tennis-Doppel,دوبل تنس (اتنين ضد اتنين),Vorgestern beim Tennis-Doppel
+28,Alltag,die rechte Wade,السمانة اليمين,hinten in meiner rechten Wade
+29,Alltag,vorsichtig,بحذر / بالراحة,kann ich schon vorsichtig abrollen
+30,Alltag,ordentlich ziepen,بيعور جامد / شد محسوس,beim Gehen ziept noch ordentlich
+31,Alltag,das Auftreten,حط الرجل على الأرض والمشي عليها,fühlt sich das Auftreten direkt viel sicherer an
+32,Alltag,der Verband,اللفافة / الرباط,Mit dem kleinen Fersenkeil und dem Verband
+33,Alltag,sich sicherer anfühlen,يحس إنه أأمن / أثبت,fühlt sich das Auftreten direkt viel sicherer an
+34,Alltag,die gerissenen Fasern,الألياف المقطوعة,die gerissenen Fasern kleben gerade erst zusammen

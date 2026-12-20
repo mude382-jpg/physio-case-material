@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,der HNO-Arzt,دكتور الأنف والأذن والحنجرة,Ihr HNO-Arzt hat Ihnen Narben- und Nackentherapie aufgeschrieben
+2,Rezept,die Narben- und Nackentherapie,علاج الندبة والرقبة (نوع العلاج اللي اتكتب),Narben- und Nackentherapie aufgeschrieben
+3,Rezept,aufschreiben,يكتب روشتة / يحوّل على علاج,hat Ihnen Narben- und Nackentherapie aufgeschrieben
+4,Rezept,die Therapie,العلاج,Narben- und Nackentherapie
+5,Klinik,die Schilddrüsen-OP,عملية الغدة الدرقية,Ihre Schilddrüsen-OP liegt jetzt sechs Wochen zurück
+6,Klinik,die Narbe,الندبة,Die Narbe vorne am Hals ist super verheilt
+7,Klinik,verheilt,التأم / خِفِي وخاب,Die Narbe vorne am Hals ist super verheilt
+8,Klinik,beim Schlucken,وقت البلع,beim Schlucken oder wenn ich nach oben ins Regal schaue
+9,Klinik,nach oben schauen,يبص لفوق,wenn ich nach oben ins Regal schaue
+10,Klinik,die vordere Halsseite,مقدمة الرقبة,zieht die ganze vordere Halsseite unangenehm mit
+11,Klinik,mitziehen,بيشد مع الحركة,zieht die ganze vordere Halsseite unangenehm mit
+12,Klinik,die Atemnot,ضيق النفس,"Haben Sie denn Atemnot, starke Heiserkeit"
+13,Klinik,die Heiserkeit,بحة الصوت,starke Heiserkeit oder ein Taubheitsgefühl in den Fingern
+14,Klinik,das Taubheitsgefühl,إحساس بالتنميل,ein Taubheitsgefühl in den Fingern
+15,Klinik,die Zungenbeinverspannung,شد عظم اللامي,Fasziale Kiefer- & Zungenbeinverspannung
+16,Klinik,die Dysphagie,صعوبة البلع,Dysphagie-Co-Faktor nach Schilddrüsen-OP
+17,Untersuchung,sich auf den Rücken legen,ينام على ضهره,Legen Sie sich mal ganz bequem auf den Rücken
+18,Untersuchung,die Fingerspitzen,أطراف الصوابع,ich lege meine Fingerspitzen gleich ganz behutsam
+19,Untersuchung,oberhalb der Narbe,فوق الندبة,oberhalb und unterhalb der Narbe
+20,Untersuchung,unterhalb der Narbe,تحت الندبة,oberhalb und unterhalb der Narbe
+21,Untersuchung,festkleben,لازق في مكانه ومش متحرك,wo die Haut noch festklebt
+22,Untersuchung,hängen bleiben,بيلزق / بيعضّل في مكانه,wie die Haut an der Narbe ein bisschen hängen bleibt
+23,Untersuchung,behutsam,بلطف وبحذر,gleich ganz behutsam oberhalb und unterhalb der Narbe
+24,Therapie,die Gewebeschichten,طبقات الأنسجة,die feinen Gewebeschichten rund um die Narbe
+25,Therapie,lösen,يفكك / يفصل,vorsichtig lösen
+26,Therapie,die Haut- und Muskelschichten,طبقات الجلد والعضل,Die verschiedenen Haut- und Muskelschichten vorne am Hals
+27,Therapie,feuchte Papierblätter,ورق مبلول,wie feuchte Papierblätter aufeinander
+28,Therapie,aufeinanderliegen,راكبين على بعض,liegen nach der Heilung noch wie feuchte Papierblätter aufeinander
+29,Therapie,der Verschiebegriff,لمسة إزاحة للأنسجة,mit ganz sanften Verschiebegriffen
+30,Therapie,die Heilung,الالتئام,liegen nach der Heilung noch
+31,Alltag,die Stimme,الصوت,die Stimme ist wieder ganz normal
+32,Alltag,die Luft kriegen,يتنفس كويس,Luft kriege ich prima
+33,Alltag,spannen,يتشد,es spannt einfach nur vorne beim Strecken
+34,Alltag,die Buchhalterin,محاسبة,(Buchhalterin)

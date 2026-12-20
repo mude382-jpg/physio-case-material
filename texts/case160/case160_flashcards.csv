@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,der Fußspezialist,أخصائي القدم (دكتور متخصص في القدم),Mein Fußspezialist meinte
+2,Rezept,die Einlagen,الفرش الطبي (الفردة اللي بتتحط جوه الجزمة),bevor wir über Einlagen oder eine Spritze nachdenken
+3,Rezept,die Spritze,حقنة,über Einlagen oder eine Spritze nachdenken
+4,Rezept,das Rezept,الروشتة,hier ist mein Rezept
+5,Rezept,die Morton-Neuralgie,تهيّج عصب مورتون,'Morton-Neuralgie rechts'
+6,Rezept,rechts,ناحية اليمين,Zeigen Sie mal her – 'Morton-Neuralgie rechts'
+7,Klinik,brennen,بيحرق / حرقان,Brennt es bei Ihnen auch zwischen dem dritten und vierten Zeh
+8,Klinik,der Zeh,الإصبع (من صوابع الرجل),zwischen dem dritten und vierten Zeh
+9,Klinik,engere Schuhe,جزم أضيق,wenn Sie engere Schuhe anziehen?
+10,Klinik,bequeme Schuhe,جزمة مريحة,Im Büro in bequemen Schuhen merk ich fast nichts
+11,Klinik,die Tango-Tanzschuhe,جزمة رقص التانغو,meine Tango-Tanzschuhe anziehe
+12,Klinik,der Vorfuß,مقدمة القدم / مشط القدم,unter dem Vorfuß
+13,Klinik,die glühende Murmel,كورة مولّعة (إحساس جسم سخن وحارق),als hätte ich eine glühende Murmel unter dem Vorfuß
+14,Klinik,schmal,ضيق,Schmale Tanzschuhe mit Absatz
+15,Klinik,der Absatz,الكعب,mit Absatz schieben den ganzen Druck nach vorne
+16,Klinik,die Mittelfußknochen,عظام مشط القدم,drücken die Mittelfußknochen zusammen
+17,Klinik,blass,شاحب,Ist der Fuß denn jemals blass
+18,Klinik,eiskalt,ساقع قوي,eiskalt oder offen unter der Sohle
+19,Klinik,die Zehen spreizen,يفرّق الصوابع,und die Zehen spreize
+20,Untersuchung,von der Seite zusammendrücken,يضغط من الجنب على بعض,ich drücke den Vorfuß ganz behutsam von der Seite zusammen
+21,Untersuchung,behutsam,براحة وبحرص,ganz behutsam
+22,Untersuchung,das Quergewölbe,القوس العرضي,schaue mir Ihr Quergewölbe an
+23,Untersuchung,das Zusammendrücken,الضغط (لما تحشر حاجتين على بعض),bei dem leichten Zusammendrücken
+24,Untersuchung,das elektrische Ziehen,شد كهربائي,dieses elektrische Ziehen
+25,Untersuchung,die Schuhe ausziehen,يقلع الجزمة,Ziehen Sie mal kurz die Schuhe aus
+26,Therapie,der Nervenast,فرع العصب,klemmt der kleine Nervenast
+27,Therapie,einklemmen,ينحشر بين حاجتين,Genau da klemmt
+28,Therapie,mobilisieren,يحرّك / يفكك بالحركة,Wir mobilisieren jetzt die kleinen Fußknochen
+29,Therapie,das Gewölbe,القوس,wieder wie ein stabiles Gewölbe trägt
+30,Therapie,der Druck nach vorne,الضغط اللي بيتزق لقدام,den ganzen Druck nach vorne
+31,Therapie,trainieren,يتدرّب على / يشتغل على,trainieren Ihr Quergewölbe
+32,Alltag,im Büro,في الشغل,Im Büro in bequemen Schuhen
+33,Alltag,abends,بالليل,sobald ich abends meine Tango-Tanzschuhe anziehe
+34,Alltag,zu dicht zusammengerückt,قريبين أوي من بعض,die zu dicht zusammengerückt wurden

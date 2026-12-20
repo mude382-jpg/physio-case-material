@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Physiotherapie,العلاج الطبيعي,Physiotherapie für Nacken und Atmung
+2,Rezept,die Logopädin,أخصائية النطق والكلام,meine Logopädin haben mir zusätzlich Physiotherapie
+3,Rezept,der HNO-Arzt,دكتور أنف وأذن وحنجرة,Mein HNO-Arzt und meine Logopädin
+4,Rezept,verschreiben,يكتب لحد روشتة / يوصف له,haben mir zusätzlich Physiotherapie für Nacken und Atmung verschrieben
+5,Klinik,die funktionelle Stimmstörung,اضطراب صوتي وظيفي (مفيش سبب عضوي),Funktionelle Stimmstörung / Hyperfunktionelle Dysphonie
+6,Klinik,die hyperfunktionelle Dysphonie,بحة بسبب شد عضلي زيادة في الرقبة,Hyperfunktionelle Dysphonie - Atem- & Kehlkopfentspannung
+7,Klinik,die Stimmbänder,الأوتار الصوتية,organisch an den Stimmbändern ist laut HNO alles gesund
+8,Klinik,organisch,عضوي (سبب جوه العضو نفسه),organisch an den Stimmbändern ist laut HNO alles gesund
+9,Klinik,die Enge im Hals,الضيق في الزور,nur diese Enge im Hals und Nacken
+10,Klinik,die Schluckbeschwerden,صعوبة في البلع,Haben Sie denn Schluckbeschwerden oder Sodbrennen?
+11,Klinik,das Sodbrennen,حرقان المعدة / الحموضة,Haben Sie denn Schluckbeschwerden oder Sodbrennen?
+12,Klinik,die Stimme bricht weg,الصوت بيقطع,wird mein Hals vorne steinhart und die Stimme bricht weg
+13,Klinik,steinhart,متحجر / ناشف جداً من الشد,wird mein Hals vorne steinhart
+14,Anatomie,das Zwerchfell,الحجاب الحاجز,drückt der Brustkorb das Zwerchfell ein
+15,Anatomie,der Brustkorb,القفص الصدري,drückt der Brustkorb das Zwerchfell ein
+16,Anatomie,die Halsmuskulatur,عضلات الرقبة,aus der engen Halsmuskulatur hoch
+17,Anatomie,die vordere Halsmuskulatur,عضلات مقدمة الرقبة,die vordere Halsmuskulatur rund um das Zungenbein
+18,Anatomie,das Zungenbein,عظمة تحت اللسان (الهيويد),die vordere Halsmuskulatur rund um das Zungenbein
+19,Anatomie,die Brustwirbelsäule,الفقرات الصدرية,richten Ihre Brustwirbelsäule auf
+20,Anatomie,der Blasebalg,المنفاخ (بيدفع الهوا),"wie ein Blasebalg, der der Stimme mühelos Luft"
+21,Therapie,lösen,يفك / يرخي,lösen wir heute ganz behutsam
+22,Therapie,behutsam,برفق / بحذر,lösen wir heute ganz behutsam die vordere Halsmuskulatur
+23,Therapie,aufrichten,يقوّم / يعدّل القوام,richten Ihre Brustwirbelsäule auf
+24,Therapie,frei schwingen,يتحرك بحرية,damit Ihr Zwerchfell wieder frei schwingt
+25,Therapie,mühelos,من غير أي مجهود,der Stimme mühelos Luft von unten gibt
+26,Therapie,die Luft von unten,النفس اللي جاي من تحت,der Stimme mühelos Luft von unten gibt
+27,Therapie,pressen,يعصر / يضغط بالعافية,pressen Sie die Luft mit Gewalt
+28,Alltag,das Telefonieren,الكلام في التليفون,beim Telefonieren konzentriert nach vorne
+29,Alltag,das Headset,الهيدسيت (سماعة الكول سنتر),nach sechs Stunden Telefonieren am Headset
+30,Alltag,der Monitor,شاشة الكمبيوتر,Richtung Monitor sinkt
+31,Alltag,sechs Stunden,ست ساعات,nach sechs Stunden Telefonieren am Headset
+32,Alltag,das Aufrichten am Stuhl,تعديل القعدة على الكرسي,Allein durch das Aufrichten am Stuhl
+33,Alltag,voller klingen,الصوت يبقى أملأ,klingt meine Stimme ja sofort viel voller
+34,Alltag,nach vorne sinken,يميل لقدام,konzentriert nach vorne Richtung Monitor sinkt

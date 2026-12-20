@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die neurogene Dysphagie,عسر البلع العصبي المنشأ (بلع متأثر بالجهاز العصبي),Neurogene Dysphagie & Haltungskontrolle beim Essen nach Hirnstamminfarkt
+2,Klinik,der Hirnstamminfarkt,جلطة في جذع الدماغ,Haltungskontrolle beim Essen nach Hirnstamminfarkt
+3,Klinik,sich verschlucken,يتشرق / يغصّ,damit Sie sich beim Trinken nicht mehr so oft verschlucken
+4,Klinik,der Hustenreiz,إحساس بالكحة / زقة الكحة,und ohne Hustenreiz!
+5,Klinik,heftig husten,يكحّ بشدة,und prompt muss ich heftig husten.
+6,Klinik,das Fieber,السخونية / الحمّى,Haben Sie denn aktuell Fieber
+7,Klinik,das feuchte Rasseln,خرخرة رطبة في الصدر,ein feuchtes Rasseln auf der Lunge bemerkt?
+8,Klinik,die Lunge ist frei,الصدر نضيف / الرئة سليمة,kein Fieber und die Lunge ist frei
+9,Klinik,der Brei,مهلبية / أكل مطحون طري,Brei und weiches Brot gehen schon ganz gut
+10,Klinik,das weiche Brot,عيش طري,Brei und weiches Brot gehen schon ganz gut
+11,Klinik,das normale Glas,كوباية عادية,sobald ich aus einem normalen Glas Wasser trinke
+12,Klinik,der Nacken,القفا / الرقبة من ورا,lege ich automatisch den Kopf in den Nacken
+13,Anatomie,die Luftröhre,القصبة الهوائية,öffnet die Luftröhre wie ein Scheunentor
+14,Anatomie,das Scheunentor,باب جرن / بوابة كبيرة,öffnet die Luftröhre wie ein Scheunentor
+15,Anatomie,das Brustbein,عظمة القص,neigen Sie das Kinn beim Schlucken leicht Richtung Brustbein
+16,Anatomie,die Brustwirbelsäule,الفقرات الصدرية (الضهر من فوق),richten Sie die Brustwirbelsäule auf
+17,Anatomie,das Kinn,الدقن,neigen Sie das Kinn beim Schlucken leicht
+18,Untersuchung,die Sitzhaltung,وضعية القعدة,an Ihrer Sitzhaltung und Kopfstellung arbeiten
+19,Untersuchung,die Kopfstellung,وضعية الرأس,an Ihrer Sitzhaltung und Kopfstellung arbeiten
+20,Untersuchung,die Logopädin,أخصائية النطق والبلع,Ihre Logopädin hat mir geschrieben
+21,Untersuchung,bemerken,يلاحظ / يحسّ بحاجة,auf der Lunge bemerkt?
+22,Therapie,die Chin-Tuck-Position,وضعية الذقن المضموم,die sogenannte Chin-Tuck-Position
+23,Therapie,aufrecht sitzen,يقعد مشدود لفوق,Setzen Sie sich ganz aufrecht hin
+24,Therapie,das Kinn nach unten neigen,يطأطئ الدقن لتحت,Mit dem Kinn leicht nach unten
+25,Therapie,die kleine Verbeugung,انحناءة صغيرة,wie eine kleine Verbeugung
+26,Therapie,der Becher mit Nasenausschnitt,كوباية معمول لها قطع للمناخير,einen Becher mit Nasenausschnitt
+27,Therapie,der Kopf bleibt gerade,الرأس يفضل مفرود,damit der Kopf gerade bleiben kann
+28,Therapie,das Nach-hinten-Legen des Kopfes,إنه يرجّع راسه لورا,das Nach-hinten-Legen des Kopfes
+29,Therapie,üben,يتمرّن,Dann üben wir heute
+30,Alltag,das Frühstück,الفطار,wie klappt es denn beim Frühstück?
+31,Alltag,beim Trinken,وقت الشرب,damit Sie sich beim Trinken nicht mehr so oft verschlucken
+32,Alltag,sicher trinken können,يقدر يشرب وهو مطمّن,ich möchte nur wieder sicher trinken können.
+33,Alltag,zu Hause nutzen,يستخدم في البيت,und nutzen Sie zu Hause einen Becher
+34,Alltag,an etwas arbeiten (mit Dativ),يشتغل على حاجة مع حد,dass wir heute zusammen an Ihrer Sitzhaltung und Kopfstellung arbeiten

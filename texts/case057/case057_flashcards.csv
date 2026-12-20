@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,"Ja genau, mein Orthopäde hat mir sechsmal Krankengymnastik verschrieben."
+2,Rezept,verschreiben,يكتب (الدكتور) علاج / روشتة,"Ja genau, mein Orthopäde hat mir sechsmal Krankengymnastik verschrieben."
+3,Rezept,der Orthopäde,دكتور العظام,"Ja genau, mein Orthopäde hat mir sechsmal Krankengymnastik verschrieben."
+4,Klinik,das Sprunggelenk,مفصل الكاحل,Sie kommen wegen Ihrem rechten Sprunggelenk zu uns?
+5,Klinik,umknicken,الكاحل يتلوى / الرجل تتقلب,Ich bin in den letzten Monaten schon dreimal mit dem Fuß umgeknickt.
+6,Klinik,die funktionelle Instabilität,عدم استقرار وظيفي (المفصل بيلتوي من غير ما الأربطة تكون اتقطعت),Das klingt nach einer typischen funktionellen Instabilität.
+7,Klinik,das Außenband / die Außenbänder,الرباط الخارجي للكاحل,Durch das häufige Umknicken sind die Außenbänder etwas ausgeleiert wie ein alter Hosengummi
+8,Klinik,ausgeleiert,مرتخي / ممدود من كتر الاستخدام,sind die Außenbänder etwas ausgeleiert wie ein alter Hosengummi
+9,Klinik,die Schwellung,الورم,Auch wenn es gar nicht mehr stark anschwillt.
+10,Klinik,das Blockadegefühl,إحساس إن المفصل بيتقفل,oder ein Blockadegefühl im Gelenk
+11,Klinik,wackelig,متلخلخ / مش ثابت,es fühlt sich einfach wackelig an
+12,Klinik,die Muskulatur,مجموعة العضلات,Wie kräftig Ihre äußere Unterschenkelmuskulatur reagiert.
+13,Untersuchung,der Einbeinstand,الوقوف على رجل واحدة,Wie stabil Sie auf dem rechten Bein alleine stehen können.
+14,Untersuchung,die Unterschenkelmuskulatur,عضلات الساق,Ihre äußere Unterschenkelmuskulatur reagiert zu spät.
+15,Untersuchung,abfangen,يلحق الرجل ويمسكها قبل ما تتقلب,"Ihre Muskeln springen zu spät an, um den Fuß abzufangen."
+16,Untersuchung,anspringen (die Muskeln),تتنشط / تشتغل,Ihre Muskeln springen zu spät an.
+17,Untersuchung,geraderichten,يعدّل الرجل ويرجّعها مستقيمة,Die Muskeln sollen den Fuß blitzschnell wieder geraderichten.
+18,Untersuchung,blitzschnell,في لمح البصر,sie sollen den Fuß blitzschnell wieder geraderichten
+19,Therapie,das Gleichgewicht,التوازن,Wir trainieren heute gezielt das Gleichgewicht.
+20,Therapie,der wackelige Untergrund,أرضية غير ثابتة,Wir trainieren das Gleichgewicht auf wackeligem Untergrund.
+21,Therapie,die Fußaußenkante,الحرف الخارجي للرجل,Wir kräftigen die Fußaußenkante mit dem Theraband.
+22,Therapie,das Theraband,شريط مقاومة (أستيك طبي),Wir kräftigen die Fußaußenkante mit dem Theraband.
+23,Therapie,kräftigen,يقوّي,Wir kräftigen die Fußaußenkante mit dem Theraband.
+24,Therapie,der knöchelhohe Wanderschuh,جزمة مشي عالية لحد الكاحل,Tragen Sie bei Ihrer Posttour vorübergehend knöchelhohe Wanderschuhe.
+25,Therapie,der Halt,الثبات / السند,knöchelhohe Wanderschuhe für extra Halt
+26,Therapie,vorübergehend,مؤقتاً,Tragen Sie bei Ihrer Posttour vorübergehend knöchelhohe Wanderschuhe.
+27,Therapie,gezielt,بشكل مركّز ومقصود,Wir trainieren heute gezielt das Gleichgewicht.
+28,Alltag,die Post austragen,يوزّع البريد,Ich trage auf dem Land die Post aus.
+29,Alltag,die Posttour,جولة توزيع البريد,Tragen Sie bei Ihrer Posttour knöchelhohe Wanderschuhe.
+30,Alltag,der Feldweg,طريق ترابي بين الحقول,Ich laufe viel über unebene Feldwege.
+31,Alltag,uneben,غير مستوي,Ich laufe viel über unebene Feldwege und Schotter.
+32,Alltag,der Schotter,حصى / زلط,Ich laufe viel über unebene Feldwege und Schotter.
+33,Alltag,nach außen kippen,تتقلب لبرّه,"Sobald ich auf einen kleinen Stein trete, kippt der Fuß sofort nach außen weg."
+34,Alltag,der Hosengummi,أستيك البنطلون,Die Außenbänder sind ausgeleiert wie ein alter Hosengummi.

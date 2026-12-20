@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,der Reha-Arzt,دكتور التأهيل,Mein Reha-Arzt hat mir jetzt ambulant KG-ZNS verordnet
+2,Rezept,ambulant,خارجي (عيادة من غير إقامة),hat mir jetzt ambulant KG-ZNS verordnet
+3,Rezept,KG-ZNS,علاج طبيعي للجهاز العصبي المركزي,ambulant KG-ZNS verordnet
+4,Rezept,verordnen,يكتب روشتة / يوصف,Mein Reha-Arzt hat mir jetzt ambulant KG-ZNS verordnet
+5,Rezept,der Kletterunfall,حادثة التسلق,seit dem Kletterunfall im Herbst
+6,Klinik,die Halsmark-Kontusion,كدمة في الحبل الشوكي العنقي,nach einer Halsmark-Kontusion schon wieder auf den Beinen
+7,Klinik,spastisch,تشنجي,Spastische Tetraparese nach Halsmark-Kontusion
+8,Klinik,die Tetraparese,ضعف/شلل في الأطراف الأربعة,Spastische Tetraparese nach Halsmark-Kontusion
+9,Klinik,bretthart,متيبس زي الخشب,Hände und Beine sind morgens noch bretthart
+10,Klinik,verkrampfen,يتشنج / يتقلص,weil die Finger sofort verkrampfen
+11,Klinik,die Grundspannung,الشد / التوتر الأساسي,diese zähe Grundspannung in allen vier Gliedmaßen
+12,Klinik,zäh,عنيد / ملازم,diese zähe Grundspannung
+13,Klinik,die Gliedmaßen,الأطراف,in allen vier Gliedmaßen
+14,Klinik,der Schweißausbruch,عرق مفاجئ,plötzliche Schweißausbrüche
+15,Klinik,die Gangunsicherheit,عدم ثبات في المشي,eine neue Gangunsicherheit bemerkt
+16,Klinik,die Blase,المثانة,Kreislauf und Blase sind völlig stabil
+17,Untersuchung,aufrecht,قاعد عدل / مستقيم,ganz aufrecht auf die breite Bobath-Liege
+18,Untersuchung,die Bobath-Liege,كرسي/تخت بوباث العريض,auf die breite Bobath-Liege
+19,Untersuchung,mobilisieren,يحرك / يفكك,mobilisiere zuerst behutsam Ihre Brustwirbelsäule
+20,Untersuchung,behutsam,بلطف / بحذر,ich mobilisiere zuerst behutsam
+21,Untersuchung,die Brustwirbelsäule,الفقرات الصدرية,Ihre Brustwirbelsäule und Schultern
+22,Untersuchung,der Schultergürtel,حزام الكتف,Wenn Sie den Schultergürtel bewegen
+23,Therapie,der Rumpf,الجذع,wenn der Rumpf lockerer wird
+24,Therapie,die Spannung,الشد / التوتر,sobald wir die Spannung aus dem Rumpf nehmen
+25,Therapie,kribbeln,يتنمل,kribbeln die Finger weniger
+26,Therapie,das Rückenmark,النخاع الشوكي,Ihr Rückenmark im Halsbereich
+27,Therapie,das Nadelöhr,فتحة ضيقة / عنق زجاجة,wie ein Nadelöhr arbeitet
+28,Therapie,die Steuersignale,إشارات التحكم,die Steuersignale noch etwas gebremst laufen
+29,Therapie,gebremst,متباطئ / مكبوت,noch etwas gebremst laufen
+30,Therapie,die Fingerspitzen,أنامل الصوابع,bis in die Fingerspitzen durch
+31,Alltag,das Wasserglas,كوباية المية,Grobe Sachen wie ein Wasserglas halten klappt
+32,Alltag,der Hemdknopf,زرار القميص,Hemdknöpfe schließen
+33,Alltag,der Alltag,الحياة اليومية,mit den Fingern im Alltag zurecht
+34,Alltag,zurechtkommen,يتدبر / يتعامل,Wie kommen Sie aktuell mit den Fingern im Alltag zurecht?

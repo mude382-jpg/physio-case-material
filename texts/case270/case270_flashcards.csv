@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Gehirnerschütterung,الارتجاج في المخ,Meine Gehirnerschütterung vom Handballspiel liegt jetzt zwei Wochen zurück
+2,Klinik,die Commotio cerebri,الارتجاج في المخ (المصطلح الطبي),Commotio cerebri / Post-Concussion-Syndrom nach Sportunfall
+3,Klinik,das Post-Concussion-Syndrom,متلازمة ما بعد الارتجاج,Post-Concussion-Syndrom nach Sportunfall
+4,Klinik,der dumpfe Druck im Kopf,الضغط الغامض المكتوم في الراس,kam sofort wieder so ein dumpfer Druck im Kopf
+5,Klinik,die Übelkeit,الغثيان,und leichte Übelkeit
+6,Klinik,die Sehstörungen,اضطرابات في الرؤية,Hast du denn Sehstörungen oder starke Nackenschmerzen
+7,Klinik,die Nackenschmerzen,وجع شديد في الرقبة,weder Sehstörungen noch Nackenschmerzen
+8,Klinik,symptomfrei,من غير أي أعراض,bis zu dem du komplett symptomfrei trainieren kannst
+9,Anamnese,im Alltag,في يومه العادي,im Alltag bin ich komplett schmerzfrei
+10,Anamnese,schmerzfrei,من غير وجع خالص,im Alltag bin ich komplett schmerzfrei
+11,Anamnese,joggen,يجري جري خفيف,als ich gestern selbst mal fünf Minuten gejoggt bin
+12,Anamnese,aufhören,يوقف / يبطل,"Gut, dass du direkt aufgehört hast"
+13,Anamnese,der bestimmte Puls,نبض معين,es war wirklich erst ab einem bestimmten Puls beim Laufen
+14,Anamnese,Vollgas geben,يدوس بنزين (يبذل أقصى مجهود),wenn du zu früh Vollgas gibst
+15,Anamnese,die Erholungsgrenze,حدود الراحة والتعافي,überfährst du die Erholungsgrenze
+16,Untersuchung,der Fahrradergometer,عجلة التمارين الثابتة,Dann testen wir heute auf dem Fahrradergometer
+17,Untersuchung,die Pulsschwelle,عتبة النبض,deine persönliche Pulsschwelle
+18,Untersuchung,"der Punkt, bis zu dem",النقطة اللي لحدها,"also genau den Punkt, bis zu dem du komplett symptomfrei trainieren kannst"
+19,Untersuchung,die Pulsgrenze,حد النبض,Eine genaue Pulsgrenze fürs Training zu haben
+20,Untersuchung,der Puls,النبض,um sich wieder an höheren Puls anzupassen
+21,Untersuchung,testen,يختبر / يجرب,Dann testen wir heute auf dem Fahrradergometer deine persönliche Pulsschwelle
+22,Therapie,die Durchblutungssteuerung,تنظيم سريان الدم,braucht die Durchblutungssteuerung im Gehirn oft ein paar Wochen
+23,Therapie,sich anpassen an,يتظبط / يتأقلم على,um sich wieder an höheren Puls anzupassen
+24,Therapie,die Grenze überfahren,يعدّي الحد,überfährst du die Erholungsgrenze
+25,Therapie,der Schonmodus,وضع التوفير والحماية,den wir erst mal im Schonmodus betreiben
+26,Therapie,überhitzen,يسخن زيادة عن اللزوم,damit er nicht überhitzt
+27,Therapie,der frisch aufgeladene Akku,بطارية لسه متشحنة,Dein Gehirn ist gerade wie ein frisch aufgeladener Akku
+28,Therapie,stufenweise,بالتدريج / خطوة خطوة,bevor du nächste Woche stufenweise ins Mannschaftstraining zurückkehrst
+29,Therapie,das Mannschaftstraining,تدريب الفريق,bevor du nächste Woche stufenweise ins Mannschaftstraining zurückkehrst
+30,Alltag,das Handballspiel,ماتش كرة اليد,Meine Gehirnerschütterung vom Handballspiel
+31,Alltag,der Handballspieler,لاعب كرة يد,Belastungssteuerung (Handballspieler)
+32,Alltag,zwei Wochen zurückliegen,بقى له أسبوعين,liegt jetzt zwei Wochen zurück
+33,Alltag,das Training,التمرين,Eine genaue Pulsgrenze fürs Training zu haben
+34,Alltag,raten,يخمّن,als immer nur zu raten

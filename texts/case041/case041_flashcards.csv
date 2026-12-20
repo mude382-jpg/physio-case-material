@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة,Sie bringen uns heute eine Verordnung über Krankengymnastik für das rechte Handgelenk mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Mein Handchirurg hat mir sechsmal Krankengymnastik verordnet.
+3,Rezept,der Handchirurg,دكتور جراحة اليد,Mein Handchirurg hat eine Sehnenscheidenentzündung festgestellt.
+4,Rezept,verordnen,يكتب / يوصف علاج,Er hat mir sechsmal Krankengymnastik mit Ultraschall verordnet.
+5,Rezept,die Sehnenscheidenentzündung,التهاب غمد الوتر,Mein Handchirurg hat eine Sehnenscheidenentzündung an der Daumenseite festgestellt.
+6,Klinik,die Tendovaginitis de Quervain,التهاب غمد وتر دي كيرفان,Bei einer Tendovaginitis de Quervain ist gezielte Entlastung sehr wichtig.
+7,Klinik,die Daumenseite,ناحية الإبهام,Die Entzündung sitzt an der Daumenseite.
+8,Klinik,die Daumensehne,وتر الإبهام,Ich führe einen kurzen Dehnungstest für die Daumensehnen durch.
+9,Klinik,der Speichenknöchel,عظمة الكعبرة البارزة عند الرسغ,Es sticht direkt über dem Speichenknöchel.
+10,Klinik,der elektrische Schlag,شكة كهربا,Es sticht wie ein elektrischer Schlag.
+11,Klinik,abspreizen,يبعّد الإبهام عن الكف,"Sobald ich den Daumen abspreize, sticht es."
+12,Klinik,das Handgelenk nach unten kippen,يميّل الرسغ لتحت,"Sobald ich das Handgelenk nach unten kippe, sticht es."
+13,Klinik,geschwollen,وارم,"Rot ist nichts, nur leicht geschwollen."
+14,Klinik,die eitrige Entzündung,التهاب صديدي,Dann liegt keine akute eitrige Entzündung vor.
+15,Untersuchung,feuerrot,محمرّ زي النار,Ist die Stelle aktuell feuerrot?
+16,Untersuchung,überwärmt,سخن زيادة عن الطبيعي,Ist die Stelle stark überwärmt?
+17,Untersuchung,knirschen,يطقطق,Knirscht es hörbar bei jeder Bewegung?
+18,Untersuchung,der Dehnungstest,اختبار شد الوتر,"Ich führe einen kurzen, vorsichtigen Dehnungstest durch."
+19,Untersuchung,die Unterarmmuskulatur,عضلات الساعد,Ich prüfe die Spannung Ihrer Unterarmmuskulatur.
+20,Untersuchung,behutsam,بلطف / بحرص,Darf ich Ihre Hand behutsam nehmen?
+21,Therapie,die Entlastung,تخفيف الحمل عن الوتر,Gezielte Entlastung ist sehr wichtig.
+22,Therapie,der therapeutische Ultraschall,الموجات فوق الصوتية العلاجية,Wir wenden heute sanften therapeutischen Ultraschall an.
+23,Therapie,die Reibung beruhigen,نهدّي الاحتكاك,"Unser Ziel ist es, die Reibung zu beruhigen."
+24,Therapie,der enge Tunnel,النفق الضيق,Die beiden Sehnen laufen am Handgelenk durch einen engen Tunnel.
+25,Therapie,die Greiftechnik,طريقة القبض بالإيد,Wir passen Ihre Greiftechnik im Laden an.
+26,Therapie,der Ausweichgriff,طريقة قبض بديلة,Wir zeigen Ihnen schmerzfreie Ausweichgriffe.
+27,Therapie,die Federautomatik,الفيدر الأوتوماتيك في المقص,Nutzen Sie vorübergehend eine Schere mit Federautomatik.
+28,Therapie,die Unterarmmuskulatur lockern,نرخّي عضلات الساعد,Wir lockern die Unterarmmuskulatur.
+29,Alltag,die Floristin,بائعة الزهور,Ich arbeite als Floristin.
+30,Alltag,die Gartenschere,مقص الجنينة,Ich schneide Blumenstiele mit der Gartenschere ab.
+31,Alltag,der Strauß,البوكيه,Ich binde schwere Sträuße.
+32,Alltag,auswringen,يعصر,Das Auswringen eines Putzlappens treibt mir die Tränen in die Augen.
+33,Alltag,die Tränen in die Augen treiben,يخلّي العين تدمّع,Das Auswringen treibt mir die Tränen in die Augen.
+34,Alltag,gegenhalten,يشيل المقاومة لوحده,Damit der Daumen nicht allein gegenhalten muss.

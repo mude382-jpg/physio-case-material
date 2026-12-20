@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة التحويل للعلاج),Hier ist die Verordnung des Handchirurgen über Manuelle Therapie.
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,Hier ist die Verordnung des Handchirurgen über Manuelle Therapie.
+3,Rezept,der Handchirurg,دكتور جراحة الإيد,Hier ist die Verordnung des Handchirurgen.
+4,Rezept,gültig und vollständig,سارية وكاملة,Das Rezept ist gültig und vollständig.
+5,Klinik,die Dupuytren-Kontraktur,تقلص دوبويتران,Vor vier Wochen wurden verhärtete Bindegewebsstränge wegen einer Dupuytren-Kontraktur entfernt.
+6,Klinik,die Bindegewebsstränge,حبال النسيج الضام,Vor vier Wochen wurden verhärtete Bindegewebsstränge entfernt.
+7,Klinik,verhärtet,متحجر / متصلب,Vor vier Wochen wurden verhärtete Bindegewebsstränge entfernt.
+8,Klinik,die Handfläche,راحة الإيد,Vor der OP waren beide Finger fast komplett in die Handfläche gekrümmt.
+9,Klinik,gekrümmt,متلوي / مقوّس,Vor der OP waren beide Finger fast komplett in die Handfläche gekrümmt.
+10,Klinik,die Zickzack-Narbe,الجرح المتعرج (زيكزاك),Die Zickzack-Narbe spannt beim Strecken enorm.
+11,Klinik,spannen,بيشد,Die Zickzack-Narbe spannt beim Strecken enorm.
+12,Klinik,hölzern,ناشف / حاسس إنه خشب,Im Moment fühlt sich die Hand noch sehr hölzern an.
+13,Klinik,die nächtlichen Schmerzen,ألم الليل,Haben Sie aktuell starke nächtliche Schmerzen bemerkt?
+14,Klinik,die Rötung,احمرار,Haben Sie eine deutliche Rötung an der Hand bemerkt?
+15,Klinik,das Schwitzen,العرق,Haben Sie ungewöhnliches Schwitzen an der operierten Hand bemerkt?
+16,Untersuchung,die Streckung,الفرد,Ich messe jetzt die genaue Streckung der einzelnen Fingergelenke.
+17,Untersuchung,die Beugung,الثني,Ich messe die genaue Beugung der einzelnen Fingergelenke.
+18,Untersuchung,das Grundgelenk,المفصل الأساسي (تحت الصباع),Die Grundgelenke lassen sich schon prima öffnen.
+19,Untersuchung,das Mittelgelenk,المفصل الأوسط,Am Mittelgelenk des Ringfingers fehlen noch zehn Grad.
+20,Untersuchung,der Ringfinger,البنصر,Am Mittelgelenk des Ringfingers fehlen noch zehn Grad zur vollen Streckung.
+21,Untersuchung,der Kleinfinger,الخنصر,Wie hat sich die Beweglichkeit von Ring- und Kleinfinger seit dem Eingriff entwickelt?
+22,Untersuchung,die Hohlhand,راحة الإيد / تجويف الكف,"Ich prüfe, wie verschieblich die Haut in der Hohlhand ist."
+23,Untersuchung,verschieblich,قابل للتحريك والانزلاق,"Ich prüfe, wie verschieblich die Haut in der Hohlhand ist."
+24,Therapie,die Narbenverschiebetechnik,تقنية تحريك الجرح,Wir machen heute sanfte Narbenverschiebetechniken.
+25,Therapie,das Narbengewebe,نسيج الجرح / النسيج الندبي,Das Narbengewebe verhält sich wie frisch getrocknetes Pergament.
+26,Therapie,geschmeidig,طري / لين,Das Narbengewebe muss wieder geschmeidig geknetet werden.
+27,Therapie,die Sehnen,الأوتار,Damit die Sehnen darunter frei gleiten.
+28,Therapie,die Handbinnenmuskeln,عضلات الإيد الداخلية,Wir machen eine gezielte Dehnung der kleinen Handbinnenmuskeln.
+29,Therapie,die Dehnung,الشد / التمديد,Wir machen eine gezielte Dehnung der kleinen Handbinnenmuskeln.
+30,Therapie,die Lagerungsschiene,جبيرة الوضعية (شينة),Ich trage nachts auch brav meine Lagerungsschiene.
+31,Therapie,die Koordinationsübung,تمرين التنسيق,Für zu Hause zeige ich Ihnen leichte Koordinationsübungen.
+32,Therapie,das Therapieknet,العجينة الطبية,Ich zeige Ihnen Übungen mit Murmeln und weichem Therapieknet.
+33,Therapie,die Murmeln,الكور الزجاجية (بللي),Ich zeige Ihnen Koordinationsübungen mit Murmeln.
+34,Alltag,die feinmotorische Geschicklichkeit,المهارة الحركية الدقيقة,Unser Ziel ist die volle Streckung und feinmotorische Geschicklichkeit.
+35,Alltag,die Goldschmiedin,صائغة الذهب,Als Goldschmiedin brauche ich feinste Kontrolle über Feile und Pinzette.

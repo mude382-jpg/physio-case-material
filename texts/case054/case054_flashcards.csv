@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Hüft-TEP (Hüfttotalendoprothese),مفصل ورك صناعي كامل (تغيير مفصل الورك),Sie kommen sechs Wochen nach Ihrer Hüft-TEP-Operation rechts.
+2,Rezept,die Verordnung,الروشتة / التوجيه الطبي,Sie kommen mit einer Verordnung über Krankengymnastik zu uns?
+3,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sie kommen mit einer Verordnung über Krankengymnastik zu uns?
+4,Rezept,die Reha-Klinik,كلينيك التأهيل,Nach drei Wochen in der Reha-Klinik bin ich jetzt wieder zu Hause.
+5,Rezept,die Praxis,العيادة,Herzlich willkommen in unserer Praxis.
+6,Klinik,die Arthrose,الخشونة,Die Schmerzen von der schweren Arthrose sind komplett weg.
+7,Klinik,der Arthroseschmerz,ألم الخشونة,"Es ist immer wieder schön, wenn der alte Arthroseschmerz verschwunden ist."
+8,Klinik,die Gehstütze,العكاز / مسند المشي,Wie kommen Sie aktuell mit dem Gehen und den Gehstützen im Alltag zurecht?
+9,Klinik,das Trendelenburg-Hinken,عرج تريندلنبورج (نزول الحوض في الناحية التانية),Dieses sogenannte Trendelenburg-Hinken sehen wir sechs Wochen nach dem Eingriff häufig.
+10,Klinik,die seitliche Gesäßmuskulatur,عضلات المؤخرة الجانبية,Die seitliche Gesäßmuskulatur muss noch Kraft aufbauen.
+11,Klinik,der mittlere Gesäßmuskel,العضلة المؤخرة الوسطى (جلوتيوس ميديوس),Der mittlere Gesäßmuskel ist noch zu schwach.
+12,Klinik,der Leistenschmerz,ألم في الأربية (أصل الفخذ),Haben Sie aktuell starke Leistenschmerzen?
+13,Klinik,das Knacken,الطرقعة,Haben Sie ein Knacken mit Schmerz bemerkt?
+14,Klinik,die Beinlängendifferenz,فرق في طول الرجلين,Haben Sie eine plötzliche Beinlängendifferenz bemerkt?
+15,Untersuchung,das Gangbild,طريقة المشي,Ich schaue mir jetzt Ihr Gangbild im Flur an.
+16,Untersuchung,die Streckung,الفرد / البسط,Ich prüfe die Beweglichkeit der Hüfte in Streckung und Abspreizung.
+17,Untersuchung,die Abspreizung,الفتح للجنب,Ich prüfe die Beweglichkeit der Hüfte in Streckung und Abspreizung.
+18,Untersuchung,die Beckenseite,ناحية الحوض,Beim Auftreten auf das rechte Bein sinkt die linke Beckenseite noch leicht ab.
+19,Untersuchung,das Auftreten auf das rechte Bein,الثقل على الرجل اليمين,Beim Auftreten auf das rechte Bein sinkt die linke Beckenseite ab.
+20,Untersuchung,der Ausgangspunkt,نقطة البداية,Das ist ein hervorragender Ausgangspunkt.
+21,Untersuchung,das Wackeln,الترنح يمين وشمال,"Schauen wir, wie wir das Wackeln wegbekommen."
+22,Therapie,die Gehstütze auf der linken Seite,العكاز في الناحية الشمال,Wir nutzen draußen noch eine Gehstütze auf der linken Seite.
+23,Therapie,das Gangmuster,نمط المشي,Damit sich kein falsches Gangmuster einschleicht.
+24,Therapie,der Taktgeber,ضابط الإيقاع / اللي يظبط الخطوة,Behalten Sie eine Stütze draußen noch zwei Wochen als sauberen Taktgeber bei!
+25,Therapie,die Hüftstreckung,فرد الورك,Heute trainieren wir die Hüftstreckung.
+26,Therapie,das tiefe Sitzen,القعدة الواطية,Vermeiden Sie weiterhin tiefes Sitzen auf niedrigen Hockern.
+27,Therapie,der niedrige Hocker,الكرسي القصير / الواطي,Vermeiden Sie tiefes Sitzen auf niedrigen Hockern.
+28,Therapie,das Übereinanderschlagen der Beine,يحط رجل فوق رجل,Vermeiden Sie das Übereinanderschlagen der Beine.
+29,Therapie,die Werkstatt,الورشة,Ich möchte bald wieder sicher in meiner Werkstatt stehen können.
+30,Alltag,die Möbel restaurieren,يصلّح / يرمّم الأثاث القديم,Ich restauriere alte Möbel.
+31,Alltag,hinken,يعرج,"Ich möchte wieder sicher stehen können, ohne zu hinken."
+32,Alltag,die Wohnung,الشقة,In der Wohnung gehe ich schon ohne Stützen.
+33,Alltag,hin und her wackeln,يترنح يمين وشمال,"Meine Frau sagt, ich wackle dabei noch wie eine Ente hin und her."
+34,Alltag,der Eingriff,العملية / التدخل الجراحي,Sechs Wochen nach dem Eingriff sehen wir das häufig.

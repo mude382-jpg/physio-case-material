@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (الورقة اللي الدكتور بيكتب فيها العلاج),Sie haben eine Verordnung über Krankengymnastik am Gerät mitgebracht?
+2,Rezept,die Krankengymnastik am Gerät,علاج طبيعي بالتمارين على الأجهزة,Sie haben eine Verordnung über Krankengymnastik am Gerät mitgebracht?
+3,Rezept,der Orthopäde,دكتور العظام,Mein Orthopäde hat mir sechsmal Gerätetraining verschrieben.
+4,Rezept,verschreiben,يكتب (الدكتور) علاج أو دوا,Mein Orthopäde hat mir sechsmal Gerätetraining verschrieben.
+5,Rezept,sechsmal,ست مرات,Mein Orthopäde hat mir sechsmal Gerätetraining verschrieben.
+6,Klinik,die Hüfte,مفصل الحوض,Meine rechte Hüfte ist ziemlich abgenutzt.
+7,Klinik,abgenutzt,متآكل / مستهلك من الاستعمال,"Er meint, meine rechte Hüfte sei ziemlich abgenutzt."
+8,Klinik,sich operieren lassen,يتعمل عملية,Ich will mich noch lange nicht operieren lassen.
+9,Klinik,der Eingriff,التدخل الجراحي / العملية,Ein Eingriff lässt sich oft lange hinauszögern.
+10,Klinik,der Hüftverschleiß,خشونة مفصل الحوض,Diese typische Anlaufsteifigkeit kennen wir bei Hüftverschleiß gut.
+11,Klinik,die Anlaufsteifigkeit,التيبس أول ما تقوم بعد الراحة,Diese typische Anlaufsteifigkeit kennen wir bei Hüftverschleiß gut.
+12,Klinik,die Leiste,الأربية (أعلى الفخذ من قدام),"Morgens brauche ich zwanzig Minuten, bis die rechte Leiste überhaupt in Gang kommt."
+13,Klinik,der Ruheschmerz,ألم الراحة (ألم وإنت مش بتتحرك),Haben Sie nachts starke Ruheschmerzen?
+14,Klinik,aus dem Schlaf reißen,يصحيك من النوم,"Haben Sie Ruheschmerzen, die Sie aus dem Schlaf reißen?"
+15,Klinik,wegknicken,يخب / يقع فجأة,Knickt das Bein plötzlich weg?
+16,Klinik,nach außen drehen,يلف لبرا,Das Bein dreht nicht mehr richtig nach außen.
+17,Klinik,die Einschränkung,القصور / التحديد في الحركة,Wo genau spüren Sie die Einschränkungen im Alltag?
+18,Untersuchung,das Gangbild,شكل المشية,Ich schaue mir jetzt Ihr Gangbild im Flur an.
+19,Untersuchung,sich drehen und beugen lassen,يقدر يلف ويتثني,"Ich prüfe auf der Liege, wie weit sich die Hüfte drehen und beugen lässt."
+20,Untersuchung,die Innendrehung,اللفة لجوه,Die Innendrehung der Hüfte ist deutlich eingeschränkt.
+21,Untersuchung,eingeschränkt,محدود / قليل,Die Innendrehung der Hüfte ist deutlich eingeschränkt.
+22,Untersuchung,die Gesäßmuskulatur,عضلات المؤخرة,Ihre Gesäßmuskulatur ist auf der rechten Seite etwas schwächer.
+23,Untersuchung,das Becken,الحوض,Das Becken sinkt beim Gehen leicht ab.
+24,Therapie,der Gelenkknorpel,غضروف المفصل,Stellen Sie sich den Gelenkknorpel wie einen Schwamm vor.
+25,Therapie,die Blutgefäße,الأوعية الدموية,Der Gelenkknorpel hat keine eigenen Blutgefäße.
+26,Therapie,die Stoßlast,الحمل الصدمي على المفصل,Der Knorpel braucht Bewegung ohne hohe Stoßlast.
+27,Therapie,die Gelenktraktion,شد المفصل (فصل بسيط بين عضمتي المفصل),Wir starten heute mit einer sanften Gelenktraktion auf der Liege.
+28,Therapie,der Beinpresser,جهاز دفع الرجل,Wir stellen danach den Beinpresser ein.
+29,Therapie,der Seilzug,جهاز الحبل (الكابل),Wir stellen den Seilzug für Ihre Gesäßmuskulatur ein.
+30,Therapie,konservativ,علاج تحفظي (من غير عملية),"Das spricht dafür, dass wir konservativ noch viel erreichen können."
+31,Therapie,Bewegung statt Schonung,حركة بدل الترييح,Bewegung statt Schonung – das kommt mir als Handwerker sehr entgegen.
+32,Arbeit,der Garten- und Landschaftsbau,تنسيق الحدائق والأراضي,Ich arbeite noch im Garten- und Landschaftsbau.
+33,Arbeit,die Ladefläche des Transporters,صندوق عربية النقل,Vermeiden Sie das Springen von der Ladefläche des Transporters.
+34,Arbeit,die Arbeitsschuhe zuzubinden,يربط جزمة الشغل,"Abends schaffe ich es kaum noch, mir selbst die Arbeitsschuhe zuzubinden."
+35,Arbeit,der Handwerker,الصنايعي,Das kommt mir als Handwerker sehr entgegen.

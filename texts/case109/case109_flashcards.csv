@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Manuelle Therapie,العلاج اليدوي,eine Verordnung über Manuelle Therapie wegen Beschwerden im rechten Gesäßbereich
+2,Rezept,die Verordnung,الروشتة / التحويل,Sie bringen uns heute eine Verordnung
+3,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat im MRT einen Bandscheibenvorfall ausgeschlossen
+4,Anamnese,der Bandscheibenvorfall,الانزلاق الغضروفي,einen Bandscheibenvorfall ausgeschlossen
+5,Anamnese,der Ischiasnerv,عصب النسا,auf den Ischiasnerv drücken
+6,Anamnese,der Außendienst,الشغل الميداني بره المكتب,Ich arbeite im Außendienst
+7,Anamnese,der Autositz,كرسي العربية,Nach einer Stunde auf dem Autositz
+8,Anamnese,die Gesäßhälfte,نص المقعدة,tief in der rechten Gesäßhälfte
+9,Klinik,das Ziehen,الشد,dieses Ziehen im Gesäß
+10,Klinik,die Kniekehle,ورا الركبة,zieht bis in die Kniekehle
+11,Klinik,bequem sitzen,يقعد مرتاح,kaum noch bequem sitzen kann
+12,Klinik,das Taubheitsgefühl,إحساس بالتنميل,ein Taubheitsgefühl im Fuß
+13,Klinik,der Kraftverlust,ضعف / فقدان القوة,Kraftverlust beim Anheben der Fußspitze
+14,Klinik,die Fußspitze,مشط القدم,beim Anheben der Fußspitze
+15,Klinik,das Wasserlassen,التبول,Probleme beim Wasserlassen bemerkt
+16,Klinik,die Erleichterung,الراحة اللي بتيجي بعد الحركة,Dass Bewegung sofort Erleichterung bringt
+17,Untersuchung,das Piriformis-Syndrom,متلازمة العضلة الكمثرية,passt perfekt zum Piriformis-Syndrom
+18,Untersuchung,die Dehnfähigkeit,قابلية العضلة للشد / مرونتها,die Dehnfähigkeit Ihrer Hüftmuskulatur
+19,Untersuchung,die Hüftmuskulatur,عضلات الحوض,Ihrer Hüftmuskulatur
+20,Untersuchung,abtasten,يتحسس بالفحص,taste den tiefen Gesäßmuskel behutsam ab
+21,Untersuchung,behutsam,بهدوء وبحرص,behutsam ab
+22,Untersuchung,einverstanden,موافق,Einverstanden?
+23,Untersuchung,lockern,يترخى / يتفك,wenn der Punkt gelockert wird
+24,Erklärung,verkrampft,متشنج,ist wie ein harter Knoten verkrampft
+25,Erklärung,der harte Knoten,عقدة ناشفة,wie ein harter Knoten
+26,Erklärung,die Geldbörse,المحفظة,eine dicke Geldbörse in der hinteren Hosentasche
+27,Erklärung,die Hosentasche,جيب البنطلون,in der hinteren Hosentasche
+28,Erklärung,entspannen,يرخي العضلة,diesen Muskel zu entspannen
+29,Erklärung,beweglich,مرن,die Hüfte beweglich zu halten
+30,Erklärung,die Jackentasche,جيب الجاكيت,in die Jackentasche
+31,Therapie,die Verhärtung,التصلب,Wir lösen heute die Verhärtung im Gesäß
+32,Therapie,die Dehnübung,تمرين الشد,eine einfache Dehnübung im Sitzen
+33,Therapie,die Autobahnraststätte,استراحة الطريق السريع,für jede Autobahnraststätte
+34,Therapie,die Sitzheizung,تدفئة كرسي العربية,Stellen Sie die Sitzheizung im Auto gerne auf eine milde Stufe

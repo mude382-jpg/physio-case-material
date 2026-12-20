@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,das Rezept,الروشتة,Auf Ihrem Rezept steht
+2,Rezept,das LWS-Syndrom,متلازمة الفقرات القطنية (أسفل الظهر),LWS-Syndrom mit Beckenverwringung
+3,Rezept,die Beckenverwringung,التواء/لف في الحوض,LWS-Syndrom mit Beckenverwringung
+4,Rezept,rückwärts fahren,يسوق لورا,fahren Sie viel rückwärts im Job?
+5,Klinik,der Gabelstapler,الرافعة الشوكية,Ich sitze acht Stunden auf dem Gabelstapler
+6,Klinik,acht Stunden sitzen,يقعد تمن ساعات,Ich sitze acht Stunden auf dem Gabelstapler
+7,Klinik,das Rückwärtsfahren,السواقة لورا,drehe mich beim Rückwärtsfahren ständig
+8,Klinik,die Schulter,الكتف,über die rechte Schulter nach hinten
+9,Klinik,sich umdrehen,يلف ورا / يتلفت,drehe mich beim Rückwärtsfahren ständig
+10,Klinik,das ständige Verdrehen,اللف المستمر,Dieses ständige Verdrehen auf einem engen Sitz
+11,Klinik,der enge Sitz,الكرسي الضيق,auf einem engen Sitz
+12,Klinik,das Becken,الحوض,zieht das Becken und die Lendenwirbelsäule schief
+13,Klinik,die Lendenwirbelsäule,الفقرات القطنية,zieht das Becken und die Lendenwirbelsäule schief
+14,Klinik,schief ziehen,يشدّ ويخلي الوضع مايل,zieht das Becken und die Lendenwirbelsäule schief
+15,Klinik,ins Bein runterziehen,الشد ينزل في الرجل,Zieht es denn manchmal bis ins Bein runter
+16,Klinik,kribbeln,تنميل / نمنمة,oder kribbelt der Fuß?
+17,Klinik,der Fuß,القدم,oder kribbelt der Fuß?
+18,Klinik,das Kreuz,وسط الضهر (أسفل الظهر),es sitzt einfach nur fies rechts im Kreuz
+19,Klinik,fies,وحش / مزعج جداً,es sitzt einfach nur fies rechts im Kreuz
+20,Klinik,die Hüftkante,حرف الورك,oben an der Hüftkante
+21,Untersuchung,flach auf den Rücken legen,ينام على ضهره,Legen Sie sich mal bitte flach auf den Rücken
+22,Untersuchung,schief gezogen,متشدّد بمايل,ob Ihr Becken schief gezogen ist
+23,Untersuchung,beweglich,مرن / بيتحرك,wie beweglich die rechte Hüfte noch dreht
+24,Untersuchung,die Hüfte,الورك,wie beweglich die rechte Hüfte noch dreht
+25,Untersuchung,kürzer anfühlen,حاسس إنه أقصر,fühlt sich die rechte Seite irgendwie kürzer an
+26,Therapie,die Flankenmuskulatur,عضلات الجناب,Weil Ihre rechte Flankenmuskulatur
+27,Therapie,verkürzt,متقصّرة / مشدودة,durch das ständige Umdrehen verkürzt ist
+28,Therapie,der Schraubstock,الماسك / الملزمة,"wie ein Schraubstock, der eine Seite festhält"
+29,Therapie,festhalten,يمسك / يثبّت,der eine Seite festhält
+30,Therapie,auflockern,يفكّ ويرخي العضلة,Wir lockern die jetzt gleich auf
+31,Therapie,der Rückspiegel,المراية (مراية الرجوع),auf dem Stapler nutzen Sie öfter den Rückspiegel
+32,Therapie,den Kopf drehen,يلف راسه,"drehen den Kopf mal links, mal rechts herum"
+33,Alltag,der Stapler,الرافعة (اختصار Gabelstapler),auf dem Stapler nutzen Sie öfter den Rückspiegel
+34,Alltag,verdammt vernünftig,عاقل جداً (عامية),Den Rückspiegel öfter nutzen klingt verdammt vernünftig

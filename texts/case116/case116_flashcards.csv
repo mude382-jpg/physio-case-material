@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج),Sie bringen uns heute eine Verordnung über Manuelle Therapie für die linke Brustkorbseite mit?
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,mein Hausarzt hat mir sechsmal Manuelle Therapie verordnet
+3,Rezept,der Hausarzt,دكتور الأسرة,mein Hausarzt hat mir sechsmal Manuelle Therapie verordnet
+4,Rezept,verordnen,يكتب علاج / يوصف,mein Hausarzt hat mir sechsmal Manuelle Therapie verordnet
+5,Klinik,die Brustkorbseite,ناحية القفص الصدري,für die linke Brustkorbseite mit?
+6,Klinik,das Hebemanöver,حركة الرفع,seit einem ungeschickten Hebemanöver vor zwei Wochen
+7,Klinik,stechen,وخز / لسعة,links unter den Rippen sticht
+8,Klinik,das Ziehen,شد,So ein Ziehen zwischen den Rippen kann beim Atmen ziemlich unangenehm sein!
+9,Klinik,die Zwischenrippenmuskeln,العضلات اللي بين الضلوع,zerrt oft genau an den kleinen Zwischenrippenmuskeln
+10,Klinik,der Brustkorb,القفص الصدري,hat es links im Brustkorb plötzlich gezwickt
+11,Klinik,zwicken,يلسع فجأة,hat es links im Brustkorb plötzlich gezwickt
+12,Klinik,tief Luft holen,ياخد نفس عميق,wenn ich morgens tief Luft hole
+13,Klinik,sich umdrehen,يتقلب / يلف جسمه,oder mich im Bett umdrehe
+14,Klinik,die Atemnot,ضيق النفس,Haben Sie zusätzlich Atemnot in Ruhe
+15,Klinik,ausstrahlen,الألم ينتقل / يمتد,die in den linken Arm oder Kiefer ausstrahlen
+16,Klinik,der Kiefer,الفك,die in den linken Arm oder Kiefer ausstrahlen
+17,Untersuchung,abhören,يسمع بالسماعة,mein Hausarzt hat das Herz vorsorglich abgehört
+18,Untersuchung,das EKG,رسم القلب,und ein EKG gemacht
+19,Untersuchung,einwandfrei,سليم تماماً,da war alles einwandfrei
+20,Untersuchung,die Rippenbögen,أقواس الضلوع,Ich prüfe jetzt die Beweglichkeit Ihrer linken Rippenbögen beim Atmen
+21,Untersuchung,abtasten,يتحسس بالفحص,und taste behutsam die Zwischenrippenmuskulatur ab
+22,Untersuchung,die Beweglichkeit,الحركة / مدى الحركة,Ich prüfe jetzt die Beweglichkeit Ihrer linken Rippenbögen beim Atmen
+23,Therapie,verkrampft,متشنج,hat sich der kleine Zwischenrippenmuskel verkrampft
+24,Therapie,die Jalousie,الستارة (الشيش),"wie eine Jalousie, bei der sich eine Lamelle etwas verklemmt hat"
+25,Therapie,verklemmt,متعصلج / محشور,bei der sich eine Lamelle etwas verklemmt hat
+26,Therapie,haken,يعلّق,sodass sie beim Hochziehen leicht hakt
+27,Therapie,die Spannung lösen,يفك الشد,"Unser Ziel ist es, diese Spannung zu lösen"
+28,Therapie,die Seitenlage,النوم على الجنب,die Zwischenrippenmuskulatur in Seitenlage
+29,Therapie,die Flankenatmung,التنفس في منطقة الجناب,verbinden das mit gezielter Flankenatmung
+30,Alltag,das Fass,البرميل,Als ich ein volles Fass zur Seite wuchten wollte
+31,Alltag,wuchten,يزحزح حاجة تقيلة,Als ich ein volles Fass zur Seite wuchten wollte
+32,Alltag,der Braumeister,براومايستر (رئيس إنتاج في مصنع بيرة),Ich arbeite als Braumeister in einer kleinen Brauerei
+33,Alltag,vermeiden,يتجنب,Vermeiden Sie in der Brauerei noch zehn Tage das einseitige Wuchten schwerer Fässer
+34,Alltag,der Kollege,الزميل,hole ich mir vorerst einen Kollegen dazu

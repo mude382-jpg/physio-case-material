@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Anamnese,der Schlüsselbeinbruch,كسر الترقوة (عظمة الترقوة),Du bringst uns heute ein Rezept über Krankengymnastik nach einem Schlüsselbeinbruch mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Du bringst uns heute ein Rezept über Krankengymnastik nach einem Schlüsselbeinbruch mit?
+3,Rezept,das Rezept,الروشتة,Ich bringe heute ein Rezept über Krankengymnastik mit.
+4,Anamnese,das Rennrad,الدراجة السباق (الرود بايك),Vor fünf Wochen bin ich mit dem Rennrad auf nassen Straßenbahnschienen weggerutscht.
+5,Anamnese,wegrutschen,يتزحلق ويقع,Vor fünf Wochen bin ich mit dem Rennrad auf nassen Straßenbahnschienen weggerutscht.
+6,Klinik,konservativ behandeln,علاج تحفظي من غير جراحة,Der Bruch wurde konservativ mit diesem Rucksackverband behandelt.
+7,Klinik,der Rucksackverband,الحمالة اللي بتتربط على الضهر زي الشنطة,"Der Bruch wurde konservativ mit diesem Rucksackverband behandelt, den ich vorgestern endlich ablegen durfte."
+8,Klinik,die Röntgenkontrolle,أشعة المتابعة,"Laut Röntgenkontrolle ist der Knochen stabil verheilt, richtig?"
+9,Klinik,stabil verheilt,التحم وثبت كويس,"Laut Röntgenkontrolle ist der Knochen stabil verheilt, richtig?"
+10,Klinik,der Unfallchirurg,دكتور جراحة الحوادث,"Ja, der Unfallchirurg gab grünes Licht für die Physiotherapie."
+11,Klinik,grünes Licht geben,يدّي الضوء الأخضر,Der Unfallchirurg gab grünes Licht für die Physiotherapie.
+12,Klinik,die Fahrradkurierin,عاملة توصيل بالدراجة,"Aber ich arbeite als Fahrradkurierin und traue mich gerade kaum, den linken Arm überhaupt über Bauchhöhe zu heben."
+13,Klinik,über Bauchhöhe heben,يرفع الدراع فوق مستوى البطن,"Ich traue mich gerade kaum, den linken Arm überhaupt über Bauchhöhe zu heben."
+14,Klinik,das Schulterblatt,لوح الكتف,Das ganze Schulterblatt ist total eingerostet.
+15,Klinik,eingerostet,متصدّي من قلة الحركة,Das ganze Schulterblatt ist total eingerostet.
+16,Klinik,die Ruhigstellung,التثبيت والراحة,Nach fünf Wochen Ruhigstellung ist diese Schutzspannung ganz normal.
+17,Klinik,die Schutzspannung,الشد الوقائي (تقلص عضلي خوفاً من الحركة),Nach fünf Wochen Ruhigstellung ist diese Schutzspannung ganz normal.
+18,Symptom,das Knacken,الطرقعة,"Spürst du beim Bewegen ein deutliches Knacken an der Bruchstelle, oder kribbelt es bis in die Fingerspitzen?"
+19,Symptom,kribbeln,ينمّل (إحساس بالتنميل),Kribbelt es bis in die Fingerspitzen?
+20,Symptom,die Fingerspitzen,أطراف الصوابع,Es kribbelt bis in die Fingerspitzen.
+21,Symptom,es zieht in (+ Akk.),في شد / شدّة في,Es zieht nur ordentlich in der oberen Rücken- und Brustmuskulatur.
+22,Symptom,die Brustmuskulatur,عضلات الصدر,Es zieht nur ordentlich in der oberen Rücken- und Brustmuskulatur.
+23,Untersuchung,der Befund,نتيجة الفحص,Das ist ein sehr beruhigender Befund.
+24,Untersuchung,die Stellung,الوضعية,Ich schaue mir jetzt die Stellung deines Schulterblatts im Stand an
+25,Untersuchung,behutsam,بحذر وبهدوء,"Ich prüfe behutsam, wie weit sich der Arm mit meiner Unterstützung heben lässt."
+26,Therapie,mobilisieren,يحرّك ويفك التيبس,Wir mobilisieren heute zuerst dein Schulterblatt im Liegen und machen sanfte Pendelübungen im Stand.
+27,Therapie,die Pendelübung,تمرين البندول,Wir mobilisieren heute zuerst dein Schulterblatt im Liegen und machen sanfte Pendelübungen im Stand.
+28,Therapie,die Teamarbeit (der Muskulatur),الشغل الجماعي للعضلات,Die Muskulatur rund um das Schulterblatt hat ihre Teamarbeit vorübergehend eingestellt.
+29,Therapie,der Kranarm,دراع الونش,"Es ist wie ein Kranarm, dessen Seilzüge nach langer Standzeit erst wieder geölt werden müssen."
+30,Therapie,die Beweglichkeit freigeben,يفتح الحركة شوية بشوية,"Unser Ziel ist es, die Beweglichkeit schrittweise freizugeben, bevor wir wieder Gewicht auf den Lenker bringen."
+31,Alltag,der Lenker,المقود,Wir bringen wieder Gewicht auf den Lenker.
+32,Alltag,verzichten auf (+ Akk.),يستغنى عن / يبطل,Verzichte noch mindestens drei Wochen aufs Radfahren im Stadtverkehr.
+33,Alltag,der Stadtverkehr,حركة وزحمة المدينة,Verzichte noch mindestens drei Wochen aufs Radfahren im Stadtverkehr.
+34,Alltag,das Standrad,الدراجة الثابتة,Nutze stattdessen ein Standrad im Fitnessstudio.
+35,Alltag,das Ergometer,الدراجة الثابتة (الإرجوميتر),"Alles klar, ich bleibe vorerst auf dem Ergometer."

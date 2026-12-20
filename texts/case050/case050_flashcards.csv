@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (الورقة اللي الدكتور بيكتب فيها العلاج),Sie kommen auf Verordnung Ihres HNO-Arztes.
+2,Rezept,der HNO-Arzt,دكتور الأنف والأذن,Mein HNO-Arzt hat eine organische Ursache ausgeschlossen.
+3,Rezept,der Hörtest,اختبار السمع,Mein HNO-Arzt hat nach einem Hörtest eine organische Ursache ausgeschlossen.
+4,Rezept,die Manuelle Therapie,العلاج اليدوي (علاج بالمناولة اليدوية للمفاصل والعضلات),Er hat mir sechsmal Manuelle Therapie verordnet.
+5,Rezept,verordnen,يكتب علاج / يوصفه,Mein HNO-Arzt hat mir sechsmal Manuelle Therapie verordnet.
+6,Klinik,das Ohrgeräusch,الصوت اللي في الودن / الطنين,Er hat eine organische Ursache für mein einseitiges Ohrgeräusch ausgeschlossen.
+7,Klinik,einseitig,في ناحية واحدة,Ich habe ein einseitiges Ohrgeräusch im rechten Ohr.
+8,Klinik,das Pfeifen,الصفير,Genau dann wird dieses hohe Pfeifen im rechten Ohr spürbar lauter.
+9,Klinik,der Drehschwindel,دوخة لفجائية (إحساس إن اللي حواليك بيلف),Haben Sie zusätzlich plötzlichen Drehschwindel bemerkt?
+10,Klinik,der Hörverlust,نقص السمع,Haben Sie ein einseitiges Druckgefühl mit Hörverlust bemerkt?
+11,Klinik,die Sehstörung,اضطراب في النظر,Haben Sie Sehstörungen bemerkt?
+12,Klinik,die Verspannung,الشد العضلي,Sie kommen wegen muskulärer Verspannungen im Bereich der Halswirbelsäule.
+13,Klinik,der Bruxismus,صرير الأسنان / الضغط على الأسنان,Bei Bruxismus steht die Kaumuskulatur unter Dauerspannung.
+14,Klinik,das Kauen,المضغ,Beim Kauen ermüdet der Kiefer schnell.
+15,Klinik,die Überlastung,الحمل الزيادة على العضلة,Diese Überlastung wirkt wie ein Verstärker.
+16,Anatomie,die Schläfe,الصدغ,Nach langen Schichten fühlt sich meine rechte Schläfe hart an.
+17,Anatomie,der Kiefer,الفك,Beim Kauen ermüdet der Kiefer schnell.
+18,Anatomie,die Kaumuskulatur,عضلات المضغ,Die Daueranspannung überträgt sich direkt auf die Kaumuskulatur.
+19,Anatomie,die Halswirbelsäule,الفقرات العنقية,Sie kommen wegen Verspannungen im Bereich der Halswirbelsäule.
+20,Anatomie,die oberen Kopfgelenke,مفاصل الرقبة العلوية,Ich prüfe jetzt die Beweglichkeit Ihrer oberen Kopfgelenke im Liegen.
+21,Anatomie,das Mittelohr,الودن الوسطى,Diese Muskeln sind eng mit dem Mittelohr verschaltet.
+22,Untersuchung,abtasten,يتحسس بالفحص / يجس,Ich taste die tiefe Nackenmuskulatur behutsam ab.
+23,Untersuchung,die Beweglichkeit,مدى الحركة,Ich prüfe jetzt die Beweglichkeit Ihrer oberen Kopfgelenke.
+24,Untersuchung,behutsam,برفق / بحرص,Ich taste die Schläfenmuskulatur behutsam ab.
+25,Therapie,die Entspannungstechnik,تقنية استرخاء,Wir behandeln heute mit sehr sanften manuellen Entspannungstechniken.
+26,Therapie,die Atemübung,تمرين تنفس,Ich zeige Ihnen eine kurze Atem- und Kieferlockerungsübung.
+27,Therapie,die Kieferlockerungsübung,تمرين لرخاوة الفك,Ich zeige Ihnen eine kurze Kieferlockerungsübung für Ihre Arbeitspausen.
+28,Therapie,der Verstärker,مكبّر الصوت,Diese Überlastung wirkt wie ein Verstärker.
+29,Therapie,die Muskelkette,سلسلة العضلات,"Unser Ziel ist es, diese Muskelketten tiefgehend zu entspannen."
+30,Alltag,der Fluglotse,مراقب حركة جوية,Ich arbeite als Fluglotse im Tower.
+31,Alltag,die Schicht,الشفت / وردية العمل,Nach langen Schichten fühlt sich meine rechte Schläfe hart an.
+32,Alltag,der Feierabend,بعد الشغل / نهاية يوم العمل,"Das erklärt, warum das Pfeifen nach Feierabend zunimmt."
+33,Alltag,der Kräutertee,شاي أعشاب,Trinken Sie abends einen warmen Kräutertee.
+34,Alltag,das Handy weglegen,يسيب الموبايل بعيد,Legen Sie das Handy eine Stunde vor dem Schlafen weg.

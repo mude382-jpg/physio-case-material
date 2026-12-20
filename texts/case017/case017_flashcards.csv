@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (ورقة العلاج اللي الدكتور بيكتبها),Sie bringen uns heute eine Verordnung über Krankengymnastik wegen einer Skoliose mit?
+2,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sie bringen uns heute eine Verordnung über Krankengymnastik mit?
+3,Rezept,die Skoliose,انحناء جانبي في العمود الفقري,Sie bringen uns heute eine Verordnung über Krankengymnastik wegen einer Skoliose mit?
+4,Rezept,die Wirbelsäulenverkrümmung,اعوجاج / انحناء في العمود الفقري,Die seitliche Wirbelsäulenverkrümmung wurde schon in meiner Jugend festgestellt.
+5,Klinik,die Beschwerden,الأعراض / الشكوى,Wie äußern sich die Beschwerden konkret bei Ihnen?
+6,Klinik,statisch,ثابت من غير حركة,"Das erleben wir häufig, wenn der Arbeitsalltag statischer wird."
+7,Klinik,einseitig,في ناحية واحدة بس,"Ab dem späten Nachmittag bekomme ich ein einseitiges, brennendes Ziehen unter dem rechten Schulterblatt."
+8,Klinik,brennend,حارق / فيه لسعة,Ich bekomme ein brennendes Ziehen unter dem rechten Schulterblatt.
+9,Klinik,das Ziehen,شد / سحبة,"Ich bekomme ein einseitiges, brennendes Ziehen unter dem rechten Schulterblatt."
+10,Klinik,das Schulterblatt,لوح الكتف,Das Ziehen sitzt unter dem rechten Schulterblatt.
+11,Klinik,die Ermüdung,تعب / إجهاد,Diese asymmetrische Ermüdung der Rückenmuskulatur ist sehr typisch.
+12,Klinik,asymmetrisch,غير متماثل,Diese asymmetrische Ermüdung der Rückenmuskulatur ist sehr typisch.
+13,Klinik,die Überlastung,إجهاد / حمل زيادة على العضلات,"Das ist ein gutes Zeichen dafür, dass es sich um eine muskuläre Überlastung handelt."
+14,Klinik,die Atemnot,ضيق النفس,Haben Sie jemals Atemnot bei leichter Belastung bemerkt?
+15,Klinik,das Taubheitsgefühl,إحساس بالتنميل,Haben Sie plötzliche Taubheitsgefühle in den Beinen bemerkt?
+16,Klinik,spürbar nachlassen,يخف بشكل ملحوظ,"Sobald ich mich abends flach auf den Boden lege, lässt das Brennen spürbar nach."
+17,Untersuchung,die Vorbeuge,الميل لقدام (اختبار انحناء الضهر),Ich schaue mir jetzt Ihre Wirbelsäule im Stand von hinten und bei der Vorbeuge an.
+18,Untersuchung,die Krümmung,الانحناء,Man sieht eine leichte S-förmige Krümmung.
+19,Untersuchung,gewölbt,بارز / مقوّس,Die rechte Brustkorbseite ist etwas stärker gewölbt.
+20,Untersuchung,die Flanke,الجنبة / الخاصرة,Die linke Flanke sinkt leicht ein.
+21,Untersuchung,einsinken,يغوص / ينزل لجوه,während die linke Flanke leicht einsinkt
+22,Untersuchung,der Brustkorb,القفص الصدري,Ich prüfe Ihre Atembewegung im Brustkorb.
+23,Untersuchung,die Rippenflanke,جنبة الضلوع,Wir üben heute zuerst die gezielte Atmung in die eingesunkene linke Rippenflanke.
+24,Therapie,die Dreh-Winkel-Atmung,التنفس الموجّه بزاوية اللف (تقنية شروث),"Unser Ziel ist es, diese Spannung durch gezielte Dreh-Winkel-Atmung wieder auszubalancieren."
+25,Therapie,die Kräftigung,التقوية,Wir balancieren die Spannung durch gezielte Dreh-Winkel-Atmung und Kräftigung wieder aus.
+26,Therapie,ausbalancieren,يوازن / يرجّع التوازن,"Unser Ziel ist es, diese Spannung wieder auszubalancieren."
+27,Therapie,die Spannung,الشد / التوتر,Diese Spannung wollen wir wieder ausbalancieren.
+28,Therapie,die Rückenmuskulatur,عضلات الضهر,Wir kräftigen die stabilisierende Rückenmuskulatur.
+29,Therapie,stabilisierend,مثبِّت,Die stabilisierende Rückenmuskulatur wird gekräftigt.
+30,Therapie,der Schiffsmast,صاري السفينة (صورة للتوضيح),Stellen Sie sich Ihre Wirbelsäule wie einen Schiffsmast vor.
+31,Alltag,das Stehpult,مكتب الوقوف,Wechseln Sie im Büro regelmäßig zwischen Stehpult und Sitzposition.
+32,Alltag,die Sitzposition,وضعية القعدة,Wechseln Sie im Büro regelmäßig zwischen Stehpult und Sitzposition.
+33,Alltag,vorgebeugt,مايل لقدام,Ich stehe oft stundenlang leicht vorgebeugt über großen Bauplänen.
+34,Alltag,die Baupläne,البلاينات / الرسومات الهندسية,Ich stehe stundenlang über großen Bauplänen.

@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die stationäre Reha,التأهيل الداخلي في المستشفى,Sie kommen nach Ihrer stationären Reha mit einer Verordnung über Krankengymnastik zu uns?
+2,Rezept,die Verordnung,الروشتة / التوصية الطبية,Sie kommen mit einer Verordnung über Krankengymnastik zu uns?
+3,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,Sie kommen mit einer Verordnung über Krankengymnastik zu uns?
+4,Rezept,ambulant,في العيادة الخارجية (من غير مبيت),Jetzt soll ich hier ambulant weiter aufbauen.
+5,Klinik,der Brustwirbel,فقرة من فقرات وسط الضهر (صدرية),Ein gebrochener Brustwirbel wurde mit Schrauben und Stäben versteift.
+6,Klinik,die Versteifung,تثبيت الفقرات والتحامها,Diese Sorge ist nach einer Versteifung sehr verbreitet.
+7,Klinik,die Schrauben und Stäbe,المسامير والقضبان,Mir wurde ein gebrochener Brustwirbel mit Schrauben und Stäben versteift.
+8,Klinik,das Implantat,القطعة المعدنية المزروعة,Das Implantat ist extrem stabil.
+9,Klinik,der Arbeitsunfall,حادثة شغل,Nach einem Arbeitsunfall im Wald wurde mir ein gebrochener Brustwirbel versteift.
+10,Klinik,die Narbe,الجرح / أثر العملية,Die Narbe ist reizlos verheilt.
+11,Klinik,reizlos verheilt,التئم من غير التهاب ولا احمرار,Die Narbe ist reizlos verheilt.
+12,Klinik,das Taubheitsgefühl,إحساس بالتنميل,Haben Sie neue Taubheitsgefühle in den Beinen bemerkt?
+13,Klinik,die Gangunsicherheit,عدم ثبات في المشي,Haben Sie Gangunsicherheit bemerkt?
+14,Klinik,das Fieber im Narbenbereich,سخونية في مكان الجرح,Haben Sie Fieber im Narbenbereich bemerkt?
+15,Klinik,steinhart werden,يتخشب زي الحجر,"Sobald ich länger stehe, wird die Muskulatur steinhart."
+16,Klinik,die Muskulatur,العضلات,Die Muskulatur oberhalb und unterhalb der Narbe wird steinhart.
+17,Klinik,sich kaum trauen,بالكاد يجرّي نفسه يعمل حاجة,"Ich traue mich kaum, den Oberkörper zu bewegen."
+18,Klinik,der Oberkörper,الجزء العلوي من الجسم,"Ich traue mich kaum, den Oberkörper überhaupt zu bewegen."
+19,Klinik,die Sorge,القلق / الخوف,Diese Sorge ist nach einer Versteifung sehr verbreitet.
+20,Klinik,die Nachuntersuchung,الفحص والمتابعة بعد العملية,Neurologisch ist laut Nachuntersuchung alles in Ordnung.
+21,Untersuchung,die Beweglichkeit,مدى الحركة / المرونة,Ich schaue mir die Beweglichkeit Ihrer Hüften und Schultern an.
+22,Untersuchung,das Hüftgelenk,مفصل الحوض,Wir trainieren die gezielte Beweglichkeit Ihrer Hüftgelenke.
+23,Untersuchung,der Schultergürtel,حزام الكتف,Hüfte und Schultergürtel müssen die Bewegung mit übernehmen.
+24,Untersuchung,abtasten,يتحسس بالفحص,Darf ich Ihren Rücken dafür vorsichtig abtasten?
+25,Therapie,der Nachbarabschnitt,المنطقة اللي جنب التثبيت,Die Nachbarabschnitte müssen die Bewegung mit übernehmen.
+26,Therapie,die isometrische Spannungsübung,تمرين شد العضلة من غير حركة,Wir trainieren isometrische Spannungsübungen für den Rücken.
+27,Therapie,die Rumpfmuskulatur,عضلات الجذع,"Unser Ziel ist es, Ihre Rumpfmuskulatur sicher zu kräftigen."
+28,Therapie,kräftigen,يقوّي,"Unser Ziel ist es, die Rumpfmuskulatur sicher zu kräftigen."
+29,Therapie,das ruckartige Verdrehen,اللف بحركة خاطفة,Wir verzichten konsequent auf ruckartiges Verdrehen des Rumpfes.
+30,Alltag,der Güterzug,قطر البضائع,"Es ist wie bei einem Güterzug, bei dem drei Waggons fest gekoppelt sind."
+31,Alltag,fest gekoppelt,متوصل بثبات,Drei Waggons sind fest gekoppelt und die übrigen Kupplungen müssen geschmeidiger laufen.
+32,Alltag,das Holzscheit,قالب الخشب,Vermeiden Sie zu Hause das Heben schwerer Holzscheite.
+33,Alltag,sich aus den Knien bücken,ينزل من ركبته لما يبض,Bücken Sie sich immer aus den Knien.
+34,Alltag,der Waldweg,طريق الغابة,Das Gehen auf festen Waldwegen klappt schon wieder ganz ordentlich.

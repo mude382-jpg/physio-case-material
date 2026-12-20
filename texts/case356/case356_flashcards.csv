@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die diabetische Polyneuropathie (DPN),الاعتلال العصبي السكري (تلف الأعصاب الطرفية بسبب السكر),meiner diabetischen Polyneuropathie
+2,Klinik,der Diabetologe,دكتور السكر (أخصائي الغدد الصم والسكر),Mein Diabetologe hat mir
+3,Klinik,die feinen Nervenenden,نهايات الأعصاب الرفيعة,die feinen Nervenenden in den Fußsohlen
+4,Klinik,das Gehirn,المخ,fehlen dem Gehirn beim Gehen
+5,Klinik,die Bodeninfos,معلومات دقيقة عن الأرض,die genauen Bodeninfos
+6,Klinik,das Gleichgewichtstraining,تمرين التوازن,gezieltes Gleichgewichtstraining verordnet
+7,Klinik,verordnen,يوصف / يكتب الدكتور علاج,jetzt gezieltes Gleichgewichtstraining verordnet
+8,Symptom,die Fußsohlen,بطن الرجلين,unter den Fußsohlen fühlt es sich an
+9,Symptom,die Wollsocken,شراب صوف,als hätte ich ständig dicke Wollsocken an
+10,Symptom,"es fühlt sich an, als ...",حاسس كإنه...,"fühlt es sich an, als hätte ich"
+11,Symptom,weniger melden,يبلّغ أقل (الإحساس بيوصل أقل),in den Fußsohlen weniger melden
+12,Symptom,die Rückmeldung,الإحساس الراجع من القدم,auch wenn unten weniger Rückmeldung kommt
+13,Symptom,ständig,على طول / باستمرار,ständig dicke Wollsocken
+14,Untersuchung,offene Stellen,جروح مفتوحة,offene Stellen oder Blasen
+15,Untersuchung,die Blasen,فقاعات / بثور,offene Stellen oder Blasen an den Füßen
+16,Untersuchung,bemerken,يلاحظ,an den Füßen bemerkt
+17,Untersuchung,kontrollieren,يفحص / يراجع,ich kontrolliere meine Füße jeden Abend
+18,Untersuchung,der Handspiegel,مراية يد,mit einem Handspiegel
+19,Untersuchung,die medizinische Fußpflege,العناية الطبية بالقدمين,zur medizinischen Fußpflege
+20,Untersuchung,alles heil,كله سليم / مفيش جرح,– alles heil.
+21,Therapie,die Barren,المتوازيين (جهاز الجمباز),zwischen den Barren
+22,Therapie,die Matte,مشاية / حصيرة,auf verschieden weichen Matten
+23,Therapie,weich,ناعم / طري,verschieden weichen Matten
+24,Therapie,die Hüftmuskeln,عضلات الحوض,Ihre Hüft- und Wadenmuskeln
+25,Therapie,die Wadenmuskeln,عضلات السمانة,Hüft- und Wadenmuskeln blitzschnell einspringen
+26,Therapie,blitzschnell,في لمح البصر,blitzschnell einspringen
+27,Therapie,einspringen,يتدخل ويشيل الحمل في اللحظة,damit Ihre Hüft- und Wadenmuskeln blitzschnell einspringen
+28,Therapie,der Stoßdämpfer,ممتص الصدمات / المساعدين في القطر,wie ein guter Stoßdämpfer am Zug
+29,Therapie,die Gleisunebenheiten,نتوءات القضبان,kleine Gleisunebenheiten sofort ausgleicht
+30,Alltag,vorbildlich,مثال يحتذى بيه,Vorbildlich!
+31,Alltag,sicher trainieren,يتدرب بأمان,Dann trainieren wir heute sicher zwischen den Barren
+32,Alltag,sich verlassen auf,يتسند / يعتمد على,Wenn man sich auf die Hüfte und die Augen verlässt
+33,Alltag,das Stehen,الوقوف,fühlt sich das Stehen auf der weichen Matte
+34,Alltag,stabil,ثابت,direkt stabiler an

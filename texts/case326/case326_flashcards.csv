@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die transverse Myelitis,التهاب النخاع المستعرض (التهاب في الحبل الشوكي),Nach meiner transversen Myelitis
+2,Klinik,die Rückenmarksentzündung,التهاب النخاع الشوكي,nach einer Rückenmarksentzündung
+3,Klinik,die Brustwirbelsäule,الفقرات الصدرية (اللي في وسط الضهر),auf Höhe der Brustwirbelsäule
+4,Klinik,die Rückenmarksbahn,مسار عصبي جوه النخاع الشوكي,Ihre Rückenmarksbahnen erholen sich gerade
+5,Klinik,die Blase,المثانة,neue Probleme mit der Blase
+6,Klinik,der Darm,الأمعاء,Blase und Darm funktionieren wieder einwandfrei
+7,Klinik,die Datenleitung,خط بيانات (تشبيه للمسارات العصبية),wie eine Datenleitung nach einer Störung
+8,Klinik,die Störung,عطل / خلل,nach einer Störung
+9,Symptome,das Taubheitsgefühl,إحساس بالتنميل / فقدان الإحساس,Hat sich das Taubheitsgefühl denn in den letzten Tagen
+10,Symptome,pelzig,مخدّر / حاسس إن الجلد فيه زغللة,fühlt sich die Haut noch pelzig an
+11,Symptome,das Kribbeln,نمنمة / كربجة,und das Kribbeln
+12,Symptome,zittern,يرتعش,zittern die Beine
+13,Symptome,das Zittern,الرعشة,bevor ein Zittern einsetzt
+14,Symptome,die Muskelermüdung,إجهاد العضلات,diese schnelle Muskelermüdung
+15,Symptome,ab der Taille abwärts,من عند الوسط ونازل,ab der Taille abwärts
+16,Symptome,die Haut,الجلد,fühlt sich die Haut
+17,Symptome,nach zehn Minuten Stehen,بعد عشر دقايق وقوف,nach zehn Minuten Stehen
+18,Symptome,einwandfrei funktionieren,شغال تمام من غير أي مشكلة,funktionieren wieder einwandfrei
+19,Symptome,sich ausbreiten,يتمدد / ينتشر,wieder ausgebreitet
+20,Therapie,die Beinkraft,قوة الرجلين,das Gleichgewicht und die Beinkraft
+21,Therapie,das Gleichgewicht,التوازن,trainieren wir heute gezielt das Gleichgewicht
+22,Therapie,gezielt,بشكل موجّه / مقصود,heute gezielt
+23,Therapie,die kurzen Pausen,فترات الراحة القصيرة,mit kurzen Pausen
+24,Therapie,einsetzen,يبدأ (الرعشة بتبدأ),bevor ein Zittern einsetzt
+25,Therapie,sich erholen,يتعافى,erholen sich gerade
+26,Therapie,die Signale,الإشارات العصبية,die Signale noch etwas langsamer durchkommen
+27,Therapie,der Verlauf,سير المرض / مسار الحالة,ist ein starker Verlauf
+28,Alltag,der Rollator,المشاية (اللي بتتسند عليها),ohne Rollator laufen
+29,Alltag,im Haus laufen,يمشي في البيت,im Haus wieder ohne Rollator laufen
+30,Alltag,die letzten Tage,الأيام اللي فاتت,in den letzten Tagen
+31,Alltag,zwischendurch,في النص / بين كل فترة,Mit kurzen Pausen zwischendurch
+32,Alltag,sofort merken,يحس على طول,merke ich tatsächlich sofort
+33,Alltag,tatsächlich,فعلاً / بجد,merke ich tatsächlich sofort
+34,Alltag,stabiler bleiben,يفضل ثابت أكتر,dass die Beine stabiler bleiben

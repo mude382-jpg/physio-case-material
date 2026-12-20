@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung über Krankengymnastik,روشتة العلاج الطبيعي (الورقة اللي الدكتور بيكتب فيها العلاج),Sie bringen uns heute eine Verordnung über Krankengymnastik für die linke Wade und Fußsohle mit?
+2,Rezept,der Sportarzt,دكتور الرياضة,mein Sportarzt hat mir sechsmal Krankengymnastik verordnet
+3,Rezept,die Krankengymnastik (KG),علاج طبيعي بالحركة والتمارين,eine Verordnung über Krankengymnastik für die linke Wade und Fußsohle
+4,Rezept,sechsmal,ست مرات / ست جلسات,mein Sportarzt hat mir sechsmal Krankengymnastik verordnet
+5,Klinik,die Wade,السمانة,die linke Fußsohle und die Wade verkrampfen
+6,Klinik,die Fußsohle,أخمص القدم / باطن القدم,die linke Fußsohle und die Wade verkrampfen
+7,Klinik,verkrampfen,يتشنج / يجيله كرامب,die linke Fußsohle und die Wade verkrampfen
+8,Klinik,der Krampf / die Krämpfe,التشنج / الكرامب,Krämpfe im Wasser sind natürlich besonders unangenehm!
+9,Klinik,die Verkrampfung,التشنجة,Wann treten diese Verkrampfungen bei Ihnen am ehesten auf?
+10,Klinik,das Fußgewölbe,قوس القدم,zieht sich das Fußgewölbe plötzlich schmerzhaft zusammen
+11,Klinik,die Fußspitze,مقدمة القدم / صوابع الرجل,die Fußspitze dauerhaft nach unten strecke
+12,Klinik,dick angeschwollen,ورمت / انتفخت,Ist das Bein außerhalb des Beckens jemals plötzlich dick angeschwollen
+13,Klinik,bläulich verfärbt,بقى لونها مايل للأزرق,heiß geworden oder bläulich verfärbt?
+14,Klinik,die Blutwerte,تحاليل الدم,Blutwerte sowie Magnesium hat mein Hausarzt bereits kontrolliert
+15,Klinik,das Magnesium,الماغنيسيوم,Blutwerte sowie Magnesium hat mein Hausarzt bereits kontrolliert
+16,Klinik,abgeklärt,اتأكدنا منه / اتعمل له فحص,"Gut, dass das abgeklärt ist."
+17,Untersuchung,das Sprunggelenk,مفصل الكاحل,Ich schaue mir jetzt die Beweglichkeit Ihres Sprunggelenks nach oben an
+18,Untersuchung,die Beweglichkeit,المرونة / مدى الحركة,die Beweglichkeit Ihres Sprunggelenks nach oben
+19,Untersuchung,abtasten,يتحسس بالفحص,und taste die Muskulatur von Wade und Fußsohle vorsichtig ab
+20,Untersuchung,die Muskulatur,العضلات,taste die Muskulatur von Wade und Fußsohle vorsichtig ab
+21,Therapie,die verkürzte Position,وضع مقصّر / قصير,arbeiten Wade und Fußsohle dauerhaft in einer verkürzten Position
+22,Therapie,die Muskelkette,سلسلة العضلات,diese Muskelkette wieder auf volle Länge zu dehnen
+23,Therapie,dehnen,يمد / يشد,diese Muskelkette wieder auf volle Länge zu dehnen
+24,Therapie,die volle Länge,الطول الكامل,wieder auf volle Länge zu dehnen
+25,Therapie,lockern,يفك / يرخي,Wir lockern heute tiefgehend die Waden- und Fußsohlenmuskulatur
+26,Therapie,mobilisieren,يحرك المفصل,mobilisieren das Sprunggelenk nach oben
+27,Therapie,die Waden- und Fußsohlenmuskulatur,عضلات السمانة وأخمص القدم,Wir lockern heute tiefgehend die Waden- und Fußsohlenmuskulatur
+28,Alltag,das Becken,المسبح / حوض السباحة,Ist das Bein außerhalb des Beckens jemals plötzlich dick angeschwollen
+29,Alltag,am Beckenrand,على حرف المسبح,Dehnen Sie Ihre Wade nach jedem Schwimmkurs noch warm am Beckenrand
+30,Alltag,der Schwimmkurs,حصة السباحة,nach jedem Schwimmkurs noch warm am Beckenrand
+31,Alltag,die Schwimmflossen,الزعانف,verzichten Sie vorübergehend auf lange Schwimmflossen
+32,Alltag,der Spind,الدولاب / اللوكر,Die langen Flossen lasse ich ab morgen sofort im Spind.
+33,Alltag,das Kraulen,الكرول (سباحة على البطن),Sobald ich beim Kraulen oder Rückenschwimmen die Fußspitze dauerhaft nach unten strecke
+34,Alltag,die Faust ballen,يقفل إيده على شكل قبضة,als würden Sie die Hand stundenlang zur Faust ballen

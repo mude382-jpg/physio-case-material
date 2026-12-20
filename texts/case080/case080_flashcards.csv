@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Rezept,die Verordnung,الروشتة (التكليف الطبي),Sie bringen uns heute eine Verordnung über Manuelle Therapie für die Halswirbelsäule und linke Schulter mit?
+2,Rezept,die Manuelle Therapie,العلاج اليدوي,mein Orthopäde hat mir sechsmal Manuelle Therapie verschrieben
+3,Rezept,die Halswirbelsäule,الفقرات العنقية,Sie bringen uns heute eine Verordnung über Manuelle Therapie für die Halswirbelsäule und linke Schulter mit?
+4,Rezept,der Orthopäde,دكتور العظام,mein Orthopäde hat mir sechsmal Manuelle Therapie verschrieben
+5,Rezept,verschreiben,يكتب روشتة,mein Orthopäde hat mir sechsmal Manuelle Therapie verschrieben
+6,Rezept,gültig,سارية / صالحة,"Alles klar, das Rezept ist gültig."
+7,Klinik,die Verkrampfung,الشد والتقلص,Bei welchen Tätigkeiten in Ihrer Werkstatt merken Sie diese Verkrampfung am stärksten?
+8,Klinik,der Nacken,الرقبة (من ورا),weil mein linker Nacken und das Schulterblatt seit Monaten zunehmend verkrampfen
+9,Klinik,das Schulterblatt,لوح الكتف,weil mein linker Nacken und das Schulterblatt seit Monaten zunehmend verkrampfen
+10,Klinik,der Schulterblattheber,العضلة الرافعة للوح الكتف,prüfe die Beweglichkeit Ihrer Halswirbelsäule und taste den Schulterblattheber behutsam ab
+11,Klinik,die Muskelspannung,شد العضلات,"es ist wirklich diese tiefe, zähe Muskelspannung vom Hals bis zum Schulterblatt"
+12,Klinik,zäh,عنيد، صعب ما يترخاش,"es ist wirklich diese tiefe, zähe Muskelspannung vom Hals bis zum Schulterblatt"
+13,Klinik,das Kribbeln,التنميل,"Haben Sie zusätzlich ein Kribbeln bis in die Fingerspitzen, Schwindel oder plötzliche starke Kopfschmerzen bemerkt?"
+14,Klinik,die Fingerspitzen,أطراف الصوابع,"Haben Sie zusätzlich ein Kribbeln bis in die Fingerspitzen, Schwindel oder plötzliche starke Kopfschmerzen bemerkt?"
+15,Klinik,der Schwindel,الدوخة,"Nein, weder Kribbeln noch Schwindel, es ist wirklich diese tiefe, zähe Muskelspannung vom Hals bis zum Schulterblatt."
+16,Klinik,die Kopfschmerzen,الصداع,"Haben Sie zusätzlich ein Kribbeln bis in die Fingerspitzen, Schwindel oder plötzliche starke Kopfschmerzen bemerkt?"
+17,Klinik,die Haltearbeit,شغل المسك الثابت,Diese hochkonzentrierte Haltearbeit ohne viel Bewegung lässt die Muskulatur schnell ermüden.
+18,Untersuchung,die Schulterblattstellung,وضع لوح الكتف,Ich schaue mir jetzt Ihre Schulterblattstellung im Sitzen an
+19,Untersuchung,die Beweglichkeit,مدى الحركة والمرونة,prüfe die Beweglichkeit Ihrer Halswirbelsäule
+20,Untersuchung,abtasten,يتحسس بالفحص,taste den Schulterblattheber behutsam ab
+21,Untersuchung,behutsam,بهدوء وبحذر,taste den Schulterblattheber behutsam ab
+22,Untersuchung,einverstanden,موافق,Einverstanden?
+23,Therapie,die Dauerspannung,شد مستمر طول الوقت,"Der Muskel, der das linke Schulterblatt mit der Halswirbelsäule verbindet, steht unter Dauerspannung"
+24,Therapie,das Kranseil,حبل الونش,"wie ein Kranseil, das eine schwere Last stundenlang auf derselben Höhe hält"
+25,Therapie,die Last,الحمل,"wie ein Kranseil, das eine schwere Last stundenlang auf derselben Höhe hält"
+26,Therapie,verankern,يثبّت في مكانه,"Unser Ziel ist es, diesen Muskel wieder lockerzulassen und die Schulter tiefer zu verankern."
+27,Therapie,lockerzulassen,يرخّي ويسيب,"Unser Ziel ist es, diesen Muskel wieder lockerzulassen und die Schulter tiefer zu verankern."
+28,Therapie,der Dehngriff,حركة شد يدوية,Wir lösen heute sanft den Schulterblattheber mit manuellen Dehngriffen und mobilisieren die obere Brustwirbelsäule.
+29,Alltag,die Spannvorrichtung,أداة تثبيت الشغل,Legen Sie sich in der Werkstatt eine verstellbare Spannvorrichtung zu
+30,Alltag,verstellbar,قابل للتعديل,Legen Sie sich in der Werkstatt eine verstellbare Spannvorrichtung zu
+31,Alltag,die Schultern kreisen,يلف كتافه,und kreisen Sie jede Stunde kurz die Schultern
+32,Alltag,der Geigenbauer,صانع الكمنجة,Ich arbeite als Geigenbauer
+33,Alltag,schnitzen,ينحت,halte beim Schnitzen der Holzdecken das Werkstück stundenlang mit der linken Hand fest
+34,Alltag,die Einspannhilfe,أداة تثبيت أحسن للشغل,Eine bessere Einspannhilfe baue ich mir diese Woche direkt selbst.

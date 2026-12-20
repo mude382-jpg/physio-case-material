@@ -1,0 +1,35 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Recht,die Selbstzahlerleistung,خدمة المريض بيدفع تمنها من جيبه,eine Stoßwellentherapie als Selbstzahlerleistung an der Achillessehne machen
+2,Recht,die IGeL-Leistung,خدمة صحية اختيارية مش مغطاة بالتأمين,IGeL-Leistung bei chronischer Achillodynie
+3,Recht,die Stoßwellentherapie,العلاج بالموجات التصادمية,heute direkt noch eine Stoßwellentherapie
+4,Recht,der Heilpraktiker,معالج بديل مرخّص (مش دكتور بشري),nur ein Arzt oder Heilpraktiker durchführen
+5,Recht,die Krankengymnastik-Verordnung,روشتة العلاج الطبيعي,zusätzlich zu meiner normalen Krankengymnastik-Verordnung
+6,Recht,durchführen,ينفّذ / يعمل إجراء,darf in Deutschland nur ein Arzt oder Heilpraktiker durchführen
+7,Klinik,die Achillodynie,التهاب وتر أخيل,bei chronischer Achillodynie
+8,Klinik,die Achillessehne,وتر أخيل,Stoßwellentherapie als Selbstzahlerleistung an der Achillessehne
+9,Klinik,chronisch,مزمن,bei chronischer Achillodynie
+10,Klinik,der Marathon,الماراثون,Mein Marathon ist in acht Wochen
+11,Klinik,die Sehnenheilung,شفا الوتر,Das eigentliche Fundament für die Sehnenheilung
+12,Klinik,die überlastete Sehne,الوتر المرهق من الحمل الزيادة,Eine überlastete Sehne wird nur belastbar
+13,Klinik,belastbar,قادر يتحمّل الحمل,"wird nur belastbar, wenn sie kontrolliert Zug bekommt"
+14,Klinik,kontrolliert Zug,بشد محسوب,wenn sie kontrolliert Zug bekommt
+15,Therapie,das Fundament,الأساس,"Das eigentliche Fundament für die Sehnenheilung ist unser gezieltes, schweres Krafttraining für die Wade"
+16,Therapie,das Krafttraining,تمرين القوة,"unser gezieltes, schweres Krafttraining für die Wade"
+17,Therapie,die Wade,عضلة السمانة,schweres Krafttraining für die Wade
+18,Therapie,das Stufenprogramm,برنامج متدرّج على مراحل,Wenn wir heute mit unserem Stufenprogramm starten
+19,Therapie,die solide Basis,أساس متين,schaffen wir bis zu Ihrem Lauf eine solide Basis
+20,Therapie,der Zusatzreiz,منبّه إضافي,und selbst dort ist sie nur ein Zusatzreiz
+21,Therapie,das Brückenseil,حبل الكوبري,"wie ein Brückenseil, das erst unter Spannung wieder dicht verflochten wird"
+22,Therapie,unter Spannung,تحت الشد,das erst unter Spannung wieder dicht verflochten wird
+23,Training,das Wadentraining,تمرين السمانة,dann investiere ich meine Energie lieber voll in das Wadentraining
+24,Training,die Energie,الطاقة,dann investiere ich meine Energie lieber voll
+25,Training,das Zutun,تدخّل الشخص نفسه,ganz ohne mein Zutun
+26,Training,von außen,من برّه,die Stoßwelle repariert die Sehne von außen
+27,Training,reparieren,يصلّح,die Stoßwelle repariert die Sehne von außen
+28,Training,biologisch,بيولوجياً,funktioniert aber biologisch nicht
+29,Training,dicht verflochten,متشابك بإحكام,wieder dicht verflochten wird
+30,Alltag,in acht Wochen,بعد تمانية أسابيع,Mein Marathon ist in acht Wochen
+31,Alltag,die Zeit drängt,الوقت ضايق / مستعجل,"Ich verstehe, dass die Zeit drängt"
+32,Alltag,bequem,مريح,Das wäre zwar bequem
+33,Alltag,der Lauf,الجرية / السباق,bis zu Ihrem Lauf eine solide Basis
+34,Alltag,die klare Ansage,كلام واضح ومحدد,"Okay, klare Ansage"

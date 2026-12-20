@@ -1,0 +1,37 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,OP/Anatomie,die Bandplastik,عملية ترميم وتقوية الرباط,nach einer operativen Bandplastik am rechten Sprunggelenk
+2,OP/Anatomie,das Außenband,الرباط الخارجي للكاحل,nachdem mein Außenband zweimal gerissen war
+3,OP/Anatomie,"reißen (riss, ist gerissen)",يتمزق / يتقطع,mein Außenband zweimal gerissen war
+4,OP/Anatomie,operativ verstärken,يتقوّى جراحيًا,wurde es vor sieben Wochen operativ neu verstärkt
+5,OP/Anatomie,das Sprunggelenk,مفصل الكاحل,am rechten Sprunggelenk
+6,Klinik,der Spezialstiefel,الحذاء الطبي الخاص,darf ich den Spezialstiefel weglassen
+7,Klinik,weglassen,يشيله / يستغنى عنه,Seit drei Tagen darf ich den Spezialstiefel weglassen
+8,Klinik,die Bandage,الرابطة الضاغطة,trage jetzt nur noch eine leichte Bandage
+9,Klinik,die Ruhigstellung,التثبيت / منع الحركة,Nach sieben Wochen Ruhigstellung ist diese Steifigkeit völlig normal
+10,Klinik,die Steifigkeit,التيبس,ist diese Steifigkeit völlig normal
+11,Klinik,steif,متّيبس / ناشف,das Gelenk fühlt sich noch etwas steif an
+12,Klinik,geschwollen,متورم,Ist der Knöchel aktuell stark geschwollen
+13,Klinik,feuerrot,أحمر نار (علامة التهاب),feuerrot oder überwärmt
+14,Klinik,überwärmt,سخن زيادة,feuerrot oder überwärmt
+15,Klinik,der Knöchel,الكاحل (العظمة البارزة من بره),wird der Knöchel abends leicht dick
+16,Klinik,die Narbe,الجرح / الأثر,die Narbe außen ist super verheilt
+17,Klinik,verheilen,يلتئم / يخف,die Narbe außen ist super verheilt
+18,Klinik,der lange Spaziergang,المشوار الطويل,nach einem langen Spaziergang wird der Knöchel abends leicht dick
+19,Untersuchung,die Beweglichkeit,مدى الحركة,Ich schaue mir jetzt die Beweglichkeit beim Abrollen an
+20,Untersuchung,das Abrollen,تدحرج القدم وقت المشي,Ich schaue mir jetzt die Beweglichkeit beim Abrollen an
+21,Untersuchung,die Narbenverschieblichkeit,حركة الجرح مع الجلد,prüfe die Narbenverschieblichkeit
+22,Untersuchung,die Standfestigkeit,الثبات وإنت واقف على رجل,teste vorsichtig deine Standfestigkeit auf dem rechten Bein
+23,Therapie,die Gleichgewichtssensoren,حساسات التوازن,sind die feinen Gleichgewichtssensoren im Fuß noch etwas eingerostet
+24,Therapie,eingerostet,صدّي / وقف شغل من كتر الراحة,sind die feinen Gleichgewichtssensoren im Fuß noch etwas eingerostet
+25,Therapie,wackeln,يتلخلخ / يترنح,der auf den ersten Metern noch leicht wackelt
+26,Therapie,bühnenreif,جاهز للمسرح / على مستوى الخشبة,diese Balance wieder bühnenreif zu machen
+27,Therapie,mobilisieren,يحرّك ويلين المفصل,Wir mobilisieren heute sanft das Sprunggelenk beim Abrollen
+28,Therapie,der feste Boden,الأرض الصلبة الثابتة,kontrollierten Gleichgewichtsübungen auf festem Boden
+29,Therapie,der Drehsprung,نطة بلف ودوران,Drehsprünge und Choreografien auf schrägen Bühnenböden
+30,Therapie,die Choreografie,الكوريوغرافيا (توزيع الحركة الراقصة),Drehsprünge und Choreografien auf schrägen Bühnenböden
+31,Therapie,der schräge Bühnenboden,أرض المسرح المائلة,Drehsprünge und Choreografien auf schrägen Bühnenböden
+32,Alltag,der Musicaldarsteller,ممثل وراقص في المسرح الغنائي,Ich arbeite als Musicaldarsteller
+33,Alltag,die Bühne,خشبة المسرح,möchte in ein paar Monaten wieder auf die Bühne
+34,Alltag,das Gewichtsverlagern,نقل الوزن من رجل للتانية,beim schnellen Gewichtsverlagern bin ich noch sehr vorsichtig
+35,Alltag,flüssig laufen,يمشي بسلاسة,Auf glattem Boden laufe ich schon ziemlich flüssig
+36,Alltag,die Gesangs- und Schauspielprobe,بروفة الغنا والتمثيل,bei der Gesangs- und Schauspielprobe ohne Sprünge

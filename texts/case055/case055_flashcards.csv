@@ -1,0 +1,37 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Klinik,die Erschöpfung,الإرهاق / الإنهاك,Sie kommen wegen anhaltender Erschöpfung zu uns?
+2,Klinik,anhaltend,مستمر / ما بيسيبش,Sie kommen wegen anhaltender Erschöpfung und Kurzatmigkeit zu uns?
+3,Klinik,die Kurzatmigkeit,ضيق النفس / النهجان,Sie kommen wegen anhaltender Kurzatmigkeit nach einer Virusinfektion zu uns?
+4,Rezept,die Verordnung,الإحالة / الروشتة,Sie kommen auf Verordnung Ihrer Hausärztin zu uns?
+5,Rezept,die Hausärztin,طبيبة الأسرة,Sie kommen auf Verordnung Ihrer Hausärztin zu uns.
+6,Klinik,nicht mehr auf die Beine kommen,مش قادر أرجع لطبيعتي,Ich komme einfach nicht mehr auf die Beine.
+7,Therapie,leicht trainieren,يتمرن تمرين خفيف,"Letzte Woche habe ich versucht, selbst wieder leicht zu trainieren."
+8,Klinik,völlig flach liegen,أفضل ممدد خالص,Danach lag ich zwei Tage völlig flach.
+9,Klinik,die zeitverzögerte Verschlechterung,التدهور اللي بييجي متأخر,Diese zeitverzögerte Verschlechterung nach Überanstrengung ist ein zentraler Punkt.
+10,Klinik,die Überanstrengung,الإجهاد الزائد / مجهود أكبر من طاقة الجسم,Diese Verschlechterung nach Überanstrengung nennen wir das Pacing-Problem.
+11,Pacing,das Pacing,إدارة الطاقة / توزيع المجهود,Das sogenannte Pacing-Problem ist ein ganz zentraler Punkt.
+12,Alltag,die stufenweise Wiedereingliederung,العودة التدريجية للشغل,Ich mache gerade stufenweise Wiedereingliederung mit drei Stunden täglich.
+13,Alltag,das Archiv,الأرشيف,Ich arbeite im Archiv einer Bibliothek.
+14,Alltag,Aktenordner sortieren,ترتيب ملفات الأوراق,Schon nach dem Sortieren von Aktenordnern rast mein Puls.
+15,Klinik,der Puls rast,النبض بيسرع جداً,Schon nach dem Sortieren von Aktenordnern rast mein Puls.
+16,Klinik,flach in die Brust atmen,يتنفس بسطحية في الصدر,Ich atme sehr flach in die Brust.
+17,Klinik,sich wie nach einem Marathon fühlen,حاسس إني جريت ماراثون,Ich fühle mich wie nach einem Marathon.
+18,Therapie,die Belastungsgrenze,حد التحمّل,Wir passen unsere Therapie heute an Ihre aktuelle Belastungsgrenze an.
+19,Untersuchung,die kardiologische Abklärung,الفحص عند دكتور القلب,Wurden Herz und Lunge kardiologisch und pneumologisch komplett abgeklärt?
+20,Untersuchung,die Lungenfunktion,اختبار وظائف الرئة,Herzultraschall und Lungenfunktion waren unauffällig.
+21,Untersuchung,unauffällig,سليم / مفيش فيه حاجة,Herzultraschall und Lungenfunktion waren unauffällig.
+22,Untersuchung,der Brustschmerz in Ruhe,ألم في الصدر وقت الراحة,Haben Sie aktuell Brustschmerzen in Ruhe oder Fieber?
+23,Untersuchung,das Fieber,الحمّى,Fieber habe ich auch keines.
+24,Untersuchung,das Atemmuster,نمط التنفس,Ich beobachte jetzt im Liegen Ihr Atemmuster.
+25,Untersuchung,das Zwerchfell,الحجاب الحاجز,Ich prüfe die Spannung Ihres Zwerchfells.
+26,Untersuchung,die Brustkorbmuskulatur,عضلات القفص الصدري,Ich prüfe die Spannung Ihres Zwerchfells sowie der Brustkorbmuskulatur.
+27,Therapie,das Energie-Management,إدارة الطاقة,"Heute geht es nicht ums Schwitzen, sondern ums Energie-Management."
+28,Therapie,die Schonung,الراحة الزيادة / تجنّب المجهود,Durch die lange Schonung ist Ihr Zwerchfell fest geworden.
+29,Therapie,die Schultermuskeln,عضلات الكتف,Sie verbrauchen unnötig viel Energie über die Schultermuskeln.
+30,Therapie,der Energiefresser,حاجة بتاكل الطاقة,"Unser Ziel ist es, diese Energiefresser abzuschalten."
+31,Therapie,die passive Brustkorbdehnung,شد القفص الصدري السلبي,"Wir machen heute sanfte, passive Brustkorbdehnungen."
+32,Therapie,die Zwerchfellatmung,تنفس الحجاب الحاجز,Wir üben eine ruhige Zwerchfellatmung im Liegen.
+33,Therapie,das vegetative Nervensystem,الجهاز العصبي اللاإرادي,"Wir üben eine ruhige Zwerchfellatmung, um Ihr vegetatives Nervensystem herunterzufahren."
+34,Pacing,die Pacing-Regel,قاعدة إدارة الطاقة,Halten Sie sich im Alltag an die Pacing-Regel.
+35,Pacing,die Reizpause,بريك حقيقي بعيد عن أي مؤثر,Legen Sie mittags zwanzig Minuten echte Reizpause ein.
+36,Therapie,sich erholt fühlen,حاسس إني ارتحت,Ich fühle mich nach dieser ruhigen Stunde deutlich erholter.
