@@ -1,0 +1,34 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Status,das Bewegungsbad,حوض العلاج الحركي في الماء,dürfen Sie heute nicht ins Bewegungsbad
+2,Status,die Kontraindikation,مانع الاستخدام / ممنوع,wegen der Kontraindikationen
+3,Status,der Infekt,العدوى / المرض الحاد,mit einem akuten Infekt
+4,Status,die Erkältung,الزكام,seit gestern leicht erkältet
+5,Status,die Schürfwunde,خدش / جرح سطحي,eine kleine Schürfwunde am Schienbein
+6,Status,das Schienbein,عظمة الساق الأمامية,am Schienbein
+7,Status,das Ersatzprogramm,البرنامج البديل,ein gelenkschonendes Ersatzprogramm
+8,Status,der Plan B,الخطة البديلة,wie ein Plan B bei schlechtem Wetter
+9,Status,die Behandlungsmatte,ماتة العلاج,auf der Behandlungsmatte im Trockenen
+10,Status,die Badesachen,هدوم المية,Ich hab meine Badesachen dabei
+11,Anatomie,die Wunde,الجرح,die Infektionsgefahr für die Wunde
+12,Anatomie,der Kreislauf,الدورة الدموية,warmes Wasser belastet den Kreislauf
+13,Anatomie,das Gelenk,المفصل,gelenkschonendes Ersatzprogramm
+14,Anatomie,der Patient,المريض,die Infektionsgefahr für andere Patienten
+15,Befund,offen,مفتوح,eine frische offene Schürfwunde
+16,Befund,frisch,جديد / حديث,eine frische Schürfwunde
+17,Befund,akut,حاد / حديث,ein akuter Infekt
+18,Befund,abklingen,يخف / يهدأ,sowie Wunde und Erkältung abgeklungen sind
+19,Befund,belasten,يحمّل,warmes Wasser belastet den Kreislauf
+20,Befund,unnötig,من غير داعي,belastet den Kreislauf unnötig
+21,Untersuchung,ansprechen,يتكلم عن / يذكر,weil Sie das direkt ansprechen
+22,Untersuchung,vor dem Umziehen,قبل ما يقلع هدومه,vor dem Umziehen ansprechen
+23,Untersuchung,die Hygiene,النظافة / الصحة العامة,an die Hygiene hab ich nicht gedacht
+24,Therapie,die Infektionsgefahr,خطر العدوى,wegen der Infektionsgefahr
+25,Therapie,die Gefahr,الخطر,die Gefahr für andere Patienten
+26,Therapie,gelenkschonend,بيوفر المفاصل,gelenkschonendes Ersatzprogramm
+27,Therapie,im Trockenen,في الجاف,auf der Matte im Trockenen
+28,Therapie,ausfallen,يضيع / يتلغي,Fällt mein Termin heute komplett aus?
+29,Therapie,wieder einsteigen,يرجع ينزل / يكمل, nächste Woche wieder ins Wasser
+30,Therapie,nutzen,يستفيد / يستغل,dass wir die Stunde sinnvoll nutzen
+31,Therapie,sinnvoll,بشكل مفيد,die Stunde sinnvoll nutzen
+32,Therapie,flexibel,مرن,Super flexibel gelöst
+33,Therapie,der Schutz,الحماية,zum Schutz der anderen Patienten
