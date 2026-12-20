@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Status,die pAVK,قصور الشرايين الطرفية,Gehtraining bei pAVK
+2,Status,das Stadium II,المرحلة الثانية (وجع عند المشي بس),pAVK Stadium II
+3,Status,die Schaufensterkrankheit,مرض الفترينة (العرج المتقطع),Genau deshalb nennt man es Schaufensterkrankheit
+4,Status,das Gehtraining,تدريب المشي,Gehtraining bei pAVK
+5,Status,der Gefäßarzt,دكتور الأوعية الدموية,Ihr Gefäßarzt hat uns das aufgeschrieben
+6,Status,der Postbote,ساعي البريد,ehemaliger Postbote
+7,Status,das Laufband,المشاية (تريد ميل),Wir gehen heute zusammen auf dem Laufband
+8,Anatomie,die Wade,السمانة,bis die linke Wade zumacht
+9,Anatomie,der Fuß,القدم,Ist der linke Fuß in Ruhe eiskalt?
+10,Anatomie,die Zehen,الصوابع (صوابع الرجل),haben Sie offene Stellen an den Zehen?
+11,Anatomie,das Blutgefäß,الوعاء الدموي,Umgehungsstraßen um das verengte Blutgefäß
+12,Anatomie,die Hauptstraße,الشارع الرئيسي,wie bei einer Baustelle auf der Hauptstraße
+13,Befund,zumachen,يقفل / يتشنج ويقف,bis die linke Wade zumacht
+14,Befund,zusammenkrampfen,يتشنج ويشد,bis die linke Wade zusammenkrampft
+15,Befund,stehen bleiben,يقف مكانه,ich muss stehen bleiben
+16,Befund,vorbei sein,يخلص / يروح,Nach zwei Minuten ist der Spuk vorbei
+17,Befund,eiskalt,بارد زي التلج,Ist der linke Fuß in Ruhe eiskalt?
+18,Befund,blass,باهت اللون,blass oder haben Sie offene Stellen?
+19,Befund,die offene Stelle,جرح مفتوح,offene Stellen an den Zehen
+20,Befund,heil,سليم / من غير جروح,der Fuß ist warm und heil
+21,Befund,es zwickt,بيوخز / بيفرك,sobald es ein kleines bisschen zwickt
+22,Befund,zügig laufen,يمشي بسرعة,es passiert nur beim zügigen Laufen
+23,Untersuchung,die Pause,الراحة / الوقفة,dann machen wir zwei Minuten Pause
+24,Untersuchung,der Punkt,النقطة,Ich gehe genau bis zu dem Punkt
+25,Untersuchung,anfangen zu ziehen,يبدأ يشد,wo die Wade leicht anfängt zu ziehen
+26,Therapie,der Reiz,التحفيز / الوخز,Der leichte Reiz in der Wade
+27,Therapie,das Startsignal,إشارة البداية,das Startsignal für Ihren Körper
+28,Therapie,die Umgehungsstraße,الطريق الفرعي,kleine Umgehungsstraßen anlegen
+29,Therapie,anlegen,يعمل / يبني,Umgehungsstraßen anlegen
+30,Therapie,verengt,ضيّق / مسدود,um das verengte Blutgefäß herum
+31,Therapie,die Baustelle,ورشة / موقع بناء,wie bei einer Baustelle
+32,Therapie,ausbauen,يوسّع,die Seitenwege werden breiter ausgebaut
+33,Therapie,der Seitenweg,الطريق الجانبي,durch regelmäßigen Verkehr werden die Seitenwege breiter
+34,Therapie,regelmäßig,بانتظام,durch regelmäßigen Verkehr
+35,Therapie,das Medikament,الدواء,das ist die allerbeste Medizin

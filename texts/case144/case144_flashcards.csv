@@ -1,0 +1,36 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Status,die CMD,اضطراب المفصل الصدغي الفكي (الفك والصدغ),Auf Ihrer Verordnung steht CMD und HWS-Syndrom
+2,Status,das HWS-Syndrom,متلازمة الفقرات العنقية,Auf Ihrer Verordnung steht CMD und HWS-Syndrom
+3,Status,die Verordnung,الروشتة / التحويل,Auf Ihrer Verordnung steht
+4,Status,der Tontechniker,مهندس صوت,Ich bin Tontechniker
+5,Status,der Kopfhörer,الهيدفون,"schwere, eng anliegende Studio-Kopfhörer"
+6,Status,eng anliegend,مزنوق / لازق على الجسم,"schwere, eng anliegende Studio-Kopfhörer"
+7,Status,der Bügel,ذراع الهيدفون (الجزء اللي فوق),Die Bügel von solchen Kopfhörern drücken
+8,Status,der In-Ear-Hörer,سماعة داخل الأذن,wechseln Sie auf leichte In-Ear-Hörer
+9,Anatomie,die Schläfe,الصدغ,beide Schläfen
+10,Anatomie,der Schläfenmuskel,عضلة الصدغ,Ihr Schläfenmuskel arbeitet gegen einen dauerhaften Widerstand
+11,Anatomie,der Kiefer,الفك,Knackt Ihr Kiefer denn laut beim Essen?
+12,Anatomie,der Kieferwinkel,زاوية الفك,an Ihre Schläfen und Kieferwinkel
+13,Anatomie,der Nacken,الرقبة من ورا,mein Nacken ist total steif
+14,Anatomie,das Ohr,الودن,vor den Ohren
+15,Befund,knacken,يطقطق,Knackt Ihr Kiefer denn laut beim Essen?
+16,Befund,hängen bleiben,يقف / يعضّ ويقف,bleibt der Mund manchmal hängen?
+17,Befund,es zieht,بيشد,beim Abbeißen zieht es vor den Ohren
+18,Befund,steif,متيبس,mein Nacken ist total steif
+19,Befund,die Knoten,العقد العضلية,wie kleine harte Knoten
+20,Befund,unter Spannung stehen,مشدود,wie stark die Muskeln unter Spannung stehen
+21,Untersuchung,sich entspannt hinlegen,يستلقي مرتاح,Legen Sie sich ganz entspannt auf den Rücken
+22,Untersuchung,die Finger anlegen,يحط صوابعي,ich lege meine Finger an Ihre Schläfen
+23,Untersuchung,vorsichtig,بشويش / بحرص,ich lege meine Finger vorsichtig an
+24,Untersuchung,spüren,يحس,"um zu spüren, wie stark die Muskeln stehen"
+25,Untersuchung,der Seitendruck,الضغط الجانبي,Durch den ständigen Seitendruck der Kopfhörer
+26,Therapie,der Widerstand,المقاومة,gegen einen dauerhaften Widerstand
+27,Therapie,massieren,يعمل مساج,Wir massieren das jetzt locker
+28,Therapie,locker machen,يفك / يرخي,Wir massieren das jetzt locker
+29,Therapie,die Wäscheklammer,مشبك الغسيل,wie eine Wäscheklammer mit den Fingern zusammendrücken
+30,Therapie,zusammendrücken,يضغط على بعضه,eine Wäscheklammer zusammendrücken
+31,Therapie,dauerhaft,مستمر / دايم,dauerhafter Widerstand
+32,Arbeit,der Job,الشغل / المهمة,bei längeren Jobs
+33,Arbeit,das Festival,المهرجان,mach ich beim nächsten Festival direkt
+34,Arbeit,wechseln,يبدّل,wechseln Sie zwischendurch auf leichte In-Ear-Hörer
+35,Arbeit,naheliegend,بديهي / منطقي,Auf In-Ears zu wechseln ist echt naheliegend

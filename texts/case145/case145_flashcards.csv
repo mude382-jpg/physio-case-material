@@ -1,0 +1,34 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Status,die Mikrofrakturierung,تخريم العظم الدقيق (لتكوين غضروف جديد),nach der Mikrofrakturierung im Sprunggelenk
+2,Status,der Belastungsaufbau,رفع التحميل تدريجياً,langsam mit dem Belastungsaufbau anfangen
+3,Status,der Operateur,الجراح,der Bericht vom Operateur
+4,Status,der Maschinenführer,مشغّل ماكينة,Ich stehe beruflich an einer großen Druckmaschine
+5,Status,die Druckmaschine,ماكينة الطباعة,an einer großen Druckmaschine
+6,Status,die Krücken,العكازين,bleibe ich bei den Krücken
+7,Status,das Auftreten,الدوس / حط الوزن,sechs Wochen komplett ohne Auftreten
+8,Anatomie,das Sprunggelenk,مفصل الكعب (الكاحل),nach der Mikrofrakturierung im Sprunggelenk
+9,Anatomie,der Knöchel,الكعب / عظمة الكعب,Ist der Knöchel überwärmt?
+10,Anatomie,die Knorpelfläche,سطح الغضروف,ohne Druck auf die Knorpelfläche
+11,Anatomie,das Ersatzknorpelgewebe,نسيج الغضروف البديل,Das neue Ersatzknorpelgewebe ist noch weich
+12,Anatomie,die Gelenkschmiere,سائل المفصل (السائل الزلالي),um die Gelenkschmiere zu verteilen
+13,Befund,ungewohnt,غريب / مش متعوّد عليه,Noch ziemlich ungewohnt und steif
+14,Befund,steif,متيبس,vor allem morgens steif
+15,Befund,überwärmt,سخن زيادة,Ist der Knöchel überwärmt?
+16,Befund,feuerrot,أحمر ناري,weder rot noch heiß
+17,Befund,geschwollen,متورم,oder stark geschwollen?
+18,Befund,die Einstichstelle,موضع الشق / الفتحة الصغيرة,die kleinen Einstichstellen sind komplett verheilt
+19,Befund,verheilt,خفت والتأم,die Einstichstellen sind komplett verheilt
+20,Untersuchung,durchbewegen,يحرك المفصل بالكامل,ich bewege das Gelenk ganz locker durch
+21,Untersuchung,locker,هادي / مرتاح,das lockere Durchbewegen tut gut
+22,Untersuchung,der Druck,الضغط,ohne Druck auf die Knorpelfläche
+23,Untersuchung,verteilen,يوزّع,um die Gelenkschmiere zu verteilen
+24,Therapie,das Gewebe,النسيج,Das neue Ersatzknorpelgewebe
+25,Therapie,weich,طري,im Moment noch weich
+26,Therapie,der Asphalt,الأسفلت,frisch verlegter Asphalt
+27,Therapie,verlegen,يفرش / يحط,frisch verlegter Asphalt
+28,Therapie,glatt werden,يبقى ناعم,damit es glatt wird
+29,Therapie,tabu,ممنوع,hartes Auftreten bleibt noch sechs Wochen tabu
+30,Therapie,das Springen,النطة / القفز,hartes Auftreten oder Springen
+31,Therapie,überstürzen,يستعجل,ich will nichts überstürzen
+32,Therapie,einheilen,يلتئم / يشفى,damit der neue Knorpel gut einheilt
+33,Therapie,die Einstellung,النظرة / الموقف الذهني,Genau die richtige Einstellung!
