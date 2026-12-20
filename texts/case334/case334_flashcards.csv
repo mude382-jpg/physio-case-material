@@ -1,0 +1,34 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Status,der Teilriss,تمزق جزئي,dem Teilriss am inneren Seitenband rechts
+2,Status,das innere Seitenband,الرباط الجانبي الداخلي (MCL),dem Teilriss am inneren Seitenband
+3,Status,der Skiunfall,حادث التزلج,Drei Wochen nach deinem Skiunfall
+4,Status,die Knieorthese,دعامة الركبة,wie kommst du mit der beweglichen Knieorthese zurecht?
+5,Status,beweglich,متحرك / مفصلي,mit der beweglichen Knieorthese
+6,Status,der Alltag,الحياة اليومية,im Alltag zurechtkommen
+7,Status,die Skifahrerin,المتزلجة,Postoperative Reha nach MCL-Riss
+8,Anatomie,die Hüftaußenrotatoren,العضلات اللي بتلف الورك للبره,deine Hüftaußenrotatoren trainieren
+9,Anatomie,der innere Oberschenkel,الجزء الداخلي من الفخذ,den inneren Oberschenkel trainieren
+10,Anatomie,die Leitplanke,الحاجز الجانبي (حماية الطريق),wie eine seitliche Leitplanke
+11,Anatomie,das Knie,الركبة,innen am Knie sticht es
+12,Befund,geradeaus laufen,يمشي مستقيم,Geradeaus laufen klappt schon fast schmerzfrei
+13,Befund,schmerzfrei,من غير وجع,fast schmerzfrei
+14,Befund,sich umdrehen,يتقلب (في السرير),sobald ich mich im Bett umdrehe
+15,Befund,kippen,يقع / يلف لبره,das Bein kippt nach außen
+16,Befund,stechen,يوخز / بيحس بطعنة,sticht es sofort innen am Knie
+17,Befund,geschwollen,متورم,Ist das Knie dick geschwollen?
+18,Befund,klemmen,يقفش / يعلق,klemmt es beim Beugen?
+19,Befund,die Schwellung,التورم,die Schwellung ist fast weg
+20,Untersuchung,das Beugen,الثني,beugen geht bis hundert Grad
+21,Untersuchung,der Zug,الشد,das Band vor jedem Zug schützen
+22,Untersuchung,einknicken,يدخل لجوه / يتلوى,damit das Knie nicht nach innen einknickt
+23,Therapie,aufklappen,يتفتح (للداخل),genau dieses Aufklappen nach innen verhindern
+24,Therapie,verhindern,يمنع,in den ersten sechs Wochen verhindern
+25,Therapie,heilen,يشفى,das Innenband heilt sehr gut ohne OP
+26,Therapie,ohne OP,من غير عملية,das Innenband heilt ohne OP
+27,Therapie,schützen,يحمي,das Band vor jedem Zug schützen
+28,Therapie,die Orthese,الدعامة,Deine Orthese wirkt wie eine Leitplanke
+29,Therapie,der Widerstand,المقاومة,Training gegen Widerstand
+30,Therapie,trainieren,يتمرن,hier trainieren wir heute deine Hüftaußenrotatoren
+31,Therapie,das Band,الرباط,das Band vor jedem Zug schützen
+32,Therapie,die Stabilität,الثبات / الاستقرار,Seitenstabilität wiederherstellen
+33,Status,die sechs Wochen,الست أسابيع,in den ersten sechs Wochen

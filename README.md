@@ -47,7 +47,7 @@ Each `texts/caseNNN/` folder holds up to four files:
 - `caseNNN_flashcards.csv` - about 34 vocabulary cards: `nr,kategorie,deutsch,arabisch,beispiel_de`.
 - `caseNNN_questions.md` - 30 multiple-choice questions with answers and sources (case text or PubMed PMID).
 
-The folders for cases 300, 334-335, 408, 410 hold only the German transcript so far.
+The folders for cases 408, 410 hold only the German transcript so far.
 
 ## Note
 

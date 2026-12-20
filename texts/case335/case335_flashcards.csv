@@ -1,0 +1,34 @@
+nr,kategorie,deutsch,arabisch,beispiel_de
+1,Status,das Kahnbein,العظمة الزورقية (في الرسغ),Acht Wochen nach der Verschraubung meines Kahnbeins
+2,Status,die Verschraubung,التثبيت بالمسمار,Acht Wochen nach der Verschraubung
+3,Status,die Schiene,الشريحة / الجبيرة,jetzt ist die Schiene ab
+4,Status,das CT,الأشعة المقطعية,im CT ist der Knochen fest durchbaut
+5,Status,der Tischler,النجار,Postoperative Reha nach Kahnbeinfraktur
+6,Status,das Handgelenk,الرسغ,mein Handgelenk fühlt sich wie ein Scharnier an
+7,Status,das Scharnier,المفصلة,wie ein eingerostetes Scharnier
+8,Status,eingerostet,مصدّي / متجمد من قلة الحركة,ein eingerostetes Scharnier
+9,Anatomie,das Handwurzelknöchelchen,عظمة صغيرة من عظام الرسغ,die acht kleinen Handwurzelknöchelchen
+10,Anatomie,das Zahnrad,الترس,"wie Zahnräder, die geschmiert werden müssen"
+11,Anatomie,die Daumenseite,ناحية الإبهام,Tut es noch an der Daumenseite weh?
+12,Anatomie,die Durchblutung,التغذية الدموية,wegen der empfindlichen Durchblutung
+13,Anatomie,der Knochen,العظم,der Knochen ist fest durchbaut
+14,Befund,fest durchbaut,التحم والتئم تماماً,der Knochen ist fest durchbaut
+15,Befund,aufstützen,يتكئ على إيده,beim Aufstützen tut es weh
+16,Befund,es fehlt,ناقص / مش موجود,im Moment fehlt mir das Beugen
+17,Befund,das Beugen,الثني,das Beugen des Handgelenks
+18,Befund,das Strecken,الفرد / البسط,das Strecken des Handgelenks
+19,Befund,wehtun,يوجع,Tut es noch weh?
+20,Untersuchung,behutsam,بلطف / بحرص,arbeiten wir heute ganz behutsam
+21,Untersuchung,durchbewegen,يحرك بالكامل,ich mobilisiere die jetzt sanft durch
+22,Untersuchung,sanft,بلطف,ich mobilisiere die sanft durch
+23,Untersuchung,der Griff,المسكة / القبضة,spürt man sofort bei deinen Griffen
+24,Therapie,die Ruhigstellung,التثبيت / عدم الحركة,Nach acht Wochen Ruhigstellung
+25,Therapie,verklebt,لازق في بعضه,miteinander verklebt
+26,Therapie,schmieren,يزيّت,"wie Zahnräder, die geschmiert werden müssen"
+27,Therapie,mobilisieren,يحرك / يفكك,Ich mobilisiere die sanft durch
+28,Therapie,lockern,يفك / يرخي,die acht kleinen Knochen einzeln lockern
+29,Therapie,das Hobeln,المسح / الحفر بالمسحاة,schweres Hobeln lassen wir weg
+30,Arbeit,die Werkstatt,الورشة,in der Werkstatt
+31,Arbeit,der Monat,الشهر,noch einen Monat weglassen
+32,Therapie,grünes Licht geben,يعطي الضوء الأخضر,das CT hat grünes Licht gegeben
+33,Therapie,die Heilung,الالتئام,die Knochenheilung dauert etwas länger
